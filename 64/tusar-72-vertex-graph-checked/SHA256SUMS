@@ -22,11 +22,11 @@ ffb23fa401790c75603d2af09e3045cab23e919a36bd8fc1bdb9fe4ed745f4c1  ./logs/rerun-1
 2554faaf065587548bd324d62bbaeec06e82d57c0bc2e79203af9a7f5bb4289a  ./logs/sat16.log
 bd11f3fdddf14a138d59174b85c15c36079101dd677f0344f567e61096141ee0  ./logs/sat32.log
 a9408df4d51dbb1addb705dd1b7e6712112fca5f2d475e3df44f972d06d408dc  ./logs/sat64.log
-d1b48e489739ff5a49dfa93724a18734ea5af1da3f77b29c7a79a3aa7a9e60be  ./ours/blind-design-search/README.md
+d8e50b1e9e789af17cc9fa76d0380c2ca83ac1a84c4413fe5df61f62665e51cb  ./ours/blind-design-search/README.md
 8ce6d609f1be90c317a71f6518647174c95d71e02517f7268ff0c0be9f3d5e1d  ./ours/blind-design-search/bases.txt
 fd35855edf8b2fbd6f242b34548532841e3a591df5659d6410a8e91ddb5098e7  ./ours/blind-design-search/cubic_lib.txt
 3a6b943abfffe46d059c4cb9953905ad8f4974abd93e19410691dc117126c641  ./ours/blind-design-search/gen.py
-e50dcd8884bca2fd14515dda6cccf372ecc8f88519a7f07a472d71ecc5039f58  ./ours/blind-design-search/h15_lib71.txt
+a1472c399a8637331a5bfe66cc4a02c08b345798042114a23740049087895333  ./ours/blind-design-search/h15_lib71.txt
 ef039e2a5e5a6cfb9ca5ed4cd67986fe3ea0ba8dc0ad90291b02be7def523ad0  ./ours/blind-design-search/h8_lib.txt
 f1da87d6657b08181609a79853776b9fac8d5d6c286a7fdbb676ef2279bb5804  ./ours/blind-design-search/h8_lib71.txt
 5db93addbc885328c03f1022538ef330de6c160ab3ac8b3af65ec1b055067f74  ./ours/blind-design-search/search.c
