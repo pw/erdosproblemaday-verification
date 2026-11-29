@@ -1,0 +1,31 @@
+2026-11-28T09:12:18Z watching LC=915862 rsscap=915861 (stopped) lc_fresh.sh=915857; cap 41943040 kB, hard stop at 345600s
+2026-11-28T09:12:18Z alive state=S rss_kb=13673920 peak_kb=13673920 elapsed=44086s
+2026-11-28T09:22:18Z alive state=S rss_kb=15345128 peak_kb=15345128 elapsed=44686s
+2026-11-28T09:32:18Z alive state=S rss_kb=13746752 peak_kb=17369092 elapsed=45286s
+2026-11-28T09:42:19Z alive state=S rss_kb=13792108 peak_kb=17369092 elapsed=45887s
+2026-11-28T09:52:19Z alive state=S rss_kb=14160788 peak_kb=17369092 elapsed=46487s
+2026-11-28T10:02:19Z alive state=S rss_kb=13870972 peak_kb=17369092 elapsed=47087s
+2026-11-28T10:12:19Z alive state=S rss_kb=13886772 peak_kb=17369092 elapsed=47687s
+2026-11-28T10:22:20Z alive state=S rss_kb=13928488 peak_kb=17369092 elapsed=48288s
+2026-11-28T10:32:20Z alive state=S rss_kb=14951908 peak_kb=17369092 elapsed=48888s
+2026-11-28T10:42:20Z alive state=S rss_kb=13974188 peak_kb=17369092 elapsed=49488s
+2026-11-28T10:52:21Z alive state=S rss_kb=14345240 peak_kb=17369092 elapsed=50089s
+2026-11-28T11:02:21Z alive state=S rss_kb=14635864 peak_kb=17369092 elapsed=50689s
+2026-11-28T11:12:21Z alive state=S rss_kb=14227836 peak_kb=17369092 elapsed=51289s
+2026-11-28T11:22:21Z alive state=S rss_kb=15102676 peak_kb=17369092 elapsed=51889s
+2026-11-28T11:32:22Z alive state=S rss_kb=14101496 peak_kb=17369092 elapsed=52490s
+2026-11-28T11:42:22Z alive state=S rss_kb=14041288 peak_kb=17369092 elapsed=53090s
+2026-11-28T11:52:22Z alive state=S rss_kb=17633132 peak_kb=17633132 elapsed=53690s
+2026-11-28T12:02:22Z alive state=S rss_kb=14657612 peak_kb=17633132 elapsed=54290s
+2026-11-28T12:12:23Z alive state=S rss_kb=14785592 peak_kb=17633132 elapsed=54891s
+2026-11-28T12:22:23Z alive state=S rss_kb=14434736 peak_kb=17633132 elapsed=55491s
+2026-11-28T12:32:23Z alive state=S rss_kb=14889084 peak_kb=17633132 elapsed=56091s
+2026-11-28T12:42:24Z alive state=S rss_kb=14575640 peak_kb=17633132 elapsed=56692s
+2026-11-28T12:52:24Z alive state=S rss_kb=15149888 peak_kb=17633132 elapsed=57292s
+2026-11-28T13:02:24Z alive state=S rss_kb=16778924 peak_kb=17633132 elapsed=57892s
+2026-11-28T13:12:24Z alive state=S rss_kb=14183260 peak_kb=17733448 elapsed=58492s
+2026-11-28T13:22:24Z alive state=S rss_kb=14209484 peak_kb=17872360 elapsed=59092s
+2026-11-28T13:32:24Z alive state=S rss_kb=14268488 peak_kb=17872360 elapsed=59692s
+2026-11-28T13:34:49Z RESULT exit=0 wall=59837s problem_lines=0 log_bytes=0
+2026-11-28T13:34:49Z SIGKILL 915857 (lc_fresh.sh)
+2026-11-28T13:34:49Z SIGKILL 915861 (rsscap.sh)

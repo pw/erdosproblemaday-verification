@@ -1,0 +1,18 @@
+Bridge20Mut.lean:95:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  e ≥ 0
+  d ≥ 0
+  d - e ≤ -1
+  c ≥ 0
+  c - d ≥ 0
+  b ≥ 0
+  b - c ≥ -1
+  b - d ≤ -1
+  a ≥ 1
+where
+ a := ↑n
+ b := ↑(C k ^ n)
+ c := ↑(f n k)
+ d := ↑((C k + 1) ^ n)
+ e := ↑((C k + 2) ^ n)
+'Erdos20.erdos_20' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

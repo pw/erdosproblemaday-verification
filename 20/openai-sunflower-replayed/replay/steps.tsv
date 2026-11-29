@@ -1,0 +1,10 @@
+build start 2026-11-25T09:11:19Z W=8 GATE=20
+restart W=12 2026-11-25T10:40:40Z
+restart W=14 2026-11-25T12:04:03Z
+attempt1-build 1 5081/7315 failed=OAI.Computability.BorderVNP.DiagonalCalendarNativeNext,OAI.Computability.BorderVNP.DiagonalPrefixFinishRun 2026-11-25T19:13:16Z
+restart W=10 MOD_TIMEOUT=21600 CPUQuota=800% (portfolio-walk; attempt1 ended on two 7200s timeouts under the 8-core cap) 2026-11-25T21:36:16Z
+attempt2-build 1 5926/7315 failed=OAI.Computability.BorderVNP.DiagonalCalendarOriginalFieldWriter 2026-11-26T17:14:58Z
+restart W=8 MOD_TIMEOUT=86400 CPUQuota=800% rsscap now sums descendants (erdos 09Z 11-27; attempt2 ended on one 21600s timeout, DiagonalCalendarOriginalFieldWriter) 2026-11-27T09:02:00Z
+attempt3-build 1 5976/7315 failed=OAI.Computability.BorderVNP.DiagonalCalendarBareOwnedHostWords,OAI.Computability.BorderVNP.DiagonalCalendarLookupBeforeEmission,OAI.Computability.BorderVNP.DiagonalCalendarLookupEmissionOwners 2026-11-27T13:01:32Z
+restart W=6 GATE=20 RSSCAP_GB=28 MOD_TIMEOUT=86400 CPUQuota=800% (portfolio-walk 15:5xZ 11-27; attempt3 ended on three rsscap kills at 14.68 GB, the 09Z descendant-sum fix made the 14 GB cap real) 2026-11-27T15:36:18Z
+build 0 7315/7315 failed= 2026-11-27T20:56:34Z

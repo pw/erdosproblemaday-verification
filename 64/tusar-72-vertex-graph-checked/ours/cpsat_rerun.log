@@ -1,0 +1,4 @@
+status OPTIMAL
+order 72 bound 72.0
+{0: 'H7@1', 1: 'H8*@0', 2: 'K3', 3: 'H8*@2', 4: 'H8*@3', 5: 'H8*@7', 6: 'H8*@1', 7: 'H8*@2', 8: 'H7@5', 9: 'H7@4'}
+status INFEASIBLE

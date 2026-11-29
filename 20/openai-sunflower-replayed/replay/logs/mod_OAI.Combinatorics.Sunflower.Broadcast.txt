@@ -1,0 +1,2 @@
+maxrss_kb=6913204 wall_s=23.78
+RSSCAP done rc=0 peak_kb=6910860 wall=25s

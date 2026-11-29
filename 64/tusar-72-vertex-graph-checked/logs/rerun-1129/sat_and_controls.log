@@ -1,0 +1,25 @@
+== control q3 L=4: /tmp/e64p/q3.txt L= 4 SAT cycle=0 1 3 2
+== control q3 L=5: /tmp/e64p/q3.txt L= 5 UNSAT 
+== control q3 L=6: /tmp/e64p/q3.txt L= 6 SAT cycle=0 1 3 2 6 4
+== control q3 L=7: /tmp/e64p/q3.txt L= 7 UNSAT 
+== control q3 L=8: /tmp/e64p/q3.txt L= 8 SAT cycle=0 1 3 2 6 7 5 4
+== control q3 L=9: /tmp/e64p/q3.txt L= 9 UNSAT 
+== control q3 L=10: /tmp/e64p/q3.txt L= 10 UNSAT 
+== control q3 L=16: /tmp/e64p/q3.txt L= 16 UNSAT 
+== control pet L=4: /tmp/e64p/pet.txt L= 4 UNSAT 
+== control pet L=5: /tmp/e64p/pet.txt L= 5 SAT cycle=0 1 2 3 4
+== control pet L=6: /tmp/e64p/pet.txt L= 6 SAT cycle=0 1 2 3 8 5
+== control pet L=7: /tmp/e64p/pet.txt L= 7 UNSAT 
+== control pet L=8: /tmp/e64p/pet.txt L= 8 SAT cycle=0 1 2 3 4 9 7 5
+== control pet L=9: /tmp/e64p/pet.txt L= 9 SAT cycle=0 1 2 3 4 9 6 8 5
+== control pet L=10: /tmp/e64p/pet.txt L= 10 UNSAT 
+== control pet L=16: /tmp/e64p/pet.txt L= 16 UNSAT 
+== control hea L=4: /tmp/e64p/hea.txt L= 4 UNSAT 
+== control hea L=5: /tmp/e64p/hea.txt L= 5 UNSAT 
+== control hea L=6: /tmp/e64p/hea.txt L= 6 SAT cycle=0 1 2 3 4 5
+== control hea L=7: /tmp/e64p/hea.txt L= 7 UNSAT 
+== control hea L=8: /tmp/e64p/hea.txt L= 8 SAT cycle=0 5 4 9 10 11 12 13
+== control hea L=9: /tmp/e64p/hea.txt L= 9 UNSAT 
+== control hea L=10: /tmp/e64p/hea.txt L= 10 SAT cycle=0 1 2 3 4 5 6 7 8 13
+== control hea L=16: /tmp/e64p/hea.txt L= 16 UNSAT 
+== planted chord 0-11 L=16: logs/planted16.txt L= 16 SAT cycle=0 3 1 32 34 31 25 28 26 23 17 19 16 10 13 11

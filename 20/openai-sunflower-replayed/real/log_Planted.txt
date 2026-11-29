@@ -1,0 +1,2 @@
+Planted.lean:2:8: warning: declaration uses `sorry`
+'planted_control' depends on axioms: [sorryAx]

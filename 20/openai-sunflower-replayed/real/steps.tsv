@@ -1,0 +1,11 @@
+build did not finish cleanly; post skipped 2026-11-25T19:13:44Z
+build did not finish cleanly; post skipped 2026-11-26T17:15:24Z
+build did not finish cleanly; post skipped 2026-11-27T13:01:44Z
+Erdos535Lynn	rc=0	errors=0	wall=13s
+Bridge20	rc=0	errors=0	wall=11s
+Probe	rc=0	errors=0	wall=11s
+Planted	rc=0	errors=0	wall=11s
+Bridge20Mut(must fail)	rc=1	errors=1
+POST DONE 2026-11-27T20:57:32Z
+lc_fresh start 2026-11-27T20:57:32Z
+leanchecker_fresh FixedBase	exit=0	wall=59837s	problem_lines=0	(lcwatch.py; log_bytes=0)

@@ -1,0 +1,4 @@
+'OAI.Combinatorics.Sunflower.erdosRadoSunflower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'challenge_statement_holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos20.erdos_20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos535.erdos_535' depends on axioms: [propext, Classical.choice, Quot.sound]

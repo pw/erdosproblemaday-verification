@@ -789,6 +789,7 @@ path	bytes	sha256	reason
 196/theta4-through-14/hostile_audit/provenance/live_196_forum_20260811.txt	4708	0f88a8b9275955be1bd0d93f83b5b14ae20775b2d291c5d7ca1b77943b03c984	third-party source copy (copyright)
 196/theta4-through-14/hostile_audit/provenance/sharma_2009.pdf	159139	85e95d1cf6bdab5fe5dc33412444ef55f1f2f2942149d69cf6cd7e4b6cafafcf	third-party paper (copyright)
 196/theta4-through-14/hostile_audit/provenance/sharma_2009.txt	45498	33f242d55976b8729f58dc55c688013e30869942aa71853eac48a1e68896c9e6	third-party source copy (copyright)
+20/openai-sunflower-replayed/world/world_1129.md	1802	fc9f73cd1bf7d6c53d3349305399af577d1c3b7c1427f51a3069872c0d00225e	web/source capture by a world or referee seat (third-party content)
 203/covering-forced-loss/referee/ref203_scratch/gh/e5000.json	54910	30758161b3fcae5168745f9b7b76914f37d1d1b91cfe9af40404d41b47a5b7be	web/source capture by a world or referee seat (third-party content)
 203/covering-forced-loss/referee/ref203_scratch/gh/shas.txt	186	d0a95171f91e969c4f221c1cd65f0d165c67743dfb1ec865122d5e5efe51f4ec	web/source capture by a world or referee seat (third-party content)
 213/fixed-heptagon-nonextension-96000/author/sources/arxiv_0804.1307.html	2557	bd88e552d3fdf51e251d73b9c1445857aa75508642545c19bef611f47f39dc09	third-party source copy (copyright)

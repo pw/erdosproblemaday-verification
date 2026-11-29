@@ -1,0 +1,9 @@
+verbatim_check.py output, 29 Nov 2026 (run from /tmp/e1125/sunflower/bridge before the scratch was deleted):
+MATCH    535 def f
+MATCH    535 erdos_535
+MATCH    20 def f
+MATCH    20 erdos_20
+MATCH    IsSunflowerWithKernel
+MATCH    IsSunflower
+MATCH    OpenAI statement = challenge
+control (mutated FC erdos_20 must mismatch): OK

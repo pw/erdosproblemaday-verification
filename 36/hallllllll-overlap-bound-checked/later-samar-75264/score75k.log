@@ -1,0 +1,24 @@
+### kronecker.py (ours, 27 Nov) start 09:12:13
+N 75264 max T 14332359272501731397348697288803997 argmax [12796] U 4777453090833910465782899096267999/12544000000000000000000000000000000 0.38085563542999923
+U == claimed: False
+second-best gap 1.703544279440443e-18
+sum check: True
+rc=0 end 09:21:04
+### c1b_exact.py (ours) start 09:21:04
+work/samar75k_heights.json n 75264 D 1000000000000000 max shift k -12796 exact 4777453090833910465782899096267999 / 12544000000000000000000000000000000 = 0.38085563542999922859
+   decimal 25dp: 3808556354299992399380499
+rc=0 end 09:29:24
+### overlap_eval (ours, guard 2^22) start 09:29:24
+side conditions: all pass
+limb-split convolution 184.9s
+U = 4777453090833910465782899096267999/12544000000000000000000000000000000 == claimed: False argmax k: [12796] num vertices 150529
+second best gap (exact): 256431113295611/150528000000000000000000000000000 1.703544279440443e-18
+count of vertices within 1e-15 of max: 33
+definition-level sums agree at argmax and 4 other lags
+sum identity OK
+  s=0.340029761904762 direct==interp True  <= U True
+  s=0.340029761905762 direct==interp True  <= U True
+  s=0.340038619614512 direct==interp True  <= U True
+  s=0.340016475340136 direct==interp True  <= U True
+float FFT vs exact max abs diff 2.776e-16 ; FFT argmax k 12796
+rc=0 end 09:34:12
