@@ -1,0 +1,5 @@
+brute count 279 search count 279 equal: True
+contains (10,3,6,7): True True
+first few [(2, 1, 1, 2), (10, 3, 6, 7), (100, 6, 47, 59), (162, 7, 59, 110), (162, 7, 62, 107), (192, 7, 75, 124), (192, 7, 76, 123), (192, 7, 95, 104), (256, 8, 23, 241), (256, 8, 25, 239)]
+binary-lemma violations among maximal pairs: 0
+best r/ln n over 2<=n<=1500 (maximal b per a): (1.658186353364224, (416, 187, 239))  vs 22/ln 524928 = 1.6703342665227472

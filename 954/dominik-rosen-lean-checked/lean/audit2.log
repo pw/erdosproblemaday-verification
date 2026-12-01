@@ -1,0 +1,18 @@
+/tmp/e1130/audit954/Audit954.lean:7:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+Rosen954.SumFree.main : (∀ a ∈ Rosen954.SumFree.B,
+    ∀ b ∈ Rosen954.SumFree.B, ∀ d ∈ Rosen954.SumFree.B, 1 ≤ a → 1 ≤ b → a + b ≠ d) ∧
+  ∃ C,
+    ∀ (x : ℕ),
+      1 ≤ x →
+        |↑(Nat.card
+                  { p // p.1 ∈ Rosen954.SumFree.B ∧ p.2 ∈ Rosen954.SumFree.B ∧ p.1 ≤ p.2 ∧ 1 ≤ p.2 ∧ p.1 + p.2 ≤ x }) -
+              ↑x| ≤
+          C * ↑x ^ (1 / 3) * Real.log (↑x + 2)
+'limsup_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'gap_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rosen954.not_upper_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rosen954.SumFree.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rosen954.upper' depends on axioms: [propext, Classical.choice, Quot.sound]

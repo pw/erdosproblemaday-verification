@@ -1,0 +1,30 @@
+Erdos400.UniformConstant.sharp_uniform : ∀ (n r a b : ℕ),
+  2 ≤ n →
+    a + b = n + r →
+      a.factorial * b.factorial ∣ n.factorial →
+        524928 ^ r ≤ n ^ 22 ∧
+          (n ^ 22 = 524928 ^ r → n = 524928 ∧ r = 22 ∧ (a = 230111 ∧ b = 294839 ∨ b = 230111 ∧ a = 294839))
+Erdos400.UniformConstant.sharp_log_bound : ∀ (n a b : ℕ),
+  2 ≤ n → a.factorial * b.factorial ∣ n.factorial → ↑a + ↑b - ↑n ≤ 22 / Real.log 524928 * Real.log ↑n
+Erdos400.UniformConstant.best_log_constant : IsLeast
+  {c | ∀ (n a b : ℕ), 2 ≤ n → a.factorial * b.factorial ∣ n.factorial → ↑a + ↑b - ↑n ≤ c * Real.log ↑n}
+  (22 / Real.log 524928)
+'Erdos400.UniformConstant.sharp_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Erdos400.UniformConstant.endpoint_certificate._native.native_decide.ax_1_1,
+ Erdos400.UniformConstant.finite_certificate._native.native_decide.ax_1_1,
+ Erdos400.UniformConstant.listed_primes._native.native_decide.ax_1_1]
+'Erdos400.UniformConstant.sharp_log_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Erdos400.UniformConstant.endpoint_certificate._native.native_decide.ax_1_1,
+ Erdos400.UniformConstant.finite_certificate._native.native_decide.ax_1_1,
+ Erdos400.UniformConstant.listed_primes._native.native_decide.ax_1_1]
+'Erdos400.UniformConstant.best_log_constant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Erdos400.UniformConstant.elkies_witness._native.native_decide.ax_1_1,
+ Erdos400.UniformConstant.endpoint_certificate._native.native_decide.ax_1_1,
+ Erdos400.UniformConstant.finite_certificate._native.native_decide.ax_1_1,
+ Erdos400.UniformConstant.listed_primes._native.native_decide.ax_1_1]

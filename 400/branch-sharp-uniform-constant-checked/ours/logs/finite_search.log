@@ -1,0 +1,15 @@
+r=2 n in [2,3] done, survivors so far [] t=0s
+r=3 n in [4,6] done, survivors so far [] t=0s
+r=4 n in [4,10] done, survivors so far [] t=0s
+r=5 n in [10,19] done, survivors so far [] t=0s
+r=6 n in [9,36] done, survivors so far [] t=0s
+r=8 n in [119,120] done, survivors so far [] t=0s
+r=10 n in [245,398] done, survivors so far [] t=0s
+r=12 n in [1011,1318] done, survivors so far [] t=0s
+r=13 n in [2034,2399] done, survivors so far [] t=0s
+r=14 n in [2033,4365] done, survivors so far [] t=0s
+r=22 n in [524265,524928] done, survivors so far [(524928, 22, 230111, 294839)] t=6s
+RANGES [(2, 2, 3), (3, 4, 6), (4, 4, 10), (5, 10, 19), (6, 9, 36), (8, 119, 120), (10, 245, 398), (12, 1011, 1318), (13, 2034, 2399), (14, 2033, 4365), (22, 524265, 524928)]
+TOTAL (n,r) pairs 3877 pairs (n,a) tested 178482059
+FULL SURVIVORS [(524928, 22, 230111, 294839)]
+tail r in (RMAX,5000] with lo<=hi: []

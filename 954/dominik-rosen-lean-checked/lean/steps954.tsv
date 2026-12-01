@@ -1,0 +1,15 @@
+2026-11-30T09:42:18Z audit exit=1
+2026-11-30T09:42:45Z negctl build exit=0
+2026-11-30T09:43:13Z ctl_bad exit=1
+2026-11-30T09:43:41Z ctl_good exit=0
+2026-11-30T09:44:28Z leanchecker OMAReductions.R_Erdos954_erdos_954_variants_upper_R1 exit=0
+2026-11-30T09:45:18Z leanchecker Rosen954.Base exit=0
+2026-11-30T09:46:15Z leanchecker Rosen954.Upper exit=0
+2026-11-30T09:47:13Z leanchecker Rosen954.Cluster exit=0
+2026-11-30T09:48:04Z leanchecker Rosen954.Refute exit=0
+2026-11-30T09:49:04Z leanchecker Rosen954.GapRefute exit=0
+2026-11-30T09:49:52Z leanchecker Rosen954.Gaps exit=0
+2026-11-30T09:51:05Z leanchecker Rosen954.SumFree exit=0
+2026-11-30T09:51:54Z leanchecker Rosen954.Check exit=0
+2026-11-30T09:52:47Z leanchecker Rosen954.Check2 exit=0
+2026-11-30T09:52:47Z done
