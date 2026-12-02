@@ -1,0 +1,23 @@
+control f(K_nn) = 576 L(n,n) = 576 OK
+control sum_B f(B) f(B^c) = 576 L(n,n) = 576 OK
+  type [2, 2]: completions 4  /avg = 1.50000
+  type [4]: completions 2  /avg = 0.75000
+n=4 max/min = 2.000000  (max/min - 1)*n^2 = 16.000  states=10
+control f(K_nn) = 161280 L(n,n) = 161280 OK
+control sum_B f(B) f(B^c) = 161280 L(n,n) = 161280 OK
+  type [2, 3]: completions 24  /avg = 0.78571
+  type [5]: completions 36  /avg = 1.17857
+n=5 max/min = 1.500000  (max/min - 1)*n^2 = 12.500  states=48
+control f(K_nn) = 812851200 L(n,n) = 812851200 OK
+control sum_B f(B) f(B^c) = 812851200 L(n,n) = 812851200 OK
+  type [2, 2, 2]: completions 5376  /avg = 1.26190
+  type [2, 4]: completions 4224  /avg = 0.99150
+  type [3, 3]: completions 4608  /avg = 1.08163
+  type [6]: completions 4032  /avg = 0.94643
+n=6 max/min = 1.333333  (max/min - 1)*n^2 = 12.000  states=814
+control sum_B f(B) f(B^c) = 61479419904000 L(n,n) = 61479419904000 OK
+  type [2, 2, 3]: completions 6635520  /avg = 1.00852
+  type [2, 5]: completions 6604800  /avg = 1.00385
+  type [3, 4]: completions 6543360  /avg = 0.99451
+  type [7]: completions 6566400  /avg = 0.99802
+n=7 max/min = 1.014085  (max/min - 1)*n^2 = 0.690  states=17279

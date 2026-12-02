@@ -1,0 +1,46 @@
+control brute L(2,4)=216 formula/OEIS=216 OK
+control brute L(3,4)=576 formula/OEIS=576 OK
+control brute L(3,5)=66240 formula/OEIS=66240 OK
+control brute L(4,5)=161280 formula/OEIS=161280 OK
+control brute L(2,5)=5280 formula/OEIS=5280 OK
+control brute L(2,6)=190800 formula/OEIS=190800 OK
+
+== squares: L(n,n)/Phi(n-1,n), and negative controls
+n= 2  L/Phi(n-1,n)=1.046709   L/Phi(n,n)=1.460801   L/Phi0(n-1,n)=7.5000e-01
+n= 3  L/Phi(n-1,n)=0.940519   L/Phi(n,n)=1.387586   L/Phi0(n-1,n)=4.3210e-01
+n= 4  L/Phi(n-1,n)=1.151795   L/Phi(n,n)=1.747155   L/Phi0(n-1,n)=3.2999e-01
+n= 5  L/Phi(n-1,n)=0.918935   L/Phi(n,n)=1.417356   L/Phi0(n-1,n)=1.6237e-01
+n= 6  L/Phi(n-1,n)=1.031953   L/Phi(n,n)=1.609459   L/Phi0(n-1,n)=1.1183e-01
+n= 7  L/Phi(n-1,n)=1.001366   L/Phi(n,n)=1.574198   L/Phi0(n-1,n)=6.6343e-02
+n= 8  L/Phi(n-1,n)=1.001888   L/Phi(n,n)=1.584421   L/Phi0(n-1,n)=4.0500e-02
+n= 9  L/Phi(n-1,n)=1.000971   L/Phi(n,n)=1.590318   L/Phi0(n-1,n)=2.4656e-02
+n=10  L/Phi(n-1,n)=1.000889   L/Phi(n,n)=1.596088   L/Phi0(n-1,n)=1.5009e-02
+n=11  L/Phi(n-1,n)=1.000716   L/Phi(n,n)=1.600655   L/Phi0(n-1,n)=9.1294e-03
+
+== k = n-2 (from exact families)
+L(2,4)=216  L/Phi=1.041340
+L(3,5)=66240  L/Phi=0.994328
+L(4,6)=283046400  L/Phi=1.021351
+
+== k=2 (exact n! D_n), k=3 (A000186), k=4 (A000573)
+n=  5  k2 L/Phi=1.01042968 L/GM=0.84819187  k3 L/Phi=0.99432774 L/GM=0.68227915  k4 L/Phi=0.91893460
+n= 10  k2 L/Phi=1.00339702 L/GM=0.93977712  k3 L/Phi=1.00505845 L/GM=0.89709268  k4 L/Phi=1.00664231
+n= 20  k2 L/Phi=1.00084154 L/GM=0.97264193  k3 L/Phi=1.00126123 L/GM=0.95631895  k4 L/Phi=1.00167943
+n= 50  k2 L/Phi=1.00013386 L/GM=0.98963955  k3 L/Phi=1.00020078 L/GM=0.98407444  k4 L/Phi=1.00026768
+n=100  k2 L/Phi=1.00003340 L/GM=0.99491121  k3 L/Phi=1.00005010 L/GM=0.99227346  k4 L/Phi=1.00006680
+n=200  k2 L/Phi=1.00000834 L/GM=0.99747797  k3 L/Phi=1.00001251 L/GM=0.99619395
+max n in A000573: 182  A000186: 207
+
+== Phi vs GM along k = n^a (no exact data; just compares the two formulas)
+n=1000 k=7 log(Phi/GM)=-0.001766
+n=1000 k=31 log(Phi/GM)=-0.008078
+n=1000 k=251 log(Phi/GM)=-0.088768
+n=1000 k=707 log(Phi/GM)=-0.579205
+n=10000 k=15 log(Phi/GM)=-0.000376
+n=10000 k=100 log(Phi/GM)=-0.002534
+n=10000 k=1584 log(Phi/GM)=-0.049110
+n=10000 k=6309 log(Phi/GM)=-0.430485
+n=100000 k=31 log(Phi/GM)=-0.000078
+n=100000 k=316 log(Phi/GM)=-0.000793
+n=100000 k=10000 log(Phi/GM)=-0.028606
+n=100000 k=56234 log(Phi/GM)=-0.332783

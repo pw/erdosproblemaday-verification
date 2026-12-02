@@ -1,0 +1,9 @@
+/tmp/e1202/m725/audit/NegCtl725.lean:2:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/tmp/e1202/m725/audit/NegCtl725.lean:6:2: error: Type mismatch
+  Erdos725Proof.erdos725_statement k hk
+has type
+  (fun n => ↑(Erdos725.L (k n) n)) ~[atTop] fun n => Erdos725Target.answer (k n) n
+but is expected to have type
+  (fun n => ↑(Erdos725.L (k n) n)) ~[atTop] fun n => 2 * Erdos725Target.answer (k n) n

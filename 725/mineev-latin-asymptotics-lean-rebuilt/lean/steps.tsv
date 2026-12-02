@@ -1,0 +1,9 @@
+2026-12-02T09:45:11Z start build d9d0cd8 (free   13G)
+2026-12-02T11:10:43Z build exit=0 (free   13G)
+2026-12-02T11:10:52Z verify exit=0
+2026-12-02T11:11:00Z audit exit=0
+2026-12-02T11:11:09Z negctl exit=1 (must be nonzero)
+2026-12-02T11:11:09Z done
+2026-12-02T11:11:23Z leanchecker start: 319 modules, 2 skipped
+2026-12-02T11:34:43Z leanchecker modules=319 fails=0
+2026-12-02T11:34:43Z check done

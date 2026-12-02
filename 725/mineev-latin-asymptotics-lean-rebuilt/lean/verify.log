@@ -1,0 +1,12 @@
+Erdos725Proof.erdos725_statement : Erdos725Target.Statement
+def Erdos725Target.Statement : Prop :=
+∀ (k : ℕ → ℕ),
+  (∀ (n : ℕ), k n ≤ n) →
+    Asymptotics.IsEquivalent Filter.atTop (fun n => ↑(Erdos725.L (k n) n)) fun n => Erdos725Target.answer (k n) n
+def Erdos725Target.answer : ℕ → ℕ → ℝ :=
+fun k n => if k < n then Erdos725Target.closedForm k n else Erdos725Target.closedForm (n - 1) n
+def Erdos725Target.closedForm : ℕ → ℕ → ℝ :=
+fun k n =>
+  ↑n.factorial ^ k * (↑n.factorial / ↑(n - k).factorial) ^ (2 * n) * ↑((n - k) * n).factorial / ↑(n * n).factorial *
+    Real.exp (-↑k / 2 + ↑k / (3 * ↑n))
+'Erdos725Proof.erdos725_statement' depends on axioms: [propext, Classical.choice, Quot.sound]
