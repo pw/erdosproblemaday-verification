@@ -1,0 +1,8 @@
+/tmp/e1201/audit424/Audit424.lean:5:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+'E424.exact_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E424.hasDensity_two_thirds' depends on axioms: [propext, Classical.choice, Quot.sound]
+/tmp/e1201/audit424/Audit424.lean:15:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`

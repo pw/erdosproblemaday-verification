@@ -1,0 +1,21 @@
+2026-12-01T09:06:27Z start build
+2026-12-01T09:10:01Z build exit=137
+2026-12-01T09:10:01Z done
+2026-12-01T09:17:09Z start build
+2026-12-01T09:20:27Z build exit=137
+2026-12-01T09:20:27Z done
+2026-12-01T09:21:10Z start build
+2026-12-01T11:21:11Z build exit=137
+2026-12-01T11:21:11Z done
+2026-12-01T11:21:24Z start build (overnight, 20h limit)
+2026-12-01T13:20:47Z build exit=0
+2026-12-01T13:20:47Z done
+2026-12-01T13:21:09Z audit exit=0
+2026-12-01T13:21:24Z ctl_bad exit=1
+2026-12-01T13:21:36Z ctl_good exit=0
+2026-12-01T13:21:36Z source grep hits=0
+2026-12-01T14:12:15Z leanchecker E424.S8 exit=143
+2026-12-01T15:58:37Z leanchecker E424.S9 exit=143
+2026-12-01T16:12:25Z leanchecker E424.Tools exit=143
+2026-12-01T16:22:31Z leanchecker modules=122 fails=3
+2026-12-01T16:22:31Z check done

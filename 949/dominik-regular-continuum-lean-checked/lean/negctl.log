@@ -1,0 +1,11 @@
+../audit/NegCtl949.lean:4:42: error: Type mismatch
+  Erdos949Regular.erdos_949_of_isRegular
+has type
+  Cardinal.continuum.IsRegular →
+    ∀ (S : Set ℝ), (∀ a ∈ S, ∀ b ∈ S, a + b ∉ S) → ∃ A ⊆ Sᶜ, Cardinal.mk ↑A = Cardinal.continuum ∧ A + A ⊆ Sᶜ
+but is expected to have type
+  ∀ (S : Set ℝ), (∀ a ∈ S, ∀ b ∈ S, a + b ∉ S) → ∃ A ⊆ Sᶜ, Cardinal.mk ↑A = Cardinal.continuum ∧ A + A ⊆ Sᶜ
+../audit/NegCtl949.lean:5:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+rc=1

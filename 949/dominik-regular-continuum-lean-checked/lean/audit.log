@@ -1,0 +1,21 @@
+../audit/Audit949.lean:7:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+'Erdos949Regular.erdos_949_of_isRegular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos949Singular.erdos_949_of_boundedPartition' depends on axioms: [propext, Classical.choice, Quot.sound]
+../audit/Audit949.lean:20:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+'Erdos949Singular.erdos_949_of_low_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+../audit/Audit949.lean:21:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+'Erdos949Singular.good_of_E_closed_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+../audit/Audit949.lean:22:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+'Erdos949Singular.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+../audit/Audit949.lean:24:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+rc=0

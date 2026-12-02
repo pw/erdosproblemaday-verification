@@ -1,0 +1,8 @@
+2026-12-02T09:05:02Z start build d92fc26
+2026-12-02T10:12:38Z build exit=0
+2026-12-02T10:13:01Z audit exit=0
+2026-12-02T10:13:17Z ctl_bad exit=1
+2026-12-02T10:13:31Z ctl_good exit=0
+2026-12-02T10:16:39Z parallel leanchecker start: 121 modules, 10 umbrellas skipped
+2026-12-02T10:36:27Z leanchecker modules=121 fails=0 umbrella_skipped=10
+2026-12-02T10:36:27Z check done
