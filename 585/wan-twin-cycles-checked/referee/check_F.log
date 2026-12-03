@@ -1,0 +1,20 @@
+Q4 HD (paper): OK
+Q4 HD (neg control, swapped two vertices): non-edge 10-3
+associativity bilinear=True: failing triples = 0
+associativity bilinear=False: failing triples = 201326592
+t_i involutions: True
+[t_i,t_j] = (0,e_ij): True
+centre size 64 == {0}xW: True
+|<t0..t3>| = 1024
+sampled commutators central (class<=2): True
+Sec 3.2 step formula == right mult by t_i: True
+Gaussian binomials [6,k]_2: [1, 63, 651, 1395, 651, 63, 1] sum 2825
+girth Cay(F): 8
+girth Q4 (control, expect 4): 4
+Table 2 -> HD of Cay(F) (1024 vertices, 2048 edges): OK
+neg control skip switch 0: stage 0: lift not a single cycle (even voltage)
+neg control skip switch 1: stage 1: lift not a single cycle (even voltage)
+neg control skip switch 2: stage 2: lift not a single cycle (even voltage)
+neg control skip switch 3: stage 3: lift not a single cycle (even voltage)
+neg control skip switch 4: stage 4: lift not a single cycle (even voltage)
+neg control skip switch 5: stage 5: lift not a single cycle (even voltage)

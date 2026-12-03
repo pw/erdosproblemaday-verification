@@ -1,0 +1,15 @@
+Period19.lean:647:2: error: tactic 'native_decide' evaluated that the proposition
+  rows.length = 322 ∧
+    (List.map Row.p rows).Nodup ∧
+      rows.all validRow = true ∧
+        checkMeasures = true ∧
+          checkStratList strat19 = true ∧
+            checkHybrid19 = true ∧
+              thm1Sum = (71495180, 119439360) ∧
+                71495179 < 119439360 ∧
+                  0 < powMod 3 N (2 ^ N - 1) ∧ gcdProduct = (2 ^ N - 1).gcd (powMod 3 N (2 ^ N - 1) - 1)
+is false
+'Period19.all_slopes_certificate' depends on axioms: [Lean.ofReduceBool]
+'Period19.gcd_exact' depends on axioms: [propext, sorryAx, Quot.sound]
+'Period19.period19_certificate' depends on axioms: [propext, sorryAx, Quot.sound]
+exit=1

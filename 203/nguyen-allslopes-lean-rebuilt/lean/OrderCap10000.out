@@ -1,0 +1,2 @@
+'OrderCap10000.all_slopes_certificate' depends on axioms: [Lean.ofReduceBool]
+'OrderCap10000.order_cap_and_min_primes_certificate' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]

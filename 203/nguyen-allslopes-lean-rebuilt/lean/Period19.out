@@ -1,0 +1,3 @@
+'Period19.all_slopes_certificate' depends on axioms: [Lean.ofReduceBool]
+'Period19.gcd_exact' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]
+'Period19.period19_certificate' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]

@@ -1,0 +1,5 @@
+(i) 4 distinct points dependent iff sum 0, m<=4: True
+(ii) dependent case: n 8 edges 16 is K44: True
+(iii) HD of K44: SAT
+(iv) independent case: n 16 edges 32 HD: SAT
+pigeonhole: parity-one elements of U (dim<=3) <= 4, so 13 = 3*4+1 generators force 4 with one image

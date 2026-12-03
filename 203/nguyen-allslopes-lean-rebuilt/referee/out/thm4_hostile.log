@@ -1,0 +1,2 @@
+cases 15000  reducible 24  mismatches 0
+negative-control mismatches (should be > 0): 192
