@@ -1,0 +1,3 @@
+F7: middle assignments 243 with distinct middles 54 dead 54 alive 0
+control V (5 pts, 2 APs sharing a point): distinct_mid 8 dead 0 alive 8
+neg control (non-linear pair): distinct_mid 7 dead 7 alive 0

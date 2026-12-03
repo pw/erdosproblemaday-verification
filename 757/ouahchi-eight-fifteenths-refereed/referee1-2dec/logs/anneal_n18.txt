@@ -1,0 +1,2 @@
+NMAX=18 seed=12 nof7=False restarts=321 evals=1113966 best=(0, 3, 1) edges=[(0, 1, 2)]
+phi=0 (n,m) seen: [(9, 4), (10, 7), (15, 7), (16, 10)]

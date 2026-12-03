@@ -1,0 +1,33 @@
+control literal==fast on 4000 random sets: (4,5) 1389, not 2611
+control non-(4,5) set [0, 1, 3, 4, 7, 9]: (4,5)=False h_direct=4 N-tau=5
+S_1            N=20 n=20 m=18 c=1 tau= 8 h=12  h==N-tau:True  m<=n-2c:True F7:False (4,5):True  phi(H)= 14  15h-(8N+6c)= 14  15h-8N= 20
+S_2            N=29 n=29 m=27 c=1 tau=12 h=17  h==N-tau:True  m<=n-2c:True F7:False (4,5):True  phi(H)= 17  15h-(8N+6c)= 17  15h-8N= 23
+S_3            N=38 n=38 m=36 c=1 tau=16 h=22  h==N-tau:True  m<=n-2c:True F7:False (4,5):True  phi(H)= 20  15h-(8N+6c)= 20  15h-8N= 26
+S_4            N=47 n=47 m=45 c=1 tau=20 h=27  h==N-tau:True  m<=n-2c:True F7:False (4,5):True  phi(H)= 23  15h-(8N+6c)= 23  15h-8N= 29
+S_5            N=56 n=56 m=54 c=1 tau=24 h=32  h==N-tau:True  m<=n-2c:True F7:False (4,5):True  phi(H)= 26  15h-(8N+6c)= 26  15h-8N= 32
+greedy20.0     N=20 n=20 m=17 c=1 tau= 6 h=14  h==N-tau:True  m<=n-2c:True F7:False (4,5):True  phi(H)= 40  15h-(8N+6c)= 44  15h-8N= 50
+greedy20.1     N=20 n=20 m=17 c=1 tau= 7 h=13  h==N-tau:True  m<=n-2c:True F7:False (4,5):True  phi(H)= 25  15h-(8N+6c)= 29  15h-8N= 35
+greedy20.2     N=20 n=20 m=17 c=1 tau= 6 h=14  h==N-tau:True  m<=n-2c:True F7:False (4,5):True  phi(H)= 40  15h-(8N+6c)= 44  15h-8N= 50
+greedy30.0     N=30 n=30 m=27 c=1 tau= 9 h=21  h==N-tau:True  m<=n-2c:True F7:False (4,5):True  phi(H)= 65  15h-(8N+6c)= 69  15h-8N= 75
+greedy30.1     N=30 n=30 m=27 c=1 tau= 9 h=21  h==N-tau:True  m<=n-2c:True F7:False (4,5):True  phi(H)= 65  15h-(8N+6c)= 69  15h-8N= 75
+greedy30.2     N=30 n=30 m=27 c=1 tau= 9 h=21  h==N-tau:True  m<=n-2c:True F7:False (4,5):True  phi(H)= 65  15h-(8N+6c)= 69  15h-8N= 75
+greedy40.0     N=40 n=40 m=37 c=1 tau=13 h=27  h==N-tau:True  m<=n-2c:True F7:False (4,5):True  phi(H)= 75  15h-(8N+6c)= 79  15h-8N= 85
+greedy40.1     N=40 n=40 m=37 c=1 tau=12 h=28  h==N-tau:True  m<=n-2c:True F7:False (4,5):True  phi(H)= 90  15h-(8N+6c)= 94  15h-8N=100
+greedy40.2     N=40 n=40 m=37 c=1 tau=12 h=28  h==N-tau:True  m<=n-2c:True F7:False (4,5):True  phi(H)= 90  15h-(8N+6c)= 94  15h-8N=100
+greedy50.0     N=50 n=50 m=47 c=1 tau=14 h=36  h==N-tau:True  m<=n-2c:True F7:False (4,5):True  phi(H)=130  15h-(8N+6c)=134  15h-8N=140
+greedy50.1     N=50 n=50 m=47 c=1 tau=15 h=35  h==N-tau:True  m<=n-2c:True F7:False (4,5):True  phi(H)=115  15h-(8N+6c)=119  15h-8N=125
+greedy50.2     N=50 n=50 m=47 c=1 tau=15 h=35  h==N-tau:True  m<=n-2c:True F7:False (4,5):True  phi(H)=115  15h-(8N+6c)=119  15h-8N=125
+greedy60.0     N=60 n=60 m=57 c=1 tau=18 h=42  h==N-tau:True  m<=n-2c:True F7:False (4,5):True  phi(H)=140  15h-(8N+6c)=144  15h-8N=150
+greedy60.1     N=60 n=60 m=57 c=1 tau=17 h=43  h==N-tau:True  m<=n-2c:True F7:False (4,5):True  phi(H)=155  15h-(8N+6c)=159  15h-8N=165
+greedy60.2     N=60 n=60 m=57 c=1 tau=17 h=43  h==N-tau:True  m<=n-2c:True F7:False (4,5):True  phi(H)=155  15h-(8N+6c)=159  15h-8N=165
+subS5.0        N=44 n=41 m=27 c=3 tau=13 h=31  h==N-tau:True  m<=n-2c:True F7:False (4,5):True  phi(H)= 42  15h-(8N+6c)= 95  15h-8N=113
+subS5.1        N=28 n=20 m=10 c=4 tau= 6 h=22  h==N-tau:True  m<=n-2c:True F7:False (4,5):True  phi(H)= 18  15h-(8N+6c)= 82  15h-8N=106
+subS5.2        N=46 n=42 m=29 c=3 tau=14 h=32  h==N-tau:True  m<=n-2c:True F7:False (4,5):True  phi(H)= 38  15h-(8N+6c)= 94  15h-8N=112
+subS5.3        N=26 n= 9 m= 3 c=3 tau= 3 h=23  h==N-tau:True  m<=n-2c:True F7:False (4,5):True  phi(H)=  0  15h-(8N+6c)=119  15h-8N=137
+subS5.4        N=40 n=38 m=21 c=3 tau=11 h=29  h==N-tau:True  m<=n-2c:True F7:False (4,5):True  phi(H)= 39  15h-(8N+6c)= 97  15h-8N=115
+subS5.5        N=51 n=51 m=39 c=2 tau=19 h=32  h==N-tau:True  m<=n-2c:True F7:False (4,5):True  phi(H)= 28  15h-(8N+6c)= 60  15h-8N= 72
+subS5.6        N=31 n=15 m= 5 c=5 tau= 5 h=26  h==N-tau:True  m<=n-2c:True F7:False (4,5):True  phi(H)=  0  15h-(8N+6c)=112  15h-8N=142
+subS5.7        N=49 n=48 m=32 c=5 tau=17 h=32  h==N-tau:True  m<=n-2c:True F7:False (4,5):True  phi(H)= 27  15h-(8N+6c)= 58  15h-8N= 88
+subS5.8        N=37 n=29 m=15 c=4 tau= 8 h=29  h==N-tau:True  m<=n-2c:True F7:False (4,5):True  phi(H)= 35  15h-(8N+6c)=115  15h-8N=139
+subS5.9        N=50 n=50 m=35 c=2 tau=18 h=32  h==N-tau:True  m<=n-2c:True F7:False (4,5):True  phi(H)= 24  15h-(8N+6c)= 68  15h-8N= 80
+all ok: True  min phi(H(A)): 0  min 15h-(8N+6c): 14

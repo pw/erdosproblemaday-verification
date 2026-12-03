@@ -1,0 +1,8 @@
+m=2: 1 connected classes  t=0.0s
+m=3: 3 connected classes  t=0.1s
+m=4: 10 connected classes  t=0.4s
+m=5: 36 connected classes  t=3.3s
+m=6: 146 connected classes  t=14.5s
+m=7: 550 connected classes  t=89.8s
+m=8: 1880 connected classes  t=365.9s
+m=9: 4958 connected classes  t=1308.7s

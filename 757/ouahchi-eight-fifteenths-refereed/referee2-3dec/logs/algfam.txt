@@ -1,0 +1,49 @@
+AG(2,3): 12 lines, F7 copies 36
+CONTROL AG(2,3) no kill  sub0 n= 9 m=12 tau=5  LBconn= -2 [certified]  t>=2: min_t -2 at t=3 (exact) incumbent phi=-2 (n,m)=(7,5)  t=0s
+AG(2,3) F7-killed        sub0 n= 9 m= 9 tau=3  LBconn=  0 [certified]  t>=2: min_t 0 at t=3 (exact) incumbent phi=0 (n,m)=(9,4)  t=0s
+AG(2,3) F7-killed        sub1 n= 9 m= 9 tau=3  LBconn=  0 [certified]  t>=2: min_t 0 at t=3 (exact) incumbent phi=0 (n,m)=(9,4)  t=0s
+AG(2,3) F7-killed        sub2 n= 9 m= 9 tau=3  LBconn=  0 [certified]  t>=2: min_t 0 at t=3 (exact) incumbent phi=0 (n,m)=(9,4)  t=0s
+AG(2,3)-pt F7-killed     sub0 n= 8 m= 6 tau=2  LBconn=  0 [certified]  t>=2: min_t 2 at t=2 (exact) incumbent phi=2 (n,m)=(6,3)  t=0s
+AG(2,3)-pt F7-killed     sub1 n= 8 m= 6 tau=2  LBconn=  0 [certified]  t>=2: min_t 2 at t=2 (exact) incumbent phi=2 (n,m)=(6,3)  t=0s
+AG(2,3)-pt F7-killed     sub2 n= 8 m= 6 tau=2  LBconn=  0 [certified]  t>=2: min_t 2 at t=2 (exact) incumbent phi=2 (n,m)=(6,3)  t=1s
+Fano                     sub0 n= 7 m= 7 tau=3  LBconn=  0 [certified]  t>=2: min_t 2 at t=2 (exact) incumbent phi=2 (n,m)=(6,3)  t=1s
+STS(13) iso classes found: 2
+  STS(13)#0 F7 copies 0
+STS13#0                  sub0 n=13 m=26 tau=7  LBconn=  0 [certified]  t>=2: min_t 0 at t=3 (exact) incumbent phi=0 (n,m)=(9,4)  t=37s
+  STS(13)#1 F7 copies 10
+STS13#1                  sub0 n=13 m=22 tau=6  LBconn=  0 [certified]  t>=2: min_t 0 at t=3 (exact) incumbent phi=0 (n,m)=(9,4)  t=46s
+STS13#1                  sub1 n=13 m=22 tau=6  LBconn=  0 [certified]  t>=2: min_t 0 at t=3 (exact) incumbent phi=0 (n,m)=(9,4)  t=53s
+STS13#1                  sub2 n=13 m=22 tau=6  LBconn=  0 [certified]  t>=2: min_t 0 at t=3 (exact) incumbent phi=0 (n,m)=(9,4)  t=62s
+circ Z7 [(0, 1, 5), (0, 2, 3)] sub0 n= 7 m= 7 tau=3  LBconn=  0 [certified]  t>=2: min_t 2 at t=2 (exact) incumbent phi=2 (n,m)=(6,3)  t=62s
+circ Z8 [(0, 2, 3)]      sub0 n= 8 m= 6 tau=2  LBconn=  0 [certified]  t>=2: min_t 2 at t=2 (exact) incumbent phi=2 (n,m)=(6,3)  t=62s
+circ Z9 [(0, 5, 8)]      sub0 n= 9 m= 9 tau=4  LBconn=  0 [certified]  t>=2: min_t 1 at t=3 (exact) incumbent phi=1 (n,m)=(8,5)  t=63s
+circ Z9 [(0, 3, 6)]      sub0 n= 9 m= 3 tau=3  LBconn=  0 [certified]  t=63s
+circ Z10 [(0, 2, 9), (0, 7, 8)] sub0 n=10 m=10 tau=4  LBconn=  0 [certified]  t>=2: min_t 1 at t=3 (exact) incumbent phi=1 (n,m)=(8,5)  t=63s
+circ Z11 [(0, 2, 10)]    sub0 n=11 m=11 tau=5  LBconn=  0 [certified]  t>=2: min_t 1 at t=3 (exact) incumbent phi=1 (n,m)=(8,5)  t=63s
+circ Z12 [(0, 2, 5), (0, 3, 10)] sub0 n=12 m=12 tau=5  LBconn=  0 [certified]  t>=2: min_t 1 at t=3 (exact) incumbent phi=1 (n,m)=(8,5)  t=63s
+circ Z12 [(0, 3, 7), (0, 4, 9)] sub0 n=12 m=12 tau=5  LBconn=  0 [certified]  t>=2: min_t 0 at t=3 (exact) incumbent phi=0 (n,m)=(9,4)  t=64s
+circ Z12 [(0, 4, 5)]     sub0 n=12 m=12 tau=4  LBconn=  0 [certified]  t>=2: min_t 0 at t=3 (exact) incumbent phi=0 (n,m)=(9,4)  t=64s
+circ Z12 [(0, 2, 11), (0, 4, 8)] sub0 n=12 m=16 tau=6  LBconn=  0 [certified]  t>=2: min_t 0 at t=3 (exact) incumbent phi=0 (n,m)=(9,4)  t=65s
+circ Z13 [(0, 2, 5), (0, 3, 11)] sub0 n=13 m=13 tau=6  LBconn=  0 [certified]  t>=2: min_t 1 at t=3 (exact) incumbent phi=1 (n,m)=(8,5)  t=65s
+circ Z13 [(0, 5, 11), (0, 9, 12)] sub0 n=13 m=26 tau=7  LBconn=  0 [certified]  t>=2: min_t 0 at t=3 (exact) incumbent phi=0 (n,m)=(9,4)  t=99s
+circ Z13 [(0, 5, 7), (0, 6, 11)] sub0 n=13 m=13 tau=6  LBconn=  0 [certified]  t>=2: min_t 0 at t=3 (exact) incumbent phi=0 (n,m)=(9,4)  t=100s
+circ Z14 [(0, 1, 6)]     sub0 n=14 m=14 tau=6  LBconn=  0 [certified]  t>=2: min_t 0 at t=3 (exact) incumbent phi=0 (n,m)=(9,4)  t=101s
+circ Z14 [(0, 4, 12)]    sub0 n=14 m=14 tau=6  LBconn=  0 [certified]  t>=2: min_t 2 at t=2 (exact) incumbent phi=2 (n,m)=(6,3)  t=101s
+circ Z14 [(0, 3, 9), (0, 6, 11)] sub0 n=14 m=14 tau=6  LBconn=  0 [certified]  t>=2: min_t 1 at t=3 (exact) incumbent phi=1 (n,m)=(8,5)  t=102s
+circ Z15 [(0, 3, 14)]    sub0 n=15 m=15 tau=6  LBconn=  0 [certified]  t>=2: min_t 0 at t=3 (exact) incumbent phi=0 (n,m)=(9,4)  t=103s
+    (t=5 not proved optimal; using bound 42, incumbent 74)
+    (t=6 not proved optimal; using bound 45, incumbent 93)
+circ Z15 [(0, 2, 3), (0, 4, 10)] sub0 n=15 m=30 tau=8  LBconn=-43 [NOT all t proved]  t>=2: min_t -43 at t=6 (BOUND) incumbent phi=5 (n,m)=(15,12)  t=351s
+circ Z15 [(0, 6, 8), (0, 10, 14)] sub0 n=15 m=25 tau=7  LBconn=  0 [certified]  t>=2: min_t 0 at t=3 (exact) incumbent phi=0 (n,m)=(9,4)  t=401s
+circ Z15 [(0, 5, 10), (0, 6, 14)] sub0 n=15 m=20 tau=7  LBconn=  0 [certified]  t>=2: min_t 0 at t=3 (exact) incumbent phi=0 (n,m)=(9,4)  t=412s
+    (t=5 not proved optimal; using bound 42, incumbent 74)
+    (t=6 not proved optimal; using bound 45, incumbent 93)
+circ Z15 [(0, 5, 11), (0, 12, 14)] sub0 n=15 m=30 tau=8  LBconn=-43 [NOT all t proved]  t>=2: min_t -43 at t=6 (BOUND) incumbent phi=5 (n,m)=(15,12)  t=673s
+    (t=5 not proved optimal; using bound 42, incumbent 74)
+    (t=6 not proved optimal; using bound 45, incumbent 93)
+circ Z15 [(0, 1, 12), (0, 2, 8)] sub0 n=15 m=30 tau=8  LBconn=-43 [NOT all t proved]  t>=2: min_t -43 at t=6 (BOUND) incumbent phi=5 (n,m)=(15,12)  t=886s
+circ Z15 [(0, 3, 10), (0, 7, 12)] sub0 n=15 m=15 tau=6  LBconn=  0 [certified]  t>=2: min_t 0 at t=3 (exact) incumbent phi=0 (n,m)=(9,4)  t=888s
+circ Z15 [(0, 1, 9)]     sub0 n=15 m=15 tau=6  LBconn=  0 [certified]  t>=2: min_t 1 at t=3 (exact) incumbent phi=1 (n,m)=(8,5)  t=889s
+PG(3,2) F7 copies 0
+    (t=6 not proved optimal; using bound 45, incumbent 93)
+PG(3,2)                  sub0 n=15 m=35 tau=7  LBconn=-43 [NOT all t proved]  t>=2: min_t -43 at t=6 (BOUND) incumbent phi=5 (n,m)=(15,12)  t=1232s

@@ -1,0 +1,3 @@
+(4,5)-sets tested 146 (with >=1 3-AP: 105); h == N - tau: 146, mismatches 0; linear failures 0; m<=n-2c failures 0; min h/N 0.7143 (8/15=0.5333)
+negative control: non-(4,5) random sets 294, identity h == N - tau FAILS on 226
+Remark 1: True at N=29: 13 vs 12

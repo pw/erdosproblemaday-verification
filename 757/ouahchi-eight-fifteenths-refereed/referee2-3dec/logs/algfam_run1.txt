@@ -1,0 +1,18 @@
+AG(2,3): 12 lines, F7 copies 36
+CONTROL AG(2,3) no kill    sub0 n= 9 m=12 tau=5  LBconn=min_t(Mc(t)+2-15t)= -2 at t=3  optimiser phi=-2 (n,m)=(7,5)  t=0s
+AG(2,3) F7-killed          sub0 n= 9 m= 9 tau=3  LBconn=min_t(Mc(t)+2-15t)=  0 at t=1  optimiser phi=0 (n,m)=(3,1)  t=0s
+AG(2,3) F7-killed          sub1 n= 9 m= 9 tau=3  LBconn=min_t(Mc(t)+2-15t)=  0 at t=1  optimiser phi=0 (n,m)=(3,1)  t=0s
+AG(2,3) F7-killed          sub2 n= 9 m= 9 tau=3  LBconn=min_t(Mc(t)+2-15t)=  0 at t=1  optimiser phi=0 (n,m)=(3,1)  t=0s
+AG(2,3)-pt F7-killed       sub0 n= 8 m= 6 tau=2  LBconn=min_t(Mc(t)+2-15t)=  0 at t=1  optimiser phi=0 (n,m)=(3,1)  t=0s
+AG(2,3)-pt F7-killed       sub1 n= 8 m= 6 tau=2  LBconn=min_t(Mc(t)+2-15t)=  0 at t=1  optimiser phi=0 (n,m)=(3,1)  t=0s
+AG(2,3)-pt F7-killed       sub2 n= 8 m= 6 tau=2  LBconn=min_t(Mc(t)+2-15t)=  0 at t=1  optimiser phi=0 (n,m)=(3,1)  t=1s
+Fano                       sub0 n= 7 m= 7 tau=3  LBconn=min_t(Mc(t)+2-15t)=  0 at t=1  optimiser phi=0 (n,m)=(3,1)  t=1s
+STS(13) iso classes found: 2
+  STS(13)#0 F7 copies 0
+STS13#0                    sub0 n=13 m=26 tau=7  LBconn=min_t(Mc(t)+2-15t)=  0 at t=1  optimiser phi=0 (n,m)=(3,1)  t=46s
+  STS(13)#1 F7 copies 10
+STS13#1                    sub0 n=13 m=22 tau=6  LBconn=min_t(Mc(t)+2-15t)=  0 at t=1  optimiser phi=0 (n,m)=(3,1)  t=54s
+STS13#1                    sub1 n=13 m=22 tau=6  LBconn=min_t(Mc(t)+2-15t)=  0 at t=1  optimiser phi=0 (n,m)=(3,1)  t=63s
+STS13#1                    sub2 n=13 m=22 tau=6  LBconn=min_t(Mc(t)+2-15t)=  0 at t=1  optimiser phi=0 (n,m)=(3,1)  t=72s
+PG(3,2) F7 copies 0
+    (t=4 not proved optimal; using bound 21, incumbent 60)
