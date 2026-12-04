@@ -1,0 +1,236 @@
+(1,) (11,) L=11 graphs=4613 arrowing=0 first=-
+(1,) (2, 1, 1, 1, 1, 1, 1, 1, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(1,) (1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(1,) (10, 1) L=11 graphs=4613 arrowing=0 first=-
+(1,) (6, 5) L=11 graphs=4613 arrowing=0 first=-
+(1,) (7, 4) L=11 graphs=4613 arrowing=0 first=-
+(1,) (8, 3) L=11 graphs=4613 arrowing=0 first=-
+(1,) (9, 2) L=11 graphs=4613 arrowing=0 first=-
+(1,) (4, 4, 3) L=11 graphs=4613 arrowing=0 first=-
+(1,) (5, 3, 3) L=11 graphs=4613 arrowing=0 first=-
+(1,) (5, 4, 2) L=11 graphs=4613 arrowing=0 first=-
+(1,) (5, 5, 1) L=11 graphs=4613 arrowing=0 first=-
+(1,) (6, 3, 2) L=11 graphs=4613 arrowing=0 first=-
+(1,) (6, 4, 1) L=11 graphs=4613 arrowing=0 first=-
+(1,) (7, 2, 2) L=11 graphs=4613 arrowing=0 first=-
+(1,) (7, 3, 1) L=11 graphs=4613 arrowing=0 first=-
+(1,) (8, 2, 1) L=11 graphs=4613 arrowing=0 first=-
+(1,) (9, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(1,) (3, 3, 3, 2) L=11 graphs=4613 arrowing=0 first=-
+(1,) (4, 3, 2, 2) L=11 graphs=4613 arrowing=0 first=-
+(1,) (4, 3, 3, 1) L=11 graphs=4613 arrowing=0 first=-
+(1,) (4, 4, 2, 1) L=11 graphs=4613 arrowing=0 first=-
+(1,) (5, 2, 2, 2) L=11 graphs=4613 arrowing=0 first=-
+(1,) (5, 3, 2, 1) L=11 graphs=4613 arrowing=0 first=-
+(1,) (5, 4, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(1,) (6, 2, 2, 1) L=11 graphs=4613 arrowing=0 first=-
+(1,) (6, 3, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(1,) (7, 2, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(1,) (8, 1, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(1,) (3, 2, 2, 2, 2) L=11 graphs=4613 arrowing=0 first=-
+(1,) (3, 3, 2, 2, 1) L=11 graphs=4613 arrowing=0 first=-
+(1,) (3, 3, 3, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(1,) (4, 2, 2, 2, 1) L=11 graphs=4613 arrowing=0 first=-
+(1,) (4, 3, 2, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(1,) (4, 4, 1, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(1,) (5, 2, 2, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(1,) (5, 3, 1, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(1,) (6, 2, 1, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(1,) (7, 1, 1, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(1,) (2, 2, 2, 2, 2, 1) L=11 graphs=4613 arrowing=0 first=-
+(1,) (3, 2, 2, 2, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(1,) (3, 3, 2, 1, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(1,) (4, 2, 2, 1, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(1,) (4, 3, 1, 1, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(1,) (5, 2, 1, 1, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(1,) (6, 1, 1, 1, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(1,) (2, 2, 2, 2, 1, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(1,) (3, 2, 2, 1, 1, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(1,) (3, 3, 1, 1, 1, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(1,) (4, 2, 1, 1, 1, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(1,) (5, 1, 1, 1, 1, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(1,) (2, 2, 2, 1, 1, 1, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(1,) (3, 2, 1, 1, 1, 1, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(1,) (4, 1, 1, 1, 1, 1, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(1,) (2, 2, 1, 1, 1, 1, 1, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(1,) (3, 1, 1, 1, 1, 1, 1, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(10,) (2,) L=11 graphs=4613 arrowing=0 first=-
+(11,) (1,) L=11 graphs=4613 arrowing=0 first=-
+(2,) (10,) L=11 graphs=4613 arrowing=0 first=-
+(2,) (5, 4) L=11 graphs=4613 arrowing=0 first=-
+(2,) (6, 3) L=11 graphs=4613 arrowing=0 first=-
+(2,) (7, 2) L=11 graphs=4613 arrowing=0 first=-
+(2,) (8, 1) L=11 graphs=4613 arrowing=0 first=-
+(2,) (3, 3, 2) L=11 graphs=4613 arrowing=0 first=-
+(2,) (4, 2, 2) L=11 graphs=4613 arrowing=0 first=-
+(2,) (4, 3, 1) L=11 graphs=4613 arrowing=0 first=-
+(2,) (5, 2, 1) L=11 graphs=4613 arrowing=0 first=-
+(2,) (6, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(2,) (2, 2, 2, 1) L=11 graphs=4613 arrowing=0 first=-
+(2,) (3, 2, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(2,) (4, 1, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(2,) (2, 1, 1, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(3,) (9,) L=11 graphs=4613 arrowing=0 first=-
+(3,) (4, 3) L=11 graphs=4613 arrowing=0 first=-
+(3,) (5, 2) L=11 graphs=4613 arrowing=0 first=-
+(3,) (6, 1) L=11 graphs=4613 arrowing=0 first=-
+(3,) (2, 2, 1) L=11 graphs=4613 arrowing=0 first=-
+(3,) (3, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(4,) (8,) L=11 graphs=4613 arrowing=0 first=-
+(4,) (3, 2) L=11 graphs=4613 arrowing=0 first=-
+(4,) (4, 1) L=11 graphs=4613 arrowing=0 first=-
+(5,) (7,) L=11 graphs=4613 arrowing=0 first=-
+(5,) (2, 1) L=11 graphs=4613 arrowing=0 first=-
+(6,) (6,) L=11 graphs=4613 arrowing=0 first=-
+(7,) (5,) L=11 graphs=4613 arrowing=0 first=-
+(8,) (4,) L=11 graphs=4613 arrowing=0 first=-
+(9,) (3,) L=11 graphs=4613 arrowing=0 first=-
+(1, 1, 1, 1, 1, 1, 1, 1, 1, 1) (1, 1) L=11 graphs=4613 arrowing=0 first=-
+(2, 1, 1, 1, 1, 1, 1, 1, 1, 1) (1,) L=11 graphs=4613 arrowing=0 first=-
+(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1) (1,) L=11 graphs=4613 arrowing=0 first=-
+(1, 1) (1, 1, 1, 1, 1, 1, 1, 1, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(1, 1) (4, 3) L=11 graphs=4613 arrowing=0 first=-
+(1, 1) (5, 1) L=11 graphs=4613 arrowing=0 first=-
+(1, 1) (3, 3, 2) L=11 graphs=4613 arrowing=0 first=-
+(1, 1) (4, 2, 1) L=11 graphs=4613 arrowing=0 first=-
+(1, 1) (3, 2, 2, 1) L=11 graphs=4613 arrowing=0 first=-
+(1, 1) (3, 3, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(1, 1) (4, 1, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(1, 1) (2, 2, 2, 2, 1) L=11 graphs=4613 arrowing=0 first=-
+(1, 1) (3, 2, 1, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(1, 1) (2, 2, 2, 1, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(1, 1) (3, 1, 1, 1, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(1, 1) (2, 2, 1, 1, 1, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(1, 1) (2, 1, 1, 1, 1, 1, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(10, 1) (1,) L=11 graphs=4613 arrowing=0 first=-
+(2, 1) (5,) L=11 graphs=4613 arrowing=0 first=-
+(2, 1) (3, 3) L=11 graphs=4613 arrowing=0 first=-
+(2, 1) (4, 2) L=11 graphs=4613 arrowing=0 first=-
+(2, 1) (2, 2, 2) L=11 graphs=4613 arrowing=0 first=-
+(2, 1) (2, 2, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(2, 1) (1, 1, 1, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(2, 2) (3, 2) L=11 graphs=4613 arrowing=0 first=-
+(2, 2) (2, 2, 1) L=11 graphs=4613 arrowing=0 first=-
+(3, 1) (3, 2) L=11 graphs=4613 arrowing=0 first=-
+(3, 1) (4, 1) L=11 graphs=4613 arrowing=0 first=-
+(3, 1) (2, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(3, 2) (4,) L=11 graphs=4613 arrowing=0 first=-
+(3, 2) (2, 2) L=11 graphs=4613 arrowing=0 first=-
+(3, 2) (3, 1) L=11 graphs=4613 arrowing=0 first=-
+(3, 2) (1, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(3, 3) (2, 1) L=11 graphs=4613 arrowing=0 first=-
+(4, 1) (4,) L=11 graphs=4613 arrowing=0 first=-
+(4, 1) (3, 1) L=11 graphs=4613 arrowing=0 first=-
+(4, 2) (2, 1) L=11 graphs=4613 arrowing=0 first=-
+(4, 3) (3,) L=11 graphs=4613 arrowing=0 first=-
+(4, 3) (1, 1) L=11 graphs=4613 arrowing=0 first=-
+(5, 1) (1, 1) L=11 graphs=4613 arrowing=0 first=-
+(5, 2) (3,) L=11 graphs=4613 arrowing=0 first=-
+(5, 4) (2,) L=11 graphs=4613 arrowing=0 first=-
+(6, 1) (3,) L=11 graphs=4613 arrowing=0 first=-
+(6, 3) (2,) L=11 graphs=4613 arrowing=0 first=-
+(6, 5) (1,) L=11 graphs=4613 arrowing=0 first=-
+(7, 2) (2,) L=11 graphs=4613 arrowing=0 first=-
+(7, 4) (1,) L=11 graphs=4613 arrowing=0 first=-
+(8, 1) (2,) L=11 graphs=4613 arrowing=0 first=-
+(8, 3) (1,) L=11 graphs=4613 arrowing=0 first=-
+(9, 2) (1,) L=11 graphs=4613 arrowing=0 first=-
+(1, 1, 1) (3, 2) L=11 graphs=4613 arrowing=0 first=-
+(1, 1, 1) (3, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(1, 1, 1) (2, 2, 2, 1) L=11 graphs=4613 arrowing=0 first=-
+(1, 1, 1) (2, 2, 1, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(1, 1, 1) (2, 1, 1, 1, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(1, 1, 1) (1, 1, 1, 1, 1, 1, 1, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(2, 1, 1) (3, 1) L=11 graphs=4613 arrowing=0 first=-
+(2, 1, 1) (2, 2, 1) L=11 graphs=4613 arrowing=0 first=-
+(2, 1, 1) (2, 1, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(2, 2, 1) (3,) L=11 graphs=4613 arrowing=0 first=-
+(2, 2, 1) (2, 2) L=11 graphs=4613 arrowing=0 first=-
+(2, 2, 1) (2, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(2, 2, 1) (1, 1, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(2, 2, 2) (2, 1) L=11 graphs=4613 arrowing=0 first=-
+(3, 1, 1) (3,) L=11 graphs=4613 arrowing=0 first=-
+(3, 1, 1) (1, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(3, 3, 2) (2,) L=11 graphs=4613 arrowing=0 first=-
+(3, 3, 2) (1, 1) L=11 graphs=4613 arrowing=0 first=-
+(4, 2, 1) (1, 1) L=11 graphs=4613 arrowing=0 first=-
+(4, 2, 2) (2,) L=11 graphs=4613 arrowing=0 first=-
+(4, 3, 1) (2,) L=11 graphs=4613 arrowing=0 first=-
+(4, 4, 3) (1,) L=11 graphs=4613 arrowing=0 first=-
+(5, 2, 1) (2,) L=11 graphs=4613 arrowing=0 first=-
+(5, 3, 3) (1,) L=11 graphs=4613 arrowing=0 first=-
+(5, 4, 2) (1,) L=11 graphs=4613 arrowing=0 first=-
+(5, 5, 1) (1,) L=11 graphs=4613 arrowing=0 first=-
+(6, 1, 1) (2,) L=11 graphs=4613 arrowing=0 first=-
+(6, 3, 2) (1,) L=11 graphs=4613 arrowing=0 first=-
+(6, 4, 1) (1,) L=11 graphs=4613 arrowing=0 first=-
+(7, 2, 2) (1,) L=11 graphs=4613 arrowing=0 first=-
+(7, 3, 1) (1,) L=11 graphs=4613 arrowing=0 first=-
+(8, 2, 1) (1,) L=11 graphs=4613 arrowing=0 first=-
+(9, 1, 1) (1,) L=11 graphs=4613 arrowing=0 first=-
+(1, 1, 1, 1) (2, 2, 1) L=11 graphs=4613 arrowing=0 first=-
+(1, 1, 1, 1) (2, 1, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(1, 1, 1, 1) (1, 1, 1, 1, 1, 1, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(2, 1, 1, 1) (2, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(2, 1, 1, 1) (1, 1, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(2, 2, 1, 1) (2, 1) L=11 graphs=4613 arrowing=0 first=-
+(2, 2, 2, 1) (2,) L=11 graphs=4613 arrowing=0 first=-
+(2, 2, 2, 1) (1, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(3, 2, 1, 1) (2,) L=11 graphs=4613 arrowing=0 first=-
+(3, 2, 2, 1) (1, 1) L=11 graphs=4613 arrowing=0 first=-
+(3, 3, 1, 1) (1, 1) L=11 graphs=4613 arrowing=0 first=-
+(3, 3, 3, 2) (1,) L=11 graphs=4613 arrowing=0 first=-
+(4, 1, 1, 1) (2,) L=11 graphs=4613 arrowing=0 first=-
+(4, 1, 1, 1) (1, 1) L=11 graphs=4613 arrowing=0 first=-
+(4, 3, 2, 2) (1,) L=11 graphs=4613 arrowing=0 first=-
+(4, 3, 3, 1) (1,) L=11 graphs=4613 arrowing=0 first=-
+(4, 4, 2, 1) (1,) L=11 graphs=4613 arrowing=0 first=-
+(5, 2, 2, 2) (1,) L=11 graphs=4613 arrowing=0 first=-
+(5, 3, 2, 1) (1,) L=11 graphs=4613 arrowing=0 first=-
+(5, 4, 1, 1) (1,) L=11 graphs=4613 arrowing=0 first=-
+(6, 2, 2, 1) (1,) L=11 graphs=4613 arrowing=0 first=-
+(6, 3, 1, 1) (1,) L=11 graphs=4613 arrowing=0 first=-
+(7, 2, 1, 1) (1,) L=11 graphs=4613 arrowing=0 first=-
+(8, 1, 1, 1) (1,) L=11 graphs=4613 arrowing=0 first=-
+(1, 1, 1, 1, 1) (2, 1) L=11 graphs=4613 arrowing=0 first=-
+(1, 1, 1, 1, 1) (1, 1, 1, 1, 1, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(2, 1, 1, 1, 1) (2,) L=11 graphs=4613 arrowing=0 first=-
+(2, 2, 1, 1, 1) (1, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(2, 2, 2, 2, 1) (1, 1) L=11 graphs=4613 arrowing=0 first=-
+(3, 2, 1, 1, 1) (1, 1) L=11 graphs=4613 arrowing=0 first=-
+(3, 2, 2, 2, 2) (1,) L=11 graphs=4613 arrowing=0 first=-
+(3, 3, 2, 2, 1) (1,) L=11 graphs=4613 arrowing=0 first=-
+(3, 3, 3, 1, 1) (1,) L=11 graphs=4613 arrowing=0 first=-
+(4, 2, 2, 2, 1) (1,) L=11 graphs=4613 arrowing=0 first=-
+(4, 3, 2, 1, 1) (1,) L=11 graphs=4613 arrowing=0 first=-
+(4, 4, 1, 1, 1) (1,) L=11 graphs=4613 arrowing=0 first=-
+(5, 2, 2, 1, 1) (1,) L=11 graphs=4613 arrowing=0 first=-
+(5, 3, 1, 1, 1) (1,) L=11 graphs=4613 arrowing=0 first=-
+(6, 2, 1, 1, 1) (1,) L=11 graphs=4613 arrowing=0 first=-
+(7, 1, 1, 1, 1) (1,) L=11 graphs=4613 arrowing=0 first=-
+(1, 1, 1, 1, 1, 1) (1, 1, 1, 1, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(2, 1, 1, 1, 1, 1) (1, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(2, 2, 2, 1, 1, 1) (1, 1) L=11 graphs=4613 arrowing=0 first=-
+(2, 2, 2, 2, 2, 1) (1,) L=11 graphs=4613 arrowing=0 first=-
+(3, 1, 1, 1, 1, 1) (1, 1) L=11 graphs=4613 arrowing=0 first=-
+(3, 2, 2, 2, 1, 1) (1,) L=11 graphs=4613 arrowing=0 first=-
+(3, 3, 2, 1, 1, 1) (1,) L=11 graphs=4613 arrowing=0 first=-
+(4, 2, 2, 1, 1, 1) (1,) L=11 graphs=4613 arrowing=0 first=-
+(4, 3, 1, 1, 1, 1) (1,) L=11 graphs=4613 arrowing=0 first=-
+(5, 2, 1, 1, 1, 1) (1,) L=11 graphs=4613 arrowing=0 first=-
+(6, 1, 1, 1, 1, 1) (1,) L=11 graphs=4613 arrowing=0 first=-
+(1, 1, 1, 1, 1, 1, 1) (1, 1, 1, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(2, 2, 1, 1, 1, 1, 1) (1, 1) L=11 graphs=4613 arrowing=0 first=-
+(2, 2, 2, 2, 1, 1, 1) (1,) L=11 graphs=4613 arrowing=0 first=-
+(3, 2, 2, 1, 1, 1, 1) (1,) L=11 graphs=4613 arrowing=0 first=-
+(3, 3, 1, 1, 1, 1, 1) (1,) L=11 graphs=4613 arrowing=0 first=-
+(4, 2, 1, 1, 1, 1, 1) (1,) L=11 graphs=4613 arrowing=0 first=-
+(5, 1, 1, 1, 1, 1, 1) (1,) L=11 graphs=4613 arrowing=0 first=-
+(1, 1, 1, 1, 1, 1, 1, 1) (1, 1, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(2, 1, 1, 1, 1, 1, 1, 1) (1, 1) L=11 graphs=4613 arrowing=0 first=-
+(2, 2, 2, 1, 1, 1, 1, 1) (1,) L=11 graphs=4613 arrowing=0 first=-
+(3, 2, 1, 1, 1, 1, 1, 1) (1,) L=11 graphs=4613 arrowing=0 first=-
+(4, 1, 1, 1, 1, 1, 1, 1) (1,) L=11 graphs=4613 arrowing=0 first=-
+(1, 1, 1, 1, 1, 1, 1, 1, 1) (1, 1, 1) L=11 graphs=4613 arrowing=0 first=-
+(2, 2, 1, 1, 1, 1, 1, 1, 1) (1,) L=11 graphs=4613 arrowing=0 first=-
+(3, 1, 1, 1, 1, 1, 1, 1, 1) (1,) L=11 graphs=4613 arrowing=0 first=-

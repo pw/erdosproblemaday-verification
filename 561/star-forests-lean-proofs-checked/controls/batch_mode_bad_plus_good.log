@@ -1,0 +1,6 @@
+leanchecker found a problem in NegCtl.Bad
+uncaught exception: while replaying declaration 'NegCtl.bad':
+(kernel) declaration type mismatch, 'NegCtl.bad' has type
+  True
+but it is expected to have type
+  False

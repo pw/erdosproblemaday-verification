@@ -1,0 +1,4 @@
+(1,) (2,) L=2 graphs=1 arrowing=0 first=-
+(1,) (1, 1) L=2 graphs=1 arrowing=1 first=A_
+(2,) (1,) L=2 graphs=1 arrowing=0 first=-
+(1, 1) (1,) L=2 graphs=1 arrowing=1 first=A_

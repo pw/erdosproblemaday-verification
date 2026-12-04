@@ -1,0 +1,201 @@
+theorem FCCheck561.erdos_561 : ∀ (s t : Nat),
+  @LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))) s →
+    @LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))) t →
+      ∀ (n : Fin s → Nat) (m : Fin t → Nat),
+        @Antitone.{0, 0} (Fin s) Nat (@PartialOrder.toPreorder.{0} (Fin s) (@Fin.instPartialOrder s)) Nat.instPreorder
+            n →
+          @Antitone.{0, 0} (Fin t) Nat (@PartialOrder.toPreorder.{0} (Fin t) (@Fin.instPartialOrder t)) Nat.instPreorder
+              m →
+            (∀ (i : Fin s),
+                @LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))) (n i)) →
+              (∀ (j : Fin t),
+                  @LE.le.{0} Nat instLENat (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))) (m j)) →
+                @Eq.{1} Nat
+                  (@SimpleGraph.sizeRamsey.{0, 0}
+                    (@Sigma.{0, 0} (Fin s) fun (i : Fin s) =>
+                      Fin
+                        (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (n i)
+                          (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                    (@Sigma.{0, 0} (Fin t) fun (i : Fin t) =>
+                      Fin
+                        (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (m i)
+                          (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                    (@Sigma.instFintype.{0, 0} (Fin s)
+                      (fun (i : Fin s) =>
+                        Fin
+                          (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (n i)
+                            (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                      (fun (i : Fin s) =>
+                        Fin.fintype
+                          (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (n i)
+                            (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                      (Fin.fintype s))
+                    (@Sigma.instFintype.{0, 0} (Fin t)
+                      (fun (i : Fin t) =>
+                        Fin
+                          (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (m i)
+                            (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                      (fun (i : Fin t) =>
+                        Fin.fintype
+                          (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (m i)
+                            (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                      (Fin.fintype t))
+                    (@SimpleGraph.fromRel.{0}
+                      (@Sigma.{0, 0} (Fin s) fun (i : Fin s) =>
+                        Fin
+                          (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (n i)
+                            (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                      fun
+                        (u v :
+                          @Sigma.{0, 0} (Fin s) fun (i : Fin s) =>
+                            Fin
+                              (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (n i)
+                                (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))) =>
+                      And
+                        (@Eq.{1} (Fin s)
+                          (@Sigma.fst.{0, 0} (Fin s)
+                            (fun (i : Fin s) =>
+                              Fin
+                                (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (n i)
+                                  (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                            u)
+                          (@Sigma.fst.{0, 0} (Fin s)
+                            (fun (i : Fin s) =>
+                              Fin
+                                (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (n i)
+                                  (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                            v))
+                        (Or
+                          (@Eq.{1} Nat
+                            (@Fin.val
+                              (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+                                (n
+                                  (@Sigma.fst.{0, 0} (Fin s)
+                                    (fun (i : Fin s) =>
+                                      Fin
+                                        (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (n i)
+                                          (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                                    u))
+                                (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))
+                              (@Sigma.snd.{0, 0} (Fin s)
+                                (fun (i : Fin s) =>
+                                  Fin
+                                    (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (n i)
+                                      (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                                u))
+                            (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))))
+                          (@Eq.{1} Nat
+                            (@Fin.val
+                              (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+                                (n
+                                  (@Sigma.fst.{0, 0} (Fin s)
+                                    (fun (i : Fin s) =>
+                                      Fin
+                                        (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (n i)
+                                          (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                                    v))
+                                (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))
+                              (@Sigma.snd.{0, 0} (Fin s)
+                                (fun (i : Fin s) =>
+                                  Fin
+                                    (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (n i)
+                                      (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                                v))
+                            (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))))))
+                    (@SimpleGraph.fromRel.{0}
+                      (@Sigma.{0, 0} (Fin t) fun (i : Fin t) =>
+                        Fin
+                          (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (m i)
+                            (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                      fun
+                        (u v :
+                          @Sigma.{0, 0} (Fin t) fun (i : Fin t) =>
+                            Fin
+                              (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (m i)
+                                (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))) =>
+                      And
+                        (@Eq.{1} (Fin t)
+                          (@Sigma.fst.{0, 0} (Fin t)
+                            (fun (i : Fin t) =>
+                              Fin
+                                (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (m i)
+                                  (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                            u)
+                          (@Sigma.fst.{0, 0} (Fin t)
+                            (fun (i : Fin t) =>
+                              Fin
+                                (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (m i)
+                                  (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                            v))
+                        (Or
+                          (@Eq.{1} Nat
+                            (@Fin.val
+                              (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+                                (m
+                                  (@Sigma.fst.{0, 0} (Fin t)
+                                    (fun (i : Fin t) =>
+                                      Fin
+                                        (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (m i)
+                                          (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                                    u))
+                                (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))
+                              (@Sigma.snd.{0, 0} (Fin t)
+                                (fun (i : Fin t) =>
+                                  Fin
+                                    (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (m i)
+                                      (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                                u))
+                            (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))))
+                          (@Eq.{1} Nat
+                            (@Fin.val
+                              (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+                                (m
+                                  (@Sigma.fst.{0, 0} (Fin t)
+                                    (fun (i : Fin t) =>
+                                      Fin
+                                        (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (m i)
+                                          (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                                    v))
+                                (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))
+                              (@Sigma.snd.{0, 0} (Fin t)
+                                (fun (i : Fin t) =>
+                                  Fin
+                                    (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (m i)
+                                      (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                                v))
+                            (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0)))))))
+                  (@Finset.sum.{0, 0} Nat Nat Nat.instAddCommMonoid
+                    (@Finset.Icc.{0} Nat Nat.instPreorder Nat.instLocallyFiniteOrder
+                      (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))
+                      (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) s t))
+                    fun (k : Nat) =>
+                    @Finset.sup.{0, 0} Nat (Prod.{0, 0} (Fin s) (Fin t))
+                      (@Lattice.toSemilatticeSup.{0} Nat Nat.instLattice) Nat.instOrderBot
+                      (@Finset.filter.{0} (Prod.{0, 0} (Fin s) (Fin t))
+                        (fun (p : Prod.{0, 0} (Fin s) (Fin t)) =>
+                          @Eq.{1} Nat
+                            (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+                              (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+                                (@Fin.val s (@Prod.fst.{0, 0} (Fin s) (Fin t) p))
+                                (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))
+                              (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+                                (@Fin.val t (@Prod.snd.{0, 0} (Fin s) (Fin t) p))
+                                (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                            k)
+                        (fun (a : Prod.{0, 0} (Fin s) (Fin t)) =>
+                          instDecidableEqNat
+                            (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+                              (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+                                (@Fin.val s (@Prod.fst.{0, 0} (Fin s) (Fin t) a))
+                                (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1))))
+                              (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+                                (@Fin.val t (@Prod.snd.{0, 0} (Fin s) (Fin t) a))
+                                (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))
+                            k)
+                        (@Finset.univ.{0} (Prod.{0, 0} (Fin s) (Fin t))
+                          (@instFintypeProd.{0, 0} (Fin s) (Fin t) (Fin.fintype s) (Fin.fintype t))))
+                      fun (p : Prod.{0, 0} (Fin s) (Fin t)) =>
+                      @HSub.hSub.{0, 0, 0} Nat Nat Nat (@instHSub.{0} Nat instSubNat)
+                        (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+                          (n (@Prod.fst.{0, 0} (Fin s) (Fin t) p)) (m (@Prod.snd.{0, 0} (Fin s) (Fin t) p)))
+                        (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))) :=

@@ -1,0 +1,94 @@
+(1,) (8,) L=8 graphs=177 arrowing=0 first=-
+(1,) (4, 4) L=8 graphs=177 arrowing=1 first=G??F?{
+(1,) (5, 3) L=8 graphs=177 arrowing=1 first=G??E@{
+(1,) (6, 2) L=8 graphs=177 arrowing=1 first=G??CFw
+(1,) (7, 1) L=8 graphs=177 arrowing=1 first=G???F{
+(1,) (3, 3, 2) L=8 graphs=177 arrowing=5 first=G??FCw
+(1,) (4, 2, 2) L=8 graphs=177 arrowing=5 first=G??EDw
+(1,) (4, 3, 1) L=8 graphs=177 arrowing=6 first=G??E@{
+(1,) (5, 2, 1) L=8 graphs=177 arrowing=6 first=G??CFw
+(1,) (6, 1, 1) L=8 graphs=177 arrowing=2 first=G??CFw
+(1,) (2, 2, 2, 2) L=8 graphs=177 arrowing=12 first=G?`DB_
+(1,) (3, 2, 2, 1) L=8 graphs=177 arrowing=34 first=G?`DB_
+(1,) (3, 3, 1, 1) L=8 graphs=177 arrowing=19 first=G?AF?w
+(1,) (4, 2, 1, 1) L=8 graphs=177 arrowing=25 first=G?ACJo
+(1,) (5, 1, 1, 1) L=8 graphs=177 arrowing=8 first=G??CFw
+(1,) (2, 2, 2, 1, 1) L=8 graphs=177 arrowing=58 first=G?`DB_
+(1,) (3, 2, 1, 1, 1) L=8 graphs=177 arrowing=70 first=G?`DB_
+(1,) (4, 1, 1, 1, 1) L=8 graphs=177 arrowing=21 first=G?ACJo
+(1,) (2, 2, 1, 1, 1, 1) L=8 graphs=177 arrowing=88 first=G?`DB_
+(1,) (3, 1, 1, 1, 1, 1) L=8 graphs=177 arrowing=66 first=G?`DB_
+(1,) (2, 1, 1, 1, 1, 1, 1) L=8 graphs=177 arrowing=0 first=-
+(1,) (1, 1, 1, 1, 1, 1, 1, 1) L=8 graphs=177 arrowing=0 first=-
+(2,) (7,) L=8 graphs=177 arrowing=0 first=-
+(2,) (3, 3) L=8 graphs=177 arrowing=1 first=G??F?{
+(2,) (4, 2) L=8 graphs=177 arrowing=1 first=G??E@{
+(2,) (5, 1) L=8 graphs=177 arrowing=4 first=G???F{
+(2,) (2, 2, 1) L=8 graphs=177 arrowing=56 first=DF{
+(2,) (3, 1, 1) L=8 graphs=177 arrowing=38 first=DF{
+(2,) (1, 1, 1, 1) L=8 graphs=177 arrowing=146 first=DF{
+(3,) (6,) L=8 graphs=177 arrowing=0 first=-
+(3,) (2, 2) L=8 graphs=177 arrowing=1 first=G??F?{
+(3,) (3, 1) L=8 graphs=177 arrowing=16 first=G???F{
+(4,) (5,) L=8 graphs=177 arrowing=0 first=-
+(4,) (1, 1) L=8 graphs=177 arrowing=63 first=DF{
+(5,) (4,) L=8 graphs=177 arrowing=0 first=-
+(6,) (3,) L=8 graphs=177 arrowing=0 first=-
+(7,) (2,) L=8 graphs=177 arrowing=0 first=-
+(8,) (1,) L=8 graphs=177 arrowing=0 first=-
+(1, 1) (4,) L=8 graphs=177 arrowing=63 first=DF{
+(1, 1) (3, 2) L=8 graphs=177 arrowing=140 first=DF{
+(1, 1) (2, 2, 2) L=8 graphs=177 arrowing=114 first=F?bBo
+(1, 1) (3, 1, 1) L=8 graphs=177 arrowing=147 first=DF{
+(1, 1) (2, 2, 1, 1) L=8 graphs=177 arrowing=163 first=EEj_
+(1, 1) (2, 1, 1, 1, 1) L=8 graphs=177 arrowing=155 first=EEj_
+(1, 1) (1, 1, 1, 1, 1, 1, 1) L=8 graphs=177 arrowing=1 first=M???C@?G?_@?@??_?
+(2, 1) (2, 2) L=8 graphs=177 arrowing=73 first=DF{
+(2, 1) (3, 1) L=8 graphs=177 arrowing=63 first=DF{
+(2, 1) (2, 1, 1) L=8 graphs=177 arrowing=131 first=DF{
+(2, 2) (3,) L=8 graphs=177 arrowing=1 first=G??F?{
+(2, 2) (2, 1) L=8 graphs=177 arrowing=73 first=DF{
+(2, 2) (1, 1, 1) L=8 graphs=177 arrowing=62 first=EEj_
+(3, 1) (3,) L=8 graphs=177 arrowing=16 first=G???F{
+(3, 1) (2, 1) L=8 graphs=177 arrowing=63 first=DF{
+(3, 2) (1, 1) L=8 graphs=177 arrowing=140 first=DF{
+(3, 3) (2,) L=8 graphs=177 arrowing=1 first=G??F?{
+(4, 2) (2,) L=8 graphs=177 arrowing=1 first=G??E@{
+(4, 4) (1,) L=8 graphs=177 arrowing=1 first=G??F?{
+(5, 1) (2,) L=8 graphs=177 arrowing=4 first=G???F{
+(5, 3) (1,) L=8 graphs=177 arrowing=1 first=G??E@{
+(6, 2) (1,) L=8 graphs=177 arrowing=1 first=G??CFw
+(7, 1) (1,) L=8 graphs=177 arrowing=1 first=G???F{
+(1, 1, 1) (2, 2) L=8 graphs=177 arrowing=62 first=EEj_
+(1, 1, 1) (2, 1, 1) L=8 graphs=177 arrowing=130 first=EEj_
+(1, 1, 1) (1, 1, 1, 1, 1, 1) L=8 graphs=177 arrowing=61 first=G?`DB_
+(2, 1, 1) (2, 1) L=8 graphs=177 arrowing=131 first=DF{
+(2, 1, 1) (1, 1, 1) L=8 graphs=177 arrowing=130 first=EEj_
+(2, 2, 1) (2,) L=8 graphs=177 arrowing=56 first=DF{
+(2, 2, 2) (1, 1) L=8 graphs=177 arrowing=114 first=F?bBo
+(3, 1, 1) (2,) L=8 graphs=177 arrowing=38 first=DF{
+(3, 1, 1) (1, 1) L=8 graphs=177 arrowing=147 first=DF{
+(3, 3, 2) (1,) L=8 graphs=177 arrowing=5 first=G??FCw
+(4, 2, 2) (1,) L=8 graphs=177 arrowing=5 first=G??EDw
+(4, 3, 1) (1,) L=8 graphs=177 arrowing=6 first=G??E@{
+(5, 2, 1) (1,) L=8 graphs=177 arrowing=6 first=G??CFw
+(6, 1, 1) (1,) L=8 graphs=177 arrowing=2 first=G??CFw
+(1, 1, 1, 1) (2,) L=8 graphs=177 arrowing=146 first=DF{
+(1, 1, 1, 1) (1, 1, 1, 1, 1) L=8 graphs=177 arrowing=65 first=G?`DB_
+(2, 2, 1, 1) (1, 1) L=8 graphs=177 arrowing=163 first=EEj_
+(2, 2, 2, 2) (1,) L=8 graphs=177 arrowing=12 first=G?`DB_
+(3, 2, 2, 1) (1,) L=8 graphs=177 arrowing=34 first=G?`DB_
+(3, 3, 1, 1) (1,) L=8 graphs=177 arrowing=19 first=G?AF?w
+(4, 2, 1, 1) (1,) L=8 graphs=177 arrowing=25 first=G?ACJo
+(5, 1, 1, 1) (1,) L=8 graphs=177 arrowing=8 first=G??CFw
+(1, 1, 1, 1, 1) (1, 1, 1, 1) L=8 graphs=177 arrowing=65 first=G?`DB_
+(2, 1, 1, 1, 1) (1, 1) L=8 graphs=177 arrowing=155 first=EEj_
+(2, 2, 2, 1, 1) (1,) L=8 graphs=177 arrowing=58 first=G?`DB_
+(3, 2, 1, 1, 1) (1,) L=8 graphs=177 arrowing=70 first=G?`DB_
+(4, 1, 1, 1, 1) (1,) L=8 graphs=177 arrowing=21 first=G?ACJo
+(1, 1, 1, 1, 1, 1) (1, 1, 1) L=8 graphs=177 arrowing=61 first=G?`DB_
+(2, 2, 1, 1, 1, 1) (1,) L=8 graphs=177 arrowing=88 first=G?`DB_
+(3, 1, 1, 1, 1, 1) (1,) L=8 graphs=177 arrowing=66 first=G?`DB_
+(1, 1, 1, 1, 1, 1, 1) (1, 1) L=8 graphs=177 arrowing=1 first=M???C@?G?_@?@??_?
+(2, 1, 1, 1, 1, 1, 1) (1,) L=8 graphs=177 arrowing=0 first=-
+(1, 1, 1, 1, 1, 1, 1, 1) (1,) L=8 graphs=177 arrowing=0 first=-

@@ -29,3 +29,5 @@ No human-readable correct proof exists; the outline's own repaired steps are lis
 
 ## Reproduce
 `lean/commit-d92fc26/build.sh` (needs FC 9097e2f set up per its README, `lake exe cache get`, then E424 copied in).
+
+**Correction, 4 December 2026:** `ours/a424.c` undercounted by a few (missed 2L − 1 for some powers of two L); fixed program, corrected counts and the R424 seat's checks in `ours/fix-2026-12-04/`.

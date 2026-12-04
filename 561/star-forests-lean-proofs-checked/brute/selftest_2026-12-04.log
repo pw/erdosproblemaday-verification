@@ -1,0 +1,15 @@
+selftest trials=300000 positives=170156 negatives=129844 disagreements=0
+selftest trials=300000 positives=169093 negatives=130907 disagreements=0
+selftest trials=300000 positives=169727 negatives=130273 disagreements=0
+K23 vs (2,2)                                  expect=0 A=0 B=0 ok
+K24 vs (2,2)                                  expect=1 A=1 B=1 ok
+K23 vs (3,1)                                  expect=0 A=0 B=0 ok
+K24 vs (3,1)                                  expect=1 A=1 B=1 ok
+K13 vs (2,2)                                  expect=0 A=0 B=0 ok
+P4 vs (1,1)                                   expect=1 A=1 B=1 ok
+P3 vs (1,1)                                   expect=0 A=0 B=0 ok
+C5 vs (2,1)                                   expect=1 A=1 B=1 ok
+C5 vs (2,2)                                   expect=0 A=0 B=0 ok
+star K13 + K12 disjoint vs (3,2)              expect=1 A=1 B=1 ok
+K14 vs (2,1) (leaf cannot be 2nd centre)      expect=0 A=0 B=0 ok
+hand: 0 wrong

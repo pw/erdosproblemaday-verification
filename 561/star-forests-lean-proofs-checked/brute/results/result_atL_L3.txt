@@ -1,0 +1,8 @@
+(1,) (3,) L=3 graphs=5 arrowing=1 first=CF
+(1,) (2, 1) L=3 graphs=5 arrowing=1 first=DCW
+(1,) (1, 1, 1) L=3 graphs=5 arrowing=1 first=ECO_
+(2,) (2,) L=3 graphs=5 arrowing=2 first=Bw
+(3,) (1,) L=3 graphs=5 arrowing=1 first=CF
+(1, 1) (1, 1) L=3 graphs=5 arrowing=1 first=ECO_
+(2, 1) (1,) L=3 graphs=5 arrowing=1 first=DCW
+(1, 1, 1) (1,) L=3 graphs=5 arrowing=1 first=ECO_

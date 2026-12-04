@@ -1,0 +1,6 @@
+2 3 5 9 14 17 26 27 33 41 44 50 
+x=1000000 count=457599 ratio=0.457599
+x=10000000 count=4952270 ratio=0.495227
+x=100000000 count=51899129 ratio=0.518991
+N=100000000 eq=0 |A|=51899129 ratio=0.518991; multiples of 3: 33333333, obstructed: 6992352 (20.9771%), obstructed but in A: 0
+members = 1 mod 3: 0

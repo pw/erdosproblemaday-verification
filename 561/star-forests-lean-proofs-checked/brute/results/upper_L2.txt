@@ -1,0 +1,4 @@
+1 2 1 1 | L=2 edges=2 V=3 arrows=1 goodcolourings=0
+1 1 1 2 | L=2 edges=2 V=3 arrows=1 goodcolourings=0
+1 1 2 1 1 | L=2 edges=2 V=4 arrows=1 goodcolourings=0
+2 1 1 1 1 | L=2 edges=2 V=4 arrows=1 goodcolourings=0

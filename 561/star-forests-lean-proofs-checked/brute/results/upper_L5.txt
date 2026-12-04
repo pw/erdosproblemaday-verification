@@ -1,0 +1,24 @@
+1 5 1 1 | L=5 edges=5 V=6 arrows=1 goodcolourings=0
+1 4 1 2 | L=5 edges=5 V=6 arrows=1 goodcolourings=0
+2 4 1 1 1 | L=5 edges=5 V=7 arrows=1 goodcolourings=0
+1 3 1 3 | L=5 edges=5 V=6 arrows=1 goodcolourings=0
+2 3 2 1 1 | L=5 edges=5 V=7 arrows=1 goodcolourings=0
+3 3 1 1 1 1 | L=5 edges=5 V=8 arrows=1 goodcolourings=0
+1 2 1 4 | L=5 edges=5 V=6 arrows=1 goodcolourings=0
+1 2 2 2 1 | L=5 edges=5 V=7 arrows=1 goodcolourings=0
+3 2 2 1 1 1 | L=5 edges=5 V=8 arrows=1 goodcolourings=0
+2 2 1 1 2 | L=5 edges=5 V=7 arrows=1 goodcolourings=0
+2 2 1 2 1 1 | L=5 edges=5 V=8 arrows=1 goodcolourings=0
+4 2 1 1 1 1 1 | L=5 edges=5 V=9 arrows=1 goodcolourings=0
+1 1 1 5 | L=5 edges=5 V=6 arrows=1 goodcolourings=0
+1 1 2 4 1 | L=5 edges=5 V=7 arrows=1 goodcolourings=0
+1 1 2 3 2 | L=5 edges=5 V=7 arrows=1 goodcolourings=0
+1 1 3 3 1 1 | L=5 edges=5 V=8 arrows=1 goodcolourings=0
+1 1 3 2 2 1 | L=5 edges=5 V=8 arrows=1 goodcolourings=0
+1 1 4 2 1 1 1 | L=5 edges=5 V=9 arrows=1 goodcolourings=0
+1 1 5 1 1 1 1 1 | L=5 edges=5 V=10 arrows=1 goodcolourings=0
+2 1 1 2 2 1 | L=5 edges=5 V=8 arrows=1 goodcolourings=0
+2 1 1 4 1 1 1 1 | L=5 edges=5 V=10 arrows=1 goodcolourings=0
+3 1 1 1 3 1 1 1 | L=5 edges=5 V=10 arrows=1 goodcolourings=0
+4 1 1 1 1 2 1 1 | L=5 edges=5 V=10 arrows=1 goodcolourings=0
+5 1 1 1 1 1 1 1 | L=5 edges=5 V=10 arrows=1 goodcolourings=0
