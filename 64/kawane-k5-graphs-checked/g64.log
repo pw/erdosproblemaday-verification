@@ -1,0 +1,11 @@
+gadget 0 n 7 e 9 deg [2, 2, 2, 3, 3, 3, 3] cycles [3, 5, 6, 7] {'01': (2, 6, True), '02': (2, 6, True), '12': (3, 6, True)}
+gadget 1 n 8 e 11 deg [2, 2, 2, 3, 3, 4, 3, 3] cycles [3, 5, 6, 7] {'01': (2, 7, True), '02': (3, 7, True), '12': (3, 7, True)}
+gadget 2 n 15 e 21 deg [2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3] cycles [3, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15] {'01': (3, 14, True), '02': (3, 14, True), '12': (5, 14, True)}
+BTC 30 45 cubic True bip True girth 8
+BTC cycles total 41400 by length {8: 90, 10: 72, 12: 300, 14: 1080, 16: 1620, 18: 3840, 20: 7524, 22: 8280, 24: 9450, 26: 7560, 28: 1440, 30: 144}
+G345 stated n 345 V 345 E 525 simple True deg {3: 330, 4: 15} conn True gadgets {1: 15, 2: 15} lemma hits 0 internal hits [] min expanded by base length {8: 33, 10: 40, 12: 48}
+G345 inverse n 345 V 345 E 525 simple True deg {3: 330, 4: 15} conn True gadgets {1: 15, 2: 15} lemma hits 34 internal hits [] min expanded by base length {8: 29, 10: 37, 12: 45}
+G370 stated n 370 V 370 E 555 simple True deg {3: 370} conn True gadgets {2: 20, 0: 10} lemma hits 0 internal hits [] min expanded by base length {8: 33, 10: 40, 12: 48}
+G370 inverse n 370 V 370 E 555 simple True deg {3: 370} conn True gadgets {2: 20, 0: 10} lemma hits 22 internal hits [] min expanded by base length {8: 29, 10: 37, 12: 43}
+ExooG450_u_on_chord stated n 450 V 450 E 675 simple True deg {3: 450} conn True gadgets {2: 30} lemma hits 10 internal hits [] min expanded by base length {8: 32, 10: 40, 12: 48}
+  example 32-hit base cycle (32, [0, 1, 22, 23, 6, 5, 18, 17])

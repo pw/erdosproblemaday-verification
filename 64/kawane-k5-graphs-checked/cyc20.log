@@ -1,0 +1,18 @@
+== BTC
+cycle lengths <= 20: 8 10 12 14 16 18 20
+steps 234338
+== G345_st
+cycle lengths <= 20: 3 5 6 7 9 10 11 12 13 14 15
+steps 132741
+== G370_st
+cycle lengths <= 20: 3 5 6 7 9 10 11 12 13 14 15
+steps 119389
+== G345_inv
+cycle lengths <= 20: 3 5 6 7 9 10 11 12 13 14 15
+steps 132813
+== G370_inv
+cycle lengths <= 20: 3 5 6 7 9 10 11 12 13 14 15
+steps 115231
+== G450exoo
+cycle lengths <= 20: 3 5 6 7 9 10 11 12 13 14 15
+steps 136348

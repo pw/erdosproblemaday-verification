@@ -1,0 +1,9 @@
+control Lobatto n=100 n(2-I)=1.0050251256 exact 1.0050251256
+control Lobatto n=400 n(2-I)=1.0012515645 exact 1.0012515645
+control X_n(5/4) n=400 n(2-I)=1.094387
+n=  100 n(2-I)=1.04760449   claimed limit c(1/9)=1.04268413
+n=  200 n(2-I)=1.04514310 Richardson 1.04268172  claimed limit c(1/9)=1.04268413
+n=  400 n(2-I)=1.04391329 Richardson 1.04268347  claimed limit c(1/9)=1.04268413
+n=  800 n(2-I)=1.04329862 Richardson 1.04268396  claimed limit c(1/9)=1.04268413
+n= 1600 n(2-I)=1.04299135 Richardson 1.04268408  claimed limit c(1/9)=1.04268413
+n= 3200 n(2-I)=1.04283773 Richardson 1.04268412  claimed limit c(1/9)=1.04268413

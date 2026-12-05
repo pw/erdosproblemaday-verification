@@ -1,0 +1,21 @@
+10 cheb_sean start 1.009989 -> opt 1.108409 max|x| 0.99999988
+10 omega_nodes start 1.091538 -> opt 1.108410 max|x| 1.00000000
+10 BEST n(2-I) 1.108410
+20 cheb_sean start 1.032839 -> opt 1.099530 max|x| 0.99999996
+20 omega_nodes start 1.067316 -> opt 1.099531 max|x| 1.00000000
+20 BEST n(2-I) 1.099531
+30 cheb_sean start 1.040420 -> opt 1.097358 max|x| 0.99999987
+30 omega_nodes start 1.059108 -> opt 1.097358 max|x| 1.00000000
+30 BEST n(2-I) 1.097358
+40 cheb_sean start 1.044202 -> opt 1.096420 max|x| 0.99999983
+40 omega_nodes start 1.054998 -> opt 1.096421 max|x| 1.00000000
+40 BEST n(2-I) 1.096421
+60 cheb_sean start 1.047976 -> opt 1.095583 max|x| 0.99999940
+60 omega_nodes start 1.050889 -> opt 1.095584 max|x| 1.00000000
+60 BEST n(2-I) 1.095584
+80 cheb_sean start 1.049860 -> opt 1.095204 max|x| 0.99999955
+80 omega_nodes start 1.048836 -> opt 1.095204 max|x| 1.00000000
+80 BEST n(2-I) 1.095204
+120 cheb_sean start 1.051742 -> opt 1.094850 max|x| 0.99999980
+120 omega_nodes start 1.046784 -> opt 1.094850 max|x| 1.00000000
+120 BEST n(2-I) 1.094850
