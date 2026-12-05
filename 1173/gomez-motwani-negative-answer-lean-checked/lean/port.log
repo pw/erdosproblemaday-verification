@@ -1,0 +1,2 @@
+'Erdos1173.under_GCH' depends on axioms: [propext, Classical.choice, Quot.sound]
+MEMGUARD done rc=0 min_avail_kb=53750468 wall=26s

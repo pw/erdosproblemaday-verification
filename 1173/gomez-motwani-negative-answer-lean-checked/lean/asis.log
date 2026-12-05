@@ -1,0 +1,3 @@
+/home/exedev/MathDyad/subs-1205/L/lean/Sol1173_asis.lean:265:11: error(lean.unknownIdentifier): Unknown identifier `dite_eq_left`
+'Erdos1173.under_GCH' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+MEMGUARD done rc=1 min_avail_kb=53636340 wall=60s

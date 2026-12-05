@@ -1,0 +1,68 @@
+Erdos1173.erdos_1173.{u_1} : GCH →
+  ∀
+    (f :
+      ToType.{u_1} (omega.{u_1} (HAdd.hAdd.{u_1 + 1, u_1 + 1, u_1 + 1} omega0.{u_1} 1)) →
+        Set.{u_1} (ToType.{u_1} (omega.{u_1} (HAdd.hAdd.{u_1 + 1, u_1 + 1, u_1 + 1} omega0.{u_1} 1)))),
+    Erdos1173.IsSetMapping.{u_1} f →
+      ∃ Y,
+        Erdos1173.IsFreeSet.{u_1} f Y ∧
+          Eq.{u_1 + 2} (mk.{u_1} ↑Y) (aleph.{u_1} (HAdd.hAdd.{u_1 + 1, u_1 + 1, u_1 + 1} omega0.{u_1} 1))
+Erdos1173.under_GCH.{u_1} : GCH →
+  ¬∀
+      (f :
+        ToType.{u_1} (omega.{u_1} (HAdd.hAdd.{u_1 + 1, u_1 + 1, u_1 + 1} omega0.{u_1} 1)) →
+          Set.{u_1} (ToType.{u_1} (omega.{u_1} (HAdd.hAdd.{u_1 + 1, u_1 + 1, u_1 + 1} omega0.{u_1} 1)))),
+      Erdos1173.IsSetMapping.{u_1} f →
+        ∃ Y,
+          Erdos1173.IsFreeSet.{u_1} f Y ∧
+            Eq.{u_1 + 2} (mk.{u_1} ↑Y) (aleph.{u_1} (HAdd.hAdd.{u_1 + 1, u_1 + 1, u_1 + 1} omega0.{u_1} 1))
+'seatL_fc_iff_not_GCH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'seatL_negative_answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'seatL_fc_statement_false_given_GCH' depends on axioms: [propext, Classical.choice, Quot.sound]
+/home/exedev/MathDyad/subs-1205/L/lean/Controls1173.lean:422:63: error: Type mismatch
+  Erdos1173.under_GCH
+has type
+  GCH →
+    ¬∀ (f : (ω_ (ω + 1)).ToType → Set (ω_ (ω + 1)).ToType),
+        Erdos1173.IsSetMapping f → ∃ Y, Erdos1173.IsFreeSet f Y ∧ #↑Y = ℵ_ (ω + 1)
+but is expected to have type
+  GCH →
+    ∀ (f : (ω_ (ω + 1)).ToType → Set (ω_ (ω + 1)).ToType),
+      Erdos1173.IsSetMapping f → ∃ Y, Erdos1173.IsFreeSet f Y ∧ #↑Y = ℵ_ (ω + 1)
+
+Note: The following definitions were not unfolded because their definition is not exposed:
+  ToType ↦ 2
+/home/exedev/MathDyad/subs-1205/L/lean/Controls1173.lean:427:2: error: Type mismatch
+  Erdos1173.under_GCH
+has type
+  GCH →
+    ¬∀ (f : (ω_ (ω + 1)).ToType → Set (ω_ (ω + 1)).ToType),
+        Erdos1173.IsSetMapping f → ∃ Y, Erdos1173.IsFreeSet f Y ∧ #↑Y = ℵ_ (ω + 1)
+but is expected to have type
+  ¬∀ (f : (ω_ (ω + 1)).ToType → Set (ω_ (ω + 1)).ToType),
+      Erdos1173.IsSetMapping f → ∃ Y, Erdos1173.IsFreeSet f Y ∧ #↑Y = ℵ_ (ω + 1)
+/home/exedev/MathDyad/subs-1205/L/lean/Controls1173.lean:432:2: error: Type mismatch
+  Erdos1173.under_GCH
+has type
+  GCH →
+    ¬∀ (f : (ω_ (ω + 1)).ToType → Set (ω_ (ω + 1)).ToType),
+        Erdos1173.IsSetMapping f → ∃ Y, Erdos1173.IsFreeSet f Y ∧ #↑Y = ℵ_ (ω + 1)
+but is expected to have type
+  GCH →
+    ¬∀ (f : (ω_ (ω + 1)).ToType → Set (ω_ (ω + 1)).ToType),
+        Erdos1173.IsSetMapping f → ∃ Y, Erdos1173.IsFreeSet f Y ∧ #↑Y = ℵ_ ω
+
+Note: The following definitions were not unfolded because their definition is not exposed:
+  enumOrd ↦ 24
+  ToType ↦ 8
+/home/exedev/MathDyad/subs-1205/L/lean/Controls1173.lean:437:2: error: Type mismatch
+  Erdos1173.under_GCH
+has type
+  GCH →
+    ¬∀ (f : (ω_ (ω + 1)).ToType → Set (ω_ (ω + 1)).ToType),
+        Erdos1173.IsSetMapping f → ∃ Y, Erdos1173.IsFreeSet f Y ∧ #↑Y = ℵ_ (ω + 1)
+but is expected to have type
+  CH →
+    ¬∀ (f : (ω_ (ω + 1)).ToType → Set (ω_ (ω + 1)).ToType),
+        Erdos1173.IsSetMapping f → ∃ Y, Erdos1173.IsFreeSet f Y ∧ #↑Y = ℵ_ (ω + 1)
+MEMGUARD done rc=1 min_avail_kb=53714352 wall=35s
