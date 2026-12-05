@@ -1,0 +1,3 @@
+'bridge561j' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP452Audit.StarHost.erdos_561' depends on axioms: [propext, Classical.choice, Quot.sound]
+Expr == (FC statement vs submitted statement): true

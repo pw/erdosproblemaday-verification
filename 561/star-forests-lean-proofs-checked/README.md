@@ -30,9 +30,18 @@ sizes n_1 ≥ … ≥ n_s ≥ 1 and m_1 ≥ … ≥ m_t ≥ 1, `sizeRamsey F(s,n
 - `FCCheck561j.lean` (FC statement, import narrowed to the SizeRamsey module, category attribute dropped) compiled in
   this project's environment; printed with pp.all (`fc_statement_pp_all_in_this_env.txt`) it is byte-identical to the
   print in FC's own environment (sha256 56a11bb7…).
-- BUILD NOT FINISHED on 4 Dec: 823 of 1,432 files compiled with no error (`build_partial_2026-12-04.log.gz`); the other 609
-  lie on a serial chain of 606 modules. `finish_jsp.sh` (detached) resumes the build and then runs `CompareJ.lean`,
-  `NegCtlJ.lean`, their `Proof/JSP452.lean` and leanchecker on all 1,432 modules; log /tmp/e1204/auditj/steps.tsv.
+- BUILD FINISHED 4 Dec 12:41Z (`lean/liu-shuaoo-8111079/build_full_2026-12-04.log.gz`, started 09:24Z, 11,788 s wall,
+  lake exit 0; a resume run then reports "Build completed successfully (2765 jobs)", `build_resume_2026-12-04.log.gz`).
+  Same Lean 4.33.1 / FC 9097e2f9 / Mathlib 0df444a as Leshner's. All 1,432 project files compiled; no error.
+- `CompareJ.lean` → `compare.log`: `theorem bridge561j : type_of% FCCheck561.erdos_561 := JSP452Audit.StarHost.erdos_561`
+  is accepted, both depend only on [propext, Classical.choice, Quot.sound], and the two elaborated statements are
+  equal as `Expr`s ("Expr == (FC statement vs submitted statement): true").
+- `NegCtlJ.lean` → `negctl.log`: the formula without the "− 1", proved by the same term, is REJECTED (type mismatch, exit 1).
+- Their own entry file `Proof/JSP452.lean` → `verify_entry.log`: prints the statement and the same three axioms.
+- leanchecker (Lean 4.33.1, non-fresh) on all 1,432 modules in 24 batches of up to 60, 3 batches in parallel,
+  4 Dec 12:41–13:45Z: every batch exit 0, every log empty (`leanchecker/results.tsv`, `leanchecker/*.log`). Formal
+  Conjectures and Mathlib were not replayed. The tampered-olean control below is the same Lean version.
+- Driver: `finish_jsp.sh` (+ `../check.sh`); step log `steps.tsv`. Read and written up 5 Dec.
 - No `sorry`/axiom/native_decide/implemented_by/extern/elab in either repo (grep). Shared substantial lines between the
   two developments: 3 of ~70,000 / ~32,000, all generic.
 

@@ -1,0 +1,7 @@
+2026-12-04T12:41:23Z first build guard exited: lake rc=0 end 2026-12-04T12:41:02Z MEMGUARD done rc=0 min_avail_kb=18620348 wall=11788s 
+2026-12-04T12:41:31Z resume build exit=0 (Build completed successfully (2765 jobs).)
+2026-12-04T12:41:34Z their JSP452.lean exit=0
+2026-12-04T12:41:36Z compare exit=0 Expr == (FC statement vs submitted statement): true
+2026-12-04T12:41:39Z negctl exit=1 (must be nonzero)
+2026-12-04T13:45:36Z leanchecker: 2026-12-04T13:45:36Z done batches=24 modules=1432 failing_batches=0
+2026-12-04T13:45:36Z done

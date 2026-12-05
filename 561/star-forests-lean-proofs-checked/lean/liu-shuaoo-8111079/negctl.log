@@ -1,0 +1,26 @@
+Audit1204/NegCtlJ.lean:18:41: error: Type mismatch
+  JSP452Audit.StarHost.erdos_561
+has type
+  ∀ (s t : ℕ),
+    1 ≤ s →
+      1 ≤ t →
+        ∀ (n : Fin s → ℕ) (m : Fin t → ℕ),
+          Antitone n →
+            Antitone m →
+              (∀ (i : Fin s), 1 ≤ n i) →
+                (∀ (j : Fin t), 1 ≤ m j) →
+                  (fromRel fun u v => u.fst = v.fst ∧ (↑u.snd = 0 ∨ ↑v.snd = 0)).sizeRamsey
+                      (fromRel fun u v => u.fst = v.fst ∧ (↑u.snd = 0 ∨ ↑v.snd = 0)) =
+                    ∑ k ∈ Finset.Icc 2 (s + t), {p | ↑p.1 + 1 + (↑p.2 + 1) = k}.sup fun p => n p.1 + m p.2 - 1
+but is expected to have type
+  ∀ (s t : ℕ),
+    1 ≤ s →
+      1 ≤ t →
+        ∀ (n : Fin s → ℕ) (m : Fin t → ℕ),
+          Antitone n →
+            Antitone m →
+              (∀ (i : Fin s), 1 ≤ n i) →
+                (∀ (j : Fin t), 1 ≤ m j) →
+                  (fromRel fun u v => u.fst = v.fst ∧ (↑u.snd = 0 ∨ ↑v.snd = 0)).sizeRamsey
+                      (fromRel fun u v => u.fst = v.fst ∧ (↑u.snd = 0 ∨ ↑v.snd = 0)) =
+                    ∑ k ∈ Finset.Icc 2 (s + t), {p | ↑p.1 + 1 + (↑p.2 + 1) = k}.sup fun p => n p.1 + m p.2

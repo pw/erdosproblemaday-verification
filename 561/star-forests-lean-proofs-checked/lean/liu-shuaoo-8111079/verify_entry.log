@@ -1,0 +1,12 @@
+JSP452Audit.StarHost.erdos_561 : ∀ (s t : ℕ),
+  1 ≤ s →
+    1 ≤ t →
+      ∀ (n : Fin s → ℕ) (m : Fin t → ℕ),
+        Antitone n →
+          Antitone m →
+            (∀ (i : Fin s), 1 ≤ n i) →
+              (∀ (j : Fin t), 1 ≤ m j) →
+                (SimpleGraph.fromRel fun u v => u.fst = v.fst ∧ (↑u.snd = 0 ∨ ↑v.snd = 0)).sizeRamsey
+                    (SimpleGraph.fromRel fun u v => u.fst = v.fst ∧ (↑u.snd = 0 ∨ ↑v.snd = 0)) =
+                  ∑ k ∈ Finset.Icc 2 (s + t), {p | ↑p.1 + 1 + (↑p.2 + 1) = k}.sup fun p => n p.1 + m p.2 - 1
+'JSP452Audit.StarHost.erdos_561' depends on axioms: [propext, Classical.choice, Quot.sound]
