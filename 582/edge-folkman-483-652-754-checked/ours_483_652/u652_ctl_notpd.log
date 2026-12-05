@@ -1,0 +1,7 @@
+base vertices 651 base edges 42055 base triangles 244257 | apex degree 48 apex triangles 172 | total V 652 E 42103 T 244429
+every step not = 0 mod 5: True | a13 mod 5 = 1 | deleted set a-invariant: True
+edge orbits 3235 | triangle orbits 18789 | weights 18789 | negative 7 | range -1437864491 24330470817
+12 templates?  24 | x^T H x on the 6 cycle templates: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+class sizes /13: [320, 320, 320, 321, 323, 325, 325, 325, 328, 328]
+template rank (of 6 cycle templates; their negatives add nothing): 5
+{'r': 1, 'mu': 8942786.682911532, 'ev2': 11061621.365670823, 'sigma': 4471393, 'resid': 13415100.660344329, 'lower': -8943711.051944379, 'ok': False, 'evB0': None, 'secs': 70}

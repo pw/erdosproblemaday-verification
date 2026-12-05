@@ -1,0 +1,4 @@
+CERT n=763 m=74 lam=-8033523/625000: 0/2 blocks PROVED PD; min float eig of A_j=-8.989834e-06 at j=0; trig err=3.8e-37; 2.3s
+   tightest: (0, False, -8.989834048010105e-06, 'float min eig <= 0')
+   tightest: (18, False, -6.985624196473631e-06, 'float min eig <= 0')
+   failures: [(0, False, -8.989834048010105e-06, 'float min eig <= 0'), (18, False, -6.985624196473631e-06, 'float min eig <= 0')]

@@ -1,0 +1,6 @@
+PC K7 (arrows) n=7 m=3 lam=-2001/1000: 4/4 blocks PROVED PD; min float eig of A_j=1.000000e-03 at j=0; trig err=3.3e-37; 0.0s
+   Lemma-2 inequality 0 - N*lam < 2T: 42021/1000 < 70 -> True; certified=True
+NC K5 lam=-1.99 (eig -2 exists) n=5 m=2 lam=-199/100: 0/3 blocks PROVED PD; min float eig of A_j=-1.000000e-02 at j=1; trig err=2.3e-37; 0.0s
+   Lemma-2 inequality 0 - N*lam < 2T: 199/10 < 20 -> True; certified=False
+K5 lam=-2.01 n=5 m=2 lam=-201/100: 3/3 blocks PROVED PD; min float eig of A_j=1.000000e-02 at j=1; trig err=2.3e-37; 0.0s
+   Lemma-2 inequality 0 - N*lam < 2T: 201/10 < 20 -> False; certified=False

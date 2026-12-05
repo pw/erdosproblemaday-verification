@@ -1,0 +1,16 @@
+sum-free H: True | |W| from Thm 2(b) = 483 | cert vertex set == W: True | matrix line (144, 0, 0, 252)
+W: vertices 483 edges 21666 triangles 118933 degrees [85, 87, 91, 92, 94]
+pi preserves adjacency (rows i%7==0 x all j): True | pi(W)=W: True | order on a vertex: 69
+edge orbits: 314 (all free, length 69)
+triangle orbit lengths: Counter({69: 118887, 23: 46}) short orbits: 2 [(23, [24, 223, 392]), (23, [55, 164, 1644])]
+short-orbit triangles are {v, pi^23 v, pi^46 v}: True
+listed triangle orbits 1723 -> triangles 118887 | unweighted triangles 46 all in short orbits: True | D orbits 314 -> edges 21666 == |E|: True
+w range [-0.04081326646, 0.712628786415], #neg orbits 2 | d range [3.372418401435795, 7.976]
+(ii): sum d = 6032450435858025651/50000000000000 (120649.008717160512)   3 sum w = 121012165863881919/1000000000000 (121012.165863881921)   holds: True   ratio 0.996999003000
+   {'r': 18, 'ok': False, 'mu': -0.014028314914772225, 'why': 'float min eig <= 0'}
+   {'r': 9, 'ok': False, 'mu': -0.014007544172747643, 'why': 'float min eig <= 0'}
+   {'r': 26, 'ok': False, 'mu': -0.013969928958709854, 'why': 'float min eig <= 0'}
+   {'r': 16, 'ok': False, 'mu': -0.013937290972223368, 'why': 'float min eig <= 0'}
+   {'r': 19, 'ok': False, 'mu': -0.013826295560898316, 'why': 'float min eig <= 0'}
+   {'r': 14, 'ok': False, 'mu': -0.013821969023604854, 'why': 'float min eig <= 0'}
+BLOCKS 0/35 PROVED PD (m=314, q=69, trig err 3.8e-37, dscale 997/1000, perturb False) min float eig -1.402831e-02 at r=18, 2s

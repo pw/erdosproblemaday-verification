@@ -1,0 +1,24 @@
+=== Folkman F_e(3,3;4) certificate verifier (independent, exact) ===
+certificate: /home/exedev/MathDyad/subs-1205/F582/dl/repro/folkman-754/certificates/cert_Z763_deg148.txt
+n = 763, |S| = 148, m = |S+| = 74, h = 2^-1 mod n = 382, multipliers = [8, 762], lambda = -32134117/2500000 = -12.85364680
+C1 (K4-free): PASS
+C2 (weights well defined, complete): PASS
+edge classes = 74, triangle classes = 481 (0 of size n/3), N = 56462, t = 367003
+SG = 2289/200000, SW = 45875375763/125000 = 367003.006104
+trig: working scale 10^-80, output denominator 10^32, proven delta = 5.000E-33 <= 1e-30; sanity: max|c^2+s^2-1| = 1.32E-32, max addition-formula defect = 1.42E-32 (0.18 s)
+eta = 23489423/500000 * 2 * 1e-30 = 0.000000000000000000000000000093957692   (test matrices: Bt_j - (lambda+eta) I)
+common denominator D = 5000000 * 10^32
+C3: checking 40 blocks (one per orbit of <multipliers,-1> on Z_n), threads = 3
+block j=0: PASS (all 74 leading minors > 0; last minor has 2897 digits); float min eig = -12.85364579; 9.60 s
+block j=2: PASS (all 74 leading minors > 0; last minor has 2937 digits); float min eig = -12.81471746; 9.89 s
+block j=1: PASS (all 74 leading minors > 0; last minor has 2933 digits); float min eig = -12.85364426; 10.19 s
+#
+[thread 2828629 also had an error]
+# There is insufficient memory for the Java Runtime Environment to continue.
+# Native memory allocation (malloc) failed to allocate 32744 bytes. Error detail: ChunkPool::allocate
+# An error report file with more information is saved as:
+# /home/exedev/MathDyad/subs-1205/F582/dl/repro/folkman-754/hs_err_pid2828378.log
+[thread 2828630 also had an error]
+#
+# Can't open file to dump replay data. Error: Not enough space
+exit=1

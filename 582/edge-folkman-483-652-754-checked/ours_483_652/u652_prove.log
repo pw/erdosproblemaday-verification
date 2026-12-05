@@ -1,0 +1,14 @@
+base vertices 651 base edges 42055 base triangles 244257 | apex degree 48 apex triangles 172 | total V 652 E 42103 T 244429
+every step not = 0 mod 5: True | a13 mod 5 = 1 | deleted set a-invariant: True
+edge orbits 3235 | triangle orbits 18789 | weights 18789 | negative 7 | range -1437864491 24330470817
+12 templates?  24 | x^T H x on the 6 cycle templates: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+class sizes /13: [320, 320, 320, 321, 323, 325, 325, 325, 328, 328]
+template rank (of 6 cycle templates; their negatives add nothing): 5
+{'r': 1, 'mu': 8942786.682911532, 'ev2': 11061621.365670823, 'sigma': 4471393, 'resid': 920.6603443296344, 'lower': 4470468.948055621, 'ok': True, 'evB0': None, 'secs': 141}
+{'r': 0, 'mu': 13335846.164098212, 'ev2': 14138804.836634036, 'sigma': 6667923, 'resid': 792.751277095027, 'lower': 6667130.248722905, 'ok': True, 'evB0': [np.float64(1.9244), np.float64(1.958), np.float64(1.9718), np.float64(2.0405), np.float64(2.1115), np.float64(13335846.1649), np.float64(14138804.8351), np.float64(15959519.0487)], 'secs': 115}
+{'r': 2, 'mu': 7675273.144028186, 'ev2': 8919504.079225954, 'sigma': 3837636, 'resid': 922.2547805539734, 'lower': 3836710.3536193967, 'ok': True, 'evB0': None, 'secs': 141}
+{'r': 3, 'mu': 9204216.85778622, 'ev2': 9859397.500307823, 'sigma': 4602108, 'resid': 940.6285269463169, 'lower': 4601163.979873004, 'ok': True, 'evB0': None, 'secs': 130}
+{'r': 4, 'mu': 9521393.585434353, 'ev2': 10790311.668268915, 'sigma': 4760696, 'resid': 912.3620200817777, 'lower': 4759780.246379869, 'ok': True, 'evB0': None, 'secs': 135}
+{'r': 5, 'mu': 10727979.462932559, 'ev2': 11088612.734469794, 'sigma': 5363989, 'resid': 917.7884302521506, 'lower': 5363067.819969699, 'ok': True, 'evB0': None, 'secs': 134}
+{'r': 6, 'mu': 11101866.12637037, 'ev2': 11767499.33945785, 'sigma': 5550933, 'resid': 922.381144137712, 'lower': 5550007.227255813, 'ok': True, 'evB0': None, 'secs': 98}
+block 0 template part: tau = 1.905498 (exact PD: True), beta^2 = 1.661839e+01 (exact: True), mu = 6660463, beta^2 < tau*mu: True => B0 > 0: True

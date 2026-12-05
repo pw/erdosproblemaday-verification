@@ -1,0 +1,3 @@
+built M: N=56462 nnz=2258480 asym=0.00e+00 (22s)
+full M: 3 smallest eigenvalues [np.float64(-12.853645789833559), np.float64(-12.853645127285676), np.float64(-12.853644831374664)]  lambda = -12.8536468 (713s)
+M[E'] (55155 edges): 3 smallest [np.float64(-12.832747131018744), np.float64(-12.830512419766587), np.float64(-12.829383635308627)] (736s)

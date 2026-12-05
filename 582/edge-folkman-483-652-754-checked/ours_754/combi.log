@@ -1,0 +1,16 @@
+|S0| = 144  |S| = 148
+S equals certificate S line: True  |certS| = 148
+|U| = 24  S invariant under U: True
+vertices 763 edges 56462 triangles 367003
+K4 in G: None (6.7s)
+positive control (added edge 256-520): K4 found = (0, 512, 256, 520)
+edge orbits: 8 all covered: True ; triangle orbits: 26 all covered: True ; no unused reps: True
+full G: sum gamma = 2289/200000  sum w = 45875375763/125000
+  SG - N*lam = 3628713085333/5000000 = 725742.6170666  | paper 3628713085333/5000000: True
+  2*SW = 45875375763/62500 = 734006.012208  | paper 45875375763/62500: True  ineq: True  ratio 0.9887420606862027
+G-D: |V| = 754  |E'| = 55155  |T'| = 354496
+  SG' = 4446559/250000 (paper 4446559/250000: True )  SW' = 177259227967/500000 (paper 177259227967/500000: True )
+  SG'-|E'|lam = 70896067549/100000 = 708960.67549   2SW' = 177259227967/250000 = 709036.911868   ineq: True  slack = 76.236378  slack/|E'| (lambda room) = 0.001382220614631493
+  K4 in G-D: None
+  degree distribution in G-D: [(144, 20), (145, 110), (146, 308), (147, 256), (148, 60)]
+neg control Cay(Z763,S0) restricted weights, same lambda: |E|=54936 |T|=329616 lhs=721901.12 rhs=713383.33 pass=False

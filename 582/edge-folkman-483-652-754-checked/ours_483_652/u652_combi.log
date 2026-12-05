@@ -1,0 +1,6 @@
+base vertices 651 base edges 42055 base triangles 244257 | apex degree 48 apex triangles 172 | total V 652 E 42103 T 244429
+every step not = 0 mod 5: True | a13 mod 5 = 1 | deleted set a-invariant: True
+K4 in G652 (incl. apex): None 3.0s
+PC added edge 521-514: K4 = (2, 513, 514, 521)
+class-triangle types in base: 10 | masks with a mono base triangle: 1012 | masks with apex 2-SAT UNSAT: 12 | masks with an avoiding completion (would refute): 0 []
+NC (apex triangles removed): masks SAT = 12

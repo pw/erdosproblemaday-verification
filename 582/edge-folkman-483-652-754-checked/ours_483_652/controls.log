@@ -1,0 +1,4 @@
+K7 dscale 1: expected lambda_min(A) = 2n-10 + 2(n-2)(dscale-1) = 4.0; blocks PD True, (ii) True -> certified True | [(0, 4.0, True), (1, 4.0, True), (2, 4.0, True), (3, 4.0, True)]
+K5 dscale 1: expected lambda_min(A) = 2n-10 + 2(n-2)(dscale-1) = 0.0; blocks PD False, (ii) True -> certified False | [(0, 0.0, False), (1, 0.0, False), (2, 0.0, False)]
+K7 dscale 1/2: expected lambda_min(A) = 2n-10 + 2(n-2)(dscale-1) = -1.0; blocks PD False, (ii) True -> certified False | [(0, -1.0, False), (1, -1.0, False), (2, -1.0, False), (3, -1.0, False)]
+K9 dscale 1: expected lambda_min(A) = 2n-10 + 2(n-2)(dscale-1) = 8.0; blocks PD True, (ii) True -> certified True | [(0, 8.0, True), (1, 8.0, True), (2, 8.0, True), (3, 8.0, True), (4, 8.0, True)]

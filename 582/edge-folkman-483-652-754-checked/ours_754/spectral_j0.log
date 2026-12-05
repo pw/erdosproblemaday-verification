@@ -1,0 +1,6 @@
+CERT n=763 m=74 lam=-32134117/2500000: 3/3 blocks PROVED PD; min float eig of A_j=1.010166e-06 at j=0; trig err=3.8e-37; 6.5s
+   tightest: (0, True, 1.0101659543209078e-06, 'sigma=5.050e-07 ||R||_F/sigma=4.85e-08')
+   tightest: (1, True, 2.5356235307492925e-06, 'sigma=1.267e-06 ||R||_F/sigma=1.48e-08')
+   tightest: (18, True, 3.014375811915518e-06, 'sigma=1.507e-06 ||R||_F/sigma=1.06e-08')
+   failures: []
+   NC perturbed Cholesky factor at j=0: (0, False, 1.0101659543209078e-06, 'sigma=5.050e-07 ||R||_F/sigma=1.32e+03')

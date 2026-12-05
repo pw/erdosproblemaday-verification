@@ -1,0 +1,7 @@
+CERT n=763 m=74 lam=-32134117/2500000: 382/382 blocks PROVED PD; min float eig of A_j=1.010166e-06 at j=0; trig err=3.8e-37; 115.6s
+   tightest: (0, True, 1.0101659543209078e-06, 'sigma=5.050e-07 ||R||_F/sigma=5.03e-08')
+   tightest: (196, True, 1.968625426867821e-06, 'sigma=9.840e-07 ||R||_F/sigma=1.89e-08')
+   tightest: (42, True, 1.9686254295176035e-06, 'sigma=9.840e-07 ||R||_F/sigma=2.14e-08')
+   tightest: (357, True, 1.9686254382048963e-06, 'sigma=9.840e-07 ||R||_F/sigma=1.87e-08')
+   tightest: (140, True, 1.968625439672015e-06, 'sigma=9.840e-07 ||R||_F/sigma=1.91e-08')
+   failures: []
