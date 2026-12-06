@@ -1,0 +1,4 @@
+CMD: gp -q /home/exedev/MathDyad/subs-1206/P677/logs/ratio-six-lattice.gp cusp_bounds/verify_677_ratio_six_lattice.gp
+Certified lattice length at least 2^4814 and X < 2^9049.
+Ratio six has only the product overlaps (3, 4) and (5, 7).
+EXIT=0 WALL=1.998523296 s

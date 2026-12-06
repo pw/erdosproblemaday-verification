@@ -1,0 +1,5 @@
+CMD: gp -q genus_two_ranks/verify_677_genus2_ranks.gp genus_two_ranks/verify_677_genus2_collision_classes.gp cusp_bounds/verify_677_ratio_six_height.gp
+Verified rank 4 at ratio 2.
+Verified rank 4 at ratio 3.
+Verified rank 5 at ratio 4.
+EXIT=143 WALL=38.041827405 s

@@ -1,0 +1,15 @@
+Enclosed both coordinates of q.
+Enclosed both coordinates of left.
+Enclosed both coordinates of right.
+Certified q = R(r_2) - L(r_1).
+Enclosed both coordinates of left.
+Enclosed both coordinates of g1.
+Enclosed both coordinates of p.
+Enclosed both coordinates of g2.
+Enclosed both coordinates of right.
+Enclosed both coordinates of g3.
+Enclosed both coordinates of cusp.
+Enclosed both coordinates of g4.
+No positive ratio-four product solution through X = 2^23479.
+Wrote the certified lattice to /home/exedev/MathDyad/subs-1206/P677/logs/ratio-four-lattice.gp.
+EXIT=0 WALL=98.346418593 s

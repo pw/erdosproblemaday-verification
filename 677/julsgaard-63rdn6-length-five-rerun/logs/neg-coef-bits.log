@@ -1,0 +1,5 @@
+CMD: gp -q /home/exedev/MathDyad/subs-1206/P677/logs/ratio-two-lattice.gp /home/exedev/MathDyad/subs-1206/P677/scripts/neg_ratio_two_coef.gp
+[0;31m[0;31m  ***   at top-level: ...[0;35mts+9-lower>2*search_bits,[0;35merror("Insufficient l
+[0;31m[0;31m  ***                                             ^---------------------
+  ***   user error: Insufficient lattice separation[0m
+EXIT=1 WALL=.299866138 s

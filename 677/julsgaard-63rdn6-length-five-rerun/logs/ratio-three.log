@@ -1,0 +1,18 @@
+CMD: gp -q genus_two_ranks/verify_677_genus2_ranks.gp genus_two_ranks/verify_677_genus2_collision_classes.gp ratio_three/verify_677_ratio_three_local.gp ratio_three/verify_677_ratio_three_dyadic.gp
+Verified rank 4 at ratio 2.
+Verified rank 4 at ratio 3.
+Verified rank 5 at ratio 4.
+Verified rank 6 at ratio 6.
+Verified rank 6 at ratio 12.
+Verified rank 5 at ratio 3/2.
+Verified collision class masks [1, 2] at ratio 2.
+Verified collision class masks [4] at ratio 3.
+Verified collision class masks [2, 4, 13] at ratio 4.
+Verified collision class masks [0, 8, 17, 25] at ratio 6.
+Verified collision class masks [8, 17] at ratio 12.
+Verified collision class masks [0, 12] at ratio 3/2.
+Verified ratio-three coefficient residues mod 4: [0, 0, odd, arbitrary].
+Verified that the ratio-three dyadic slopes lie in eleven disks modulo 512.
+Verified six distinct dyadic branch-root disks.
+Verified 88 dyadic exclusions. Length-five disjoint collisions cannot have product ratio 3.
+EXIT=0 WALL=123.994525825 s

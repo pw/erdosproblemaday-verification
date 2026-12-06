@@ -1,0 +1,8 @@
+poldisc = [-1, 1; 2, 40; 3, 4; 5, 6; 181, 3; 2557, 2]
+index [Z_F : Z[y]] = 83787776  poldisc/index^2 = -7684944336000000
+nonic F: deg 9 sign [3, 3] disc -7684944336000000 = [-1, 1; 2, 10; 3, 4; 5, 6; 181, 3]
+nonic F: Minkowski bound 169484
+nonic F: prime ideals of norm <= M with verified generator: 15373; failures: 0
+nonic F: unit products that are squares: 0 (of 63)
+nonic F: CLASS NUMBER ONE CERTIFIED BY MINKOWSKI + EXPLICIT GENERATORS
+EXIT=0 WALL=63s
