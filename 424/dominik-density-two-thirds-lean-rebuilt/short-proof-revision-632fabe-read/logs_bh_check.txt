@@ -1,0 +1,24 @@
+== Part A: constants
+eps_0 = 9/32  == 9/32: True
+eps_l <= 9/32*2^-l for l<60: True
+ratio eps_{l+1}/eps_l < 1/2 for l<60: True
+loss recursion 9/16*2^-(l+1) + 9/32*2^-l == 9/16*2^-l: True
+ l=0: IH levels z^6, z^13/2; new + level z^8 (claim 8); new - level z^9 (claim 9)
+ l=1: IH levels z^8, z^17/2; new + level z^12 (claim 12); new - level z^13 (claim 13)
+ l=2: IH levels z^10, z^21/2; new + level z^16 (claim 16); new - level z^17 (claim 17)
+ l=3: IH levels z^12, z^25/2; new + level z^20 (claim 20); new - level z^21 (claim 21)
+c = 1-t = 7/16 ; C_plus = 1/(1-t) = 16/7 <=24: True ; coef const (1+t)/(1-t) = 25/7 <=24: True
+e^{3/4} = 2.117000016612675 <=3;  log2+1/20 = 0.7431471805599453 < 3/4
+perturbed control: with eps_0 at b=0 (i.e. layer b=0) loss would be 3 > 1 -> fails t+eps<=1
+== Part B: exhaustive (S1)-(S4) on small prime sets (positive runs)
+ K0=3 z=60 l=0 |P|=15 top_b=None: S1=True |l+|<=1=True max|l-|=1 levels+=109445<=z^8:True levels-=5143915<=z^9:True S3=True (actual loss 0.0284) S4+=True S4-=True (worst ratio 0.972) final(24V24^w/e)=True
+ K0=4 z=50 l=0 |P|=13 top_b=None: S1=True |l+|<=1=True max|l-|=1 levels+=70735<=z^8:True levels-=2900135<=z^9:True S3=True (actual loss 0.0212) S4+=True S4-=True (worst ratio 0.979) final(24V24^w/e)=True
+ K0=2 z=40 l=0 |P|=11 top_b=None: S1=True |l+|<=1=True max|l-|=1 levels+=17205<=z^8:True levels-=498945<=z^9:True S3=True (actual loss 0.0313) S4+=True S4-=True (worst ratio 0.969) final(24V24^w/e)=True
+ K0=6 z=62 l=0 |P|=15 top_b=None: S1=True |l+|<=1=True max|l-|=1 levels+=25193<=z^8:True levels-=1335229<=z^9:True S3=True (actual loss 0.0321) S4+=True S4-=True (worst ratio 0.968) final(24V24^w/e)=True
+ K0=12 z=70 l=0 |P|=14 top_b=None: S1=True |l+|<=1=True max|l-|=1 levels+=4087<=z^8:True levels-=241133<=z^9:True S3=True (actual loss 0.0192) S4+=True S4-=True (worst ratio 0.981) final(24V24^w/e)=True
+== Negative controls
+ (a) odd b at top layer (y+ = mu_3): S1 should fail
+ K0=3 z=60 l=0 |P|=15 top_b=1: S1=False |l+|<=1=True max|l-|=1 levels+=2065<=z^8:True levels-=109445<=z^9:True S3=False (actual loss -0.255) S4+=True S4-=True (worst ratio 1.26) final(24V24^w/e)=True
+ (b) coefficient constants 12->1 and 24->1: S4 should fail
+ K0=3 z=60 l=0 |P|=15 top_b=None: S1=True |l+|<=1=True max|l-|=1 levels+=109445<=z^8:True levels-=5143915<=z^9:True S3=True (actual loss 0.0284) S4+=False S4-=False (worst ratio 0.972) final(24V24^w/e)=True
+ (c) final bound with constant 24 replaced by 1/50:
