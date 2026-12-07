@@ -1,0 +1,12 @@
+erdos64_v3_3p_cub_n11_d225 rc=0  t=2.206511394
+erdos64_v3_3p_cub_n11_d224 rc=0  t=14.603583629
+erdos64_v3_3p_cub_n11_d233 rc=0  t=16.097819534
+erdos64_v3_3p_cub_n13_d333 rc=0  t=13.513241475
+erdos64_v3_3p_deg3_unres_n10_d244 rc=0  t=.597771295
+erdos64_v3_3p_deg3_unres_n10_d234 rc=0  t=2.393459777
+erdos64_v3_3p_deg3_unres_n11_d244 rc=0  t=2.485716494
+erdos64_v3_3p_deg3_unres_n10_d333 rc=0  t=3.112122416
+erdos64_v3_3p_deg3_unres_n11_d344 rc=0  t=.493948606
+erdos64_v3_3p_deg3_unres_n9_d234 rc=0  t=.674099769
+erdos64_v3_3p_deg3_unres_n9_d333 rc=0  t=.588558582
+erdos64_v3_3p_deg3_unres_n11_d334 rc=0  t=9.307304415

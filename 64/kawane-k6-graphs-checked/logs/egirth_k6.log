@@ -1,0 +1,28 @@
+=== cubic : egirth 6 15 40
+n=8564 m=12846 parallel_pairs=0 degrees: 3^8564
+T=15  E_long=930  components=620  max_component=15  sizes: 7x92 15x528
+internal cycle lengths: 3 5 6 7 9 10 11 12 13 14 15  (dfs steps 589764)
+min g over E_long = 65 (edge 11916: 1-15); g histogram on E_long (<1024): 65:926 66:4
+VERDICT CERTIFIED: no cycle of length 4..64 among powers of two
+rc=0
+=== mindeg3 : egirth 6 15 40
+n=8360 m=12590 parallel_pairs=0 degrees: 3^8260 4^100
+T=15  E_long=930  components=620  max_component=15  sizes: 7x30 8x100 15x490
+internal cycle lengths: 3 5 6 7 9 10 11 12 13 14 15  (dfs steps 556830)
+min g over E_long = 65 (edge 11660: 1-15); g histogram on E_long (<1024): 65:930
+VERDICT CERTIFIED: no cycle of length 4..64 among powers of two
+rc=0
+=== cubic_tamper : egirth 6 15 40
+n=8564 m=12846 parallel_pairs=0 degrees: 3^8564
+T=15  E_long=930  components=620  max_component=15  sizes: 7x92 15x528
+internal cycle lengths: 3 5 6 7 9 10 11 12 13 14 15  (dfs steps 589764)
+min g over E_long = 63 (edge 11916: 1-15); g histogram on E_long (<1024): 63:37 64:54 65:835 66:4
+VERDICT FOUND 64 (edge 11938 lies on a shortest cycle of exactly that length)
+rc=1
+=== mindeg3_tamper : egirth 6 15 40
+n=8360 m=12590 parallel_pairs=0 degrees: 3^8260 4^100
+T=15  E_long=930  components=620  max_component=15  sizes: 7x30 8x100 15x490
+internal cycle lengths: 3 5 6 7 9 10 11 12 13 14 15  (dfs steps 556830)
+min g over E_long = 63 (edge 11660: 1-15); g histogram on E_long (<1024): 63:28 64:26 65:876
+VERDICT FOUND 64 (edge 11721 lies on a shortest cycle of exactly that length)
+rc=1

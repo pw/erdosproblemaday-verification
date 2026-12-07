@@ -1,0 +1,4 @@
+word check odd g in [9,501]: all OK
+odd girth 7 : tested 59 graphs; max chi(G[N[C]]) = 3
+odd girth 9 : tested 54 graphs; max chi(G[N[C]]) = 3
+Grotzsch 3-colourable? False (expect False)

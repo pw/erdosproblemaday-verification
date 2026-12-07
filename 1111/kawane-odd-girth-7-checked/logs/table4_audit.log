@@ -1,0 +1,9 @@
+Table4_G40_Goedgebeur_baseline n 40 m 213 claim_m 213 tri 0 6col_proper False colors None | 5col CNF: clauses 1507 unjustified 0 units [[23, 0], [4, 1]] units_ok True missing_edge_cl 0
+Table4_G40_Stage2_best n 40 m 207 claim_m 207 tri 0 6col_proper False colors None | 5col CNF: clauses 1477 unjustified 0 units [[30, 0], [34, 1]] units_ok True missing_edge_cl 0
+Table4_G41_MG22_cascade_best n 41 m 220 claim_m 220 tri 0 6col_proper False colors None | 5col CNF: clauses 1553 unjustified 0 units [[24, 0], [9, 1]] units_ok True missing_edge_cl 0
+Table4_G42_MG22_cascade_best n 42 m 224 claim_m 224 tri 0 6col_proper False colors None | 5col CNF: clauses 1584 unjustified 0 units [[11, 0], [31, 1]] units_ok True missing_edge_cl 0
+Table4_G43_MG22_cascade_CHAMPION n 43 m 225 claim_m 225 tri 0 6col_proper False colors None | 5col CNF: clauses 1600 unjustified 0 units [[26, 0], [15, 1]] units_ok True missing_edge_cl 0
+Table4_G44_MG22_cascade_best n 44 m 233 claim_m 233 tri 0 6col_proper False colors None | 5col CNF: clauses 1651 unjustified 0 units [[27, 0], [16, 1]] units_ok True missing_edge_cl 0
+Table4_G45_MG22_best n 45 m 238 claim_m 238 tri 0 6col_proper False colors None | 5col CNF: clauses 1687 unjustified 0 units [[44, 0], [32, 1]] units_ok True missing_edge_cl 0
+Table4_G47_M6_best n 47 m 236 claim_m 236 tri 0 6col_proper False colors None | 5col CNF: clauses 1699 unjustified 0 units [[46, 0], [45, 1]] units_ok True missing_edge_cl 0
+Table4_G49_MG24_best n 49 m 256 claim_m 256 tri 0 6col_proper False colors None | 5col CNF: clauses 1821 unjustified 0 units [[48, 0], [28, 1]] units_ok True missing_edge_cl 0

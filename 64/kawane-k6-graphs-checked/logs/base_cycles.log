@@ -1,0 +1,3 @@
+n=620 m=930 mindeg=3 maxdeg=3 loops=0 multi=0
+cycles of length <=21 (exhaustive): L15:1984 L16:4185 L17:7440 L18:6200 L19:14880 L20:25668 L21:39680
+FORBIDDEN SHORT CYCLE LENGTH 16 PRESENT

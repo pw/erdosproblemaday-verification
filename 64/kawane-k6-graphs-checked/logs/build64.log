@@ -1,0 +1,12 @@
+cubic n 8564 m 12846 distinct edges 12846 base 620 930 g_choice values [0, 2] u_choice values [0, 1, 2]
+  tamper 64-cycle: len 64 distinct 64 pairs not edges in G: [(336, 709)]
+  flipped gadget size 15 ports [336, 337, 338] external {336: [710], 337: [149], 338: [703]}
+  NO port permutation at this gadget realises the stated 64-cycle
+  flipped gadget size 15 ports [709, 710, 711] external {709: [1457], 710: [336], 711: [1472]}
+  tampered graph written; port permutation (1, 0, 2) -> explicit 64-cycle is a cycle of it
+mindeg3 n 8360 m 12590 distinct edges 12590 base 620 930 g_choice values [0, 1, 2] u_choice values [0, 1, 2]
+  tamper 64-cycle: len 64 distinct 64 pairs not edges in G: [(1363, 2764)]
+  flipped gadget size 15 ports [1363, 1364, 1365] external {1363: [2765], 1364: [691], 1365: [2779]}
+  NO port permutation at this gadget realises the stated 64-cycle
+  flipped gadget size 15 ports [2764, 2765, 2766] external {2764: [5440], 2765: [1363], 2766: [3559]}
+  tampered graph written; port permutation (1, 0, 2) -> explicit 64-cycle is a cycle of it

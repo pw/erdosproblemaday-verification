@@ -1,0 +1,15 @@
+== G370_st
+n=370 m=555 mindeg=3 maxdeg=3 loops=0 multi=0
+cycles of length <=16 (exhaustive): L3:100 L5:50 L6:100 L7:50 L9:20 L10:120 L11:300 L12:400 L13:300 L14:120 L15:20
+connectors=45 internal-components=30 max_component=15 sizes: 7:10 15:20
+shortest cycle through a connector: min=33 hist: 33:45
+quotient: 30 vertices, 45 edges, degree 3..3
+RESULT CLEAN: no cycle of length 4,8,..,32 (short ones by enumeration <=16, long ones via connector bound 33)
+== G450exoo
+n=450 m=675 mindeg=3 maxdeg=3 loops=0 multi=0
+cycles of length <=16 (exhaustive): L3:120 L5:60 L6:120 L7:60 L9:30 L10:180 L11:450 L12:600 L13:450 L14:180 L15:30
+connectors=45 internal-components=30 max_component=15 sizes: 15:30
+shortest cycle through a connector: min=32 hist: 32:45
+A CONNECTOR LIES ON A SHORTEST CYCLE OF FORBIDDEN LENGTH 32
+quotient: 30 vertices, 45 edges, degree 3..3
+RESULT NOT CLEAN

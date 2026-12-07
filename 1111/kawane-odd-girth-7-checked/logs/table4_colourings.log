@@ -1,0 +1,10 @@
+['category', 'n', 'm', 'deg_min', 'deg_max', 'graph6', 'triangle_free', 'total_C5', 'BAD_C5', 'bad_pct', 'bad_R_mass', 'max_R', 'bad_R_dist', 'exact_chi', 'explicit_proper_6coloring', 'pinned_edge_S5_symmetry', 'drat_cert']
+Table4_G40_Goedgebeur_baseline explicit_proper_6coloring proper colours 6 bad_c5 claim None 431
+Table4_G40_Stage2_best explicit_proper_6coloring proper colours 6 bad_c5 claim None 252
+Table4_G41_MG22_cascade_best explicit_proper_6coloring proper colours 6 bad_c5 claim None 290
+Table4_G42_MG22_cascade_best explicit_proper_6coloring proper colours 6 bad_c5 claim None 277
+Table4_G43_MG22_cascade_CHAMPION explicit_proper_6coloring proper colours 6 bad_c5 claim None 232
+Table4_G44_MG22_cascade_best explicit_proper_6coloring proper colours 6 bad_c5 claim None 264
+Table4_G45_MG22_best explicit_proper_6coloring proper colours 6 bad_c5 claim None 308
+Table4_G47_M6_best explicit_proper_6coloring proper colours 6 bad_c5 claim None 362
+Table4_G49_MG24_best explicit_proper_6coloring proper colours 6 bad_c5 claim None 389

@@ -1,0 +1,34 @@
+=== cubic : cyc 16 64
+n=8564 m=12846 mindeg=3 maxdeg=3 loops=0 multi=0
+cycles of length <=16 (exhaustive): L3:2296 L5:1148 L6:2296 L7:1148 L9:528 L10:3168 L11:7920 L12:10560 L13:7920 L14:3168 L15:528
+connectors=930 internal-components=620 max_component=15 sizes: 7:92 15:528
+shortest cycle through a connector: min=65 hist: 65:926 66:4
+quotient: 620 vertices, 930 edges, degree 3..3
+RESULT CLEAN: no cycle of length 4,8,..,64 (short ones by enumeration <=16, long ones via connector bound 65)
+rc=0
+=== mindeg3 : cyc 16 64
+n=8360 m=12590 mindeg=3 maxdeg=4 loops=0 multi=0
+cycles of length <=16 (exhaustive): L3:2220 L5:1310 L6:2520 L7:1210 L9:490 L10:2940 L11:7350 L12:9800 L13:7350 L14:2940 L15:490
+connectors=930 internal-components=620 max_component=15 sizes: 7:30 8:100 15:490
+shortest cycle through a connector: min=65 hist: 65:930
+quotient: 620 vertices, 930 edges, degree 3..3
+RESULT CLEAN: no cycle of length 4,8,..,64 (short ones by enumeration <=16, long ones via connector bound 65)
+rc=0
+=== cubic_tamper : cyc 16 64
+n=8564 m=12846 mindeg=3 maxdeg=3 loops=0 multi=0
+cycles of length <=16 (exhaustive): L3:2296 L5:1148 L6:2296 L7:1148 L9:528 L10:3168 L11:7920 L12:10560 L13:7920 L14:3168 L15:528
+connectors=930 internal-components=620 max_component=15 sizes: 7:92 15:528
+shortest cycle through a connector: min=63 hist: 63:37 64:54 65:835 66:4
+A CONNECTOR LIES ON A SHORTEST CYCLE OF FORBIDDEN LENGTH 64
+quotient: 620 vertices, 930 edges, degree 3..3
+RESULT NOT CLEAN
+rc=1
+=== mindeg3_tamper : cyc 16 64
+n=8360 m=12590 mindeg=3 maxdeg=4 loops=0 multi=0
+cycles of length <=16 (exhaustive): L3:2220 L5:1310 L6:2520 L7:1210 L9:490 L10:2940 L11:7350 L12:9800 L13:7350 L14:2940 L15:490
+connectors=930 internal-components=620 max_component=15 sizes: 7:30 8:100 15:490
+shortest cycle through a connector: min=63 hist: 63:28 64:26 65:876
+A CONNECTOR LIES ON A SHORTEST CYCLE OF FORBIDDEN LENGTH 64
+quotient: 620 vertices, 930 edges, degree 3..3
+RESULT NOT CLEAN
+rc=1

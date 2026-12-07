@@ -1,0 +1,6 @@
+c parsing input formula with 3 variables and 5 clauses
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 2 0
+c finished parsing
+c found complementary unit clauses: 2
+s VERIFIED
+c verification time: 0.597 seconds

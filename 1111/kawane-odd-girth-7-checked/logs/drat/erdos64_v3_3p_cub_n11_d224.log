@@ -1,0 +1,8 @@
+c parsing input formula with 487 variables and 14010 clauses
+c finished parsing
+c detected empty clause; start verification via backward checking
+c 8729 of 14010 clauses in core                            
+c 43670 of 49941 lemmas in core using 987481 resolution steps
+c 0 RAT lemmas in core; 5757 redundant literals in core lemmas
+s VERIFIED
+c verification time: 14.589 seconds

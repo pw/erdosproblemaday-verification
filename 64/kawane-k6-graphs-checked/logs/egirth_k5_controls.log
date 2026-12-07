@@ -1,0 +1,16 @@
+== G370_st
+n=370 m=555 parallel_pairs=0 degrees: 3^370
+min g over E_long = 33 (edge 510: 1-15); g histogram on E_long (<1024): 33:45
+VERDICT CERTIFIED: no cycle of length 4..32 among powers of two
+== G345_st
+n=345 m=525 parallel_pairs=0 degrees: 3^330 4^15
+min g over E_long = 33 (edge 480: 0-9); g histogram on E_long (<1024): 33:45
+VERDICT CERTIFIED: no cycle of length 4..32 among powers of two
+== G450exoo
+n=450 m=675 parallel_pairs=0 degrees: 3^450
+min g over E_long = 32 (edge 630: 1-16); g histogram on E_long (<1024): 32:45
+VERDICT FOUND 32 (edge 630 lies on a shortest cycle of exactly that length)
+== G370_inv
+n=370 m=555 parallel_pairs=0 degrees: 3^370
+min g over E_long = 29 (edge 532: 133-141); g histogram on E_long (<1024): 29:17 30:10 31:10 32:5 33:3
+VERDICT FOUND 32 (edge 513 lies on a shortest cycle of exactly that length)

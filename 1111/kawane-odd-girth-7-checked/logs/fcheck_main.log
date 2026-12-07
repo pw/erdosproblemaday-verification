@@ -1,0 +1,6 @@
+G22_chi5_in_F.edges n=22 m=70 deg=[5, 6, 7, 8, 9] triangles=0 oddgirth=5 chordless_odd=666 bylen={5: 600, 7: 66} inF=True 
+G24_7reg_chi5_in_F.edges n=24 m=84 deg=[7] triangles=0 oddgirth=5 chordless_odd=1190 bylen={5: 848, 7: 342} inF=True 
+Circ41_10reg_chi5_gamma4_in_F.edges n=41 m=205 deg=[10] triangles=0 oddgirth=5 chordless_odd=24969 bylen={5: 7339, 7: 14350, 9: 2665, 11: 615} inF=True 
+tamper_t4_g22_plus_c5.edges n=27 m=75 deg=[2, 5, 6, 7, 8, 9] triangles=0 oddgirth=5 chordless_odd=stopped bylen={5: 601, 7: 66} inF=False anticomplete_partner_of=[0, 1, 2, 3, 4]
+tamper_t6_c7_plus_c7.edges n=14 m=14 deg=[2] triangles=0 oddgirth=7 chordless_odd=stopped bylen={7: 2} inF=False anticomplete_partner_of=[0, 1, 2, 3, 4, 5, 6]
+tamper_t1_g22_tri.edges n=22 m=71 deg=[5, 6, 7, 8, 9] triangles=4 oddgirth=3 chordless_odd=645 bylen={3: 4, 5: 574, 7: 67} inF=True 
