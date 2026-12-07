@@ -1,0 +1,11 @@
+'Erdos580.GeneratedJoined.screened7_0' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Erdos580.GeneratedJoined.all_screened7' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Erdos580.GeneratedJoined.same_edges7' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]

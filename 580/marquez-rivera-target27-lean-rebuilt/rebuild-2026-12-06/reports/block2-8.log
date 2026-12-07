@@ -1,0 +1,9 @@
+'Erdos580.GeneratedBlock2.all_paths8' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Erdos580.GeneratedBlock2.residual_count8' depends on axioms: [propext,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]

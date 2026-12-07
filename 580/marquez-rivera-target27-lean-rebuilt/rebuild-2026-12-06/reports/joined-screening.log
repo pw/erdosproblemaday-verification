@@ -1,0 +1,7 @@
+'Erdos580.Screening.aligned_property' depends on axioms: [propext, Quot.sound]
+'Erdos580.Screening.screened_batch' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Erdos580.Screening.screened_of_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]

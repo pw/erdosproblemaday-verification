@@ -1,0 +1,27 @@
+GeneratedBlock3/LastTwelve.lean:19:5: warning: unused variable `hdeg`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+GeneratedBlock3/LastTwelve.lean:20:5: warning: unused variable `hind`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos580.GeneratedShortArm12.excluded36_24' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+GeneratedBlock3/LastTwelve.lean:61:5: warning: unused variable `hdeg`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+GeneratedBlock3/LastTwelve.lean:62:5: warning: unused variable `hind`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Erdos580.GeneratedShortArm12.excluded36_27' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Erdos580.GeneratedShortArm12.excluded36_181' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]

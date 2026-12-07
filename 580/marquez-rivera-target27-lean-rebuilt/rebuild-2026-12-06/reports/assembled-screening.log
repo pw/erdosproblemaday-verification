@@ -1,0 +1,21 @@
+'Erdos580.Screening.normalized_core_upper_through13' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Erdos580.Screening.normalized_candidate_through13' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Erdos580.Screening.normalized_full_candidates' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Erdos580.Screening.coreOK_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos580.Screening.finalRow_sound' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]

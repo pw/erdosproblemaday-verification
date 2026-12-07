@@ -1,0 +1,6 @@
+'Erdos580.free_neighbor' depends on axioms: [propext, Quot.sound]
+'Erdos580.common_neighbor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos580.Refutation.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos580.Refutation.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'sampleUnsat' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos580.Target27 : Prop

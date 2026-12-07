@@ -1,0 +1,5 @@
+'Erdos580.GeneratedJoined.normalized_residual_through13' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]

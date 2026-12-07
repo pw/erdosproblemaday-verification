@@ -1,0 +1,18 @@
+'Erdos580.GeneratedBlock3Assembly.block3_all_original_pairs_excluded' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Erdos580.GeneratedBlock3Assembly.normalized_full_order_contains_through13' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Erdos580.extend_tree_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos580.extend_tree_to' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos580.normalized_even_orders27' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'Erdos580.target27' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]

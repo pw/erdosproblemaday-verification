@@ -1,0 +1,5 @@
+'Erdos580.GeneratedEquality.equality_layouts11' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]

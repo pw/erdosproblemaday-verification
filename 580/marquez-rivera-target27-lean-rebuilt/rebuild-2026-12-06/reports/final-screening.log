@@ -1,0 +1,2 @@
+'Erdos580.Screening.path_excluded_batch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos580.Screening.path_excluded_append' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,21 @@
+Generated/CtlB_1_8.lean:17:76: error: Tactic `native_decide` evaluated that the proposition
+  checkedPacked cs gs edgeUniverse 34 program = true
+is false
+'CtlB_1_8.no_solution' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Generated/CtlB_1_8.lean:29:89: error: Tactic `native_decide` evaluated that the proposition
+  checkRows coreEdges 8 fixedEdges cs.toList witnessRows = true
+is false
+'CtlB_1_8.witness_ok' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'CtlB_1_8.no_graph' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'CtlB_1_8.no_labeled_graph' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+'CtlB_1_8.no_unlabeled_graph' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]

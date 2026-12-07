@@ -1,0 +1,1 @@
+'Erdos580.GeneratedPathLike.check6_0' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]

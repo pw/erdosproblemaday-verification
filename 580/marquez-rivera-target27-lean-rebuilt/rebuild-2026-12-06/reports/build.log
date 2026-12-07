@@ -1,0 +1,310 @@
+✔ [8028/8075] Built Erdos580.Basic (13s)
+ℹ [8029/8075] Built Erdos580.Revision2 (13s)
+info: Erdos580/Revision2.lean:33:0: 'Erdos580.Revision2.equality_leaf_count' depends on axioms: [propext, Quot.sound]
+info: Erdos580/Revision2.lean:34:0: 'Erdos580.Revision2.cyclic_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/Revision2.lean:35:0: 'Erdos580.Revision2.alpha12' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+info: Erdos580/Revision2.lean:36:0: 'Erdos580.Revision2.alpha13' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+info: Erdos580/Revision2.lean:37:0: 'Erdos580.Revision2.alpha14' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+✔ [8030/8075] Built Erdos580.Refutation (14s)
+⚠ [8031/8075] Built Erdos580.Normalization (21s)
+warning: Erdos580/Normalization.lean:18:0: automatically included section variable(s) unused in theorem `Erdos580.contains_mono`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos580/Normalization.lean:37:0: automatically included section variable(s) unused in theorem `Erdos580.erasePair_le`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos580/Normalization.lean:152:0: automatically included section variable(s) unused in theorem `Erdos580.edgeCount_strict`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos580/Normalization.lean:175:0: automatically included section variable(s) unused in theorem `Erdos580.contains_of_clique`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: Erdos580/Normalization.lean:259:0: 'Erdos580.normalize_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8032/8075] Built Erdos580.TreeReduction (22s)
+info: Erdos580/TreeReduction.lean:45:0: 'Erdos580.tree_remove_leaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/TreeReduction.lean:46:0: 'Erdos580.contains_of_target_iso' depends on axioms: [Quot.sound]
+info: Erdos580/TreeReduction.lean:47:0: 'Erdos580.leaf_complement_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8033/8075] Built Erdos580.BlockArithmetic (22s)
+info: Erdos580/BlockArithmetic.lean:94:0: 'Erdos580.mem_weightLists' depends on axioms: [propext, Quot.sound]
+info: Erdos580/BlockArithmetic.lean:95:0: 'Erdos580.block_pattern_complete' depends on axioms: [propext, Quot.sound]
+info: Erdos580/BlockArithmetic.lean:96:0: 'Erdos580.block_table_11' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+info: Erdos580/BlockArithmetic.lean:97:0: 'Erdos580.block_table_12' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+info: Erdos580/BlockArithmetic.lean:98:0: 'Erdos580.block_table_13_short' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+info: Erdos580/BlockArithmetic.lean:99:0: 'Erdos580.block_table_13_spider' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+info: Erdos580/BlockArithmetic.lean:100:0: 'Erdos580.block_table_14_short' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+info: Erdos580/BlockArithmetic.lean:101:0: 'Erdos580.block_table_14_dense' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler]
+info: Erdos580/BlockArithmetic.lean:102:0: 'Erdos580.block_no_short_11' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+✔ [8034/8075] Built Erdos580.Embedding (22s)
+ℹ [8035/8075] Built Erdos580.OddOrder (23s)
+info: Erdos580/OddOrder.lean:83:0: 'Erdos580.odd_of_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/OddOrder.lean:84:0: 'Erdos580.target27_of_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8036/8075] Built Erdos580.Extremal548 (26s)
+info: Erdos580/Extremal548.lean:49:0: 'Erdos548.tree_free_edge_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/Extremal548.lean:50:0: 'Erdos580.contains_iff_isContained' does not depend on any axioms
+info: Erdos580/Extremal548.lean:51:0: 'Erdos580.tree_free_edge_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/Extremal548.lean:52:0: 'Erdos580.contains_of_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/Extremal548.lean:53:0: 'Erdos580.lower_m_nonstrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [8037/8075] Built Erdos580.Checker (18s)
+⚠ [8038/8075] Built Erdos580.EdgeCounts (18s)
+warning: Erdos580/EdgeCounts.lean:106:30: This simp argument is unused:
+  Nat.mul_comm
+
+Hint: Omit it from the simp argument list.
+  simp [hL,̵ ̵N̵a̵t̵.̵m̵u̵l̵_̵c̵o̵m̵m̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: Erdos580/EdgeCounts.lean:128:0: 'Erdos580.normalized_edge_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8039/8075] Built Erdos580.TreeCover (17s)
+info: Erdos580/TreeCover.lean:149:0: 'Erdos580.tree_is_leaf_attachment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/TreeCover.lean:150:0: 'Erdos580.attachLeaf_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/TreeCover.lean:151:0: 'Erdos580.treeCover_of_leaf_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8040/8075] Built Erdos580.LeafExtension (17s)
+info: Erdos580/LeafExtension.lean:119:0: 'Erdos580.restore_leaves' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/LeafExtension.lean:120:0: 'Erdos580.even_of_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/LeafExtension.lean:121:0: 'Erdos580.target27_of_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8041/8075] Built Erdos580.EqualitySpanning (21s)
+info: Erdos580/EqualitySpanning.lean:235:0: 'Erdos580.Equality.spans_of_earlier_qualifying_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/EqualitySpanning.lean:236:0: 'Erdos580.Equality.span_count_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/EqualitySpanning.lean:237:0: 'Erdos580.Equality.span_count_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/EqualitySpanning.lean:238:0: 'Erdos580.Equality.span_count_lower_at_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/EqualitySpanning.lean:239:0: 'Erdos580.Equality.span_saturation' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [8042/8075] Built Erdos580.Packed (20s)
+ℹ [8043/8075] Built Erdos580.EqualityCliques (19s)
+info: Erdos580/EqualityCliques.lean:104:0: 'Erdos580.Equality.closedNbr_eq_of_adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/EqualityCliques.lean:105:0: 'Erdos580.Equality.uniform_clique_partition_of_no_inducedP3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/EqualityCliques.lean:106:0: 'Erdos580.Equality.order_dvd_of_no_inducedP3' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8044/8075] Built Erdos580.CoreExtension (20s)
+info: Erdos580/CoreExtension.lean:72:0: 'Erdos580.contains_of_induced_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/CoreExtension.lean:73:0: 'Erdos580.high_core_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8045/8075] Built Erdos580.SmallOrders (22s)
+info: Erdos580/SmallOrders.lean:95:0: 'Erdos580.contains_of_star_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/SmallOrders.lean:96:0: 'Erdos580.small_tree_center' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: Erdos580/SmallOrders.lean:97:0: 'Erdos580.target7' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [8046/8075] Built Erdos580.BipartitePeeling (28s)
+info: Erdos580/BipartitePeeling.lean:164:0: 'Erdos580.degree_filtered_peeling' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/BipartitePeeling.lean:165:0: 'Erdos580.rectangular_peeling' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/BipartitePeeling.lean:166:0: 'Erdos580.bicore_of_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/BipartitePeeling.lean:167:0: 'Erdos580.balanced_peeling' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8047/8075] Built Erdos580.EqualityRegularity (22s)
+info: Erdos580/EqualityRegularity.lean:270:0: 'Erdos580.Equality.terminalBranch_contains' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/EqualityRegularity.lean:271:0: 'Erdos580.Equality.span_upper_of_terminal_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/EqualityRegularity.lean:272:0: 'Erdos580.Equality.degree_lower_of_saturation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/EqualityRegularity.lean:273:0: 'Erdos580.Equality.regular_of_terminal_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8048/8075] Built Erdos580.GraphConnection (18s)
+info: Erdos580/GraphConnection.lean:113:0: 'Erdos580.GraphConnection.map_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/GraphConnection.lean:114:0: 'Erdos580.GraphConnection.witness_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/GraphConnection.lean:115:0: 'Erdos580.GraphConnection.rows_avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8049/8075] Built Erdos580.MarkedLeaves (20s)
+info: Erdos580/MarkedLeaves.lean:159:0: 'Erdos580.extend_marked_leaf_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/MarkedLeaves.lean:160:0: 'Erdos580.contains_of_marked_leaf_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8050/8075] Built Erdos580.ExternalVertex (22s)
+warning: Erdos580/ExternalVertex.lean:41:0: automatically included section variable(s) unused in theorem `Erdos580.edgeCount_eq_ncard`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: Erdos580/ExternalVertex.lean:74:0: 'Erdos580.induced_insert_edge_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/ExternalVertex.lean:75:0: 'Erdos580.external_vertex_core_of_strict_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8051/8075] Built Erdos580.TreeWitness (23s)
+info: Erdos580/TreeWitness.lean:109:0: 'Erdos580.attachmentIso_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/TreeWitness.lean:110:0: 'Erdos580.levelClosure_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/TreeWitness.lean:111:0: 'Erdos580.oneVertexCover' depends on axioms: [propext, Quot.sound]
+ℹ [8052/8075] Built Erdos580.RefinedPeeling (34s)
+info: Erdos580/RefinedPeeling.lean:348:0: 'Erdos580.one_leaf_count_from_core_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/RefinedPeeling.lean:349:0: 'Erdos580.degree_compatibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/RefinedPeeling.lean:350:0: 'Erdos580.peeling_survivor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/RefinedPeeling.lean:351:0: 'Erdos580.exceptional_parent_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8053/8075] Built Erdos580.OrderedEmbedding (41s)
+warning: Erdos580/OrderedEmbedding.lean:189:43: This simp argument is unused:
+  hd
+
+Hint: Omit it from the simp argument list.
+  simp_all [part, ̲hd,̵h̵d̵.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: Erdos580/OrderedEmbedding.lean:199:0: 'Erdos580.oriented_order_embedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/OrderedEmbedding.lean:200:0: 'Erdos580.oriented_embedding_of_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8054/8075] Built Erdos580.GraphEncoding (21s)
+info: Erdos580/GraphEncoding.lean:120:0: 'Erdos580.GraphConnection.code_injective_nonDiag' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: Erdos580/GraphEncoding.lean:121:0: 'Erdos580.GraphConnection.edgeCodes_card' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: Erdos580/GraphEncoding.lean:122:0: 'Erdos580.GraphConnection.no_labeled_graph_of_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+⚠ [8055/8075] Built Erdos580.EqualityOrdered (52s)
+warning: Erdos580/EqualityOrdered.lean:220:35: This simp argument is unused:
+  hxz
+
+Hint: Omit it from the simp argument list.
+  simp_all [f, hxy.ne, hyz.ne, h̵x̵z̵,̵ ̵Ne.symm hxy.ne, Ne.symm hyz.ne, Ne.symm hxz]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: Erdos580/EqualityOrdered.lean:234:0: 'Erdos580.Equality.contains_of_seeded_regular_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/EqualityOrdered.lean:235:0: 'Erdos580.Equality.no_inducedP3_of_regular_ordered_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8056/8075] Built Erdos580.RelativeLeaves (21s)
+info: Erdos580/RelativeLeaves.lean:172:0: 'Erdos580.extend_relative_leaf_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/RelativeLeaves.lean:173:0: 'Erdos580.contains_of_relative_leaf_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8057/8075] Built Erdos580.DegreeCap (23s)
+info: Erdos580/DegreeCap.lean:134:0: 'Erdos580.contains_of_external_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/DegreeCap.lean:135:0: 'Erdos580.external_degree_cap_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8058/8075] Built Erdos580.ExceptionalParent (24s)
+warning: Erdos580/ExceptionalParent.lean:70:15: unused variable `hw`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: Erdos580/ExceptionalParent.lean:259:0: 'Erdos580.exceptional_restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/ExceptionalParent.lean:260:0: 'Erdos580.exceptional_insert_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/ExceptionalParent.lean:261:0: 'Erdos580.exceptional_bound_of_rooted_embeddings' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8059/8075] Built Erdos580.CycleRelabel (21s)
+info: Erdos580/CycleRelabel.lean:83:0: 'Erdos580.GraphConnection.extend_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/CycleRelabel.lean:84:0: 'Erdos580.GraphConnection.exclusion_without_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8060/8075] Built Erdos580.Screening (23s)
+info: Erdos580/Screening.lean:159:0: 'Erdos580.Screening.feasible_of_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/Screening.lean:160:0: 'Erdos580.Screening.incompatible_forces_bicore' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8061/8075] Built Erdos580.Spider444 (26s)
+warning: Erdos580/Spider444.lean:136:34: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  simp [̵F̵u̵n̵c̵t̵i̵o̵n̵.̵c̵o̵m̵p̵_̵d̵e̵f̵,̵h̵e̵,̵e̵v̵a̵l̵]̵[̲h̲e̲,̲ ̲e̲v̲a̲l̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: Erdos580/Spider444.lean:256:0: 'Erdos580.spider444_placement12' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: Erdos580/Spider444.lean:257:0: 'Erdos580.spider444_placement13' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: Erdos580/Spider444.lean:258:0: 'Erdos580.spider444_core_bridge' depends on axioms: [propext]
+info: Erdos580/Spider444.lean:259:0: 'Erdos580.spider444_extend_core' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: Erdos580/Spider444.lean:260:0: 'Erdos580.avoids444_card12' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: Erdos580/Spider444.lean:261:0: 'Erdos580.avoids444_card13' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: Erdos580/Spider444.lean:262:0: 'Erdos580.spider444_cycle_neighbor_cap' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: Erdos580/Spider444.lean:318:0: 'Erdos580.spider444_long_cycle' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [8062/8075] Built Erdos580.EqualityLayouts (17s)
+info: Erdos580/EqualityLayouts.lean:180:0: 'Erdos580.Equality.connected_of_earlier' depends on axioms: [propext, Quot.sound]
+info: Erdos580/EqualityLayouts.lean:181:0: 'Erdos580.Equality.regular_of_terminal_layout' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/EqualityLayouts.lean:182:0: 'Erdos580.Equality.star_contains_of_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/EqualityLayouts.lean:183:0: 'Erdos580.Equality.regular_of_star_layout' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/EqualityLayouts.lean:184:0: 'Erdos580.Equality.terminalOK_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8063/8075] Built Erdos580.ExactDensity (18s)
+info: Erdos580/ExactDensity.lean:150:0: 'Erdos580.lower_m_of_regular_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/ExactDensity.lean:151:0: 'Erdos580.external_vertex_core_of_regular_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/ExactDensity.lean:152:0: 'Erdos580.external_degree_cap_of_regular_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/ExactDensity.lean:153:0: 'Erdos580.dvd_of_uniform_components' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/ExactDensity.lean:154:0: 'Erdos580.strict_density_of_nondvd' depends on axioms: [propext, Quot.sound]
+info: Erdos580/ExactDensity.lean:155:0: 'Erdos580.residual_core_nondvd' depends on axioms: [propext]
+ℹ [8064/8075] Built Erdos580.RootedEmbedding (37s)
+info: Erdos580/RootedEmbedding.lean:191:0: 'Erdos580.rooted_oriented_order_embedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8065/8075] Built Erdos580.EqualityLayoutCheck (19s)
+info: Erdos580/EqualityLayoutCheck.lean:112:0: 'Erdos580.Equality.no_inducedP3_of_seedOK' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/EqualityLayoutCheck.lean:113:0: 'Erdos580.Equality.regular_of_layoutOK' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/EqualityLayoutCheck.lean:114:0: 'Erdos580.Equality.dvd_of_branch_layoutOK' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/EqualityLayoutCheck.lean:193:0: 'Erdos580.Equality.coversRows_of_treeCover' depends on axioms: [propext, Quot.sound]
+info: Erdos580/EqualityLayoutCheck.lean:194:0: 'Erdos580.Equality.layoutTable_lookup' depends on axioms: [propext, Quot.sound]
+info: Erdos580/EqualityLayoutCheck.lean:195:0: 'Erdos580.Equality.regular_of_covered_layout_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/EqualityLayoutCheck.lean:196:0: 'Erdos580.Equality.dvd_of_covered_nonstar_layout_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8066/8075] Built Erdos580.OneLeaf (28s)
+warning: Erdos580/OneLeaf.lean:36:43: This simp argument is unused:
+  hd
+
+Hint: Omit it from the simp argument list.
+  simp_all [part, ̲hd,̵h̵d̵.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: Erdos580/OneLeaf.lean:152:0: 'Erdos580.one_leaf_survivor_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/OneLeaf.lean:153:0: 'Erdos580.one_leaf_bound_of_rooted_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8067/8075] Built Erdos580.EqualityAssembly (16s)
+info: Erdos580/EqualityAssembly.lean:76:0: 'Erdos580.Equality.equality_of_covered_layout_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/EqualityAssembly.lean:77:0: 'Erdos580.Equality.equality_transport_from_fin' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8068/8075] Built Erdos580.GoodCoreRelative (44s)
+warning: Erdos580/GoodCoreRelative.lean:45:43: This simp argument is unused:
+  hd
+
+Hint: Omit it from the simp argument list.
+  simp_all [part, ̲hd,̵h̵d̵.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: Erdos580/GoodCoreRelative.lean:126:0: 'Erdos580.good_bicore_absent_of_relative_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8069/8075] Built Erdos580.GoodCore (49s)
+warning: Erdos580/GoodCore.lean:43:43: This simp argument is unused:
+  hd
+
+Hint: Omit it from the simp argument list.
+  simp_all [part, ̲hd,̵h̵d̵.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: Erdos580/GoodCore.lean:121:0: 'Erdos580.good_bicore_absent_of_ordered_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8070/8075] Built Erdos580.ClassificationBridge (8.5s)
+info: Erdos580/ClassificationBridge.lean:63:0: 'Erdos580.contains_of_failed_relative_screen' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/ClassificationBridge.lean:64:0: 'Erdos580.normalized27_of_representatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8071/8075] Built Erdos580.RelativeWitness (11s)
+info: Erdos580/RelativeWitness.lean:188:0: 'Erdos580.Screening.relativeOK_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/RelativeWitness.lean:189:0: 'Erdos580.Screening.degreeTests_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/RelativeWitness.lean:314:0: 'Erdos580.Screening.relativeOK_no_bicore' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/RelativeWitness.lean:315:0: 'Erdos580.Screening.relativeOK_peeling_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/RelativeWitness.lean:316:0: 'Erdos580.Screening.basePeelingTests_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8072/8075] Built Erdos580.ScreeningSound (10s)
+info: Erdos580/ScreeningSound.lean:79:0: 'Erdos580.Screening.mem_candidates_iff' depends on axioms: [propext, Quot.sound]
+info: Erdos580/ScreeningSound.lean:80:0: 'Erdos580.Screening.counterexample_mem_candidates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/ScreeningSound.lean:81:0: 'Erdos580.Screening.counterexample_in_checked_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/ScreeningSound.lean:149:0: 'Erdos580.Screening.normalized_counterexample_mem_candidates' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [8073/8075] Built Erdos580.RootedWitness (16s)
+warning: Erdos580/RootedWitness.lean:51:43: This simp argument is unused:
+  hd
+
+Hint: Omit it from the simp argument list.
+  simp_all [part, ̲hd,̵h̵d̵.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: Erdos580/RootedWitness.lean:221:0: 'Erdos580.Screening.rootOK_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/RootedWitness.lean:222:0: 'Erdos580.Screening.exceptionalOK_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/RootedWitness.lean:223:0: 'Erdos580.Screening.exceptionalTests_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/RootedWitness.lean:402:0: 'Erdos580.Screening.oneLeafOK_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos580/RootedWitness.lean:403:0: 'Erdos580.Screening.oneLeafTests_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [8074/8075] Built Erdos580 (7.9s)
+Build completed successfully (8075 jobs).

@@ -1,0 +1,4 @@
+'Erdos580.GeneratedPathLike.check10_0' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Erdos580.GeneratedPathLike.check10_1' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Erdos580.GeneratedPathLike.check10_2' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+'Erdos580.GeneratedPathLike.check10_3' depends on axioms: [propext, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
