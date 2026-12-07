@@ -1,0 +1,35 @@
+Folkman.Solution.fe334_record : Folkman.FolkmanUpper 652
+def Folkman.FolkmanUpper : Nat → Prop :=
+fun n => ∃ G, Folkman.K4Free G ∧ Folkman.ArrowsTriangles G
+structure Folkman.SimpleGraph (n : Nat) : Type
+number of parameters: 1
+fields:
+  Folkman.SimpleGraph.adj : Fin n → Fin n → Prop
+  Folkman.SimpleGraph.symm : ∀ (u v : Fin n), self.adj u v → self.adj v u
+  Folkman.SimpleGraph.loopless : ∀ (v : Fin n), ¬self.adj v v
+constructor:
+  Folkman.SimpleGraph.mk {n : Nat} (adj : Fin n → Fin n → Prop) (symm : ∀ (u v : Fin n), adj u v → adj v u)
+    (loopless : ∀ (v : Fin n), ¬adj v v) : Folkman.SimpleGraph n
+def Folkman.K4Free : {n : Nat} → Folkman.SimpleGraph n → Prop :=
+fun {n} G => ∀ (a b c d : Fin n), G.adj a b → G.adj a c → G.adj a d → G.adj b c → G.adj b d → ¬G.adj c d
+def Folkman.ArrowsTriangles : {n : Nat} → Folkman.SimpleGraph n → Prop :=
+fun {n} G => ∀ (col : Fin n → Fin n → Bool), (∀ (u v : Fin n), col u v = col v u) → Folkman.HasMonoTriangle G col
+def Folkman.HasMonoTriangle : {n : Nat} → Folkman.SimpleGraph n → (Fin n → Fin n → Bool) → Prop :=
+fun {n} G col => ∃ a b c k, G.adj a b ∧ G.adj b c ∧ G.adj a c ∧ col a b = k ∧ col b c = k ∧ col a c = k
+'Folkman.Solution.fe334_record' depends on axioms: [propext, Classical.choice, Quot.sound]
+/home/exedev/MathDyad/subs-1207/U/scripts/check582.lean:29:10: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+/home/exedev/MathDyad/subs-1207/U/scripts/check582.lean:29:20: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+/home/exedev/MathDyad/subs-1207/U/scripts/check582.lean:31:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+/home/exedev/MathDyad/subs-1207/U/scripts/check582.lean:31:20: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+/home/exedev/MathDyad/subs-1207/U/scripts/check582.lean:33:12: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+/home/exedev/MathDyad/subs-1207/U/scripts/check582.lean:33:40: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+/home/exedev/MathDyad/subs-1207/U/scripts/check582.lean:33:68: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+'seatU_statement' depends on axioms: [propext, Classical.choice, Quot.sound]
+/home/exedev/MathDyad/subs-1207/U/scripts/check582.lean:39:38: error: Type mismatch
+  Folkman.Solution.fe334_record
+has type
+  Folkman.FolkmanUpper 652
+but is expected to have type
+  Folkman.FolkmanUpper 651
+MEMGUARD done rc=1 min_avail_kb=48047040 wall=3s
+rc=1 secs=3

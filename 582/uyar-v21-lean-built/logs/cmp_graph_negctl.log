@@ -1,0 +1,2 @@
+lean |E| = 42104  ours |E| = 42103  equal: False
+sha256(sorted edge list) lean ca59c175f357a48f49fa869ec07c0d36032b3fd0fd871da213de9395ce0f19f4 ours 0d647801a217e06a8b12f9db5dab07d78f5426bb96ba1e245b2a36520ffadee5

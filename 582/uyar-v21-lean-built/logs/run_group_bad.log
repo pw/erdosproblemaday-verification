@@ -1,0 +1,5 @@
+/home/exedev/MathDyad/subs-1207/U/scripts/group_bad.lean:7:69: error: Tactic `decide` proved that the proposition
+  ∀ (g : Fin 10), piece (↑g) 0 64 = subtotal0 ↑g
+is false
+MEMGUARD done rc=1 min_avail_kb=48054404 wall=4s
+rc=1 secs=4

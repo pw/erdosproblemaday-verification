@@ -1,0 +1,5 @@
+lean: #coords 651 distinct 651 max 784 steps bits 156 apex bits 60 steps bit0 0
+vertex sets equal: True | steps set == <53>: True
+apexNeighbors bits ∩ base == our hood: True | apex bits total 60 | apex bits outside base [0, 1, 9, 16, 30, 37, 39, 46, 52, 204, 422, 642]
+lean |E| = 42103  ours |E| = 42103  equal: True
+sha256(sorted edge list) lean 0d647801a217e06a8b12f9db5dab07d78f5426bb96ba1e245b2a36520ffadee5 ours 0d647801a217e06a8b12f9db5dab07d78f5426bb96ba1e245b2a36520ffadee5
