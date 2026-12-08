@@ -1,0 +1,9 @@
+is45: True | diameter 241 | gcd of differences 1
+h(A) = 11 witness [0, 22, 39, 42, 46, 134, 171, 181, 200, 235, 241]
+their 11-set Sidon: True
+3-APs in A: 15
+col A total 25 per-point max 7 points at max [22] 22 -> 7
+col B total 16 per-point max 3 points at max [39, 42, 44, 46, 53, 62, 78, 121, 171, 200, 208, 229, 235, 241] 22 -> 0
+6-point hitting sets of the 14 rows: 0
+6-point hitting sets of all 3-APs: 0
+control 17-set h = 11 is45 True

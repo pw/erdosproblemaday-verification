@@ -1,0 +1,9 @@
+odd g in [9,501] failing: []
+control g=7 words (expected False): False
+control corrupted g=11 (expected False): False
+universal type graph g=7: |E|=70, shortest odd closed walk found=3
+universal type graph g=9: |E|=90, shortest odd closed walk found=3
+universal type graph g=11: |E|=110, shortest odd closed walk found=5
+universal type graph g=13: |E|=130, shortest odd closed walk found=5
+
+[exited with code 0]

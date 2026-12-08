@@ -12,3 +12,5 @@ CNF audits of the 4- and 5-colouring files (`logs/table4_*`); all 150,890 CEGAR 
 the named circulants with three negative controls (`scripts/wit.py`, `logs/wit.log`); an independent enumeration of
 circulants in the class for n = 5..33 (`scripts/circ.py`, `logs/circ_5_33.log`). Not checked: the 42.6M-candidate
 search and some Table 3 SAT claims.
+
+Note (8 Dec 2026): `logs/drat/` also holds 12 logs named erdos64_v3_* from the #64 check made the same day; the 77 #1111 replays are the other files.

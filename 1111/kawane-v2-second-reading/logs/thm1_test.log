@@ -1,0 +1,5 @@
+A: word-condition failures over odd g in [9,1001]: 0
+B: g=7: 40/40 random graphs (odd girth>=7) properly coloured by Kawane's rule; mean X-X edges 29.1
+B: g=9: 40/40 random graphs (odd girth>=9) properly coloured by Kawane's rule; mean X-X edges 23.1
+B: g=11: 40/40 random graphs (odd girth>=11) properly coloured by Kawane's rule; mean X-X edges 18.9
+C: negative control (odd girth 5 allowed, rule for g=7): rule FAILS on 40/40

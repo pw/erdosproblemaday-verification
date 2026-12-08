@@ -1,0 +1,9 @@
+G22: n=22 m=70 my C5=600 | cnf clauses=670 hdr=['22', '670'] | missing edges=0 missing C5=0 unjustified=0
+G24: n=24 m=84 my C5=848 | cnf clauses=932 hdr=['24', '932'] | missing edges=0 missing C5=0 unjustified=0
+M4: n=11 m=20 my C5=31 | cnf clauses=51 hdr=['11', '51'] | missing edges=0 missing C5=0 unjustified=0
+G*32 3col: n=32 m=142 clauses=554 unjustified=0 missing_edge_clauses=0 missing_ALO=0
+G*32 triangles: 0
+Circ41 dominating triples: 0 of 10660
+control G22: dominating pairs 0 triples 1338
+Circ41 dominating 4-sets: 37515 of 101270
+Circ41 4-vertex paths (unordered): 16605  dominating: 12300  distinct dominating vertex sets spanning a P4: 9225
