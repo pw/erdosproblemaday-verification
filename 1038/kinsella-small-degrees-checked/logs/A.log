@@ -1,0 +1,23 @@
+n=4: 4 crossings; L* in [1.984305334444343, 1.984305334444343]
+n=5: 4 crossings; L* in [1.903209534445327, 1.903209534445327]
+n=6: 4 crossings; L* in [1.876259762242845, 1.876259762242845]
+n=7: 4 crossings; L* in [1.871668780998814, 1.871668780998814]
+== deg3
+CERTIFIED - parameter boxes checked: 134
+== local4
+minimizer crossings: [-0.10692  0.16071  1.       2.71667] levels [1.0, -1.0, -1.0, 1.0] pattern ['out+', 'in', 'out-', 'in', 'out+']
+LOCAL PROOF CERTIFIED n=4 EPS=0.1 boxes=268 min generator derivatives: [0.3238, 0.1126, 0.219]
+== global4 0-1
+n=4 g1 in [0.0,1.0] EPS=0.1 LUP=1.9843053344444: CERTIFIED {'boxes': 12234, 'fail': 0, 'minmargin': 6.966555361542781e-05}
+== global4 1-2
+n=4 g1 in [1.0,2.0] EPS=0.1 LUP=1.9843053344444: CERTIFIED {'boxes': 456, 'fail': 0, 'minmargin': 0.00019466555361580262}
+== CONTROL n=4 target 2.0005 slice 1-2 (must fail)
+n=4 g1 in [1.0,2.0] EPS=0.1 LUP=2.0005: CERTIFIED {'boxes': 595, 'fail': 0, 'minmargin': 0.0012499999979977972}
+== CONTROL n=4 EPS=0 skip local part, slice 1-2 (must fail)
+FAILED [1.99297e+00 5.47000e-03 7.80000e-04] [1.99375e+00 6.25000e-03 1.56000e-03] certified 1.9842499999980159
+FAILED [1.99219 0.00703 0.     ] [1.99297e+00 7.81000e-03 7.80000e-04] certified 1.9842499999980159
+FAILED [1.99297 0.00625 0.     ] [1.99375e+00 7.03000e-03 7.80000e-04] certified 1.9839999999980165
+FAILED [1.99453 0.00234 0.00234] [1.99531 0.00312 0.00312] certified 1.9842499999980159
+FAILED [1.99609e+00 7.80000e-04 7.80000e-04] [1.99688e+00 1.56000e-03 1.56000e-03] certified 1.9842499999980159
+FAILED [1.99609 0.      0.00234] [1.99688e+00 7.80000e-04 3.12000e-03] certified 1.9842499999980159
+n=4 g1 in [1.0,2.0] EPS=0.0 LUP=1.9843053344444: NOT certified {'boxes': 1181, 'fail': 6, 'minmargin': 6.966555361542781e-05}

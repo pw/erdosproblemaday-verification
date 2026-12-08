@@ -1,0 +1,6 @@
+== global5 0.0 0.5
+n=5 g1 in [0.0,0.5] EPS=0.1 LUP=1.9032095344454: CERTIFIED {'boxes': 149507, 'fail': 0, 'minmargin': 4.046555269621166e-05}
+== global5 0.5 1.0
+n=5 g1 in [0.5,1.0] EPS=0.1 LUP=1.9032095344454: CERTIFIED {'boxes': 3061, 'fail': 0, 'minmargin': 4.0465552696877793e-05}
+== global5 1.0 1.5
+n=5 g1 in [1.0,1.5] EPS=0.1 LUP=1.9032095344454: CERTIFIED {'boxes': 1226, 'fail': 0, 'minmargin': 0.0006654655526965314}

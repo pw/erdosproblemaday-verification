@@ -1,0 +1,14 @@
+== local5
+minimizer crossings: [-0.05597  0.07244  1.       2.7748 ] levels [-1.0, 1.0, 1.0, 1.0] pattern ['out-', 'in', 'out+', 'in', 'out+']
+LOCAL PROOF CERTIFIED n=5 EPS=0.1 boxes=10362 min generator derivatives: [0.2799, 0.0712, 0.1416, 0.2108]
+== global5 1.5 2.0
+n=5 g1 in [1.5,2.0] EPS=0.1 LUP=1.9032095344454: CERTIFIED {'boxes': 8009, 'fail': 0, 'minmargin': 4.046555269665575e-05}
+== CONTROL n=5 target 1.95 slice 1.5-2 (must fail)
+FAILED [1.79922 0.18672 0.00547 0.00547] [1.8     0.1875  0.00625 0.00625] certified 1.94999999999805
+FAILED [1.79922 0.18672 0.00391 0.00859] [1.8     0.1875  0.00469 0.00938] certified 1.94999999999805
+FAILED [1.79922 0.18672 0.00469 0.00703] [1.8     0.1875  0.00547 0.00781] certified 1.94999999999805
+FAILED [1.79922 0.18672 0.00547 0.00625] [1.8     0.1875  0.00625 0.00703] certified 1.9499999999980504
+FAILED [1.79922 0.18672 0.00547 0.00703] [1.8     0.1875  0.00625 0.00781] certified 1.94987499999805
+FAILED [1.79922 0.18594 0.00547 0.00781] [1.8     0.18672 0.00625 0.00859] certified 1.94999999999805
+n=5 g1 in [1.5,2.0] EPS=0.1 LUP=1.95: NOT certified {'boxes': 46177, 'fail': 6, 'minmargin': 0.0001249999980494909}
+== CONTROL n=5 oversize local EPS=0.6 (must fail)

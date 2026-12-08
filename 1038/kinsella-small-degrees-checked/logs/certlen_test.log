@@ -1,0 +1,2 @@
+min over 600 boxes of (true min L over 14 sample points) - cert_len: 8.100245384667915e-06 (must be >= 0)
+negative control, centre-only bound on 463 non-degenerate boxes: min(true - bound) = -0.12770507024240052 (expect < 0)

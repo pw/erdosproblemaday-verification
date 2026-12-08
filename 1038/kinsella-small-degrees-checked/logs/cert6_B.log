@@ -1,0 +1,4 @@
+== slice 0.8 1.2
+n=6 g1 in [0.8,1.2] EPS=0.1 LUP=1.8762597622429: CERTIFIED {'boxes': 6659, 'fail': 0, 'minmargin': 0.00024023775522352686}
+== slice 1.2 1.6
+n=6 g1 in [1.2,1.6] EPS=0.1 LUP=1.8762597622429: CERTIFIED {'boxes': 42827, 'fail': 0, 'minmargin': 0.0001152377552233741}
