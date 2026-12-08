@@ -1,0 +1,4 @@
+'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_RC=0
+MEMGUARD done rc=0 min_avail_kb=37647376 wall=5014s
+rc=0 secs=5014

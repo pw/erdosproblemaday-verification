@@ -14,3 +14,9 @@ Lean 4.34.0, no Mathlib, no native_decide/sorry/axiom in the 454 source files (g
 - scripts/group_bad.lean + logs/run_group_bad.log: a copy of certificate Group0000.bin with one bit flipped is rejected
   by `decide`; group_good (untouched copy) compiles.
 - NOT yet in this bundle: `lake env leanchecker Folkman Verify` (started 11:41Z 7 Dec; result to be added).
+
+## 8 December 2026: leanchecker
+`lake env leanchecker Folkman Verify` (Lean 4.34.0, normal mode, LEAN_NUM_THREADS=3, under memguard) re-checked
+the compiled declarations of both modules: exit 0, no error lines, 4,670 s (`logs/leanchecker.log`). Control: a
+non-existent module is rejected (`logs/leanchecker_missing_module_ctl.log`, rc 1). We did not run a tampered-olean
+control for this step (the build tree was deleted afterwards to free disk).

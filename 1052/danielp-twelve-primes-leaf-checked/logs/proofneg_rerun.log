@@ -1,0 +1,791 @@
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:4651:99: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide (zja (ewR 36 85 0 15 [] 0 0 0 0 0 0 0 0 0 0 [zc8.mk 79 (zjN.z 21 (Array.replicate 34 zbh.ld))])) = true →
+    decide (zja (ewR 36 85 0 15 [] 0 0 0 0 0 0 0 0 0 0 [zc8.mk 79 (zjN.z 21 (Array.replicate 34 zbh.ld))])) = true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:4678:101: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide (zja (e2 34 290 0 14 [zbs.mk 5 1, zbs.mk 17 1, zbs.mk 31 1] 8 5 17 31 3 5 134103764269269061156 0 0 0 0 [])) =
+      true →
+    decide
+        (zja (e2 34 290 0 14 [zbs.mk 5 1, zbs.mk 17 1, zbs.mk 31 1] 8 5 17 31 3 5 134103764269269061156 0 0 0 0 [])) =
+      true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:4683:586: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide
+        (zja
+          (ewR 17 179 0 17 [] 0 0 0 0 0 0 0 0 2 0
+            [zc8.mk 67 (zjN.o 17), zc8.mk 73 (zjN.o 37),
+              zc8.mk 79
+                (zjN.z 23
+                  (let y :=
+                      let y :=
+                        let y := [zbh.ld, zbh.ld, zbh.ld, zbh.ld, zbh.ld, zbh.ld];
+                        zbh.ld :: zbh.ld :: zbh.ld :: zbh.ld :: zbh.ld :: y;
+                      let y := zbh.ld :: zbh.ld :: zbh.ld :: zbh.ld :: zbh.ld :: y;
+                      zbh.ld :: zbh.ld :: zbh.ld :: zbh.ld :: zbh.ld :: y;
+                    let y :=
+                      let y := zbh.ld :: zbh.ld :: zbh.ld :: zbh.ld :: zbh.ld :: y;
+                      zbh.ld :: zbh.ld :: zbh.ld :: zbh.ld :: zbh.ld :: y;
+                    let y := zbh.ld :: zbh.ld :: zbh.up 5 :: zbh.ld :: zbh.ld :: y;
+                    zbh.up 3 :: zbh.manyPrimes 97 257 673 :: zbh.up 3 :: zbh.up 5 :: zbh.up 3 :: y).toArray),
+              zc8.mk 109 (zjN.o 11),
+              zc8.mk 121
+                (zjN.z 20
+                  (let y :=
+                      let y :=
+                        let y := [zbh.ld, zbh.ld, zbh.ld, zbh.ld, zbh.ld];
+                        zbh.ld :: zbh.ld :: zbh.ld :: zbh.ld :: y;
+                      let y := zbh.ld :: zbh.ld :: zbh.ld :: zbh.ld :: zbh.ld :: y;
+                      zbh.ld :: zbh.ld :: zbh.ld :: zbh.ld :: y;
+                    let y :=
+                      let y := zbh.ld :: zbh.ld :: zbh.ld :: zbh.ld :: zbh.ld :: y;
+                      zbh.ld :: zbh.ld :: zbh.ld :: zbh.ld :: y;
+                    let y := zbh.ld :: zbh.ld :: zbh.ld :: zbh.ld :: zbh.ld :: y;
+                    zbh.mpw 17 :: zbh.ld :: zbh.mpw 397 :: zbh.ld :: y).toArray),
+              zc8.mk 127 (zjN.z 26 (Array.replicate 42 zbh.ld)), zc8.mk 151 (zjN.z 22 (Array.replicate 37 zbh.ld))])) =
+      true →
+    decide
+        (zja
+          (ewR 17 179 0 17 [] 0 0 0 0 0 0 0 0 2 0
+            [zc8.mk 67 (zjN.o 17), zc8.mk 73 (zjN.o 37),
+              zc8.mk 79
+                (zjN.z 23
+                  (let y :=
+                      let y :=
+                        let y := [zbh.ld, zbh.ld, zbh.ld, zbh.ld, zbh.ld, zbh.ld];
+                        zbh.ld :: zbh.ld :: zbh.ld :: zbh.ld :: zbh.ld :: y;
+                      let y := zbh.ld :: zbh.ld :: zbh.ld :: zbh.ld :: zbh.ld :: y;
+                      zbh.ld :: zbh.ld :: zbh.ld :: zbh.ld :: zbh.ld :: y;
+                    let y :=
+                      let y := zbh.ld :: zbh.ld :: zbh.ld :: zbh.ld :: zbh.ld :: y;
+                      zbh.ld :: zbh.ld :: zbh.ld :: zbh.ld :: zbh.ld :: y;
+                    let y := zbh.ld :: zbh.ld :: zbh.up 5 :: zbh.ld :: zbh.ld :: y;
+                    zbh.up 3 :: zbh.manyPrimes 97 257 673 :: zbh.up 3 :: zbh.up 5 :: zbh.up 3 :: y).toArray),
+              zc8.mk 109 (zjN.o 11),
+              zc8.mk 121
+                (zjN.z 20
+                  (let y :=
+                      let y :=
+                        let y := [zbh.ld, zbh.ld, zbh.ld, zbh.ld, zbh.ld];
+                        zbh.ld :: zbh.ld :: zbh.ld :: zbh.ld :: y;
+                      let y := zbh.ld :: zbh.ld :: zbh.ld :: zbh.ld :: zbh.ld :: y;
+                      zbh.ld :: zbh.ld :: zbh.ld :: zbh.ld :: y;
+                    let y :=
+                      let y := zbh.ld :: zbh.ld :: zbh.ld :: zbh.ld :: zbh.ld :: y;
+                      zbh.ld :: zbh.ld :: zbh.ld :: zbh.ld :: y;
+                    let y := zbh.ld :: zbh.ld :: zbh.ld :: zbh.ld :: zbh.ld :: y;
+                    zbh.mpw 17 :: zbh.ld :: zbh.mpw 397 :: zbh.ld :: y).toArray),
+              zc8.mk 127 (zjN.z 26 (Array.replicate 42 zbh.ld)), zc8.mk 151 (zjN.z 22 (Array.replicate 37 zbh.ld))])) =
+      true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:4720:133: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide
+        (zcW
+            (fRule
+              (ewR 24 290 0 16 [zbs.mk 17 1] 0 0 0 0 0 0 4 0 5 0
+                [zc8.mk 127 (zjN.o 17), zc8.mk 199 (zjN.o 17), zc8.mk 271 (zjN.o 17)]))
+            4 0 238073794732157897825283277207 =
+          true) =
+      true →
+    decide
+        (zcW
+            (fRule
+              (ewR 24 290 0 16 [zbs.mk 17 1] 0 0 0 0 0 0 4 0 5 0
+                [zc8.mk 127 (zjN.o 17), zc8.mk 199 (zjN.o 17), zc8.mk 271 (zjN.o 17)]))
+            4 0 238073794732157897825283277207 =
+          true) =
+      true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:4720:193: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide
+        (zcW
+            (cRule
+              (ewR 24 290 0 16 [zbs.mk 17 1] 0 0 0 0 0 0 4 0 5 0
+                [zc8.mk 127 (zjN.o 17), zc8.mk 199 (zjN.o 17), zc8.mk 271 (zjN.o 17)]))
+            5 0 (jx 12757609283583329609129280144026) =
+          true) =
+      true →
+    decide
+        (zcW
+            (cRule
+              (ewR 24 290 0 16 [zbs.mk 17 1] 0 0 0 0 0 0 4 0 5 0
+                [zc8.mk 127 (zjN.o 17), zc8.mk 199 (zjN.o 17), zc8.mk 271 (zjN.o 17)]))
+            5 0 (jx 12757609283583329609129280144026) =
+          true) =
+      true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:4720:214: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide
+        (zja
+          (ewR 24 290 0 16 [zbs.mk 17 1] 0 0 0 0 0 0 4 0 5 0
+            [zc8.mk 127 (zjN.o 17), zc8.mk 199 (zjN.o 17), zc8.mk 271 (zjN.o 17)])) =
+      true →
+    decide
+        (zja
+          (ewR 24 290 0 16 [zbs.mk 17 1] 0 0 0 0 0 0 4 0 5 0
+            [zc8.mk 127 (zjN.o 17), zc8.mk 199 (zjN.o 17), zc8.mk 271 (zjN.o 17)])) =
+      true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:4824:142: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide
+        (zcW (fRule (ewR 45 794 0 16 [zbs.mk 37 1] 0 0 0 0 0 0 8 0 19 0 [zc8.mk 619 (zjN.o 37), zc8.mk 739 (zjN.o 37)]))
+            8 0 (jx 863262527253054914032158173575653624198234834575) =
+          true) =
+      true →
+    decide
+        (zcW (fRule (ewR 45 794 0 16 [zbs.mk 37 1] 0 0 0 0 0 0 8 0 19 0 [zc8.mk 619 (zjN.o 37), zc8.mk 739 (zjN.o 37)]))
+            8 0 (jx 863262527253054914032158173575653624198234834575) =
+          true) =
+      true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:4824:246: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide
+        (zcW (cRule (ewR 45 794 0 16 [zbs.mk 37 1] 0 0 0 0 0 0 8 0 19 0 [zc8.mk 619 (zjN.o 37), zc8.mk 739 (zjN.o 37)]))
+            12 0 30954714289981535860996478766354996664283921237526948450232990086240429558469549493781413 =
+          true) =
+      true →
+    decide
+        (zcW (cRule (ewR 45 794 0 16 [zbs.mk 37 1] 0 0 0 0 0 0 8 0 19 0 [zc8.mk 619 (zjN.o 37), zc8.mk 739 (zjN.o 37)]))
+            12 0 30954714289981535860996478766354996664283921237526948450232990086240429558469549493781413 =
+          true) =
+      true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:4824:317: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide
+        (zcW (cRule (ewR 45 794 0 16 [zbs.mk 37 1] 0 0 0 0 0 0 8 0 19 0 [zc8.mk 619 (zjN.o 37), zc8.mk 739 (zjN.o 37)]))
+            7 661 58689100268112834630708547947945945598423103127308 =
+          true) =
+      true →
+    decide
+        (zcW (cRule (ewR 45 794 0 16 [zbs.mk 37 1] 0 0 0 0 0 0 8 0 19 0 [zc8.mk 619 (zjN.o 37), zc8.mk 739 (zjN.o 37)]))
+            7 661 58689100268112834630708547947945945598423103127308 =
+          true) =
+      true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:4824:338: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide (zja (ewR 45 794 0 16 [zbs.mk 37 1] 0 0 0 0 0 0 8 0 19 0 [zc8.mk 619 (zjN.o 37), zc8.mk 739 (zjN.o 37)])) =
+      true →
+    decide (zja (ewR 45 794 0 16 [zbs.mk 37 1] 0 0 0 0 0 0 8 0 19 0 [zc8.mk 619 (zjN.o 37), zc8.mk 739 (zjN.o 37)])) =
+      true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:4837:168: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide
+        (zcW
+            (fRule
+              (ewR 27 1089 0 17 [zbs.mk 17 1] 0 0 0 0 0 0 5 0 21 0
+                [zc8.mk 577 (zjN.o 17), zc8.mk 619 (zjN.o 17), zc8.mk 859 (zjN.o 17), zc8.mk 991 (zjN.o 17),
+                  zc8.mk 1087 (zjN.o 17)]))
+            5 0 2043032518180395504633748888188126037131 =
+          true) =
+      true →
+    decide
+        (zcW
+            (fRule
+              (ewR 27 1089 0 17 [zbs.mk 17 1] 0 0 0 0 0 0 5 0 21 0
+                [zc8.mk 577 (zjN.o 17), zc8.mk 619 (zjN.o 17), zc8.mk 859 (zjN.o 17), zc8.mk 991 (zjN.o 17),
+                  zc8.mk 1087 (zjN.o 17)]))
+            5 0 2043032518180395504633748888188126037131 =
+          true) =
+      true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:4837:272: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide
+        (zcW
+            (cRule
+              (ewR 27 1089 0 17 [zbs.mk 17 1] 0 0 0 0 0 0 5 0 21 0
+                [zc8.mk 577 (zjN.o 17), zc8.mk 619 (zjN.o 17), zc8.mk 859 (zjN.o 17), zc8.mk 991 (zjN.o 17),
+                  zc8.mk 1087 (zjN.o 17)]))
+            12 0 10945270912568997876021658787747426296973321736346563930917800588568297381469876226491615 =
+          true) =
+      true →
+    decide
+        (zcW
+            (cRule
+              (ewR 27 1089 0 17 [zbs.mk 17 1] 0 0 0 0 0 0 5 0 21 0
+                [zc8.mk 577 (zjN.o 17), zc8.mk 619 (zjN.o 17), zc8.mk 859 (zjN.o 17), zc8.mk 991 (zjN.o 17),
+                  zc8.mk 1087 (zjN.o 17)]))
+            12 0 10945270912568997876021658787747426296973321736346563930917800588568297381469876226491615 =
+          true) =
+      true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:4837:355: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide
+        (zcW
+            (cRule
+              (ewR 27 1089 0 17 [zbs.mk 17 1] 0 0 0 0 0 0 5 0 21 0
+                [zc8.mk 577 (zjN.o 17), zc8.mk 619 (zjN.o 17), zc8.mk 859 (zjN.o 17), zc8.mk 991 (zjN.o 17),
+                  zc8.mk 1087 (zjN.o 17)]))
+            9 823 9498725022863064130889780906777069659004918862753988909504528902 =
+          true) =
+      true →
+    decide
+        (zcW
+            (cRule
+              (ewR 27 1089 0 17 [zbs.mk 17 1] 0 0 0 0 0 0 5 0 21 0
+                [zc8.mk 577 (zjN.o 17), zc8.mk 619 (zjN.o 17), zc8.mk 859 (zjN.o 17), zc8.mk 991 (zjN.o 17),
+                  zc8.mk 1087 (zjN.o 17)]))
+            9 823 9498725022863064130889780906777069659004918862753988909504528902 =
+          true) =
+      true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:4837:376: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide
+        (zja
+          (ewR 27 1089 0 17 [zbs.mk 17 1] 0 0 0 0 0 0 5 0 21 0
+            [zc8.mk 577 (zjN.o 17), zc8.mk 619 (zjN.o 17), zc8.mk 859 (zjN.o 17), zc8.mk 991 (zjN.o 17),
+              zc8.mk 1087 (zjN.o 17)])) =
+      true →
+    decide
+        (zja
+          (ewR 27 1089 0 17 [zbs.mk 17 1] 0 0 0 0 0 0 5 0 21 0
+            [zc8.mk 577 (zjN.o 17), zc8.mk 619 (zjN.o 17), zc8.mk 859 (zjN.o 17), zc8.mk 991 (zjN.o 17),
+              zc8.mk 1087 (zjN.o 17)])) =
+      true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:5905:133: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide
+        (zcW (cRule row) 12 0
+            824509408442800534552929545649318026769257352859770079895855490161253628986208330470344763945145038344905 =
+          true) =
+      true →
+    decide
+        (zcW (cRule row) 12 0
+            824509408442800534552929545649318026769257352859770079895855490161253628986208330470344763945145038344905 =
+          true) =
+      true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:5905:259: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide
+        (zcW (cRule row) 12 3637
+            245905555612095027327908389806587708421643002302132329008449611143736403955654470345522265471789411001471223303942 =
+          true) =
+      true →
+    decide
+        (zcW (cRule row) 12 3637
+            245905555612095027327908389806587708421643002302132329008449611143736403955654470345522265471789411001471223303942 =
+          true) =
+      true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:5906:143: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide
+        (zcW (cRule row) 12 4051
+            303022982981027325018547225785320484386865302119402949176867910096104630049029568090213477608874062159151246732806 =
+          true) =
+      true →
+    decide
+        (zcW (cRule row) 12 4051
+            303022982981027325018547225785320484386865302119402949176867910096104630049029568090213477608874062159151246732806 =
+          true) =
+      true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:5906:265: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide
+        (zcW (cRule row) 12 4357
+            11789228284280634371724546393373949372616298679903362934050142718501916085644543552618182092756589844755489030 =
+          true) =
+      true →
+    decide
+        (zcW (cRule row) 12 4357
+            11789228284280634371724546393373949372616298679903362934050142718501916085644543552618182092756589844755489030 =
+          true) =
+      true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:5907:131: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide
+        (zcW (cRule row) 12 4639
+            2744993881181562743620457087250919791525865431339347418839635516057102049633060888646144405520098828 =
+          true) =
+      true →
+    decide
+        (zcW (cRule row) 12 4639
+            2744993881181562743620457087250919791525865431339347418839635516057102049633060888646144405520098828 =
+          true) =
+      true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:5918:81: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide ((List.take 1 (List.drop 11 (zaD.extras row))).all (zcf (zaD.a row) (zaD.b row) (zaD.old row)) = true) = true →
+    decide ((List.take 1 (List.drop 11 (zaD.extras row))).all (zcf (zaD.a row) (zaD.b row) (zaD.old row)) = true) = true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:5919:82: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide ((List.take 37 (List.drop 12 (zaD.extras row))).all (zcf (zaD.a row) (zaD.b row) (zaD.old row)) = true) =
+      true →
+    decide ((List.take 37 (List.drop 12 (zaD.extras row))).all (zcf (zaD.a row) (zaD.b row) (zaD.old row)) = true) =
+      true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:5920:81: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide ((List.take 1 (List.drop 49 (zaD.extras row))).all (zcf (zaD.a row) (zaD.b row) (zaD.old row)) = true) = true →
+    decide ((List.take 1 (List.drop 49 (zaD.extras row))).all (zcf (zaD.a row) (zaD.b row) (zaD.old row)) = true) = true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:5923:78: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide (ewG (zcn row)) = true → decide (ewG (zcn row)) = true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:5935:2: error: Type mismatch
+  ewJ (ewJ t0 t1) (ewJ t2 (ewJ t3 t4))
+has type
+  (List.range' 0 (8 + 8 + (8 + (2 + 1)))).all tile = true
+but is expected to have type
+  (List.range' 0 ((row.cut - zay row.x row.a row.b + 127) / 128)).all
+      (zap (zav row.a row.b row.old) (zay row.x row.a row.b) row.cut heads) =
+    true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:6408:40: error: Tactic `decide` failed for proposition
+  zeS.all (zae zaC) = true
+because its `Decidable` instance
+  instDecidableEqBool (zeS.all (zae zaC)) true
+did not reduce to `isTrue` or `isFalse`.
+
+Reduction got stuck at the `Decidable` instance
+  match zeS.all (zae zaC), true with
+  | false, false => isTrue ⋯
+  | false, true => isFalse ⋯
+  | true, false => isFalse ⋯
+  | true, true => isTrue ⋯
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:6411:40: error: Tactic `decide` failed for proposition
+  zeR.all (zae zaC) = true
+because its `Decidable` instance
+  instDecidableEqBool (zeR.all (zae zaC)) true
+did not reduce to `isTrue` or `isFalse`.
+
+Reduction got stuck at the `Decidable` instance
+  match zeR.all (zae zaC), true with
+  | false, false => isTrue ⋯
+  | false, true => isFalse ⋯
+  | true, false => isFalse ⋯
+  | true, true => isTrue ⋯
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:6414:40: error: Tactic `decide` failed for proposition
+  zeQ.all (zae zaC) = true
+because its `Decidable` instance
+  instDecidableEqBool (zeQ.all (zae zaC)) true
+did not reduce to `isTrue` or `isFalse`.
+
+Reduction got stuck at the `Decidable` instance
+  match zeQ.all (zae zaC), true with
+  | false, false => isTrue ⋯
+  | false, true => isFalse ⋯
+  | true, false => isFalse ⋯
+  | true, true => isTrue ⋯
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:6420:40: error: Tactic `decide` failed for proposition
+  zeO.all (zae zaC) = true
+because its `Decidable` instance
+  instDecidableEqBool (zeO.all (zae zaC)) true
+did not reduce to `isTrue` or `isFalse`.
+
+Reduction got stuck at the `Decidable` instance
+  match zeO.all (zae zaC), true with
+  | false, false => isTrue ⋯
+  | false, true => isFalse ⋯
+  | true, false => isFalse ⋯
+  | true, true => isTrue ⋯
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:6423:40: error: Tactic `decide` failed for proposition
+  zeN.all (zae zaC) = true
+because its `Decidable` instance
+  instDecidableEqBool (zeN.all (zae zaC)) true
+did not reduce to `isTrue` or `isFalse`.
+
+Reduction got stuck at the `Decidable` instance
+  match zeN.all (zae zaC), true with
+  | false, false => isTrue ⋯
+  | false, true => isFalse ⋯
+  | true, false => isFalse ⋯
+  | true, true => isTrue ⋯
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:6426:40: error: Tactic `decide` failed for proposition
+  zeM.all (zae zaC) = true
+because its `Decidable` instance
+  instDecidableEqBool (zeM.all (zae zaC)) true
+did not reduce to `isTrue` or `isFalse`.
+
+Reduction got stuck at the `Decidable` instance
+  match zeM.all (zae zaC), true with
+  | false, false => isTrue ⋯
+  | false, true => isFalse ⋯
+  | true, false => isFalse ⋯
+  | true, true => isTrue ⋯
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:6429:40: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide (List.all zeL (zae zaC) = true) = true → decide (List.all zeL (zae zaC) = true) = true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:6430:46: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide (List.all zeL joinedNumericOk = true) = true → decide (List.all zeL joinedNumericOk = true) = true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:6432:40: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide (List.all zeK (zae zaC) = true) = true → decide (List.all zeK (zae zaC) = true) = true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:6435:40: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide (List.all zeJ (zae zaC) = true) = true → decide (List.all zeJ (zae zaC) = true) = true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:6436:46: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide (List.all zeJ joinedNumericOk = true) = true → decide (List.all zeJ joinedNumericOk = true) = true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:6438:40: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide (List.all zeI (zae zaC) = true) = true → decide (List.all zeI (zae zaC) = true) = true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:6439:46: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide (List.all zeI joinedNumericOk = true) = true → decide (List.all zeI joinedNumericOk = true) = true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:6441:40: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide (List.all zeH (zae zaC) = true) = true → decide (List.all zeH (zae zaC) = true) = true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:6444:40: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide (List.all zeG (zae zaC) = true) = true → decide (List.all zeG (zae zaC) = true) = true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:6447:40: error: Tactic `decide` failed for proposition
+  zeF.all (zae zaC) = true
+because its `Decidable` instance
+  instDecidableEqBool (zeF.all (zae zaC)) true
+did not reduce to `isTrue` or `isFalse`.
+
+Reduction got stuck at the `Decidable` instance
+  match zeF.all (zae zaC), true with
+  | false, false => isTrue ⋯
+  | false, true => isFalse ⋯
+  | true, false => isFalse ⋯
+  | true, true => isTrue ⋯
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:6450:40: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide (List.all zeE (zae zaC) = true) = true → decide (List.all zeE (zae zaC) = true) = true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:6451:46: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide (List.all zeE joinedNumericOk = true) = true → decide (List.all zeE joinedNumericOk = true) = true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:6453:40: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide (List.all zeD (zae zaC) = true) = true → decide (List.all zeD (zae zaC) = true) = true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:6456:40: error: Tactic `decide` failed for proposition
+  zeC.all (zae zaC) = true
+because its `Decidable` instance
+  instDecidableEqBool (zeC.all (zae zaC)) true
+did not reduce to `isTrue` or `isFalse`.
+
+Reduction got stuck at the `Decidable` instance
+  match zeC.all (zae zaC), true with
+  | false, false => isTrue ⋯
+  | false, true => isFalse ⋯
+  | true, false => isFalse ⋯
+  | true, true => isTrue ⋯
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:6459:40: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide (List.all zeB (zae zaC) = true) = true → decide (List.all zeB (zae zaC) = true) = true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:6460:46: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide (List.all zeB joinedNumericOk = true) = true → decide (List.all zeB joinedNumericOk = true) = true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:6462:40: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide (List.all zeA (zae zaC) = true) = true → decide (List.all zeA (zae zaC) = true) = true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:6562:26: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide (ewT f 32 8) = true → decide (ewT f 32 8) = true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:6580:26: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide (ewT f 32 8) = true → decide (ewT f 32 8) = true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:6581:26: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide (ewT f 40 8) = true → decide (ewT f 40 8) = true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:6612:25: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide (ewT f 0 8) = true → decide (ewT f 0 8) = true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:6615:26: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide (ewT f 24 8) = true → decide (ewT f 24 8) = true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:6616:26: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide (ewT f 32 8) = true → decide (ewT f 32 8) = true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:6632:26: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide (ewT f 16 8) = true → decide (ewT f 16 8) = true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:6634:26: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide (ewT f 32 8) = true → decide (ewT f 32 8) = true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:6635:26: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide (ewT f 40 8) = true → decide (ewT f 40 8) = true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:6666:25: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide (ewT f 0 8) = true → decide (ewT f 0 8) = true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:6667:25: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide (ewT f 8 8) = true → decide (ewT f 8 8) = true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:6671:26: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide (ewT f 40 8) = true → decide (ewT f 40 8) = true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:6684:25: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide (ewT f 0 8) = true → decide (ewT f 0 8) = true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:6687:26: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide (ewT f 24 8) = true → decide (ewT f 24 8) = true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:6688:26: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide (ewT f 32 8) = true → decide (ewT f 32 8) = true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:6689:26: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide (ewT f 40 8) = true → decide (ewT f 40 8) = true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:6720:25: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide (ewT f 0 8) = true → decide (ewT f 0 8) = true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:6724:26: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide (ewT f 32 8) = true → decide (ewT f 32 8) = true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:6759:26: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide (ewT f 24 8) = true → decide (ewT f 24 8) = true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:6760:26: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide (ewT f 32 8) = true → decide (ewT f 32 8) = true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:6810:25: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide (ewT f 0 8) = true → decide (ewT f 0 8) = true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:6813:26: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide (ewT f 24 8) = true → decide (ewT f 24 8) = true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:6830:26: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide (ewT f 16 8) = true → decide (ewT f 16 8) = true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:6994:47: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide ((List.range' 0 8).all zad = true) = true → decide ((List.range' 0 8).all zad = true) = true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:6996:48: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide ((List.range' 16 8).all zad = true) = true → decide ((List.range' 16 8).all zad = true) = true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:6997:48: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide ((List.range' 24 8).all zad = true) = true → decide ((List.range' 24 8).all zad = true) = true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:6998:48: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide ((List.range' 32 8).all zad = true) = true → decide ((List.range' 32 8).all zad = true) = true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:6999:48: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide ((List.range' 40 8).all zad = true) = true → decide ((List.range' 40 8).all zad = true) = true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:7003:48: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide ((List.range' 72 8).all zad = true) = true → decide ((List.range' 72 8).all zad = true) = true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:7004:48: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide ((List.range' 80 8).all zad = true) = true → decide ((List.range' 80 8).all zad = true) = true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:7051:49: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide ((List.range' 456 8).all zad = true) = true → decide ((List.range' 456 8).all zad = true) = true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:7056:49: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide ((List.range' 496 8).all zad = true) = true → decide ((List.range' 496 8).all zad = true) = true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:7057:49: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide ((List.range' 504 8).all zad = true) = true → decide ((List.range' 504 8).all zad = true) = true
+/home/exedev/MathDyad/subs-1207/D/lean/sub/ProofNeg.lean:7059:49: error: (kernel) application type mismatch
+  id (Eq.refl true)
+argument has type
+  true = true
+but function has type
+  decide ((List.range' 520 8).all zad = true) = true → decide ((List.range' 520 8).all zad = true) = true
+'OMA.solution' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+LEAN_RC=1
+MEMGUARD done rc=0 min_avail_kb=29077684 wall=3438s
+rc=0 secs=3438
