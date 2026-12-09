@@ -13,7 +13,7 @@ ex(n; {C3, C4}) is not asymptotic to (n/2)^{3/2}. Repository github.com/Ghuffy1/
   edges dropped; root types 53–58 include 1/a = 11, 12) finds triangles, while `mode0_types53to58.out` (the real graph, same
   slice) is clean; `mode2_lim3000.out` (every nonzero slope a root) finds 4-cycles.
 - `lean/` — replay of their Lean proof: `run.sh` (cache get, build, `lean Erdos573.lean`, StatementCheck, leanchecker),
-  `steps.tsv`, logs. Lean 4.34.0, Mathlib v4.34.0 (5ed2965). Axioms of `Erdos573.erdos_573_disproved`: propext,
+  `steps.tsv`, logs. Lean 4.34.0, Mathlib v4.34.0 (5ed2965). `leanchecker --fresh Erdos573` (re-checks all imports, Mathlib included): rc 0, no error text, 1,409 s (`leanchecker_fresh.log`; this mode prints nothing on success — compare `negctl_Good_fresh.log` — and prints the kernel error on the tampered module). Axioms of `Erdos573.erdos_573_disproved`: propext,
   Classical.choice, Quot.sound. `FCBridge.lean` (ours) and `R573Bridge.lean` (referee seat): the Formal Conjectures
   definition + statement of erdos_573 (formal-conjectures @ 201c9bd9) copied verbatim, negation proved from the authors'
   theorem; logs `fcbridge.log`, `r573bridge.log`. `NegCtl/`: a module adding `bad : False := True.intro` with kernel
