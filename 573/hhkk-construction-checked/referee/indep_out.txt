@@ -1,0 +1,35 @@
+p=7 h=1 q=7 mode=0 func=trace idx=3 |H|=2 I={1,2,3} |M|=1 |J|=6 roots=0 leaftypes=6 types=6 n=42 (formula 42) e=63 (formula 63) kept=9 starts=42 C3hits=0 C4hits=0
+indep n=42 e=63 C3=no C4=no
+RESULT CLEAN counts=OK
+p=7 h=1 q=7 mode=1 func=trace idx=3 |H|=2 I={1,2,3} |M|=1 |J|=5 roots=1 leaftypes=6 types=7 n=49 (formula 49) e=91 (formula 91) kept=7 starts=49 C3hits=0 C4hits=140 C4 u=0 via 12 and 27 to 42
+indep n=49 e=91 C3=no C4=yes
+RESULT CYCLE_FOUND counts=OK
+p=7 h=1 q=7 mode=3 func=trace idx=3 |H|=2 I={1,2,3} |M|=1 |J|=6 roots=0 leaftypes=6 types=6 n=42 (formula 42) e=63 (formula 63) kept=9 starts=42 C3hits=0 C4hits=0
+indep n=42 e=63 C3=no C4=no
+RESULT CLEAN counts=OK
+p=7 h=1 q=7 mode=4 func=trace idx=2 |H|=3 I={2,5} |M|=3 |J|=2 roots=4 leaftypes=12 types=16 n=112 (formula 112) e=336 (formula 336) kept=0 starts=112 C3hits=0 C4hits=756 C4 u=0 via 38 and 45 to 11
+indep n=112 e=336 C3=no C4=yes
+RESULT CYCLE_FOUND counts=OK
+p=11 h=1 q=11 mode=2 func=trace idx=5 |H|=2 I={1,10,8,7,5} |M|=1 |J|=9 roots=1 leaftypes=10 types=11 n=121 (formula 121) e=319 (formula 319) kept=19 starts=121 C3hits=0 C4hits=0
+indep n=121 e=319 C3=no C4=no
+RESULT CLEAN counts=OK
+p=13 h=1 q=13 mode=2 func=trace idx=2 |H|=6 I={1,3} |M|=3 |J|=9 roots=3 leaftypes=12 types=15 n=195 (formula 195) e=585 (formula 585) kept=9 starts=195 C3hits=0 C4hits=780 C4 u=0 via 68 and 94 to 18
+indep n=195 e=585 C3=no C4=yes
+RESULT CYCLE_FOUND counts=OK
+p=13 h=1 q=13 mode=0 func=trace idx=3 |H|=4 I={5,3,9} |M|=2 |J|=5 roots=7 leaftypes=12 types=19 n=247 (formula 247) e=1196 (formula 1196) kept=8 starts=247 C3hits=0 C4hits=0
+indep n=247 e=1196 C3=no C4=no
+RESULT CLEAN counts=OK
+p=5 h=2 q=25 mode=0 func=trace idx=1 |H|=4 I={4} |M|=2 |J|=3 roots=9 leaftypes=20 types=29 n=725 (formula 725) e=4500 (formula 4500) kept=0 starts=725 C3hits=0 C4hits=0
+indep n=725 e=4500 C3=no C4=no
+RESULT CLEAN counts=OK
+p=5 h=2 q=25 mode=1 func=trace idx=2 |H|=2 I={4,2} |M|=1 |J|=2 roots=14 leaftypes=20 types=34 n=850 (formula 850) e=8250 (formula 8250) kept=50 starts=850 C3hits=0 C4hits=7000 C4 u=0 via 351 and 465 to 375
+indep n=850 e=8250 C3=no C4=yes
+RESULT CYCLE_FOUND counts=OK
+p=5 h=2 q=25 mode=3 func=trace idx=2 |H|=2 I={4,2} |M|=1 |J|=3 roots=9 leaftypes=20 types=29 n=725 (formula 725) e=7000 (formula 7000) kept=100 starts=725 C3hits=7500 C4hits=0 TRI 0 227 304
+indep n=725 e=7000 C3=yes C4=no
+RESULT CYCLE_FOUND counts=OK
+p=3 h=3 q=27 mode=0 func=trace idx=1 |H|=2 I={1} |M|=1 |J|=1 roots=17 leaftypes=18 types=35 n=945 (formula 945) e=8262 (formula 8262) kept=0 starts=945 C3hits=0 C4hits=0
+indep n=945 e=8262 C3=no C4=no
+RESULT CLEAN counts=OK
+p=3 h=3 q=27 mode=3 func=trace idx=1 |H|=2 I={1} |M|=1 |J|=1 roots=17 leaftypes=18 types=35 n=945 (formula 945) e=10449 (formula 10449) kept=81 starts=945 C3hits=13122 C4hits=0 TRI 54 460 933
+indep n=945 e=10449 C3=yes C4=no

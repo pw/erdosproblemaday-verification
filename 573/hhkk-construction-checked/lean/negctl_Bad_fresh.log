@@ -1,0 +1,6 @@
+uncaught exception: while replaying declaration 'NegCtl.bad':
+(kernel) declaration type mismatch, 'NegCtl.bad' has type
+  True
+but it is expected to have type
+  False
+MEMGUARD done rc=1 min_avail_kb=51394824 wall=814s

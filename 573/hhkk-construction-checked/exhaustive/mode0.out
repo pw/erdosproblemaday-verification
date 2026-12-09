@@ -1,0 +1,5 @@
+partition: all 658 nonzero residues represented exactly once
+mode 0: types 1306 (roots 648) vertices 860654 formula 860654
+edges 282195003 formula 282195003
+triangle 2-path hits 0 (=6x triangles), vertex pairs with >=2 common nbrs (ordered) 0
+RESULT: no triangle, no 4-cycle

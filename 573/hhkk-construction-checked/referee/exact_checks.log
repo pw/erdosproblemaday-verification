@@ -1,0 +1,30 @@
+PASS 659 prime (sympy.isprime)
+PASS 659 prime (trial division, independent)
+ remainders 2..23: [1, 2, 4, 1, 10, 9, 13, 13, 15]
+PASS p-1 = 658 = 2*7*47
+PASS |H| = 94
+PASS H = kernel of x->x^94
+PASS -1 in H
+ i^94 for i=1..7: [1, 307, 144, 12, 389, 55, 410]
+PASS i^94 matches manuscript 1,307,144,12,389,55,410
+PASS Appendix A: 47 distinct, mu^94=1, no two negatives, +-mu*i hits all 658 residues once
+PASS Appendix A values all in 1..325
+PASS NEG control rejected: replace last by 326
+PASS NEG control rejected: replace last by 2
+PASS NEG control rejected: replace last by -14
+PASS n from first principles == (1307/659)q^2 - q
+PASS e from first principles == (428875/659^2)q^3 - (658/659)q^2
+PASS kept label pairs = 39
+PASS 649*658 + 1833 = 428875
+PASS Lean count_identity for t=1..2000
+PASS Lean strict_density_gap identity (sympy)
+PASS 8*428875^2 - 659*1307^3 = 133054063
+PASS L^2 = 1471470125000/1471337070937
+PASS L^2 - 1 = 133054063/1471337070937
+ L = 1.000045214335219517443572661948263812717
+PASS (25001/25000)^2 < L^2 (Lean margin below limit)
+ h=1 q=659 n=860654 e=282195003 ratio=0.9996579527695  ratio^2>(25001/25000)^2: False
+ h=2 q=434281 n=374051436672 e=80885631094103093 ratio=1.0000446276908  ratio^2>(25001/25000)^2: True
+ h=3 q=286191179 n=162443620283148614 e=23148807938946557403020883 ratio=1.0000452134450  ratio^2>(25001/25000)^2: True
+ h=4 q=188599986961 n=70546177984284854656872 e=6624984659861189745484268520805373 ratio=1.0000452143339  ratio^2>(25001/25000)^2: True
+ALL OK

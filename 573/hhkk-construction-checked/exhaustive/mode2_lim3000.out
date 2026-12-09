@@ -1,0 +1,5 @@
+partition: all 658 nonzero residues represented exactly once
+mode 2: types 1316 (roots 658) vertices 867244 formula 860654
+edges 987000 formula 282195003
+triangle 2-path hits 0 (=6x triangles), vertex pairs with >=2 common nbrs (ordered) 61946
+RESULT: SHORT CYCLES PRESENT

@@ -17,4 +17,4 @@ Checked here (referee seat R8 + main seat, Claude Opus 5.5):
   (never exceeds it); a centre-only bound in the same harness does exceed it (negative control).
 His archive itself is not redistributed here: see the Zenodo record.
 
-Status 8 Dec 2026 11:08Z: degrees <= 5 fully certified; all six degree-6 global slices certified (449,607 boxes, 0 failures); the degree-6 local part still running (this bundle is updated when it finishes).
+Status 9 Dec 2026: complete. Degrees <= 5 fully certified; all six degree-6 global slices certified (449,607 boxes, 0 failures); the degree-6 local part certified twice, in two separate runs (`logs/local6_main.log`, finished 8 Dec 12:13Z, and `logs/local6_long.log`, finished 12:52Z): both print `LOCAL PROOF CERTIFIED n=6 EPS=0.1 boxes=425568`.

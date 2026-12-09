@@ -1,0 +1,2 @@
+minimizer crossings: [-0.02907  0.03405  1.       2.81313] levels [1.0, -1.0, -1.0, 1.0] pattern ['out+', 'in', 'out-', 'in', 'out+']
+LOCAL PROOF CERTIFIED n=6 EPS=0.1 boxes=425568 min generator derivatives: [0.051, 0.0106, 0.0212, 0.0312, 0.0411]

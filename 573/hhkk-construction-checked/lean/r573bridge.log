@@ -1,0 +1,2 @@
+'FCcopy573.not_statement' depends on axioms: [propext, Classical.choice, Quot.sound]
+rc=0
