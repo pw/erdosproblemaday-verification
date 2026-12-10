@@ -1,0 +1,19 @@
+lam=0.1250  paper tau=0.3173 -> SF exp 2.12500 (energy 2.12500, carrier 2.10577); grid-best 2.12500
+lam=0.1451  paper tau=0.2941 -> SF exp 2.11830 (energy 2.11830, carrier 2.09804); grid-best 2.11830
+lam=0.1652  paper tau=0.2709 -> SF exp 2.11161 (energy 2.11161, carrier 2.09032); grid-best 2.11161
+lam=0.1853  paper tau=0.2499 -> SF exp 2.10491 (energy 2.10491, carrier 2.08331); grid-best 2.10491
+lam=0.2054  paper tau=0.2305 -> SF exp 2.09821 (energy 2.09821, carrier 2.07685); grid-best 2.09821
+lam=0.2254  paper tau=0.2112 -> SF exp 2.09152 (energy 2.09152, carrier 2.07039); grid-best 2.09152
+lam=0.2455  paper tau=0.1918 -> SF exp 2.08482 (energy 2.08482, carrier 2.06393); grid-best 2.08482
+lam=0.2656  paper tau=0.1724 -> SF exp 2.07812 (energy 2.07812, carrier 2.05748); grid-best 2.07812
+lam=0.2857  paper tau=0.1531 -> SF exp 2.07143 (energy 2.07143, carrier 2.05102); grid-best 2.07143
+max over [1/8,2/7] with paper's tau: 17/8 2.125
+trivial at lam=1/8: 17/8
+energy branch at lam=1/8 (tau irrelevant if small): 17/8
+lam 1/8 tau 0.3173076923076923 1/2-lam 0.375 energy term dominates
+lam 1/6 tau 0.2692307692307692 1/2-lam 0.3333333333333333 energy term dominates
+lam 1/4 tau 0.1875 1/2-lam 0.25 energy term dominates
+lam 2/7 tau 0.15306122448979592 1/2-lam 0.21428571428571427 energy term dominates
+lam 1/8 max log R = 0.25 <= 1/2 ? True
+lam 1/4 max log R = 0.375 <= 1/2 ? True
+lam 2/7 max log R = 0.2857142857142857 <= 1/2 ? True

@@ -1,0 +1,8 @@
+good-case SF exponents: [tau/3 + 2, 13/6 - lambda/3]
+supported-case SF exponents: [-5*lambda - 4*tau + 4, -9*lambda - 9*tau + 6, 2 - lambda]
+balancing tau: 6/13 - 15*lambda/13 3/7 - 27*lambda/28
+carrier minus energy term: -2*lambda/39 - 1/78 | lambda/84 - 1/42
+  at lam= 1/8 -1/52 -5/224
+  at lam= 2/7 -5/182 -1/49
+crossing lam* = 1/8  exponent = 17/8  grid max = 17/8
+Pach-Tardos limit exponents: 1/e -> 2.13646461719 ; KT -> 2.13586248973
