@@ -1,0 +1,2 @@
+n=63 edges=252 deg=[8,8] symmetric_noloops=1 triangles=84 max_common_nbrs=1 pairs_with_>=2_common=0 C4free=YES
+alpha=15 (nodes=36221) witness_independent=YES set: 61 62 56 57 53 48 52 49 47 26 22 16 12 8 4

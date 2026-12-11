@@ -1,0 +1,18 @@
+R_C4_K12_N43.mat indep set of size >= 12: UNSAT None
+R_C4_K12_N43.mat indep set of size >= 11: SAT (11, True)
+real	0m0.322s
+R_C4_K14_N52.mat indep set of size >= 14: UNSAT None
+R_C4_K14_N52.mat indep set of size >= 13: SAT (13, True)
+real	0m2.180s
+R_C4_K16_N63.mat indep set of size >= 16: UNSAT None
+R_C4_K16_N63.mat indep set of size >= 15: SAT (15, True)
+real	0m2.704s
+R_C4_K17_N66.mat indep set of size >= 17: UNSAT None
+R_C4_K17_N66.mat indep set of size >= 16: SAT (16, True)
+real	0m10.195s
+ER5.mat indep set of size >= 11: UNSAT None
+ER5.mat indep set of size >= 10: SAT (10, True)
+real	0m0.097s
+ER7.mat indep set of size >= 16: UNSAT None
+ER7.mat indep set of size >= 15: SAT (15, True)
+real	0m0.897s

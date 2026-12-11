@@ -1,0 +1,11 @@
+file: vars 6628 clauses 71327 71327
+(a) identical clause multiset to builder(14,[C4,C6,K4e]): True | builder vars 6628
+(b) own C4(colour0)+K4-e(colour2) clauses enumerated 9009 missing from file 0
+(c) 6-cycles 180180 (expected 180180 ) not refuted by unit propagation: 0
+    control: C5 refuted? False | P6 refuted? False | C4 in colour 1 refuted? False
+(d) clauses beyond ALO/AMO + symmetry breaking: 60030 | SB aux vars up to 3640
+    kinds {'C4': 3003, 'C6 def': 5976, 'C6 pair': 45045, 'K4-e': 6006} | problems none
+
+real	4m14.708s
+user	4m13.651s
+sys	0m0.115s

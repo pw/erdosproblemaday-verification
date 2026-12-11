@@ -1,0 +1,6 @@
+N=12 k=7 sb: s SATISFIABLE 0.10 s 
+N=13 k=7 sb: s UNSATISFIABLE 0.49 s 
+N=13 k=7 nosb: 555.19 s 
+N=14 k=8 sb: s SATISFIABLE 2.41 s 
+N=15 k=8 sb: s UNSATISFIABLE 115.80 s 
+DONE

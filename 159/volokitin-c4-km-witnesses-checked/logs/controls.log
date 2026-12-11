@@ -1,0 +1,14 @@
+POS petersen: C4free=YES alpha=4 expected=4 nx_alpha=4
+POS C63: C4free=YES alpha=31 expected=31 nx_alpha=-
+POS 21K3: C4free=YES alpha=21 expected=21 nx_alpha=-
+POS H1 (LLR (C4,K10;35)-graph): e=105 C4free=YES alpha=9 expected=9 nx_alpha=9 ('UNSAT', None) ('SAT', (9, True))
+AGREE ER4: mine=7 nx=7
+AGREE ER5: mine=10 nx=10
+NEG R_C4_K12_N43 +edge(13,32) closing a 3-path: C4free=NO (expect NO)
+NEG R_C4_K12_N43 -edges(x=15 to S): alpha=12 (expect >= 12) SAT@m: SAT
+NEG R_C4_K14_N52 +edge(28,46) closing a 3-path: C4free=NO (expect NO)
+NEG R_C4_K14_N52 -edges(x=15 to S): alpha=14 (expect >= 14) SAT@m: SAT
+NEG R_C4_K16_N63 +edge(23,52) closing a 3-path: C4free=NO (expect NO)
+NEG R_C4_K16_N63 -edges(x=15 to S): alpha=16 (expect >= 16) SAT@m: SAT
+NEG R_C4_K17_N66 +edge(28,52) closing a 3-path: C4free=NO (expect NO)
+NEG R_C4_K17_N66 -edges(x=14 to S): alpha=17 (expect >= 17) SAT@m: SAT

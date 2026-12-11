@@ -1,0 +1,6 @@
+10080 re-derived 72 of 72 complete
+110880 re-derived 59 of 59 complete
+131040 re-derived 62 of 62 complete
+720720 re-derived 49 of 49 complete
+C from OUR re-derived values on his four checkpoint sets: 192041/244608 0.7850969714809001 == claim: True
+C ours Nov21-confirmed + today's re-derived: 5179831/6604416 0.7842981120510882 W = 284917/288288

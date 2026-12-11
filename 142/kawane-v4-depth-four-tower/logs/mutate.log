@@ -1,0 +1,11 @@
+unmodified                                    -> PASS | DP1 K=4 n=24000 lambda=56030279/100000000 (M) min_ratio=1.0000000354@78L (S_4) ratio=1.0000003939 notch_share=
+target 2.5856858 (below C)                    -> FAIL | (C) fails: C <= 2.5856858563605 is not < 2.5856858
+target 2.58568586 (just above C)              -> PASS | DP1 K=4 n=24000 lambda=56030279/100000000 (M) min_ratio=1.0000000354@78L (S_4) ratio=1.0000003939 notch_share=
+A[78] * (1+1e-7)                              -> FAIL | (M) fails at cell 78L ratio 0.9999999354
+D[20000] * 1.001 (high zone)                  -> FAIL | (M) fails at cell 20000R ratio 0.9990010623
+A[5000] * 0.999 (lowering one cell)           -> FAIL | (M) fails at cell 722L ratio 0.9999999343
+cut_2 slope 1.4515 -> 1.4565                  -> FAIL | (S_4) fails ratio 0.9999944686
+cut_4 slope 1.1647 -> 1.1847                  -> FAIL | (S_4) fails ratio 0.9998836078
+notch_sub 4 -> 1                              -> FAIL | (S_4) fails ratio 0.9999957144
+lambda 0.56030290 (+1.1e-7)                   -> FAIL | (M) fails at cell 0L ratio 0.9999998391
+K=3: drop cut_3                               -> FAIL | (S_3) fails ratio 0.9997916899

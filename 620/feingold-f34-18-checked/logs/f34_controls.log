@@ -1,0 +1,8 @@
+G18: n=18 e=72 deg=[8] clique_number=3 K4free=True triangles=66 max_tf_DFS=8 SAT_tf>=9:False SAT_tf>=8:True (claim alpha_tri=8)
+Circ21: n=21 e=105 deg=[10] clique_number=3 K4free=True triangles=91 max_tf_DFS=10 SAT_tf>=11:False SAT_tf>=10:True (claim alpha_tri=10)
+Circ21-v: n=20 e=95 deg=[9, 10] clique_number=3 K4free=True triangles=78 max_tf_DFS=10 SAT_tf>=11:False SAT_tf>=10:True (claim alpha_tri=10)
+G18+K1: n=19 e=72 deg=[0, 8] clique_number=3 K4free=True triangles=66 max_tf_DFS=9 SAT_tf>=10:False SAT_tf>=9:True (claim alpha_tri=9)
+CTRL K333 (expect 6): n=9 e=27 deg=[6] clique_number=3 K4free=True triangles=27 max_tf_DFS=6 SAT_tf>=7:False SAT_tf>=6:True (claim alpha_tri=6)
+CTRL Paley17 (alpha_tri<=8 by R(3,4)=9): n=17 e=68 deg=[8] clique_number=3 K4free=True triangles=68 max_tf_DFS=8 SAT_tf>=9:False SAT_tf>=8:True (claim alpha_tri=8)
+NEG G18 + edge (3, 10) : clique_number 4 (expect 4)
+NEG G18 with the triangles inside a 9-set broken: max_tf_DFS 10 SAT_tf>=9 True (expect >=9 / True)

@@ -1,0 +1,19 @@
+CERT SHA-256: 392ba751d7a313fd12f0edc6200206b870855d4f8bf1a32050ac34046804a2e7
+  [OK] POS1: K=4 DP1 n=24000 < 2.58568586     -> pass=True (expect True) | DP1 K=4 n=24000 lambda=56030279/100000000 (M) min_ratio=1.0000000354@78L (S_4) ratio=1.000
+  [OK] POS2: K=4 DP1 beats LaVerdi 2.5857265  -> pass=True (expect True) | DP1 K=4 n=24000 lambda=56030279/100000000 (M) min_ratio=1.0000000354@78L (S_4) ratio=1.000
+  [OK] NEG1: target too tight (2.58568585)    -> pass=False (expect False) | (C) fails: C <= 2.5856858563605 is not < 2.58568585
+  [OK] NEG2: inflated lambda (+1e-6)          -> pass=False (expect False) | (M) fails at cell 0L ratio 0.9999982507
+  [OK] NEG3: tamper A[78] upward (+1e6)       -> pass=False (expect False) | (M) fails at cell 78L ratio 0.9999952598
+  [OK] NEG4: tamper D[12000] upward (+1e9)    -> pass=False (expect False) | (M) fails at cell 12000R ratio 0.9989885619
+  [OK] NEG5: notch disabled ('none')          -> pass=False (expect False) | (S_4) fails ratio 0.9872581108
+  [OK] NEG6: cut_0 violates U(1/4)<=1/2       -> pass=False (expect False) | SIDE cut 0 violates s>0, U(0)>=0, U(1/4)<=1/2
+  [OK] NEG7: cut_4 violates (N0) beta'<=1/4   -> pass=False (expect False) | SIDE cut 4 violates s>0, U(0)>=0, U(1/4)<=1/2
+  [OK] NEG8: float lambda rejected            -> pass=False (expect False) | FORMAT ValueError('rational must be string, got float')
+  [OK] NEG9: zero entry in A rejected         -> pass=False (expect False) | FORMAT AssertionError()
+  [OK] NEG10: inflated F1 (+5e7) fails (S_4)  -> pass=False (expect False) | (S_4) fails ratio 0.9999759321
+
+=== BLIND ZERO-SHARED-CODE (M) REPLAY (24000 cells, 0.84s) ===
+  EXACT RATIONAL IDENTITY vs verify_dp1.py: True
+  ALL 48000 ENDPOINTS >= lambda*b:          True
+
+SUMMARY: 12/12 controls PASSED, blind_exact=True, blind_M=True (total 4.52s)

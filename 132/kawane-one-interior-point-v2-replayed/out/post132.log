@@ -1,0 +1,35 @@
+== CONTROLS for the Q check
+positive control: random convex polygons on ellipses, rank colourings violating Q: 0 / 4000 (must be 0)
+positive control R6 #distances 3 Q violated? False profile [6, 6, 3]
+positive control R7- #distances 3 Q violated? False profile [5, 5, 5]
+positive control R7 #distances 3 Q violated? False profile [7, 7, 7]
+negative control: R6 colouring with main diagonal (0,3)->smallest, side (0,1)->largest: Q violated? True (must be True)
+negative control: all diagonals smallest, sides largest: Q violated? True (must be True)
+== N=6, D=3
+solutions 62 B-flag fails 0
+dihedral orbits 12
+R6 in output: True  R7- in output: True
+ orbit size 2 profile(d1,d2,D) [9, 3, 3] Fishburn&muD<=5 False B 1 
+ orbit size 3 profile(d1,d2,D) [6, 7, 2] Fishburn&muD<=5 False B 1 
+ orbit size 6 profile(d1,d2,D) [6, 6, 3] Fishburn&muD<=5 True B 1 
+ orbit size 1 profile(d1,d2,D) [6, 6, 3] Fishburn&muD<=5 True B 1  R6
+ orbit size 6 profile(d1,d2,D) [6, 5, 4] Fishburn&muD<=5 False B 1 
+ orbit size 6 profile(d1,d2,D) [6, 4, 5] Fishburn&muD<=5 False B 1 
+ orbit size 6 profile(d1,d2,D) [5, 5, 5] Fishburn&muD<=5 True B 1  R7-
+ orbit size 6 profile(d1,d2,D) [6, 4, 5] Fishburn&muD<=5 False B 1 
+ orbit size 6 profile(d1,d2,D) [6, 3, 6] Fishburn&muD<=5 False B 1 
+ orbit size 12 profile(d1,d2,D) [5, 4, 6] Fishburn&muD<=5 False B 1 
+ orbit size 6 profile(d1,d2,D) [4, 5, 6] Fishburn&muD<=5 False B 1 
+ orbit size 2 profile(d1,d2,D) [6, 3, 6] Fishburn&muD<=5 False B 1 
+survivors 3
+ his orbit [0, 0, 0, 0, 0, 0] [1, 1, 2, 1, 1, 1] [1, 2, 2] -> in my survivors: True other
+ his orbit [0, 0, 0, 0, 0, 0] [1, 1, 1, 1, 1, 1] [2, 2, 2] -> in my survivors: True R6
+ his orbit [0, 0, 0, 1, 0, 0] [1, 1, 2, 2, 1, 1] [2, 2, 2] -> in my survivors: True R7-
+== N=7, D=4, unique diameter (0,3)
+ B 1 profile all [7, 7, 6, 1] H-0 [5, 5, 5] H-3 [5, 5, 5] Fishburn both True sides [0, 0, 0, 0, 0, 0, 0] step2 [1, 1, 1, 1, 1, 1, 1] matches his # [0]
+ B 1 profile all [7, 6, 7, 1] H-0 [5, 4, 6] H-3 [5, 5, 5] Fishburn both False sides [0, 0, 0, 0, 0, 0, 0] step2 [1, 2, 1, 1, 1, 1, 1] matches his # [1, 2]
+ B 1 profile all [7, 6, 7, 1] H-0 [5, 5, 5] H-3 [5, 4, 6] Fishburn both False sides [0, 0, 0, 0, 0, 0, 0] step2 [2, 1, 1, 1, 1, 1, 1] matches his # [1, 2]
+ B 1 profile all [7, 5, 8, 1] H-0 [5, 4, 6] H-3 [5, 4, 6] Fishburn both False sides [0, 0, 0, 0, 0, 0, 0] step2 [2, 2, 1, 1, 1, 1, 1] matches his # [3]
+ B 1 profile all [6, 6, 8, 1] H-0 [4, 5, 6] H-3 [4, 5, 6] Fishburn both False sides [0, 1, 0, 0, 0, 0, 0] step2 [2, 2, 1, 1, 1, 1, 1] matches his # [4]
+ gap 1 solutions 0
+ gap 2 solutions 0

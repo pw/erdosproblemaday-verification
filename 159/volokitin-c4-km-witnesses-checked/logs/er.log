@@ -1,0 +1,15 @@
+ER_3: n=13 edges=24 deg=[3,4] abs=4 C4free=YES alpha=5
+ER_4: n=21 edges=50 deg=[4,5] abs=5 C4free=YES alpha=7
+ER_5: n=31 edges=90 deg=[5,6] abs=6 C4free=YES alpha=10
+ER_7: n=57 edges=224 deg=[7,8] abs=8 C4free=YES alpha=15
+ER_8: n=73 edges=324 deg=[8,9] abs=9 C4free=YES alpha=17
+ER_9: n=91 edges=450 deg=[9,10] abs=10 C4free=YES alpha=22
+ER_7 - N[v], v type ('nonabs', 0): n=48 edges=164 deg=[6,7] C4free=YES alpha=14
+ER_7 - N[v], v type ('nonabs', 2): n=48 edges=165 deg=[6,7] C4free=YES alpha=13
+ER_7 - N[v], v type ('abs', 0): n=49 edges=168 deg=[6,7] C4free=YES alpha=14
+ER_8 - N[v], v type ('nonabs', 1): n=63 edges=248 deg=[7,8] C4free=YES alpha=16
+ER_8 - N[v], v type ('abs', 0): n=64 edges=252 deg=[7,8] C4free=YES alpha=16
+ER_8 - N[v], v type ('nonabs', 9): n=63 edges=252 deg=[8,8] C4free=YES alpha=15
+ER_9 - N[v], v type ('nonabs', 2): n=80 edges=356 deg=[8,9] C4free=YES alpha=20
+ER_9 - N[v], v type ('abs', 0): n=81 edges=360 deg=[8,9] C4free=YES alpha=21
+ER_9 - N[v], v type ('nonabs', 0): n=80 edges=355 deg=[8,9] C4free=YES alpha=21

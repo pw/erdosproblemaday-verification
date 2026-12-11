@@ -1,0 +1,11 @@
+witness entries n = [4, 5, 6, 7, 8, 10, 12, 16, 20]
+ n 4 (json n 4 ) Delta 1.73205081 x 1  Delta2 1.0 x 5  next None  convex False  claims 1 5
+ n 5 (json n 5 ) Delta 1.41421356 x 1  Delta2 1.0 x 6  next 0.517638  convex False  claims 1 6
+ n 6 (json n 6 ) Delta 1.22929667 x 1  Delta2 1.0 x 7  next 0.618034  convex False  claims 1 7
+ n 7 (json n 7 ) Delta 1.22929667 x 1  Delta2 1.0 x 8  next 0.809582  convex False  claims 1 8
+ n 8 (json n 8 ) Delta 1.22929667 x 1  Delta2 1.0 x 9  next 0.874032  convex False  claims 1 9
+ n 10 (json n 10 ) Delta 1.22929667 x 1  Delta2 1.0 x 11  next 0.925026  convex False  claims 1 11
+ n 12 (json n 12 ) Delta 1.22929667 x 1  Delta2 1.0 x 13  next 0.946657  convex False  claims 1 13
+ n 16 (json n 16 ) Delta 1.22929667 x 1  Delta2 1.0 x 17  next 0.966184  convex False  claims 1 17
+ n 20 (json n 20 ) Delta 1.22929667 x 1  Delta2 1.0 x 21  next 0.975247  convex False  claims 1 21
+negative control: perturbed n=8 witness, count of distance-1 pairs 7 (was 9)

@@ -1,0 +1,7 @@
+hep gap3 colouring profile [7, 7, 6, 1] realized: False best residual 1.1102230246251565e-16
+hep gap3 colouring profile [7, 6, 7, 1] realized: False best residual 0.07174249247546993
+hep gap3 colouring profile [7, 6, 7, 1] realized: False best residual 0.07174249069976535
+hep gap3 colouring profile [7, 5, 8, 1] realized: False best residual 0.060113716401474365
+hep gap3 colouring profile [6, 6, 8, 1] realized: False best residual 0.0379678691672537
+positive control R7 colouring realized: True
+positive control R8- colouring (4 colours) realized: True

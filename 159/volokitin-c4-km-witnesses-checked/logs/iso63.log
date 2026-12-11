@@ -1,0 +1,5 @@
+/home/exedev/.local/lib/python3.12/site-packages/networkx/algorithms/graph_hashing.py:211: UserWarning: The hashes produced for graphs without node or edge attributes changed in v3.5 due to a bugfix (see documentation).
+  node_labels = _init_node_labels(G, edge_attr, node_attr)
+R_C4_K16_N63.mat vs ER8_minusN_0.mat n,e (63, 252) (63, 248) tri 84 56 WLeq False not isomorphic
+R_C4_K16_N63.mat vs ER8_minusN_18.mat n,e (63, 252) (63, 252) tri 84 84 WLeq True ISOMORPHIC
+R_C4_K16_N63.mat vs ER8_minusN_2.mat n,e (63, 252) (64, 252) tri 84 56 WLeq False not isomorphic

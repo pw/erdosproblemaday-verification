@@ -1,0 +1,15 @@
+G18: n=18 e=72 deg=[8] clique_number=3 K4free=True triangles=66 max_tf_DFS=8 SAT_tf>=9:False SAT_tf>=8:True (claim alpha_tri=8)
+Circ21: n=21 e=105 deg=[10] clique_number=3 K4free=True triangles=91 max_tf_DFS=10 SAT_tf>=11:False SAT_tf>=10:True (claim alpha_tri=10)
+Circ21-v: n=20 e=95 deg=[9, 10] clique_number=3 K4free=True triangles=78 max_tf_DFS=10 SAT_tf>=11:False SAT_tf>=10:True (claim alpha_tri=10)
+G18+K1: n=19 e=72 deg=[0, 8] clique_number=3 K4free=True triangles=66 max_tf_DFS=9 SAT_tf>=10:False SAT_tf>=9:True (claim alpha_tri=9)
+CTRL K333 (expect 6): n=9 e=27 deg=[6] clique_number=3 K4free=True triangles=27 max_tf_DFS=6 SAT_tf>=7:False SAT_tf>=6:True (claim alpha_tri=6)
+Traceback (most recent call last):
+  File "/home/exedev/MathDyad/subs-1211/R159/i620/../scripts/f34.py", line 56, in <module>
+    report('CTRL C8(1,4) triangle-free (expect 8)', nx.circulant_graph(8,[1,4]), 8)
+  File "/home/exedev/MathDyad/subs-1211/R159/i620/../scripts/f34.py", line 47, in report
+    o=omega(g); m=dfs_max_tf(g); s1,_=sat_has_tf_set(g,claim+1); s0,S=sat_has_tf_set(g,claim)
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/exedev/MathDyad/subs-1211/R159/i620/../scripts/f34.py", line 17, in sat_has_tf_set
+    cl.append([-lits[0],s[0][1]]); cl += [[-s[0][j]] for j in range(2,K+1)]
+                        ~~~~^^^
+IndexError: list index out of range

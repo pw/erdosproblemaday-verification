@@ -1,0 +1,7 @@
+final2 chain, ours confirmed only (control, expect 743221/943488): 743221/943488
+final2 chain, his profiles only: 2594695/3302208 0.7857454769657151
+final2 chain, ours confirmed + his: 863887/1100736 0.7848266977731263
+lattice ours confirmed only 743221/943488 0.7877376288834622
+lattice his only 192041/244608 0.7850969714809001
+lattice ours+his 5179831/6604416 0.7842981120510882
+NEG control (+1 on 10080 tail): 63995/81536 differs: True

@@ -1,0 +1,12 @@
+hex orbit profile [9, 3, 3] realized: False best residual 1.1102230246251565e-16 
+hex orbit profile [6, 7, 2] realized: False best residual 0.05364830949283417 
+hex orbit profile [6, 6, 3] realized: False best residual 0.04895230937203349 
+hex orbit profile [6, 6, 3] realized: True res 2.220446049250313e-16 [0.5      0.866025 1.      ]
+hex orbit profile [6, 5, 4] realized: False best residual 0.06090337360351494 
+hex orbit profile [6, 4, 5] realized: False best residual 0.08726948532028964 
+hex orbit profile [5, 5, 5] realized: True res 2.220446049250313e-16 [0.445042 0.801938 1.      ]
+hex orbit profile [6, 4, 5] realized: False best residual 0.05714854310023626 
+hex orbit profile [6, 3, 6] realized: False best residual 0.07996427367377257 
+hex orbit profile [5, 4, 6] realized: False best residual 0.064320771973424 
+hex orbit profile [4, 5, 6] realized: False best residual 0.04894178621426837 
+hex orbit profile [6, 3, 6] realized: True res 2.220446049250313e-16 [0.517638 0.732051 1.      ]
