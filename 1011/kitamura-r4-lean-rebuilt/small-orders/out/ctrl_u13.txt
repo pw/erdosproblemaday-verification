@@ -1,0 +1,15 @@
+NON3COL u13 n=13 e=30 L?BD@g]Qvo^?}?
+COUNT u13 e=30 total=23775 non3col=1 withtriangle=0
+COUNT u13 e=31 total=9830 non3col=0 withtriangle=0
+COUNT u13 e=32 total=4079 non3col=0 withtriangle=0
+COUNT u13 e=33 total=1639 non3col=0 withtriangle=0
+COUNT u13 e=34 total=675 non3col=0 withtriangle=0
+COUNT u13 e=35 total=269 non3col=0 withtriangle=0
+COUNT u13 e=36 total=118 non3col=0 withtriangle=0
+COUNT u13 e=37 total=43 non3col=0 withtriangle=0
+COUNT u13 e=38 total=19 non3col=0 withtriangle=0
+COUNT u13 e=39 total=7 non3col=0 withtriangle=0
+COUNT u13 e=40 total=4 non3col=0 withtriangle=0
+COUNT u13 e=41 total=1 non3col=0 withtriangle=0
+COUNT u13 e=42 total=1 non3col=0 withtriangle=0
+DONE u13 graphs=40460

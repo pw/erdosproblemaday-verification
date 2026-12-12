@@ -1,0 +1,17 @@
+NON3COL u15s1 n=15 e=41 N??ED?qFqZ^_~?~?^_?
+COUNT u15s1 e=41 total=151230 non3col=1 withtriangle=0
+COUNT u15s1 e=42 total=62872 non3col=0 withtriangle=0
+COUNT u15s1 e=43 total=24967 non3col=0 withtriangle=0
+COUNT u15s1 e=44 total=9565 non3col=0 withtriangle=0
+COUNT u15s1 e=45 total=3615 non3col=0 withtriangle=0
+COUNT u15s1 e=46 total=1418 non3col=0 withtriangle=0
+COUNT u15s1 e=47 total=600 non3col=0 withtriangle=0
+COUNT u15s1 e=48 total=262 non3col=0 withtriangle=0
+COUNT u15s1 e=49 total=110 non3col=0 withtriangle=0
+COUNT u15s1 e=50 total=44 non3col=0 withtriangle=0
+COUNT u15s1 e=51 total=19 non3col=0 withtriangle=0
+COUNT u15s1 e=52 total=5 non3col=0 withtriangle=0
+COUNT u15s1 e=53 total=3 non3col=0 withtriangle=0
+COUNT u15s1 e=54 total=1 non3col=0 withtriangle=0
+COUNT u15s1 e=56 total=1 non3col=0 withtriangle=0
+DONE u15s1 graphs=254712

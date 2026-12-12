@@ -1,0 +1,11 @@
+COUNT n15s0 e=41 total=107558 non3col=0 withtriangle=0
+COUNT n15s0 e=42 total=46870 non3col=0 withtriangle=0
+COUNT n15s0 e=43 total=19307 non3col=0 withtriangle=0
+COUNT n15s0 e=44 total=7887 non3col=0 withtriangle=0
+COUNT n15s0 e=45 total=3250 non3col=0 withtriangle=0
+COUNT n15s0 e=46 total=1286 non3col=0 withtriangle=0
+COUNT n15s0 e=47 total=481 non3col=0 withtriangle=0
+COUNT n15s0 e=48 total=203 non3col=0 withtriangle=0
+COUNT n15s0 e=49 total=85 non3col=0 withtriangle=0
+COUNT n15s0 e=50 total=38 non3col=0 withtriangle=0
+DONE n15s0 graphs=186965

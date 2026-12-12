@@ -1,0 +1,13 @@
+NON3COL u11 n=11 e=20 J?BD@g]Qvo?
+COUNT u11 e=20 total=3394 non3col=1 withtriangle=0
+COUNT u11 e=21 total=1571 non3col=0 withtriangle=0
+COUNT u11 e=22 total=698 non3col=0 withtriangle=0
+COUNT u11 e=23 total=282 non3col=0 withtriangle=0
+COUNT u11 e=24 total=124 non3col=0 withtriangle=0
+COUNT u11 e=25 total=50 non3col=0 withtriangle=0
+COUNT u11 e=26 total=21 non3col=0 withtriangle=0
+COUNT u11 e=27 total=7 non3col=0 withtriangle=0
+COUNT u11 e=28 total=4 non3col=0 withtriangle=0
+COUNT u11 e=29 total=1 non3col=0 withtriangle=0
+COUNT u11 e=30 total=1 non3col=0 withtriangle=0
+DONE u11 graphs=6153

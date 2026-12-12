@@ -1,0 +1,340 @@
+⚠ [3077/3078] Built Erdos1011R4 (2037s)
+info: Erdos1011R4.lean:50:0: [Erdos1011] begin <erdos1011-embedded-certificates>
+[Erdos1011] end <erdos1011-embedded-certificates>
+info: Erdos1011R4.lean:20115:0: [Erdos1011] begin <Erdos1011.Basic>
+[Erdos1011] end <Erdos1011.Basic>
+info: Erdos1011R4.lean:20402:0: [Erdos1011] begin <Erdos1011.R4>
+[Erdos1011] end <Erdos1011.R4>
+info: Erdos1011R4.lean:21024:0: [Erdos1011] begin <Erdos1011.TargetCore>
+[Erdos1011] end <Erdos1011.TargetCore>
+info: Erdos1011R4.lean:21092:0: [Erdos1011] begin <Erdos1011.CoarseArithmetic>
+[Erdos1011] end <Erdos1011.CoarseArithmetic>
+info: Erdos1011R4.lean:21292:0: [Erdos1011] begin <Erdos1011.Upper>
+[Erdos1011] end <Erdos1011.Upper>
+info: Erdos1011R4.lean:21876:0: [Erdos1011] begin <Erdos1011.ExtremalChoice>
+[Erdos1011] end <Erdos1011.ExtremalChoice>
+info: Erdos1011R4.lean:22157:0: [Erdos1011] begin <Erdos1011.Twinization>
+[Erdos1011] end <Erdos1011.Twinization>
+info: Erdos1011R4.lean:22701:0: [Erdos1011] begin <Erdos1011.Capacity>
+[Erdos1011] end <Erdos1011.Capacity>
+info: Erdos1011R4.lean:22858:0: [Erdos1011] begin <Erdos1011.SupportReduction>
+[Erdos1011] end <Erdos1011.SupportReduction>
+info: Erdos1011R4.lean:23150:0: [Erdos1011] begin <Erdos1011.CoreReduction>
+[Erdos1011] end <Erdos1011.CoreReduction>
+info: Erdos1011R4.lean:23634:0: [Erdos1011] begin <Erdos1011.DegreeAverage>
+[Erdos1011] end <Erdos1011.DegreeAverage>
+info: Erdos1011R4.lean:23801:0: [Erdos1011] begin <Erdos1011.EdgeDecomposition>
+[Erdos1011] end <Erdos1011.EdgeDecomposition>
+info: Erdos1011R4.lean:25420:0: [Erdos1011] begin <Erdos1011.SupportEquiv>
+[Erdos1011] end <Erdos1011.SupportEquiv>
+info: Erdos1011R4.lean:25584:0: [Erdos1011] begin <Erdos1011.SmallCapacity>
+[Erdos1011] end <Erdos1011.SmallCapacity>
+info: Erdos1011R4.lean:25722:0: [Erdos1011] begin <Erdos1011.S3Transport>
+[Erdos1011] end <Erdos1011.S3Transport>
+info: Erdos1011R4.lean:25764:0: [Erdos1011] begin <Erdos1011.S3GraphCode>
+[Erdos1011] end <Erdos1011.S3GraphCode>
+info: Erdos1011R4.lean:25882:0: [Erdos1011] begin <Erdos1011.SupportPull>
+[Erdos1011] end <Erdos1011.SupportPull>
+info: Erdos1011R4.lean:25976:0: [Erdos1011] begin <Erdos1011.S3Residual>
+[Erdos1011] end <Erdos1011.S3Residual>
+info: Erdos1011R4.lean:26123:0: [Erdos1011] begin <Erdos1011.S3Mono>
+[Erdos1011] end <Erdos1011.S3Mono>
+warning: Erdos1011R4.lean:32:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+info: Erdos1011R4.lean:26276:0: [Erdos1011] begin <Erdos1011.SmallResidual>
+[Erdos1011] end <Erdos1011.SmallResidual>
+info: Erdos1011R4.lean:26903:0: [Erdos1011] begin <Erdos1011.CapacityMasks>
+[Erdos1011] end <Erdos1011.CapacityMasks>
+info: Erdos1011R4.lean:26998:0: [Erdos1011] begin <Erdos1011.R4Capacity>
+[Erdos1011] end <Erdos1011.R4Capacity>
+info: Erdos1011R4.lean:27171:0: [Erdos1011] begin <Erdos1011.R4CapacityCross>
+[Erdos1011] end <Erdos1011.R4CapacityCross>
+info: Erdos1011R4.lean:27209:0: [Erdos1011] begin <Erdos1011.R4CapacityDual>
+[Erdos1011] end <Erdos1011.R4CapacityDual>
+info: Erdos1011R4.lean:27362:0: [Erdos1011] begin <Erdos1011.R4CapacityDualTable>
+[Erdos1011] end <Erdos1011.R4CapacityDualTable>
+info: Erdos1011R4.lean:29482:0: [Erdos1011] begin <Erdos1011.R4CapacityApply>
+[Erdos1011] end <Erdos1011.R4CapacityApply>
+info: Erdos1011R4.lean:29533:0: [Erdos1011] begin <Erdos1011.R4GraphCapacity>
+[Erdos1011] end <Erdos1011.R4GraphCapacity>
+info: Erdos1011R4.lean:29660:0: [Erdos1011] begin <Erdos1011.R4P3Certificate.0>
+[Erdos1011] end <Erdos1011.R4P3Certificate.0>
+info: Erdos1011R4.lean:29714:0: [Erdos1011] begin <Erdos1011.R4P3Certificate.1>
+[Erdos1011] end <Erdos1011.R4P3Certificate.1>
+info: Erdos1011R4.lean:29728:0: [Erdos1011] begin <Erdos1011.R4P3Certificate.2>
+[Erdos1011] end <Erdos1011.R4P3Certificate.2>
+info: Erdos1011R4.lean:29742:0: [Erdos1011] begin <Erdos1011.R4P3Certificate.3>
+[Erdos1011] end <Erdos1011.R4P3Certificate.3>
+info: Erdos1011R4.lean:29756:0: [Erdos1011] begin <Erdos1011.R4P3Certificate.4>
+[Erdos1011] end <Erdos1011.R4P3Certificate.4>
+info: Erdos1011R4.lean:29770:0: [Erdos1011] begin <Erdos1011.R4P3Certificate.5>
+[Erdos1011] end <Erdos1011.R4P3Certificate.5>
+info: Erdos1011R4.lean:29784:0: [Erdos1011] begin <Erdos1011.R4P3Certificate.6>
+[Erdos1011] end <Erdos1011.R4P3Certificate.6>
+info: Erdos1011R4.lean:29798:0: [Erdos1011] begin <Erdos1011.R4P3Certificate.7>
+[Erdos1011] end <Erdos1011.R4P3Certificate.7>
+info: Erdos1011R4.lean:29812:0: [Erdos1011] begin <Erdos1011.R4P3Certificate.8>
+[Erdos1011] end <Erdos1011.R4P3Certificate.8>
+info: Erdos1011R4.lean:29826:0: [Erdos1011] begin <Erdos1011.R4P3Certificate.9>
+[Erdos1011] end <Erdos1011.R4P3Certificate.9>
+info: Erdos1011R4.lean:29840:0: [Erdos1011] begin <Erdos1011.R4P3Certificate.10>
+[Erdos1011] end <Erdos1011.R4P3Certificate.10>
+info: Erdos1011R4.lean:29854:0: [Erdos1011] begin <Erdos1011.R4P3Certificate.11>
+[Erdos1011] end <Erdos1011.R4P3Certificate.11>
+info: Erdos1011R4.lean:29868:0: [Erdos1011] begin <Erdos1011.R4P3Certificate.12>
+[Erdos1011] end <Erdos1011.R4P3Certificate.12>
+info: Erdos1011R4.lean:29882:0: [Erdos1011] begin <Erdos1011.R4P3Certificate.13>
+[Erdos1011] end <Erdos1011.R4P3Certificate.13>
+info: Erdos1011R4.lean:29896:0: [Erdos1011] begin <Erdos1011.R4P3Certificate.14>
+[Erdos1011] end <Erdos1011.R4P3Certificate.14>
+info: Erdos1011R4.lean:29910:0: [Erdos1011] begin <Erdos1011.R4P3Certificate.15>
+[Erdos1011] end <Erdos1011.R4P3Certificate.15>
+info: Erdos1011R4.lean:29924:0: [Erdos1011] begin <Erdos1011.R4P3Certificate.16>
+[Erdos1011] end <Erdos1011.R4P3Certificate.16>
+info: Erdos1011R4.lean:29938:0: [Erdos1011] begin <Erdos1011.R4P3Certificate.17>
+[Erdos1011] end <Erdos1011.R4P3Certificate.17>
+info: Erdos1011R4.lean:29952:0: [Erdos1011] begin <Erdos1011.R4P3Certificate.18>
+[Erdos1011] end <Erdos1011.R4P3Certificate.18>
+info: Erdos1011R4.lean:29966:0: [Erdos1011] begin <Erdos1011.R4P3Certificate.19>
+[Erdos1011] end <Erdos1011.R4P3Certificate.19>
+info: Erdos1011R4.lean:29980:0: [Erdos1011] begin <Erdos1011.R4P3Certificate.20>
+[Erdos1011] end <Erdos1011.R4P3Certificate.20>
+info: Erdos1011R4.lean:29994:0: [Erdos1011] begin <Erdos1011.R4P3Certificate.21>
+[Erdos1011] end <Erdos1011.R4P3Certificate.21>
+info: Erdos1011R4.lean:30008:0: [Erdos1011] begin <Erdos1011.R4P3Certificate.22>
+[Erdos1011] end <Erdos1011.R4P3Certificate.22>
+info: Erdos1011R4.lean:30022:0: [Erdos1011] begin <Erdos1011.R4P3Certificate.23>
+[Erdos1011] end <Erdos1011.R4P3Certificate.23>
+info: Erdos1011R4.lean:30036:0: [Erdos1011] begin <Erdos1011.R4P3Certificate.24>
+[Erdos1011] end <Erdos1011.R4P3Certificate.24>
+info: Erdos1011R4.lean:30050:0: [Erdos1011] begin <Erdos1011.R4P3Certificate.25>
+[Erdos1011] end <Erdos1011.R4P3Certificate.25>
+info: Erdos1011R4.lean:30064:0: [Erdos1011] begin <Erdos1011.R4P3Certificate.26>
+[Erdos1011] end <Erdos1011.R4P3Certificate.26>
+info: Erdos1011R4.lean:30078:0: [Erdos1011] begin <Erdos1011.R4P3Certificate.27>
+[Erdos1011] end <Erdos1011.R4P3Certificate.27>
+info: Erdos1011R4.lean:30092:0: [Erdos1011] begin <Erdos1011.R4P3Certificate.28>
+[Erdos1011] end <Erdos1011.R4P3Certificate.28>
+info: Erdos1011R4.lean:30106:0: [Erdos1011] begin <Erdos1011.R4P3Certificate.29>
+[Erdos1011] end <Erdos1011.R4P3Certificate.29>
+info: Erdos1011R4.lean:30120:0: [Erdos1011] begin <Erdos1011.R4P3Certificate.30>
+[Erdos1011] end <Erdos1011.R4P3Certificate.30>
+info: Erdos1011R4.lean:30134:0: [Erdos1011] begin <Erdos1011.R4P3Certificate.31>
+[Erdos1011] end <Erdos1011.R4P3Certificate.31>
+info: Erdos1011R4.lean:30148:0: [Erdos1011] begin <Erdos1011.R4P3Certificate.32>
+[Erdos1011] end <Erdos1011.R4P3Certificate.32>
+info: Erdos1011R4.lean:30162:0: [Erdos1011] begin <Erdos1011.R4P3Certificate.33>
+[Erdos1011] end <Erdos1011.R4P3Certificate.33>
+info: Erdos1011R4.lean:30305:0: [Erdos1011] begin <Erdos1011.R4SmallCapacity>
+[Erdos1011] end <Erdos1011.R4SmallCapacity>
+info: Erdos1011R4.lean:30754:0: [Erdos1011] begin <Erdos1011.R4SmallGraphCapacity>
+[Erdos1011] end <Erdos1011.R4SmallGraphCapacity>
+info: Erdos1011R4.lean:30897:0: [Erdos1011] begin <Erdos1011.R4FinitePatterns>
+[Erdos1011] end <Erdos1011.R4FinitePatterns>
+info: Erdos1011R4.lean:31095:0: [Erdos1011] begin <Erdos1011.R4StarCapacity>
+[Erdos1011] end <Erdos1011.R4StarCapacity>
+info: Erdos1011R4.lean:31294:0: [Erdos1011] begin <Erdos1011.R4ResidualCapacity>
+[Erdos1011] end <Erdos1011.R4ResidualCapacity>
+info: Erdos1011R4.lean:32020:0: [Erdos1011] begin <Erdos1011.R5SmallCapacity>
+[Erdos1011] end <Erdos1011.R5SmallCapacity>
+info: Erdos1011R4.lean:32057:0: [Erdos1011] begin <Erdos1011.R4S5Capacity>
+[Erdos1011] end <Erdos1011.R4S5Capacity>
+info: Erdos1011R4.lean:32551:0: [Erdos1011] begin <Erdos1011.S3N11>
+[Erdos1011] end <Erdos1011.S3N11>
+info: Erdos1011R4.lean:32762:0: [Erdos1011] begin <Erdos1011.S3N11Graph>
+[Erdos1011] end <Erdos1011.S3N11Graph>
+info: Erdos1011R4.lean:33107:0: [Erdos1011] begin <Erdos1011Final>
+[Erdos1011] end <Erdos1011Final>
+info: Erdos1011R4.lean:34377:0: [Erdos1011] begin <Erdos1011.N11Upper>
+[Erdos1011] end <Erdos1011.N11Upper>
+info: Erdos1011R4.lean:34648:0: [Erdos1011] begin <Erdos1011.R4Complete>
+[Erdos1011] end <Erdos1011.R4Complete>
+info: Erdos1011R4.lean:34710:0: [Erdos1011] begin <Erdos1011.LRATBridge>
+[Erdos1011] end <Erdos1011.LRATBridge>
+info: Erdos1011R4.lean:35127:0: [Erdos1011] begin <Erdos1011.R4SmallOrderData>
+[Erdos1011] end <Erdos1011.R4SmallOrderData>
+info: Erdos1011R4.lean:35207:0: [Erdos1011] begin <Erdos1011.R4MaxDegreeData>
+[Erdos1011] end <Erdos1011.R4MaxDegreeData>
+info: Erdos1011R4.lean:35277:0: [Erdos1011] begin <Erdos1011.R4UnifiedMaxDegreeData>
+[Erdos1011] end <Erdos1011.R4UnifiedMaxDegreeData>
+info: Erdos1011R4.lean:35340:0: [Erdos1011] begin <Erdos1011.R4UnifiedMaxDegreeProof>
+[Erdos1011] end <Erdos1011.R4UnifiedMaxDegreeProof>
+info: Erdos1011R4.lean:35359:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk000>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk000>
+info: Erdos1011R4.lean:35391:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk001>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk001>
+info: Erdos1011R4.lean:35423:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk002>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk002>
+info: Erdos1011R4.lean:35455:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk003>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk003>
+info: Erdos1011R4.lean:35487:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk004>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk004>
+info: Erdos1011R4.lean:35519:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk005>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk005>
+info: Erdos1011R4.lean:35551:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk006>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk006>
+info: Erdos1011R4.lean:35583:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk007>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk007>
+info: Erdos1011R4.lean:35615:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk008>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk008>
+info: Erdos1011R4.lean:35647:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk009>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk009>
+info: Erdos1011R4.lean:35679:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk010>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk010>
+info: Erdos1011R4.lean:35711:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk011>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk011>
+info: Erdos1011R4.lean:35743:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk012>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk012>
+info: Erdos1011R4.lean:35775:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk013>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk013>
+info: Erdos1011R4.lean:35807:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk014>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk014>
+info: Erdos1011R4.lean:35839:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk015>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk015>
+info: Erdos1011R4.lean:35871:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk016>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk016>
+info: Erdos1011R4.lean:35903:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk017>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk017>
+info: Erdos1011R4.lean:35935:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk018>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk018>
+info: Erdos1011R4.lean:35967:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk019>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk019>
+info: Erdos1011R4.lean:35999:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk020>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk020>
+info: Erdos1011R4.lean:36031:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk021>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk021>
+info: Erdos1011R4.lean:36063:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk022>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk022>
+info: Erdos1011R4.lean:36095:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk023>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk023>
+info: Erdos1011R4.lean:36127:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk024>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk024>
+info: Erdos1011R4.lean:36159:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk025>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk025>
+info: Erdos1011R4.lean:36191:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk026>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk026>
+info: Erdos1011R4.lean:36223:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk027>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk027>
+info: Erdos1011R4.lean:36255:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk028>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk028>
+info: Erdos1011R4.lean:36287:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk029>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk029>
+info: Erdos1011R4.lean:36319:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk030>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk030>
+info: Erdos1011R4.lean:36351:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk031>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk031>
+info: Erdos1011R4.lean:36383:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk032>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk032>
+info: Erdos1011R4.lean:36415:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk033>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk033>
+info: Erdos1011R4.lean:36447:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk034>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk034>
+info: Erdos1011R4.lean:36479:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk035>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk035>
+info: Erdos1011R4.lean:36511:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk036>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk036>
+info: Erdos1011R4.lean:36543:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk037>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk037>
+info: Erdos1011R4.lean:36575:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk038>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk038>
+info: Erdos1011R4.lean:36607:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk039>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk039>
+info: Erdos1011R4.lean:36639:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk040>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk040>
+info: Erdos1011R4.lean:36671:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk041>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk041>
+info: Erdos1011R4.lean:36703:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk042>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk042>
+info: Erdos1011R4.lean:36735:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk043>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk043>
+info: Erdos1011R4.lean:36767:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk044>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk044>
+info: Erdos1011R4.lean:36799:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk045>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk045>
+info: Erdos1011R4.lean:36831:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk046>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk046>
+info: Erdos1011R4.lean:36863:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk047>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk047>
+info: Erdos1011R4.lean:36895:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk048>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk048>
+info: Erdos1011R4.lean:36927:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk049>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk049>
+info: Erdos1011R4.lean:36959:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk050>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk050>
+info: Erdos1011R4.lean:36991:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk051>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk051>
+info: Erdos1011R4.lean:37023:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk052>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk052>
+info: Erdos1011R4.lean:37055:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk053>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk053>
+info: Erdos1011R4.lean:37087:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk054>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk054>
+info: Erdos1011R4.lean:37119:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk055>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk055>
+info: Erdos1011R4.lean:37151:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk056>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk056>
+info: Erdos1011R4.lean:37183:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk057>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk057>
+info: Erdos1011R4.lean:37215:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk058>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk058>
+info: Erdos1011R4.lean:37247:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk059>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk059>
+info: Erdos1011R4.lean:37279:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk060>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk060>
+info: Erdos1011R4.lean:37311:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk061>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk061>
+info: Erdos1011R4.lean:37343:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk062>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk062>
+info: Erdos1011R4.lean:37375:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk063>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk063>
+info: Erdos1011R4.lean:37407:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk064>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk064>
+info: Erdos1011R4.lean:37439:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk065>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk065>
+info: Erdos1011R4.lean:37471:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk066>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk066>
+info: Erdos1011R4.lean:37503:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk067>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk067>
+info: Erdos1011R4.lean:37535:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk068>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk068>
+info: Erdos1011R4.lean:37567:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk069>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk069>
+info: Erdos1011R4.lean:37599:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk070>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk070>
+info: Erdos1011R4.lean:37631:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk071>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk071>
+info: Erdos1011R4.lean:37663:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk072>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk072>
+info: Erdos1011R4.lean:37695:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk073>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk073>
+info: Erdos1011R4.lean:37727:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk074>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk074>
+info: Erdos1011R4.lean:37759:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk075>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk075>
+info: Erdos1011R4.lean:37791:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk076>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk076>
+info: Erdos1011R4.lean:37823:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence.Chunk077>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence.Chunk077>
+info: Erdos1011R4.lean:37855:0: [Erdos1011] begin <Erdos1011.R4SmallOrderCorrespondence>
+[Erdos1011] end <Erdos1011.R4SmallOrderCorrespondence>
+info: Erdos1011R4.lean:37980:0: [Erdos1011] begin <Erdos1011.R4UnifiedMaxDegreeCorrespondence>
+[Erdos1011] end <Erdos1011.R4UnifiedMaxDegreeCorrespondence>
+info: Erdos1011R4.lean:38016:0: [Erdos1011] begin <Erdos1011.R4SmallOrderSemantics>
+[Erdos1011] end <Erdos1011.R4SmallOrderSemantics>
+info: Erdos1011R4.lean:38188:0: [Erdos1011] begin <Erdos1011.R4MaxDegreeSemantics>
+[Erdos1011] end <Erdos1011.R4MaxDegreeSemantics>
+info: Erdos1011R4.lean:38527:0: [Erdos1011] begin <Erdos1011.R4UnifiedMaxDegreeSemantics>
+[Erdos1011] end <Erdos1011.R4UnifiedMaxDegreeSemantics>
+info: Erdos1011R4.lean:38671:0: [Erdos1011] begin <Erdos1011.R4UnifiedMaxDegreeFinite>
+[Erdos1011] end <Erdos1011.R4UnifiedMaxDegreeFinite>
+info: Erdos1011R4.lean:38762:0: [Erdos1011] begin <Erdos1011.FCVariants>
+[Erdos1011] end <Erdos1011.FCVariants>
+info: Erdos1011R4.lean:38879:0: Erdos1011Lean4Web.formal_target_r4 : ∃ F, Erdos1011.DeterminesThresholdsFor 4 F
+info: Erdos1011R4.lean:38880:0: 'Erdos1011Lean4Web.formal_target_r4' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3078 jobs).
+build rc=0

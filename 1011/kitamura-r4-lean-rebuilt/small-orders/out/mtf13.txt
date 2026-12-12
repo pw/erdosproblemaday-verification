@@ -1,0 +1,46 @@
+NON3COL mtf13 n=13 e=26 LQY]@_JK_MEOK_
+NON3COL mtf13 n=13 e=26 LQY]@_JK_MEOH_
+NON3COL mtf13 n=13 e=26 LQY]@_JK_MEO@o
+NON3COL mtf13 n=13 e=27 LQYRKv?KGW`cBC
+NON3COL mtf13 n=13 e=28 LQYRKv?KGW`cKB
+NON3COL mtf13 n=13 e=28 LQYRKv?KGWeDBG
+NON3COL mtf13 n=13 e=28 LQYRKv?KGWcLBG
+NON3COL mtf13 n=13 e=27 LAYRKr?KGW_\k@
+NON3COL mtf13 n=13 e=27 LQYRKr?KGW_\K@
+NON3COL mtf13 n=13 e=27 LBYJKf_DGQ`KAW
+NON3COL mtf13 n=13 e=27 LBYJKf_DGQ`KAS
+NON3COL mtf13 n=13 e=29 LBYJKf_DGQ{@XO
+NON3COL mtf13 n=13 e=29 LBYJKf_DGQ{@DI
+NON3COL mtf13 n=13 e=29 LBYJKf_DGQ{@DH
+NON3COL mtf13 n=13 e=26 LAYHKf_DGQgPk@
+NON3COL mtf13 n=13 e=28 LBYHKf_DGQwPAT
+NON3COL mtf13 n=13 e=28 LBYHKf_DGQwPGT
+NON3COL mtf13 n=13 e=28 LBYHKf_DGQwPEg
+NON3COL mtf13 n=13 e=29 L@YJKv_DKSi`?X
+NON3COL mtf13 n=13 e=28 LBYJKf_DKS`IAW
+NON3COL mtf13 n=13 e=28 LOWZKtdsB_O`p?
+NON3COL mtf13 n=13 e=28 L@QZKtds@O{?i?
+NON3COL mtf13 n=13 e=28 LPQZKt`s@O_d@K
+NON3COL mtf13 n=13 e=30 L@YJKtds?Ts@T@
+NON3COL mtf13 n=13 e=28 LpOZKtdS@Oo`S@
+COUNT mtf13 e=12 total=1 non3col=0 withtriangle=0
+COUNT mtf13 e=21 total=5 non3col=0 withtriangle=0
+COUNT mtf13 e=22 total=2 non3col=0 withtriangle=0
+COUNT mtf13 e=23 total=1 non3col=0 withtriangle=0
+COUNT mtf13 e=24 total=6 non3col=0 withtriangle=0
+COUNT mtf13 e=25 total=6 non3col=0 withtriangle=0
+COUNT mtf13 e=26 total=43 non3col=4 withtriangle=0
+COUNT mtf13 e=27 total=55 non3col=5 withtriangle=0
+COUNT mtf13 e=28 total=74 non3col=11 withtriangle=0
+COUNT mtf13 e=29 total=72 non3col=4 withtriangle=0
+COUNT mtf13 e=30 total=49 non3col=1 withtriangle=0
+COUNT mtf13 e=31 total=27 non3col=0 withtriangle=0
+COUNT mtf13 e=32 total=15 non3col=0 withtriangle=0
+COUNT mtf13 e=33 total=18 non3col=0 withtriangle=0
+COUNT mtf13 e=34 total=5 non3col=0 withtriangle=0
+COUNT mtf13 e=35 total=2 non3col=0 withtriangle=0
+COUNT mtf13 e=36 total=6 non3col=0 withtriangle=0
+COUNT mtf13 e=37 total=3 non3col=0 withtriangle=0
+COUNT mtf13 e=40 total=1 non3col=0 withtriangle=0
+COUNT mtf13 e=42 total=1 non3col=0 withtriangle=0
+DONE mtf13 graphs=392

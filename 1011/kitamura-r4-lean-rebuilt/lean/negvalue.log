@@ -1,0 +1,8 @@
+NegValue.lean:30:45: error: Type mismatch: After simplification, term
+  fc_r4 15
+ has type
+  IsLeast (thresholds 4 15) 42
+but is expected to have type
+  IsLeast (thresholds 4 15) 43
+'FCBridge.fc_r4' depends on axioms: [propext, Classical.choice, Quot.sound]
+rc=1

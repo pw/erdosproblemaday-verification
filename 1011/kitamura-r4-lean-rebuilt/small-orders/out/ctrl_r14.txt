@@ -1,0 +1,12 @@
+NON3COL r14 n=14 e=35 M??CE@A~B{FkNonG?
+NON3COL r14 n=14 e=35 M??ED?qFqZ^_~?~??
+COUNT r14 e=35 total=82768 non3col=2 withtriangle=0
+COUNT r14 e=36 total=35920 non3col=0 withtriangle=0
+COUNT r14 e=37 total=15345 non3col=0 withtriangle=0
+COUNT r14 e=38 total=6418 non3col=0 withtriangle=0
+COUNT r14 e=39 total=2677 non3col=0 withtriangle=0
+COUNT r14 e=40 total=1105 non3col=0 withtriangle=0
+COUNT r14 e=41 total=458 non3col=0 withtriangle=0
+COUNT r14 e=42 total=192 non3col=0 withtriangle=0
+COUNT r14 e=43 total=82 non3col=0 withtriangle=0
+DONE r14 graphs=144965

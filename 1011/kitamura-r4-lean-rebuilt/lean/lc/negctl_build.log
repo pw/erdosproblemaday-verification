@@ -1,0 +1,6 @@
+✔ [2/4] Built NegCtl.Mk (784ms)
+ℹ [3/4] Built NegCtl.Bad (745ms)
+info: NegCtl/Bad.lean:4:0: 'NegCtl.bad' does not depend on any axioms
+ℹ [4/4] Built NegCtl.Good (761ms)
+info: NegCtl/Good.lean:3:0: 'NegCtl.good' does not depend on any axioms
+Build completed successfully (4 jobs).

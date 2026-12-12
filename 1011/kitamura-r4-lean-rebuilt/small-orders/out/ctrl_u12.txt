@@ -1,0 +1,14 @@
+NON3COL u12 n=12 e=25 K?BD@g]Qvo^?
+COUNT u12 e=25 total=7490 non3col=1 withtriangle=0
+COUNT u12 e=26 total=3209 non3col=0 withtriangle=0
+COUNT u12 e=27 total=1347 non3col=0 withtriangle=0
+COUNT u12 e=28 total=557 non3col=0 withtriangle=0
+COUNT u12 e=29 total=230 non3col=0 withtriangle=0
+COUNT u12 e=30 total=97 non3col=0 withtriangle=0
+COUNT u12 e=31 total=41 non3col=0 withtriangle=0
+COUNT u12 e=32 total=17 non3col=0 withtriangle=0
+COUNT u12 e=33 total=7 non3col=0 withtriangle=0
+COUNT u12 e=34 total=3 non3col=0 withtriangle=0
+COUNT u12 e=35 total=2 non3col=0 withtriangle=0
+COUNT u12 e=36 total=1 non3col=0 withtriangle=0
+DONE u12 graphs=13001

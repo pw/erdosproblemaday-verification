@@ -1,0 +1,7 @@
+Neg.lean:10:2: error: Type mismatch: After simplification, term
+  h1
+ has type
+  Erdos1011.IsThreshold 4 15 (Erdos1011.fourFAllCandidate 15)
+but is expected to have type
+  IsLeast (thresholds 4 15) 43
+rc=1
