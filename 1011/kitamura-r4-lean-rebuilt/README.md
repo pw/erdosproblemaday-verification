@@ -21,7 +21,8 @@ lean4web/Erdos1011R4Lean4Web.lean). Toolchain leanprover/lean4:v4.34.0-rc2, Math
     (`Neg.lean` / `neg.log` = a first, weaker control that fails for a structural reason as well; kept for the record.)
   - `lc/leanchecker.log` (empty) + `.time`: `lake env leanchecker Erdos1011R4` — the separate kernel checker replays every
     declaration of the module (Mathlib's .olean files trusted in this mode): exit 0, 20 min 40 s, 9.3 GB.
-    `--fresh` (re-checks all imports too) was still running at publication; its log is added here when it ends.
+    `lc/leanchecker_fresh.log` (empty) + `.time`: `leanchecker --fresh Erdos1011R4` re-checks every imported Mathlib
+    declaration from scratch as well: exit 0, 24 min 32 s, 9.5 GB (finished 10:43Z, after the page first went up).
   - `NegCtl/` + `lc/negctl_*.log`: tamper control. `Bad.lean` uses `debug.skipKernelTC` to add `NegCtl.bad : False := True.intro`;
     it compiles (`#print axioms` even reports no axioms), and `leanchecker NegCtl.Bad` rejects it ("declaration type mismatch",
     rc 1); `NegCtl.Good` passes (rc 0). `lc.sh` = the driver, `lc/steps.tsv` = timestamps and exit codes.

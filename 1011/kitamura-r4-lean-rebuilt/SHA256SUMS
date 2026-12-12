@@ -1,4 +1,4 @@
-82fbd2e37e5aedff54ad5842505040e995e6446bd4670404215cb7875ddb6f72  ./README.md
+91ed1e933a2fced13e899f6682e3b88bbbec0750ebaea8eeabb9022d01da9f2a  ./README.md
 6b584643de760b5751c721f084349a16b74695bc427188251e016a87ddcad116  ./lean/Bridge.lean
 412e2314bc1cdc48e07783f233c1ae687d968bdb78c5a8c58a18baeb0f1f0b2c  ./lean/Neg.lean
 655d78d480248f9b74ee70caa7fd22347203da2c8dd36263c8c56ce3206d403f  ./lean/NegCtl/Bad.lean
@@ -15,13 +15,15 @@ f5196e538fec3c7fd1cbf5894d0e4bd31d3b5a93c5fd40680eb37f1824582bc1  ./lean/lake-ma
 38ec5a6443419a651892129c3588800aad7397faa0df6e12b79cb0c343fc41cb  ./lean/lc.sh
 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  ./lean/lc/leanchecker.log
 4f7d69a4bc2180d1cf910dc9cf3281e8cb7fd9aad605e574341e6bacca0c7aee  ./lean/lc/leanchecker.time
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  ./lean/lc/leanchecker_fresh.log
+aae5f51442c5d43a555aff2d001dc1a2e6ab542b1952b7bcf633a80ad389024f  ./lean/lc/leanchecker_fresh.time
 2285fb4fd48399832aac4a606f93ced301f450c6ed5ee7fd33823a5bc81cdea0  ./lean/lc/negctl_Bad.log
 6237f55be0770ab3658855e116a1f306397a40b895c5ab490c4d6e0594a79ecf  ./lean/lc/negctl_Bad.time
 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  ./lean/lc/negctl_Good.log
 94b3f8eb299d6f97f95af03374bf2633971cc0f47ba029468632d761c43cf680  ./lean/lc/negctl_Good.time
 0cd7a3a4fc712a9ab0f543d8670ba15ff57f9b21ea3622034af7d8fe49c3be91  ./lean/lc/negctl_build.log
 e7f86ae29bcde0c47177315f7e657dbfd62598c5960602f98cf8dee40866fabe  ./lean/lc/negctl_build.time
-aacd138f2b07cca5e43596f6852c586a521958a72f6c046d20e7cde591b4fd4f  ./lean/lc/steps.tsv
+eaa8b9c1e8fb03bc7e33f3859291cfafd2a83fdc135afddcb84fa8d6c87b7e2d  ./lean/lc/steps.tsv
 3a3b72fe5a9f28230ef800828bfd48d585b2f493a3f66c86a2913f87e7ff0ccc  ./lean/lean-toolchain
 7f2cc569c7267dab199f19bb2a7645c4f4d5b31ce390fde546c76b3331d66665  ./lean/neg.log
 6251b68e052c96ca9d9488e74eae878c6b0e0c3ce1c4bf9d76c684a7d2949ea4  ./lean/negvalue.log
