@@ -1,0 +1,8 @@
+Ctl977.lean:21:2: error: Type mismatch: After simplification, term
+  h
+ has type
+  Tendsto (fun n => ↑(n.factorial + 1).maxPrimeFac / ↑n) atTop atTop
+but is expected to have type
+  Tendsto (fun n => ↑(n.factorial + 2).maxPrimeFac / ↑n) atTop atTop
+'FC977ctl.erdos_977_variants_factorial' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+rc=1

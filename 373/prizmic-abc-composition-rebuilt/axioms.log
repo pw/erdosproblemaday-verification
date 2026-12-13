@@ -1,0 +1,2 @@
+'Erdos373.erdos_373' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos373.erdos_373 : Erdos373.S.Finite

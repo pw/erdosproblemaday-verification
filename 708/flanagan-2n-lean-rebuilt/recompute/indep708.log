@@ -1,0 +1,5 @@
+recip_sum_8192 = 2.4608848311334692 < 2.461 : True
+pp_sum_1000    = 0.7730296119016511 < 0.7731: True
+check_ok: 497055 (r,N) pairs, violations 0, min slack 0.250000 at r=7 N=7
+lcheck: n in (2500, 2e6]: 1997500 values; failures: 0 []
+control (k=0 only, second inequality): failures 1997500

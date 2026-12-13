@@ -1,0 +1,6 @@
+Ctl373FC.lean:8:32: error: Type mismatch
+  Erdos373.erdos_373
+has type
+  Erdos373.S.Finite
+but is expected to have type
+  S.Finite

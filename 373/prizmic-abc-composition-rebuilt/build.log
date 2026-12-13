@@ -1,0 +1,1523 @@
+✔ [18247/18404] Built OAI.NumberTheory.Transcendence.Shared.MvPolynomial.Coefficient (4.4s)
+✔ [18249/18404] Built OAI.NumberTheory.ABC.Basic (4.6s)
+✔ [18250/18404] Built OAI.NumberTheory.ABC.Vanishing.Shear (4.0s)
+✔ [18251/18404] Built OAI.NumberTheory.Transcendence.Arith.Geometry.Minima (5.2s)
+✔ [18252/18404] Built OAI.NumberTheory.ABC.Witt.Weight (5.2s)
+✔ [18254/18412] Built OAI.NumberTheory.ABC.Scale (5.5s)
+✔ [18259/18412] Built OAI.NumberTheory.ABC.Zero.Difference (6.6s)
+✔ [18260/18412] Built OAI.NumberTheory.ABC.Rational.Directions (7.0s)
+✔ [18261/18412] Built OAI.NumberTheory.ABC.Rational.Saving (7.8s)
+✔ [18262/18412] Built OAI.NumberTheory.Transcendence.Arith.Gauge.Defs (8.2s)
+⚠ [18263/18412] Built OAI.NumberTheory.ABC.Zero.Root (8.0s)
+warning: OAI/NumberTheory/ABC/Zero/Root.lean:79:8: `Derivation.add_apply` has been deprecated: Use `add_apply` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {β : outParam (Type u_3)} {inst : FunLike F α β} {inst_1 : Add β}
+    {inst_2 : Add F} [self : IsAddApply F] (f g : F) (x : α), (f + g) x = f x + g x
+instead of
+  ∀ {«R» : Type u_1} {A : Type u_2} {M : Type u_4} [inst : CommSemiring «R»] [inst_1 : CommSemiring A]
+    [inst_2 : AddCommMonoid M] [inst_3 : Algebra «R» A] [inst_4 : Module A M] [inst_5 : Module «R» M]
+    {D1 D2 : Derivation «R» A M} (a : A), (D1 + D2) a = D1 a + D2 a
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
+warning: OAI/NumberTheory/ABC/Zero/Root.lean:79:30: `Derivation.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant has a different type:
+  ∀ {M : Type u_1} {F : Type u_2} {α : outParam (Type u_3)} {β : outParam (Type u_4)} {inst : FunLike F α β}
+    {inst_1 : SMul M β} {inst_2 : SMul M F} [self : IsSMulApply M F] (f : F) (n : M) (x : α), (n • f) x = n • f x
+instead of
+  ∀ {«R» : Type u_1} {A : Type u_2} {M : Type u_4} [inst : CommSemiring «R»] [inst_1 : CommSemiring A]
+    [inst_2 : AddCommMonoid M] [inst_3 : Algebra «R» A] [inst_4 : Module A M] [inst_5 : Module «R» M] (a : A)
+    {S : Type u_5} [inst_6 : Monoid S] [inst_7 : DistribMulAction S M] [inst_8 : SMulCommClass «R» S M]
+    [inst_9 : SMulCommClass S A M] (r : S) (D : Derivation «R» A M), (r • D) a = r • D a
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+warning: OAI/NumberTheory/ABC/Zero/Root.lean:85:61: `Derivation.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant has a different type:
+  ∀ {M : Type u_1} {F : Type u_2} {α : outParam (Type u_3)} {β : outParam (Type u_4)} {inst : FunLike F α β}
+    {inst_1 : SMul M β} {inst_2 : SMul M F} [self : IsSMulApply M F] (f : F) (n : M) (x : α), (n • f) x = n • f x
+instead of
+  ∀ {«R» : Type u_1} {A : Type u_2} {M : Type u_4} [inst : CommSemiring «R»] [inst_1 : CommSemiring A]
+    [inst_2 : AddCommMonoid M] [inst_3 : Algebra «R» A] [inst_4 : Module A M] [inst_5 : Module «R» M] (a : A)
+    {S : Type u_5} [inst_6 : Monoid S] [inst_7 : DistribMulAction S M] [inst_8 : SMulCommClass «R» S M]
+    [inst_9 : SMulCommClass S A M] (r : S) (D : Derivation «R» A M), (r • D) a = r • D a
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+warning: OAI/NumberTheory/ABC/Zero/Root.lean:89:10: `Derivation.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant has a different type:
+  ∀ {M : Type u_1} {F : Type u_2} {α : outParam (Type u_3)} {β : outParam (Type u_4)} {inst : FunLike F α β}
+    {inst_1 : SMul M β} {inst_2 : SMul M F} [self : IsSMulApply M F] (f : F) (n : M) (x : α), (n • f) x = n • f x
+instead of
+  ∀ {«R» : Type u_1} {A : Type u_2} {M : Type u_4} [inst : CommSemiring «R»] [inst_1 : CommSemiring A]
+    [inst_2 : AddCommMonoid M] [inst_3 : Algebra «R» A] [inst_4 : Module A M] [inst_5 : Module «R» M] (a : A)
+    {S : Type u_5} [inst_6 : Monoid S] [inst_7 : DistribMulAction S M] [inst_8 : SMulCommClass «R» S M]
+    [inst_9 : SMulCommClass S A M] (r : S) (D : Derivation «R» A M), (r • D) a = r • D a
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+✔ [18269/18412] Built OAI.NumberTheory.ABC.Witt.Vec (8.7s)
+✔ [18271/18412] Built OAI.NumberTheory.ABC.Count.Tilt (8.5s)
+✔ [18275/18442] Built OAI.NumberTheory.Transcendence.Shared.MvPolynomial.Support (6.4s)
+✔ [18277/18456] Built OAI.NumberTheory.Transcendence.Shared.MvPolynomial.CoeffsSubring (5.8s)
+✔ [18279/18472] Built OAI.NumberTheory.Transcendence.Shared.PolyAction.Defs (5.9s)
+✔ [18281/18478] Built OAI.LinearAlgebra.Determinant.Jacobi (7.1s)
+✔ [18282/18478] Built OAI.NumberTheory.ABC.Seed (5.8s)
+✔ [18285/18484] Built OAI.NumberTheory.ABC.Witt.AxisPowers (3.5s)
+✔ [18287/18494] Built OAI.NumberTheory.ABC.ScaleBounds (6.8s)
+✔ [18289/18500] Built OAI.NumberTheory.ABC.Witt.WeightsSupport (7.6s)
+✔ [18291/18500] Built OAI.NumberTheory.ABC.Rational.Base (7.0s)
+✔ [18293/18500] Built OAI.NumberTheory.ABC.Witt.Defs (6.7s)
+✔ [18295/18506] Built OAI.NumberTheory.Transcendence.Arith.Adelic.Defs (16s)
+✔ [18297/18506] Built OAI.NumberTheory.ABC.Split.Factor (6.1s)
+✔ [18298/18506] Built OAI.NumberTheory.Transcendence.PolyAction.Defs (5.2s)
+✔ [18299/18506] Built OAI.NumberTheory.Transcendence.Shared.MvPolynomial.Norm (13s)
+✔ [18300/18506] Built OAI.NumberTheory.Transcendence.Shared.MvPolynomial.Hasse (13s)
+✔ [18305/18506] Built OAI.NumberTheory.ABC.Polar.Moments (4.3s)
+✔ [18307/18506] Built OAI.NumberTheory.Transcendence.Shared.PolyAction.Coords (7.9s)
+✔ [18309/18510] Built OAI.NumberTheory.Transcendence.Arith.Place.Defs (20s)
+✔ [18310/18510] Built OAI.NumberTheory.ABC.Witt.Basic (11s)
+✔ [18311/18510] Built OAI.NumberTheory.ABC.ScalePower (6.6s)
+✔ [18312/18510] Built OAI.NumberTheory.Transcendence.MatrixApprox.Defs (7.1s)
+✔ [18313/18510] Built OAI.NumberTheory.ABC.Zero.Wronskian (7.7s)
+✔ [18316/18516] Built OAI.NumberTheory.ABC.Zero.Statement (5.5s)
+⚠ [18321/18516] Built Challenge (14s)
+warning: Challenge.lean:32:8: declaration uses `sorry`
+✔ [18324/18516] Built OAI.NumberTheory.ABC.Rational.BaseBounds (7.9s)
+✔ [18326/18516] Built OAI.NumberTheory.ABC.Witt.WeightsBasic (8.9s)
+✔ [18327/18516] Built OAI.NumberTheory.ABC.Count.Statement (6.2s)
+✔ [18328/18516] Built OAI.NumberTheory.ABC.Certificate (5.8s)
+✔ [18329/18516] Built OAI.NumberTheory.Transcendence.Arith.Gauge.Basic (16s)
+✔ [18334/18520] Built OAI.NumberTheory.ABC.Residual.Formal (8.2s)
+✔ [18336/18520] Built OAI.NumberTheory.ABC.Rational.Form (6.1s)
+✔ [18338/18520] Built OAI.NumberTheory.Transcendence.PolyAction.Coords (4.1s)
+✔ [18339/18520] Built OAI.NumberTheory.ABC.Assembly.Plan (5.5s)
+✔ [18340/18520] Built OAI.NumberTheory.ABC.Rational.ProbesDigits (7.4s)
+✔ [18341/18520] Built OAI.NumberTheory.ABC.Residual.HassePower (6.1s)
+✔ [18342/18520] Built OAI.NumberTheory.ABC.Decoder.Packet (3.0s)
+✔ [18343/18520] Built OAI.NumberTheory.ABC.Split.Core (7.4s)
+✔ [18350/18520] Built OAI.NumberTheory.ABC.Rational.ListBound (5.7s)
+✔ [18351/18520] Built OAI.NumberTheory.ABC.Transport.Core (6.0s)
+✔ [18352/18520] Built OAI.NumberTheory.ABC.Witt.Eval (13s)
+✔ [18355/18522] Built OAI.NumberTheory.ABC.Decoder.Decode (6.7s)
+✔ [18358/18522] Built OAI.NumberTheory.ABC.Cost.TailSplit (7.0s)
+✔ [18360/18522] Built OAI.LinearAlgebra.Unitriangular.Basic (12s)
+✔ [18361/18522] Built OAI.NumberTheory.Transcendence.Arith.Gauge.NF (8.0s)
+✔ [18364/18522] Built OAI.NumberTheory.ABC.Rational.IntegerObstruction (5.7s)
+✔ [18365/18522] Built OAI.NumberTheory.ABC.Vanishing.Statement (6.5s)
+✔ [18366/18522] Built OAI.NumberTheory.ABC.Residual.CutCost (6.5s)
+✔ [18367/18522] Built OAI.NumberTheory.ABC.Polar.Statement (5.7s)
+✔ [18370/18524] Built OAI.NumberTheory.ABC.Witt.WeightsSubst (8.8s)
+✔ [18374/18524] Built OAI.NumberTheory.ABC.Rational.Probe (5.1s)
+✔ [18375/18528] Built OAI.NumberTheory.Transcendence.Arith.Place.Value (14s)
+✔ [18378/18532] Built OAI.NumberTheory.ABC.Rational.ProbesBounds (7.5s)
+✔ [18379/18536] Built OAI.NumberTheory.ABC.Rational.ResidualCondition (7.7s)
+✔ [18380/18536] Built OAI.NumberTheory.ABC.Transport.Defs (5.9s)
+✔ [18381/18536] Built OAI.NumberTheory.ABC.Rational.ProbesGrouping (7.8s)
+✔ [18382/18536] Built OAI.NumberTheory.ABC.Count.Concentration (12s)
+✔ [18387/18536] Built OAI.NumberTheory.ABC.Split.Taylor (8.4s)
+✔ [18389/18536] Built OAI.NumberTheory.ABC.Rational.ListAux (7.8s)
+✔ [18392/18536] Built OAI.NumberTheory.ABC.Assembly.Setup (9.2s)
+✔ [18394/18536] Built OAI.NumberTheory.ABC.Decoder.GroupDefs (5.9s)
+✔ [18395/18536] Built OAI.NumberTheory.ABC.Witt.JetBasic (7.3s)
+✔ [18396/18536] Built OAI.NumberTheory.ABC.Transport.Matrix (7.3s)
+✔ [18397/18536] Built OAI.NumberTheory.Transcendence.Shared.MvPolynomial.Sum (22s)
+✔ [18402/18536] Built OAI.NumberTheory.ABC.Count.Pull (8.5s)
+✔ [18403/18536] Built OAI.NumberTheory.Transcendence.Arith.Gauge.Det (17s)
+✔ [18404/18536] Built OAI.NumberTheory.ABC.Probes (9.2s)
+✔ [18408/18540] Built OAI.NumberTheory.ABC.Residual.Substitute (6.2s)
+✔ [18409/18540] Built OAI.NumberTheory.ABC.Residual.Extract (7.4s)
+✔ [18410/18540] Built OAI.NumberTheory.ABC.Rational.Splitting (5.2s)
+✔ [18411/18540] Built OAI.NumberTheory.ABC.Witt.Determinant (6.0s)
+✔ [18412/18544] Built OAI.NumberTheory.ABC.Rational.ResidualLemma (6.5s)
+✔ [18415/18544] Built OAI.NumberTheory.ABC.Rational.ProbesDivisor (6.2s)
+⚠ [18419/18544] Built OAI.NumberTheory.Transcendence.Shared.Rank (8.2s)
+warning: OAI/NumberTheory/Transcendence/Shared/Rank.lean:58:48: `Matrix.linearIndependent_rows_iff_isUnit` has been deprecated: Use `Matrix.linearIndependent_row_iff_isUnit` instead
+
+Hint: Replace the deprecated name:
+  M̵a̵t̵r̵i̵x̵.̵l̵i̵n̵e̵a̵r̵I̵n̵d̵e̵p̵e̵n̵d̵e̵n̵t̵_̵r̵o̵w̵s̵_̵i̵f̵f̵_̵i̵s̵U̵n̵i̵t̵l̲i̲n̲e̲a̲r̲I̲n̲d̲e̲p̲e̲n̲d̲e̲n̲t̲_̲r̲o̲w̲_̲i̲f̲f̲_̲i̲s̲U̲n̲i̲t̲
+✔ [18420/18544] Built OAI.NumberTheory.ABC.Rational.Deduction (7.0s)
+✔ [18424/18544] Built OAI.NumberTheory.ABC.Rational.ProbesCodes (9.4s)
+✔ [18425/18550] Built OAI.NumberTheory.ABC.Rational.Selection (7.5s)
+✔ [18428/18550] Built OAI.NumberTheory.Transcendence.MatrixApprox.Basic (11s)
+✔ [18430/18550] Built OAI.NumberTheory.ABC.Decoder.PacketStrong (5.4s)
+✔ [18431/18550] Built OAI.NumberTheory.ABC.Witt.Ops (11s)
+✔ [18432/18550] Built OAI.NumberTheory.ABC.Transport.BoxSpec (5.6s)
+✔ [18434/18550] Built OAI.NumberTheory.ABC.Count.Encoding (10s)
+✔ [18438/18550] Built OAI.NumberTheory.ABC.Split.Rect (7.3s)
+✔ [18440/18554] Built OAI.NumberTheory.ABC.Transport.Match (5.9s)
+✔ [18441/18554] Built OAI.NumberTheory.ABC.Assembly.Estimates (10s)
+✔ [18442/18554] Built OAI.NumberTheory.ABC.Witt.WeightsCoeffL (9.0s)
+⚠ [18443/18554] Built OAI.NumberTheory.Transcendence.Arith.Place.Padic (15s)
+warning: OAI/NumberTheory/Transcendence/Arith/Place/Padic.lean:127:18: `Submodule.closed_of_finiteDimensional` has been deprecated: Use `Submodule.isClosed_of_finiteDimensional` instead
+warning: OAI/NumberTheory/Transcendence/Arith/Place/Padic.lean:140:28: `FiniteDimensional.complete` has been deprecated: Use `FiniteDimensional.completeSpace` instead
+
+Hint: Replace the deprecated name:
+  FiniteDimensional.completeS̲p̲a̲c̲e̲
+✔ [18447/18556] Built OAI.NumberTheory.ABC.Obstruction (7.0s)
+✔ [18449/18556] Built OAI.NumberTheory.ABC.Rational.Representatives (6.1s)
+✔ [18451/18556] Built OAI.NumberTheory.ABC.Transport.EvenFibers (6.5s)
+✔ [18454/18556] Built OAI.NumberTheory.ABC.Cost.Data (8.6s)
+✔ [18455/18556] Built OAI.NumberTheory.ABC.Witt.Translate (11s)
+✔ [18456/18556] Built OAI.NumberTheory.ABC.Rational.ProbesRecord (7.2s)
+✔ [18460/18558] Built OAI.NumberTheory.ABC.Decoder.Root (6.0s)
+✔ [18462/18562] Built OAI.NumberTheory.ABC.Rational.Assembly (7.4s)
+✔ [18464/18562] Built OAI.NumberTheory.ABC.Rational.ProbesDimensions (8.5s)
+✔ [18466/18562] Built OAI.NumberTheory.ABC.Decoder.Spec (5.4s)
+✔ [18468/18570] Built OAI.NumberTheory.ABC.Polar.Repeat (4.2s)
+✔ [18470/18570] Built OAI.NumberTheory.ABC.Vanishing.Stability (12s)
+✔ [18472/18576] Built OAI.NumberTheory.ABC.Transport.ExpansionSpec (4.9s)
+✔ [18473/18576] Built OAI.NumberTheory.ABC.Witt.Energy (6.7s)
+✔ [18475/18576] Built OAI.NumberTheory.ABC.Split.Displacement (6.3s)
+✔ [18478/18576] Built OAI.NumberTheory.ABC.Assembly.Spec (5.3s)
+✔ [18480/18576] Built OAI.NumberTheory.ABC.Rational.ProbesArch (6.4s)
+✔ [18482/18576] Built OAI.NumberTheory.Transcendence.MatrixApprox.Factor (12s)
+✔ [18484/18578] Built OAI.NumberTheory.ABC.Split.Pairing (8.8s)
+✔ [18486/18590] Built OAI.NumberTheory.ABC.Decoder.Group (7.3s)
+✔ [18488/18610] Built OAI.NumberTheory.ABC.Rational.Agreement (9.5s)
+✔ [18490/18620] Built OAI.NumberTheory.ABC.Polar.DualPairing (8.2s)
+✔ [18492/18620] Built OAI.NumberTheory.ABC.Homogeneous (8.3s)
+✔ [18494/18620] Built OAI.RingTheory.AdditivePolynomial (7.1s)
+✔ [18495/18620] Built OAI.NumberTheory.ABC.Polar.Retraction (5.9s)
+⚠ [18496/18624] Built OAI.NumberTheory.Transcendence.Arith.Place.Product (11s)
+warning: OAI/NumberTheory/Transcendence/Arith/Place/Product.lean:100:2: `push Not` made no progress at `h✝`
+✔ [18500/18624] Built OAI.NumberTheory.ABC.Zero.Tangent (10s)
+✔ [18501/18624] Built OAI.NumberTheory.ABC.Assembly.Decode (8.2s)
+✔ [18502/18624] Built OAI.NumberTheory.ABC.Vanishing.Extract (12s)
+✔ [18503/18624] Built OAI.NumberTheory.ABC.Assembly.Network (5.9s)
+✔ [18508/18628] Built OAI.NumberTheory.ABC.Polar.Signs (9.5s)
+✔ [18510/18628] Built OAI.NumberTheory.ABC.Witt.Bounds (7.8s)
+✔ [18512/18628] Built OAI.NumberTheory.ABC.Transport.Good (6.4s)
+✔ [18513/18628] Built OAI.NumberTheory.ABC.Decoder.SlotDefs (5.9s)
+⚠ [18514/18628] Built OAI.NumberTheory.ABC.Decoder.PacketOption (5.2s)
+warning: OAI/NumberTheory/ABC/Decoder/PacketOption.lean:42:71: This simp argument is unused:
+  Polynomial.coeff_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [map_add, AddMonoidAlgebra.coeff_add, Finsupp.add_apply, hf, hg]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [18515/18628] Built OAI.NumberTheory.ABC.Split.Encode (8.6s)
+✔ [18516/18628] Built OAI.NumberTheory.ABC.Polar.LinearStatement (4.9s)
+✔ [18517/18628] Built OAI.NumberTheory.ABC.Rational.ProbesMain (8.9s)
+✔ [18522/18628] Built OAI.NumberTheory.ABC.Polar.LinearFold (5.7s)
+✔ [18526/18632] Built OAI.NumberTheory.ABC.Polar.LinearCube (7.9s)
+✔ [18527/18632] Built OAI.NumberTheory.ABC.Polar.DualPrimitives (6.1s)
+✔ [18528/18632] Built OAI.NumberTheory.ABC.Polar.RetractionDigit (7.8s)
+✔ [18529/18632] Built OAI.NumberTheory.ABC.Polar.RetractionAPI (7.1s)
+⚠ [18530/18632] Built OAI.NumberTheory.ABC.Polar.DualAction (9.6s)
+warning: OAI/NumberTheory/ABC/Polar/DualAction.lean:166:26: `Module.End.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : Mul F} [self : IsMulApplyEqComp F]
+    (f g : F) (x : α), (f * g) x = f (g x)
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M]
+    (f g : Module.End R M) (x : M), (f * g) x = f (g x)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+✔ [18536/18638] Built OAI.NumberTheory.ABC.Decoder.Ratio (6.9s)
+✔ [18538/18638] Built OAI.NumberTheory.ABC.Witt.TranslateBounds (5.0s)
+✔ [18540/18638] Built OAI.NumberTheory.ABC.Polar.RetractionExtend (10s)
+✔ [18541/18638] Built OAI.NumberTheory.ABC.Witt.JetInverse (6.2s)
+✔ [18542/18638] Built OAI.NumberTheory.ABC.Count.PullBounds (7.1s)
+✔ [18546/18638] Built OAI.NumberTheory.ABC.Transport.Ride (5.7s)
+✔ [18547/18638] Built OAI.NumberTheory.Transcendence.Arith.Gauge.NFLaws (11s)
+✔ [18550/18638] Built OAI.NumberTheory.ABC.Assembly.Split (6.7s)
+✔ [18552/18638] Built OAI.NumberTheory.ABC.Decoder.Slot (6.0s)
+✔ [18554/18638] Built OAI.NumberTheory.ABC.Vanishing.Bounds (10s)
+✔ [18556/18640] Built OAI.NumberTheory.ABC.Residual.Budget (8.7s)
+✔ [18557/18640] Built OAI.NumberTheory.ABC.Polar.DualPull (9.7s)
+✔ [18560/18652] Built OAI.NumberTheory.ABC.Decoder.OrbitNormal (6.4s)
+✔ [18561/18652] Built OAI.NumberTheory.ABC.Witt.Expand (9.6s)
+✔ [18563/18652] Built OAI.NumberTheory.ABC.Polar.LinearLaplacian (6.1s)
+✔ [18566/18652] Built OAI.NumberTheory.ABC.Decoder.Parameter (6.3s)
+✔ [18568/18652] Built OAI.NumberTheory.ABC.Decoder.Orbit (7.8s)
+✔ [18569/18652] Built OAI.NumberTheory.Transcendence.Shared.Matrix.BlockUnitriangular (8.1s)
+✔ [18572/18654] Built OAI.NumberTheory.ABC.Decoder.PacketCartier (6.9s)
+✔ [18574/18658] Built OAI.NumberTheory.ABC.Polar.RetractionDilate (9.6s)
+✔ [18576/18658] Built OAI.NumberTheory.ABC.Decoder.Block (6.5s)
+✔ [18578/18658] Built OAI.NumberTheory.ABC.Count.Recipe (8.1s)
+⚠ [18580/18658] Built OAI.NumberTheory.ABC.Polar.DualWittAction (9.4s)
+warning: OAI/NumberTheory/ABC/Polar/DualWittAction.lean:100:6: `Module.End.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : Mul F} [self : IsMulApplyEqComp F]
+    (f g : F) (x : α), (f * g) x = f (g x)
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M]
+    (f g : Module.End R M) (x : M), (f * g) x = f (g x)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+warning: OAI/NumberTheory/ABC/Polar/DualWittAction.lean:100:28: `Module.End.mul_apply` has been deprecated: Use `mul_apply_eq_comp` instead
+
+Note: The updated constant has a different type:
+  ∀ {F : Type u_1} {α : outParam (Type u_2)} {inst : FunLike F α α} {inst_1 : Mul F} [self : IsMulApplyEqComp F]
+    (f g : F) (x : α), (f * g) x = f (g x)
+instead of
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : Module R M]
+    (f g : Module.End R M) (x : M), (f * g) x = f (g x)
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.mul_apply` to `mul_apply_eq_comp x`).
+✔ [18582/18666] Built OAI.NumberTheory.ABC.Transport.Shuttle (7.9s)
+✔ [18583/18666] Built OAI.NumberTheory.ABC.Rational.Split (9.4s)
+✔ [18586/18670] Built OAI.NumberTheory.ABC.Decoder.Count (8.8s)
+✔ [18587/18670] Built OAI.NumberTheory.ABC.Decoder.OrbitWeights (7.6s)
+✔ [18590/18670] Built OAI.NumberTheory.ABC.Rational.ResidualBounds (7.8s)
+✔ [18592/18670] Built OAI.NumberTheory.ABC.Vanishing.Target (8.3s)
+✔ [18594/18670] Built OAI.NumberTheory.ABC.Assembly.Assemble (9.7s)
+✔ [18596/18678] Built OAI.NumberTheory.ABC.Rational.Transfer (10s)
+✔ [18598/18678] Built OAI.NumberTheory.ABC.Zero.Eliminate (12s)
+✔ [18600/18678] Built OAI.NumberTheory.ABC.Decoder.PacketFrame (6.6s)
+✔ [18602/18682] Built OAI.NumberTheory.ABC.Polar.LinearPotential (8.3s)
+✔ [18604/18684] Built OAI.NumberTheory.Transcendence.Shared.Matrix.UnitriangularGrowth (6.8s)
+✔ [18605/18684] Built OAI.NumberTheory.ABC.Polar.RetractionSlot (7.5s)
+✔ [18608/18692] Built OAI.NumberTheory.ABC.Transport.ExpansionSchedule (4.8s)
+✔ [18610/18704] Built OAI.NumberTheory.Transcendence.MatrixApprox.PiKronecker (13s)
+✔ [18612/18704] Built OAI.NumberTheory.ABC.Transport.HermiteSpec (5.3s)
+✔ [18614/18726] Built OAI.NumberTheory.ABC.Rational.Residual (5.7s)
+✔ [18616/18726] Built OAI.NumberTheory.ABC.Transport.BoxArithmetic (8.9s)
+✔ [18618/18748] Built OAI.NumberTheory.ABC.Assembly.NetworkProof (6.9s)
+✔ [18620/18748] Built OAI.NumberTheory.ABC.Transport.BoxWord (6.7s)
+✔ [18622/18748] Built OAI.NumberTheory.ABC.Count.Main (8.8s)
+✔ [18624/18766] Built OAI.NumberTheory.ABC.Polar.DualPush (9.5s)
+✔ [18626/18770] Built OAI.NumberTheory.ABC.Zero.Main (7.1s)
+✔ [18628/18770] Built OAI.NumberTheory.Transcendence.Drive.AGL (10s)
+✔ [18630/18770] Built OAI.NumberTheory.ABC.Decoder.PacketConstruct (8.1s)
+✔ [18632/18772] Built OAI.NumberTheory.ABC.Polar.LinearRecurrence (7.6s)
+✔ [18634/18772] Built OAI.NumberTheory.ABC.Decoder.OrbitProof (10s)
+✔ [18636/18772] Built OAI.NumberTheory.Transcendence.Hermite (6.5s)
+✔ [18638/18772] Built OAI.NumberTheory.Transcendence.Tensor.Layout (5.7s)
+✔ [18640/18772] Built OAI.NumberTheory.ABC.Cost.Tail (6.3s)
+✔ [18641/18772] Built OAI.NumberTheory.ABC.ScaleLogs (6.2s)
+✔ [18642/18772] Built OAI.NumberTheory.ABC.Cost.ProbeRank (7.3s)
+✔ [18643/18774] Built OAI.NumberTheory.ABC.Polar.RetractionTriangular (9.2s)
+✔ [18648/18774] Built OAI.NumberTheory.Transcendence.AGL.Basic (4.2s)
+✔ [18650/18774] Built OAI.NumberTheory.Transcendence.Shared.GaussianAbsolute (7.6s)
+✔ [18652/18778] Built OAI.NumberTheory.ABC.Cost.LogCard (5.4s)
+✔ [18654/18782] Built OAI.NumberTheory.ABC.Decoder.Inflate (8.7s)
+✔ [18656/18786] Built OAI.NumberTheory.ABC.Transport.BoxDilation (8.6s)
+✔ [18658/18786] Built OAI.NumberTheory.ABC.Rational.Reduction (7.5s)
+✔ [18660/18800] Built OAI.NumberTheory.ABC.Cost.FocusAct (4.1s)
+✔ [18662/18800] Built OAI.NumberTheory.ABC.Polar.LinearReduction (6.5s)
+⚠ [18664/18844] Built OAI.NumberTheory.ABC.Decoder.PacketLine (7.4s)
+warning: OAI/NumberTheory/ABC/Decoder/PacketLine.lean:148:27: `Polynomial.coeff_smul` has been deprecated: Use `AddMonoidAlgebra.coeff_smul_apply` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] {A : Type u_8} [inst_1 : SMulZeroClass A R] (a : A)
+    (x : AddMonoidAlgebra R M) (m : M), (a • x).coeff m = a • x.coeff m
+instead of
+  ∀ {R : Type u} {S : Type v} [inst : Semiring R] [inst_1 : SMulZeroClass S R] (r : S) (p : Polynomial R) (n : ℕ),
+    (r • p).coeff n = r • p.coeff n
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.coeff_smul` to `AddMonoidAlgebra.coeff_smul_apply x`).
+✔ [18666/18854] Built OAI.NumberTheory.ABC.Polar.DualTransfer (10s)
+✔ [18668/18854] Built OAI.NumberTheory.Transcendence.Tensor.Layout.Basic (5.2s)
+✔ [18670/18854] Built OAI.NumberTheory.ABC.Polar.LinearSquare (8.2s)
+✔ [18672/18854] Built OAI.NumberTheory.ABC.Transport.ExpansionScheduleProof (13s)
+✔ [18674/18854] Built OAI.NumberTheory.ABC.Transport.HermiteMatrix (8.1s)
+✔ [18676/18854] Built OAI.NumberTheory.Transcendence.Tensor.Price (6.1s)
+✔ [18678/18854] Built OAI.NumberTheory.Transcendence.Arith.Geometry.Mahler (5.9s)
+✔ [18679/18854] Built OAI.NumberTheory.Transcendence.Arith.Geometry.MinimaBasic (7.4s)
+✔ [18680/18854] Built OAI.NumberTheory.ABC.Decoder.JetDecode (8.1s)
+✔ [18681/18854] Built OAI.NumberTheory.ABC.Cost.DataBasic (8.6s)
+✔ [18686/18858] Built OAI.NumberTheory.ABC.Decoder.PacketRealize (5.4s)
+✔ [18687/18858] Built OAI.NumberTheory.ABC.Cost.MarkedTensor (4.9s)
+✔ [18690/18858] Built OAI.NumberTheory.Transcendence.Shared.ZariskiCurve (7.1s)
+✔ [18692/18858] Built OAI.NumberTheory.ABC.Polar.Linear (5.8s)
+✔ [18694/18858] Built OAI.NumberTheory.Transcendence.Arith.Geometry.Transfer (7.3s)
+✔ [18696/18858] Built OAI.NumberTheory.Transcendence.Tensor.Layout.Restrictions (8.6s)
+✔ [18698/18872] Built OAI.NumberTheory.Transcendence.Arith.Gauge.Operations (12s)
+✔ [18700/18872] Built OAI.NumberTheory.ABC.Transport.HermiteHeight (7.4s)
+✔ [18701/18876] Built OAI.NumberTheory.ABC.Cost.FocusDefs (3.5s)
+✔ [18702/18876] Built OAI.NumberTheory.Transcendence.Arith.Place.Budget (11s)
+✔ [18706/18882] Built OAI.NumberTheory.Transcendence.Tensor.Robust.Spec (8.1s)
+✔ [18708/18882] Built OAI.NumberTheory.ABC.Transport.ExpansionPath (11s)
+⚠ [18710/18896] Built OAI.NumberTheory.Transcendence.Arith.Place.Infinity (14s)
+warning: OAI/NumberTheory/Transcendence/Arith/Place/Infinity.lean:33:45: `NumberField.InfinitePlace.Completion.equiv` has been deprecated: `v.Completion` is now an abbreviation for `v.1.Completion`
+✔ [18712/18896] Built OAI.NumberTheory.Transcendence.Tensor.WireGeometry.Defs (8.1s)
+✔ [18714/18898] Built OAI.NumberTheory.ABC.Polar (5.7s)
+✔ [18716/18898] Built OAI.NumberTheory.Transcendence.Shared.PowerSpan (6.9s)
+✔ [18717/18898] Built OAI.NumberTheory.ABC.Transport.HermiteLeakage (12s)
+✔ [18720/18898] Built OAI.NumberTheory.Transcendence.Arith.Geometry.Lattice (9.9s)
+✔ [18722/18908] Built OAI.NumberTheory.Transcendence.AGL.Tile (18s)
+✔ [18724/18908] Built OAI.NumberTheory.ABC.Decoder.Transfer (10s)
+✔ [18726/18916] Built OAI.NumberTheory.Transcendence.Tensor.SensorTwo.Spec (13s)
+✔ [18728/18920] Built OAI.NumberTheory.Transcendence.Basic (7.9s)
+✔ [18729/18920] Built OAI.NumberTheory.Transcendence.Schanuel.TensorPrice.Tensor (12s)
+✔ [18732/18928] Built OAI.NumberTheory.Transcendence.Tensor.Tropical.Separation (12s)
+✔ [18734/18944] Built OAI.NumberTheory.Transcendence.Tensor.WireGeometry.LogPrice (9.0s)
+✔ [18736/18944] Built OAI.NumberTheory.Transcendence.Tensor.Price.Basic (14s)
+✔ [18738/18944] Built OAI.NumberTheory.Transcendence.Shared.SpectralBooks.Sector (12s)
+✔ [18739/18944] Built OAI.NumberTheory.ABC.Transport.BoxBoundary (10s)
+✔ [18740/18944] Built OAI.NumberTheory.ABC.Transport.HermiteMain (10s)
+⚠ [18744/18954] Built OAI.NumberTheory.Transcendence.Schanuel.CAT.Basic (14s)
+warning: OAI/NumberTheory/Transcendence/Schanuel/CAT/Basic.lean:232:13: `unitInterval.one_minus_nonneg` has been deprecated: Use `unitInterval.one_sub_nonneg` instead
+
+Hint: Replace the deprecated name:
+  u̵n̵i̵t̵I̵n̵t̵e̵r̵v̵a̵l̵.̵o̵n̵e̵_̵m̵i̵n̵u̵s̵_̵n̵o̵n̵n̵e̵g̵u̲n̲i̲t̲I̲n̲t̲e̲r̲v̲a̲l̲.̲o̲n̲e̲_̲s̲u̲b̲_̲n̲o̲n̲n̲e̲g̲
+warning: OAI/NumberTheory/Transcendence/Schanuel/CAT/Basic.lean:293:13: `unitInterval.one_minus_nonneg` has been deprecated: Use `unitInterval.one_sub_nonneg` instead
+
+Hint: Replace the deprecated name:
+  u̵n̵i̵t̵I̵n̵t̵e̵r̵v̵a̵l̵.̵o̵n̵e̵_̵m̵i̵n̵u̵s̵_̵n̵o̵n̵n̵e̵g̵u̲n̲i̲t̲I̲n̲t̲e̲r̲v̲a̲l̲.̲o̲n̲e̲_̲s̲u̲b̲_̲n̲o̲n̲n̲e̲g̲
+✔ [18746/18954] Built OAI.NumberTheory.ABC.Decoder.Robust (12s)
+✔ [18748/18958] Built OAI.NumberTheory.Transcendence.Tensor.SensorTwo.FlatSpec (10s)
+✔ [18750/18960] Built OAI.NumberTheory.Transcendence.Arith.Gauge.Exact (20s)
+✔ [18752/18966] Built OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.FiniteGeneration (7.8s)
+✔ [18754/18978] Built OAI.NumberTheory.Transcendence.Tensor.Price.Power (9.0s)
+✔ [18756/18978] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.Map (6.0s)
+✔ [18758/18978] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.Scale (4.8s)
+✔ [18760/18986] Built OAI.NumberTheory.ABC.Transport.BoxMain (10s)
+✔ [18762/18986] Built OAI.NumberTheory.ABC.Decoder.Main (7.3s)
+✔ [18763/18986] Built OAI.NumberTheory.Transcendence.Tensor.Tropical.Object (16s)
+⚠ [18765/18986] Built OAI.NumberTheory.Transcendence.Arith.Geometry.Count (21s)
+warning: OAI/NumberTheory/Transcendence/Arith/Geometry/Count.lean:464:13: `ENNReal.tsum_le_tsum` has been deprecated: Use `tsum_le_tsum` instead
+
+Note: The updated constant has a different type:
+  ∀ {ι : Type u_1} {α : Type u_3} [inst : AddCommMonoid α] [inst_1 : CompleteLattice α] [CanonicallyOrderedAdd α]
+    [inst_3 : TopologicalSpace α] [SupConvergenceClass α] {f g : ι → α} [IsOrderedAddMonoid α] [OrderClosedTopology α],
+    f ≤ g → ∑' (a : ι), f a ≤ ∑' (a : ι), g a
+instead of
+  ∀ {α : Type u_1} {f g : α → ℝ≥0∞}, (∀ (a : α), f a ≤ g a) → ∑' (a : α), f a ≤ ∑' (a : α), g a
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.tsum_le_tsum` to `tsum_le_tsum x`).
+warning: OAI/NumberTheory/Transcendence/Arith/Geometry/Count.lean:478:13: `ENNReal.tsum_le_tsum` has been deprecated: Use `tsum_le_tsum` instead
+
+Note: The updated constant has a different type:
+  ∀ {ι : Type u_1} {α : Type u_3} [inst : AddCommMonoid α] [inst_1 : CompleteLattice α] [CanonicallyOrderedAdd α]
+    [inst_3 : TopologicalSpace α] [SupConvergenceClass α] {f g : ι → α} [IsOrderedAddMonoid α] [OrderClosedTopology α],
+    f ≤ g → ∑' (a : ι), f a ≤ ∑' (a : ι), g a
+instead of
+  ∀ {α : Type u_1} {f g : α → ℝ≥0∞}, (∀ (a : α), f a ≤ g a) → ∑' (a : α), f a ≤ ∑' (a : α), g a
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.tsum_le_tsum` to `tsum_le_tsum x`).
+✔ [18768/18986] Built OAI.NumberTheory.Transcendence.Tensor.WireGeometry.Realize (11s)
+✔ [18770/18986] Built OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.Local (13s)
+✔ [18772/18986] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.DSL (6.5s)
+✔ [18774/18986] Built OAI.NumberTheory.Transcendence.Schanuel.Cube.Grid (13s)
+✔ [18776/18986] Built OAI.NumberTheory.Transcendence.Tensor.Flat.Defs (9.7s)
+⚠ [18778/18986] Built OAI.NumberTheory.Transcendence.Tensor.Dual.Separation (17s)
+warning: OAI/NumberTheory/Transcendence/Tensor/Dual/Separation.lean:214:15: The instance assumption `[Arith.TransferLaws]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Arith.TransferLaws := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Dual/Separation.lean:278:15: The instance assumption `[Arith.TransferLaws]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Arith.TransferLaws := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+✔ [18779/18986] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchCrossing (4.3s)
+✔ [18781/19002] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchLocal (3.8s)
+✔ [18784/19002] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.Disk (3.3s)
+✔ [18786/19002] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.Near (4.0s)
+✔ [18788/19008] Built OAI.NumberTheory.Transcendence.Arith.Geometry.Transference (30s)
+✔ [18790/19010] Built OAI.NumberTheory.Transcendence.Shared.SpectralBooks.Rigidity (27s)
+✔ [18792/19010] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorSpec (4.9s)
+✔ [18794/19016] Built OAI.NumberTheory.ABC.Transport.ExpansionMain (5.6s)
+✔ [18796/19018] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.Soup (5.7s)
+✔ [18798/19022] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.GrammarSocket (5.6s)
+✔ [18800/19030] Built OAI.NumberTheory.Transcendence.Tensor.Price.Sums (8.9s)
+✔ [18802/19030] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchSpec (4.9s)
+✔ [18804/19030] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.DiskBasic (7.2s)
+✔ [18805/19030] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.BoundCore (6.0s)
+✔ [18806/19030] Built OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Defs (9.3s)
+✔ [18807/19030] Built OAI.NumberTheory.Transcendence.Tensor.Tropical.Simulation (11s)
+✔ [18812/19030] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.GrammarKnit (6.3s)
+✔ [18813/19030] Built OAI.NumberTheory.ABC.Cost.Scene (10s)
+✔ [18814/19030] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.Clip (11s)
+✔ [18815/19030] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.DSLLogic (11s)
+✔ [18816/19030] Built OAI.NumberTheory.ABC.Assembly.Reduction (9.2s)
+✔ [18817/19030] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.SoupFast (8.9s)
+✔ [18818/19030] Built OAI.NumberTheory.Transcendence.Schanuel.Cube.Displacement (14s)
+✔ [18819/19030] Built OAI.NumberTheory.Transcendence.Tensor.WireGeometry.Comparison (11s)
+✔ [18820/19030] Built OAI.NumberTheory.Transcendence.Shared.Batcher (14s)
+✔ [18827/19030] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.DiskCable (7.8s)
+⚠ [18832/19030] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.DiskSpec (6.1s)
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/DiskSpec.lean:28:8: The instance assumption `[SparseGenus]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : SparseGenus := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+✔ [18833/19030] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.DiskWindow (7.0s)
+✔ [18834/19030] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.Jobs (10s)
+✔ [18835/19030] Built OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.Signs (13s)
+✔ [18836/19030] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.Bound (9.6s)
+✔ [18837/19030] Built OAI.NumberTheory.ABC.Cost.Bonus (8.8s)
+✔ [18839/19030] Built OAI.NumberTheory.Transcendence.Tensor.Flat.Geometry (22s)
+✔ [18846/19040] Built OAI.NumberTheory.Transcendence.Tensor.Dual.Symmetric (12s)
+✔ [18848/19046] Built OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Basic (10s)
+✔ [18850/19046] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.GrammarSpec (4.8s)
+✔ [18852/19046] Built OAI.NumberTheory.Transcendence.Tensor.Flat.Profile (18s)
+✔ [18854/19048] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.Host (3.9s)
+✔ [18855/19048] Built OAI.NumberTheory.ABC.Cost.Stack (7.3s)
+✔ [18856/19048] Built OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Soft (13s)
+✔ [18857/19048] Built OAI.NumberTheory.ExtendedRiemannHypothesis.Price.ProductFormula (11s)
+✔ [18861/19048] Built OAI.NumberTheory.Transcendence.Tensor.Tropical.Trajectory (14s)
+✔ [18863/19048] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.DiskEuler (15s)
+✔ [18865/19048] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.DSLLift (7.0s)
+⚠ [18866/19048] Built OAI.NumberTheory.Transcendence.Arith.Place.Approx (52s)
+warning: OAI/NumberTheory/Transcendence/Arith/Place/Approx.lean:268:4: `FractionalIdeal.count_coe` has been deprecated: Use `FractionalIdeal.count_coeIdeal` instead
+
+Hint: Replace the deprecated name:
+  count_coeI̲d̲e̲a̲l̲
+warning: OAI/NumberTheory/Transcendence/Arith/Place/Approx.lean:278:4: `FractionalIdeal.spanSingleton_mul_spanSingleton` has been deprecated: use `map_mul`
+✔ [18867/19048] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.GrammarProject (9.1s)
+✔ [18868/19048] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchNetwork (8.8s)
+✔ [18869/19048] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.MesoSpec (5.7s)
+✔ [18870/19048] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.Final (5.1s)
+✔ [18871/19048] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.DSLArithmetic (10s)
+✔ [18872/19048] Built OAI.NumberTheory.ABC.Cost.Geometry (10s)
+✔ [18874/19048] Built OAI.NumberTheory.ABC.Cost.MarkedTools (10s)
+✔ [18884/19048] Built OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Restrict (11s)
+✔ [18885/19048] Built OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Height.Spec (7.0s)
+✔ [18886/19048] Built OAI.NumberTheory.Transcendence.Tensor.Price.Width (12s)
+✔ [18887/19048] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.HostNetwork (9.2s)
+✔ [18888/19048] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.DiskRouting (14s)
+✔ [18894/19056] Built OAI.NumberTheory.ABC.Cost.StackBoundInterface (10s)
+✔ [18895/19056] Built OAI.NumberTheory.Transcendence.Schanuel.ThermalPrice.Defs (10s)
+✔ [18896/19056] Built OAI.NumberTheory.Transcendence.PeriodRelations.Score.Basic (11s)
+✔ [18900/19066] Built OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Sum (10s)
+⚠ [18901/19066] Built OAI.NumberTheory.Transcendence.Schanuel.TensorPrice.Basic (13s)
+warning: OAI/NumberTheory/Transcendence/Schanuel/TensorPrice/Basic.lean:429:6: The instance assumption `[Laws]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Laws := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Schanuel/TensorPrice/Basic.lean:436:6: The instance assumption `[Laws]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Laws := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Schanuel/TensorPrice/Basic.lean:478:6: The instance assumption `[Laws]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Laws := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Schanuel/TensorPrice/Basic.lean:492:6: The instance assumption `[Laws]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Laws := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+✔ [18903/19066] Built OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Height.ArchOnly (7.1s)
+✔ [18906/19066] Built OAI.NumberTheory.ABC.HeightPrice.Spec (7.6s)
+✔ [18907/19066] Built OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Arch (8.8s)
+✔ [18909/19066] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.HostCodec (4.5s)
+✔ [18910/19066] Built OAI.NumberTheory.ABC.Cost.UpperDefs (10s)
+✔ [18914/19068] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.SocketCharge (6.2s)
+✔ [18916/19076] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchDecoder (7.8s)
+⚠ [18917/19076] Built OAI.NumberTheory.Transcendence.Tensor.Tropical.Laws (11s)
+warning: OAI/NumberTheory/Transcendence/Tensor/Tropical/Laws.lean:305:6: The instance assumption `[PriceGeometry]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : PriceGeometry := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Tropical/Laws.lean:342:6: The instance assumption `[PriceGeometry]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : PriceGeometry := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Tropical/Laws.lean:364:4: The instance assumption `[PriceGeometry]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : PriceGeometry := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Tropical/Laws.lean:383:4: The instance assumption `[PriceGeometry]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : PriceGeometry := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Tropical/Laws.lean:401:6: The instance assumption `[PriceGeometry]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : PriceGeometry := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Tropical/Laws.lean:401:6: The instance assumption `[MetricResults]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : MetricResults := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Tropical/Laws.lean:458:6: The instance assumption `[PriceGeometry]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : PriceGeometry := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Tropical/Laws.lean:458:6: The instance assumption `[MetricResults]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : MetricResults := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Tropical/Laws.lean:482:8: The instance assumption `[PriceGeometry]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : PriceGeometry := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Tropical/Laws.lean:482:8: The instance assumption `[MetricResults]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : MetricResults := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+✔ [18918/19076] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.GrammarZipper (9.5s)
+⚠ [18919/19076] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.HostCargo (8.4s)
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostCargo.lean:5:0: 'Mathlib.Data.Prod.Lex' has been deprecated: please replace this import by
+
+import Mathlib.Order.Prod.Lex.Basic
+✔ [18920/19076] Built OAI.NumberTheory.Transcendence.Schanuel.ThermalPrice.Move (8.2s)
+⚠ [18923/19076] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.DiskPanel (12s)
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/DiskPanel.lean:301:15: The instance assumption `[HasNames]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : HasNames := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+✔ [18928/19076] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.DSLRealize (8.2s)
+✔ [18929/19076] Built OAI.NumberTheory.Transcendence.Tensor.Flat.Mask (9.0s)
+✔ [18931/19076] Built OAI.NumberTheory.Transcendence.Schanuel.ThermalPrice.Operator (10s)
+✔ [18932/19076] Built OAI.NumberTheory.ABC.Cost.Switch (9.1s)
+✔ [18935/19076] Built OAI.NumberTheory.Transcendence.PeriodRelations.Score.Sectors (11s)
+✔ [18938/19076] Built OAI.NumberTheory.ABC.Cost.FocusSpec (6.2s)
+✔ [18939/19076] Built OAI.NumberTheory.ABC.Cost.TailSpec (7.2s)
+✔ [18942/19078] Built OAI.NumberTheory.ABC.Cost.MarkedSpec (8.2s)
+✔ [18944/19082] Built OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.Span (11s)
+⚠ [18946/19082] Built OAI.NumberTheory.Transcendence.Arith.Gauge.Minkowski (16s)
+warning: OAI/NumberTheory/Transcendence/Arith/Gauge/Minkowski.lean:66:61: `coe_nnnorm` has been deprecated: Use `coe_nnNorm` instead
+
+Hint: Replace the deprecated name:
+  coe_nnn̵N̲orm
+✔ [18947/19082] Built OAI.NumberTheory.ABC.Cost.FinalSelect (6.0s)
+✔ [18949/19082] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.SoupCalculus (5.9s)
+✔ [18952/19088] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.PhaseALoom (7.2s)
+⚠ [18953/19088] Built OAI.NumberTheory.Transcendence.Schanuel.Cube.Geodesic (12s)
+warning: OAI/NumberTheory/Transcendence/Schanuel/Cube/Geodesic.lean:29:6: The instance assumption `[Laws]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Laws := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Schanuel/Cube/Geodesic.lean:250:14: The instance assumption `[Laws]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Laws := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Schanuel/Cube/Geodesic.lean:255:6: The instance assumption `[Laws]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Laws := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Schanuel/Cube/Geodesic.lean:261:8: The instance assumption `[Laws]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Laws := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Schanuel/Cube/Geodesic.lean:283:14: The instance assumption `[Laws]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Laws := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Schanuel/Cube/Geodesic.lean:304:8: The instance assumption `[Laws]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Laws := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Schanuel/Cube/Geodesic.lean:317:8: The instance assumption `[Laws]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Laws := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+✔ [18956/19090] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchCut (8.5s)
+✔ [18958/19090] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.PhaseBProfile (9.8s)
+✔ [18959/19094] Built OAI.NumberTheory.Transcendence.Schanuel.TensorPrice.Duality (13s)
+✔ [18962/19094] Built OAI.NumberTheory.Transcendence.Schanuel.ThermalPrice.Height (7.8s)
+✔ [18963/19096] Built OAI.NumberTheory.ABC.Cost.RestoreSpec (5.5s)
+✔ [18966/19096] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.DSLGrid (8.1s)
+⚠ [18968/19098] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.GrammarReplace (11s)
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarReplace.lean:143:8: The instance assumption `[HasOpenLift]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : HasOpenLift := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarReplace.lean:218:8: The instance assumption `[HasOpenLift]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : HasOpenLift := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarReplace.lean:364:8: The instance assumption `[HasOpenLift]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : HasOpenLift := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarReplace.lean:416:8: The instance assumption `[SparseGenus]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : SparseGenus := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+✔ [18970/19098] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.HostPacket (10s)
+✔ [18972/19098] Built OAI.NumberTheory.Transcendence.Schanuel.Cube.Basic (7.7s)
+✔ [18973/19098] Built OAI.NumberTheory.ABC.Cost.Copy (8.2s)
+✔ [18976/19098] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorProgress (7.2s)
+✔ [18978/19106] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorTree (8.3s)
+⚠ [18980/19106] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.PhaseASpeed (5.4s)
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseASpeed.lean:138:8: The instance assumption `[HasMeso]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : HasMeso := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+⚠ [18981/19106] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorGraded (4.9s)
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorGraded.lean:246:8: The instance assumption `[Numeric]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Numeric := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorGraded.lean:253:8: The instance assumption `[Numeric]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Numeric := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorGraded.lean:257:8: The instance assumption `[Numeric]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Numeric := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorGraded.lean:261:8: The instance assumption `[Numeric]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Numeric := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorGraded.lean:265:8: The instance assumption `[Numeric]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Numeric := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorGraded.lean:269:8: The instance assumption `[Numeric]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Numeric := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+✔ [18982/19106] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.PhaseABus (6.8s)
+✔ [18986/19106] Built OAI.NumberTheory.ABC.Cost.FinalNumbers (10s)
+✔ [18987/19106] Built OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Height.Arithmetic (10s)
+✔ [18990/19116] Built OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.Obstruction (6.6s)
+✔ [18991/19116] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.PhaseBSlabs (5.8s)
+✔ [18993/19116] Built OAI.NumberTheory.Transcendence.Tensor.Robust.TargetPrice (6.2s)
+✔ [18996/19120] Built OAI.NumberTheory.Transcendence.Tensor.Flat.Upgrade (15s)
+✔ [18998/19120] Built OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.Powers (12s)
+✔ [19000/19120] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorBlock (6.2s)
+✔ [19001/19120] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorNumeric (3.7s)
+✔ [19002/19120] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.HostVerify (8.0s)
+✔ [19006/19120] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchPolygon (10s)
+✔ [19008/19120] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.PhaseALoomHost (6.2s)
+✔ [19010/19130] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorDecision (7.9s)
+✔ [19012/19130] Built OAI.NumberTheory.Transcendence.Tensor.Robust.AmplifierSpec (7.4s)
+⚠ [19014/19138] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.GrammarReset (11s)
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarReset.lean:311:8: The instance assumption `[HasPanelCert]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : HasPanelCert := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+✔ [19016/19138] Built OAI.NumberTheory.Transcendence.Schanuel.TensorPrice.Composition (13s)
+⚠ [19018/19138] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.PhaseAWeave (6.8s)
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseAWeave.lean:306:8: The instance assumption `[SparseGenus]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : SparseGenus := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseAWeave.lean:315:8: The instance assumption `[SparseGenus]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : SparseGenus := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+⚠ [19019/19138] Built OAI.NumberTheory.Transcendence.Schanuel.Cube.Plane (11s)
+warning: OAI/NumberTheory/Transcendence/Schanuel/Cube/Plane.lean:45:6: The instance assumption `[Laws]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Laws := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Schanuel/Cube/Plane.lean:66:14: The instance assumption `[Laws]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Laws := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Schanuel/Cube/Plane.lean:76:14: The instance assumption `[Laws]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Laws := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Schanuel/Cube/Plane.lean:84:14: The instance assumption `[Laws]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Laws := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Schanuel/Cube/Plane.lean:99:6: The instance assumption `[Laws]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Laws := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Schanuel/Cube/Plane.lean:102:6: The instance assumption `[Laws]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Laws := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Schanuel/Cube/Plane.lean:121:14: The instance assumption `[Laws]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Laws := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Schanuel/Cube/Plane.lean:145:6: The instance assumption `[Laws]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Laws := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+✔ [19022/19138] Built OAI.NumberTheory.Transcendence.Tensor.Robust.BlockSpec (5.5s)
+✔ [19024/19138] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.PhaseBRows (6.6s)
+✔ [19025/19138] Built OAI.NumberTheory.ABC.Cost.FinalAssembly (8.5s)
+✔ [19028/19138] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchInitial (4.7s)
+✔ [19029/19138] Built OAI.NumberTheory.ExtendedRiemannHypothesis.Price.HeightProfile (8.8s)
+⚠ [19032/19138] Built OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.Expansion (8.3s)
+warning: OAI/NumberTheory/Transcendence/Schanuel/TensorHeight/Expansion.lean:106:6: The instance assumption `[Laws]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Laws := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Schanuel/TensorHeight/Expansion.lean:142:8: The instance assumption `[Laws]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Laws := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+✔ [19034/19138] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorRound (5.8s)
+✔ [19036/19142] Built OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Height.Amp (10s)
+✔ [19038/19142] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchUncross (8.2s)
+✔ [19039/19142] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.HostSimulate (9.0s)
+✔ [19041/19142] Built OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.Weights (10s)
+⚠ [19044/19142] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.PhaseA (6.2s)
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseA.lean:93:8: The instance assumption `[SparseGenus]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : SparseGenus := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseA.lean:125:8: The instance assumption `[SparseGenus]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : SparseGenus := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseA.lean:125:8: The instance assumption `[HasMeso]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : HasMeso := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseA.lean:138:15: The instance assumption `[SparseGenus]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : SparseGenus := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseA.lean:138:15: The instance assumption `[HasMeso]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : HasMeso := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+✔ [19046/19142] Built OAI.NumberTheory.Transcendence.Tensor.Robust.Routes (7.1s)
+✔ [19048/19142] Built OAI.NumberTheory.Transcendence.Shared.Compound (9.7s)
+✔ [19050/19146] Built OAI.NumberTheory.ExtendedRiemannHypothesis.Price.IRes (3.3s)
+✔ [19051/19156] Built OAI.NumberTheory.Transcendence.Tensor.WireGeometry.Kirsz (9.6s)
+✔ [19054/19156] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorConstruction (5.6s)
+⚠ [19056/19162] Built OAI.NumberTheory.Transcendence.Schanuel.TensorPrice.Menu (10s)
+warning: OAI/NumberTheory/Transcendence/Schanuel/TensorPrice/Menu.lean:348:6: The instance assumption `[Laws]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Laws := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Schanuel/TensorPrice/Menu.lean:371:6: The instance assumption `[Laws]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Laws := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+⚠ [19058/19162] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.GrammarExpand (11s)
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarExpand.lean:439:8: The instance assumption `[HasOpenLift]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : HasOpenLift := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarExpand.lean:540:8: The instance assumption `[HasOpenLift]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : HasOpenLift := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+⚠ [19060/19168] Built OAI.NumberTheory.Transcendence.Schanuel.Cube.Scaffold (11s)
+warning: OAI/NumberTheory/Transcendence/Schanuel/Cube/Scaffold.lean:120:6: The instance assumption `[Laws]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Laws := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Schanuel/Cube/Scaffold.lean:127:6: The instance assumption `[Laws]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Laws := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Schanuel/Cube/Scaffold.lean:133:6: The instance assumption `[Laws]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Laws := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Schanuel/Cube/Scaffold.lean:142:6: The instance assumption `[Laws]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Laws := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Schanuel/Cube/Scaffold.lean:185:6: The instance assumption `[Laws]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Laws := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Schanuel/Cube/Scaffold.lean:197:6: The instance assumption `[Laws]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Laws := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Schanuel/Cube/Scaffold.lean:212:7: The instance assumption `[Laws]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Laws := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Schanuel/Cube/Scaffold.lean:233:6: The instance assumption `[Laws]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Laws := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Schanuel/Cube/Scaffold.lean:245:6: The instance assumption `[Laws]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Laws := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Schanuel/Cube/Scaffold.lean:287:6: The instance assumption `[Laws]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Laws := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Schanuel/Cube/Scaffold.lean:317:6: The instance assumption `[Laws]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Laws := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+✔ [19062/19168] Built OAI.NumberTheory.ExtendedRiemannHypothesis.Price.View.Defs (3.8s)
+✔ [19064/19168] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.PhaseBOutput (8.0s)
+✔ [19066/19168] Built OAI.NumberTheory.Transcendence.Tensor.Robust.Table (9.8s)
+⚠ [19068/19168] Built OAI.NumberTheory.Transcendence.Tensor.Tropical.Block (11s)
+warning: OAI/NumberTheory/Transcendence/Tensor/Tropical/Block.lean:55:6: The instance assumption `[PriceGeometry]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : PriceGeometry := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Tropical/Block.lean:66:6: The instance assumption `[PriceGeometry]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : PriceGeometry := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Tropical/Block.lean:66:6: The instance assumption `[MetricResults]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : MetricResults := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Tropical/Block.lean:81:6: The instance assumption `[PriceGeometry]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : PriceGeometry := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Tropical/Block.lean:81:6: The instance assumption `[MetricResults]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : MetricResults := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Tropical/Block.lean:152:6: The instance assumption `[PriceGeometry]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : PriceGeometry := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Tropical/Block.lean:152:6: The instance assumption `[MetricResults]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : MetricResults := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Tropical/Block.lean:173:6: The instance assumption `[PriceGeometry]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : PriceGeometry := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Tropical/Block.lean:173:6: The instance assumption `[MetricResults]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : MetricResults := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Tropical/Block.lean:193:4: The instance assumption `[PriceGeometry]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : PriceGeometry := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Tropical/Block.lean:193:4: The instance assumption `[MetricResults]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : MetricResults := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Tropical/Block.lean:200:6: The instance assumption `[PriceGeometry]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : PriceGeometry := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Tropical/Block.lean:200:6: The instance assumption `[MetricResults]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : MetricResults := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Tropical/Block.lean:207:6: The instance assumption `[PriceGeometry]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : PriceGeometry := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Tropical/Block.lean:207:6: The instance assumption `[MetricResults]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : MetricResults := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Tropical/Block.lean:231:6: The instance assumption `[PriceGeometry]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : PriceGeometry := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Tropical/Block.lean:231:6: The instance assumption `[MetricResults]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : MetricResults := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Tropical/Block.lean:252:6: The instance assumption `[PriceGeometry]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : PriceGeometry := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Tropical/Block.lean:252:6: The instance assumption `[MetricResults]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : MetricResults := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Tropical/Block.lean:290:6: The instance assumption `[PriceGeometry]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : PriceGeometry := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Tropical/Block.lean:290:6: The instance assumption `[MetricResults]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : MetricResults := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Tropical/Block.lean:302:8: The instance assumption `[PriceGeometry]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : PriceGeometry := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Tropical/Block.lean:302:8: The instance assumption `[MetricResults]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : MetricResults := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+✔ [19069/19168] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchStraighten (7.8s)
+✔ [19070/19168] Built OAI.NumberTheory.ABC.HeightPrice.Offers (9.1s)
+⚠ [19072/19170] Built OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.Defect (11s)
+warning: OAI/NumberTheory/Transcendence/Schanuel/TensorHeight/Defect.lean:37:14: The instance assumption `[Laws]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Laws := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Schanuel/TensorHeight/Defect.lean:68:14: The instance assumption `[Laws]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Laws := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Schanuel/TensorHeight/Defect.lean:114:8: The instance assumption `[Laws]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Laws := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+✔ [19076/19170] Built OAI.NumberTheory.ExtendedRiemannHypothesis.Price.IResAPI (5.8s)
+✔ [19077/19170] Built OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Height.Obstruction (10s)
+⚠ [19078/19170] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorFast (5.8s)
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorFast.lean:67:8: The instance assumption `[Numeric]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Numeric := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorFast.lean:82:8: The instance assumption `[Numeric]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Numeric := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorFast.lean:89:8: The instance assumption `[Numeric]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Numeric := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorFast.lean:92:8: The instance assumption `[Numeric]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Numeric := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorFast.lean:111:8: The instance assumption `[Numeric]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Numeric := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorFast.lean:128:8: The instance assumption `[Numeric]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Numeric := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorFast.lean:140:8: The instance assumption `[Numeric]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Numeric := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorFast.lean:144:8: The instance assumption `[Numeric]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Numeric := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorFast.lean:159:8: The instance assumption `[Numeric]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Numeric := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorFast.lean:172:8: The instance assumption `[Numeric]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Numeric := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorFast.lean:183:8: The instance assumption `[Numeric]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Numeric := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorFast.lean:200:8: The instance assumption `[Numeric]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Numeric := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorFast.lean:228:8: The instance assumption `[Numeric]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Numeric := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+⚠ [19079/19170] Built OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.UniformBounds (10s)
+warning: OAI/NumberTheory/Transcendence/Schanuel/TensorHeight/UniformBounds.lean:82:8: The instance assumption `[Laws]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Laws := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+✔ [19080/19170] Built OAI.NumberTheory.ExtendedRiemannHypothesis.Price.BlockRestrictions (8.1s)
+✔ [19085/19180] Built OAI.NumberTheory.ExtendedRiemannHypothesis.Price.View.Expansion (3.6s)
+✔ [19088/19180] Built OAI.NumberTheory.Transcendence.Tensor.Robust.Labels (11s)
+✔ [19089/19180] Built OAI.NumberTheory.ExtendedRiemannHypothesis.Price.View.Basic (7.5s)
+✔ [19090/19180] Built OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Envelope.Hull (4.6s)
+✔ [19093/19184] Built OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Envelope.Cost (8.5s)
+⚠ [19096/19184] Built OAI.NumberTheory.Transcendence.Schanuel.TensorPrice.Labels (11s)
+warning: OAI/NumberTheory/Transcendence/Schanuel/TensorPrice/Labels.lean:512:6: The instance assumption `[PriceGeometry]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : PriceGeometry := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+⚠ [19097/19184] Built OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.Boundary (10s)
+warning: OAI/NumberTheory/Transcendence/Schanuel/TensorHeight/Boundary.lean:129:6: The instance assumption `[Laws]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Laws := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Schanuel/TensorHeight/Boundary.lean:146:14: The instance assumption `[Laws]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Laws := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Schanuel/TensorHeight/Boundary.lean:174:8: `Set.setOf_and` has been deprecated: Use `Set.ofPred_and` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵s̵e̵t̵O̵f̵_̵a̵n̵d̵S̲e̲t̲.̲o̲f̲P̲r̲e̲d̲_̲a̲n̲d̲
+warning: OAI/NumberTheory/Transcendence/Schanuel/TensorHeight/Boundary.lean:164:8: The instance assumption `[Laws]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Laws := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+⚠ [19098/19184] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.SeparatorMeso (5.0s)
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorMeso.lean:25:8: The instance assumption `[Numeric]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Numeric := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorMeso.lean:66:8: The instance assumption `[Numeric]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Numeric := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorMeso.lean:81:15: The instance assumption `[Numeric]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Numeric := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+⚠ [19100/19184] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.GrammarStep (11s)
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarStep.lean:83:8: The instance assumption `[SparseGenus]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : SparseGenus := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarStep.lean:87:8: The instance assumption `[SparseGenus]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : SparseGenus := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarStep.lean:138:8: The instance assumption `[SparseGenus]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : SparseGenus := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarStep.lean:161:8: The instance assumption `[SparseGenus]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : SparseGenus := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarStep.lean:181:8: The instance assumption `[HasOpenLift]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : HasOpenLift := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarStep.lean:191:8: The instance assumption `[HasOpenLift]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : HasOpenLift := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarStep.lean:191:8: The instance assumption `[SparseGenus]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : SparseGenus := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarStep.lean:199:8: The instance assumption `[HasOpenLift]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : HasOpenLift := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarStep.lean:199:8: The instance assumption `[SparseGenus]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : SparseGenus := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarStep.lean:223:8: The instance assumption `[HasOpenLift]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : HasOpenLift := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarStep.lean:223:8: The instance assumption `[SparseGenus]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : SparseGenus := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarStep.lean:440:8: The instance assumption `[HasPanelCert]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : HasPanelCert := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarStep.lean:440:8: The instance assumption `[HasOpenLift]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : HasOpenLift := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarStep.lean:440:8: The instance assumption `[SparseGenus]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : SparseGenus := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarStep.lean:509:8: The instance assumption `[HasPanelCert]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : HasPanelCert := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarStep.lean:509:8: The instance assumption `[HasOpenLift]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : HasOpenLift := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarStep.lean:509:8: The instance assumption `[SparseGenus]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : SparseGenus := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarStep.lean:703:8: The instance assumption `[HasPanelCert]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : HasPanelCert := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarStep.lean:703:8: The instance assumption `[HasOpenLift]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : HasOpenLift := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarStep.lean:703:8: The instance assumption `[SparseGenus]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : SparseGenus := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarStep.lean:703:8: The instance assumption `[HasSeparator]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : HasSeparator := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+✔ [19104/19200] Built OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Limit (11s)
+✔ [19106/19200] Built OAI.NumberTheory.Transcendence.Tensor.Diagonal.PatchFinish (7.8s)
+✔ [19107/19200] Built OAI.NumberTheory.Transcendence.Shared.SpectralBooks.Fermion (16s)
+⚠ [19108/19200] Built OAI.NumberTheory.Transcendence.Schanuel.Cube.Amplification (11s)
+warning: OAI/NumberTheory/Transcendence/Schanuel/Cube/Amplification.lean:26:6: The instance assumption `[Laws]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Laws := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Schanuel/Cube/Amplification.lean:51:6: The instance assumption `[Laws]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Laws := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Schanuel/Cube/Amplification.lean:116:6: The instance assumption `[Laws]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Laws := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Schanuel/Cube/Amplification.lean:134:6: The instance assumption `[Laws]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Laws := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Schanuel/Cube/Amplification.lean:168:6: The instance assumption `[Laws]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Laws := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Schanuel/Cube/Amplification.lean:181:6: The instance assumption `[Laws]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Laws := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Schanuel/Cube/Amplification.lean:215:6: The instance assumption `[Laws]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Laws := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Schanuel/Cube/Amplification.lean:224:15: The instance assumption `[Laws]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Laws := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+✔ [19109/19200] Built OAI.NumberTheory.ABC.HeightPrice.Patched (9.2s)
+✔ [19114/19200] Built OAI.NumberTheory.Transcendence.Tensor.Robust.TablePush (10.0s)
+✔ [19116/19202] Built OAI.NumberTheory.Transcendence.Schanuel.ThermalPrice.Eigenvector (8.9s)
+✔ [19117/19202] Built OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.Plane (9.9s)
+✔ [19119/19202] Built OAI.NumberTheory.ExtendedRiemannHypothesis.Price.View.Push (5.2s)
+✔ [19122/19202] Built OAI.NumberTheory.ExtendedRiemannHypothesis.Price.View.Pure (5.7s)
+⚠ [19123/19210] Built OAI.NumberTheory.Transcendence.Tensor.Tropical.Crossing (14s)
+warning: OAI/NumberTheory/Transcendence/Tensor/Tropical/Crossing.lean:74:6: The instance assumption `[PriceGeometry]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : PriceGeometry := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Tropical/Crossing.lean:257:6: The instance assumption `[PriceGeometry]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : PriceGeometry := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Tropical/Crossing.lean:257:6: The instance assumption `[NoCrossing]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : NoCrossing := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Tropical/Crossing.lean:266:15: The instance assumption `[PriceGeometry]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : PriceGeometry := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Tropical/Crossing.lean:266:15: The instance assumption `[MetricResults]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : MetricResults := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Tropical/Crossing.lean:266:15: The instance assumption `[NoCrossing]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : NoCrossing := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+✔ [19126/19210] Built OAI.NumberTheory.ExtendedRiemannHypothesis.Price.View.Cost (7.4s)
+✔ [19128/19210] Built OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Joint.Coupling (8.4s)
+✔ [19130/19210] Built OAI.NumberTheory.Transcendence.Schanuel.ThermalPrice.CompactSelection (5.7s)
+⚠ [19132/19218] Built OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.Comparison (10s)
+warning: OAI/NumberTheory/Transcendence/Schanuel/TensorHeight/Comparison.lean:84:6: The instance assumption `[Laws]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Laws := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Schanuel/TensorHeight/Comparison.lean:102:6: The instance assumption `[Laws]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Laws := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+✔ [19134/19218] Built OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Joint.Exterior (9.8s)
+✔ [19136/19226] Built OAI.NumberTheory.Transcendence.Tensor.Robust.Grid (11s)
+✔ [19138/19226] Built OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Movement (10s)
+✔ [19140/19246] Built OAI.NumberTheory.Transcendence.Schanuel.TensorPrice.Extension (10s)
+✔ [19142/19246] Built OAI.NumberTheory.ExtendedRiemannHypothesis.Price.FlexTopology (10s)
+✔ [19144/19246] Built OAI.NumberTheory.ExtendedRiemannHypothesis.Price.View.Restrictions (6.1s)
+✔ [19146/19254] Built OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Envelope.Extract (6.6s)
+✔ [19148/19254] Built OAI.NumberTheory.ABC.HeightPrice.Glue (10s)
+✔ [19149/19254] Built OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Sampling (8.6s)
+⚠ [19151/19266] Built OAI.NumberTheory.Transcendence.Tensor.Robust.AmplifyPrice (9.5s)
+warning: OAI/NumberTheory/Transcendence/Tensor/Robust/AmplifyPrice.lean:171:8: The instance assumption `[BlockObstruction]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : BlockObstruction := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Robust/AmplifyPrice.lean:239:8: The instance assumption `[BlockObstruction]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : BlockObstruction := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Tensor/Robust/AmplifyPrice.lean:267:8: The instance assumption `[BlockObstruction]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : BlockObstruction := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+⚠ [19154/19266] Built OAI.NumberTheory.Transcendence.Schanuel.TensorPrice.Mask (13s)
+warning: OAI/NumberTheory/Transcendence/Schanuel/TensorPrice/Mask.lean:342:6: The instance assumption `[WireGeometry.PriceGeometry]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : WireGeometry.PriceGeometry := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+✔ [19155/19266] Built OAI.NumberTheory.ABC.Cost.UpperBasic (8.3s)
+✔ [19157/19266] Built OAI.NumberTheory.Transcendence.Arith.Place.Relative (9.1s)
+✔ [19159/19270] Built OAI.NumberTheory.Transcendence.Shared.SpectralBooks.Energy (15s)
+✔ [19162/19270] Built OAI.NumberTheory.Transcendence.Shared.KroneckerRank (5.6s)
+✔ [19163/19270] Built OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Joint.Cut (7.7s)
+✔ [19164/19270] Built OAI.NumberTheory.Transcendence.MumfordTate.L.Tape (6.8s)
+✔ [19167/19279] Built OAI.NumberTheory.ABC.Cost.StackBoundSpec (7.5s)
+⚠ [19171/19279] Built OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.Amplification (9.9s)
+warning: OAI/NumberTheory/Transcendence/Schanuel/TensorHeight/Amplification.lean:222:8: The instance assumption `[Laws]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Laws := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+✔ [19173/19279] Built OAI.NumberTheory.ABC.Cost.RestoreDecoder (7.1s)
+✔ [19175/19279] Built OAI.NumberTheory.ABC.Cost.RestoreRoute (6.3s)
+✔ [19177/19279] Built OAI.NumberTheory.Transcendence.Shared.SpectralBooks.Wick (17s)
+✔ [19179/19279] Built OAI.NumberTheory.ABC.Cost.FocusPlay (5.9s)
+✔ [19181/19279] Built OAI.NumberTheory.ExtendedRiemannHypothesis.Price.View.API (10s)
+✔ [19183/19279] Built OAI.NumberTheory.ABC.HeightPrice.Height (8.4s)
+✔ [19185/19279] Built OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Envelope.Minorant (10s)
+✔ [19187/19279] Built OAI.NumberTheory.ABC.Cost.MarkedResult (13s)
+✔ [19189/19279] Built OAI.NumberTheory.ABC.Cost.FocusLower (8.4s)
+✔ [19191/19279] Built OAI.NumberTheory.ABC.Cost.UpperCold (7.8s)
+✔ [19193/19279] Built OAI.NumberTheory.Transcendence.MatrixApprox.Chain (8.0s)
+✔ [19195/19279] Built OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.Existence (7.0s)
+⚠ [19197/19279] Built OAI.NumberTheory.Transcendence.Tensor.Robust.Final (12s)
+warning: OAI/NumberTheory/Transcendence/Tensor/Robust/Final.lean:423:8: The instance assumption `[BlockObstruction]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : BlockObstruction := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+⚠ [19199/19279] Built OAI.NumberTheory.Transcendence.Schanuel.TensorPrice.Square (11s)
+warning: OAI/NumberTheory/Transcendence/Schanuel/TensorPrice/Square.lean:253:6: The instance assumption `[RobustPrice]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : RobustPrice := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Schanuel/TensorPrice/Square.lean:276:6: The instance assumption `[Arith.TransferLaws]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Arith.TransferLaws := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Schanuel/TensorPrice/Square.lean:305:6: The instance assumption `[Arith.TransferLaws]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Arith.TransferLaws := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Schanuel/TensorPrice/Square.lean:305:6: The instance assumption `[RobustPrice]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : RobustPrice := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Schanuel/TensorPrice/Square.lean:338:6: The instance assumption `[Arith.TransferLaws]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Arith.TransferLaws := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Schanuel/TensorPrice/Square.lean:338:6: The instance assumption `[RobustPrice]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : RobustPrice := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Schanuel/TensorPrice/Square.lean:338:6: The instance assumption `[PriceGeometry]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : PriceGeometry := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Schanuel/TensorPrice/Square.lean:346:15: The instance assumption `[Arith.TransferLaws]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : Arith.TransferLaws := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Schanuel/TensorPrice/Square.lean:346:15: The instance assumption `[RobustPrice]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : RobustPrice := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+warning: OAI/NumberTheory/Transcendence/Schanuel/TensorPrice/Square.lean:346:15: The instance assumption `[PriceGeometry]` does not contain free variables.
+Instead of assuming it locally, please add a global instance with
+`instance : PriceGeometry := ...`
+
+Note: This linter can be disabled with `set_option linter.concreteInstances false`
+✔ [19201/19279] Built OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Joint.Split (10s)
+✔ [19203/19279] Built OAI.NumberTheory.ABC.Cost.RestoreTest (8.7s)
+✔ [19205/19279] Built OAI.NumberTheory.ABC.Cost.UpperMatrix (5.3s)
+✔ [19207/19279] Built OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Direct (8.4s)
+✔ [19209/19279] Built OAI.NumberTheory.ABC.HeightPrice.Menu (8.7s)
+⚠ [19211/19279] Built OAI.NumberTheory.Transcendence.Shared.SpectralBooks.Kernel (11s)
+warning: OAI/NumberTheory/Transcendence/Shared/SpectralBooks/Kernel.lean:260:8: `Finsupp.mapDomain_of_not_mem_image_support` has been deprecated: Use `Finsupp.mapDomain_of_notMem_image_support` instead
+
+Hint: Replace the deprecated name:
+  Finsupp.mapDomain_of_not_̵m̵M̲em_image_support
+✔ [19213/19279] Built OAI.NumberTheory.ABC.Cost.FocusResult (7.3s)
+✔ [19215/19279] Built Erdos373Abc.Bridge (14s)
+✔ [19217/19279] Built OAI.NumberTheory.Transcendence.Arith.Place.RelativeLemmas (14s)
+✔ [19219/19279] Built OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Joint.Convex (4.9s)
+✔ [19221/19279] Built OAI.NumberTheory.ABC.Cost.RestoreResult (4.8s)
+✔ [19223/19279] Built OAI.NumberTheory.Transcendence.MatrixApprox.Coords (6.9s)
+⚠ [19225/19279] Built OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Envelope.Admissible (4.3s)
+warning: OAI/NumberTheory/ExtendedRiemannHypothesis/Price/Envelope/Admissible.lean:48:2: Unused tactic linter: `change IsClosed {p : FlexPrice Plane v | Admissible H p}` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [19227/19279] Built OAI.NumberTheory.Transcendence.Shared.SpectralBooks.Extraction (3.9s)
+✔ [19229/19279] Built OAI.NumberTheory.Transcendence.MatrixApprox.Tensor (4.6s)
+✔ [19231/19279] Built OAI.NumberTheory.ABC.Cost.StackBoundProof (4.0s)
+✔ [19233/19279] Built OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Descent (5.7s)
+✔ [19235/19279] Built OAI.NumberTheory.ABC.Cost.UpperLift (6.1s)
+✔ [19237/19279] Built OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Envelope.Score (4.9s)
+⚠ [19239/19279] Built Erdos373Abc.Basic (8.6s)
+warning: Erdos373Abc/Basic.lean:334:16: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [19241/19279] Built OAI.NumberTheory.ABC.Cost.TailStackRank (3.5s)
+✔ [19243/19279] Built OAI.NumberTheory.ABC.Cost.StackBoundApply (4.2s)
+✔ [19245/19279] Built OAI.NumberTheory.ABC.Cost.UpperRecovery (3.6s)
+✔ [19247/19279] Built OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Envelope.Wire (3.6s)
+✔ [19249/19279] Built OAI.NumberTheory.Transcendence.Tensor.WireGeometry.Crossing (8.3s)
+✔ [19251/19279] Built OAI.NumberTheory.ABC.Cost.TailCuts (2.4s)
+✔ [19253/19279] Built OAI.NumberTheory.ExtendedRiemannHypothesis.Price.TensorHeight (2.0s)
+✔ [19255/19279] Built OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Envelope.Relay (2.5s)
+✔ [19257/19279] Built OAI.NumberTheory.ABC.Cost.TailRectangle (2.5s)
+✔ [19259/19279] Built OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Envelope.Close (1.5s)
+✔ [19261/19279] Built OAI.NumberTheory.ABC.Cost.TailResult (2.2s)
+✔ [19263/19279] Built OAI.NumberTheory.ABC.HeightPrice.Close (2.8s)
+✔ [19265/19279] Built Erdos373Abc.Analysis (10s)
+✔ [19267/19279] Built OAI.NumberTheory.ABC.Cost.Main (1.8s)
+✔ [19269/19279] Built OAI.NumberTheory.ABC.FiniteObstruction (2.2s)
+✔ [19271/19279] Built Erdos373Abc.Main (3.0s)
+✔ [19273/19279] Built OAI.NumberTheory.ABC.Main (1.7s)
+✔ [19275/19279] Built Erdos373Abc (2.4s)
+✔ [19277/19279] Built Solution (3.6s)
+Build completed successfully (19279 jobs).

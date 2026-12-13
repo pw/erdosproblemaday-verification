@@ -1,0 +1,37 @@
+✔ [8655/8674] Built Erdos708.Expect (11s)
+✔ [8656/8674] Built Erdos708.S1Lemmas (11s)
+✔ [8657/8674] Built Erdos708.Farkas (11s)
+⚠ [8658/8674] Built Erdos708.LP (8.1s)
+warning: Erdos708/LP.lean:342:19: This simp argument is unused:
+  this
+
+Hint: Omit it from the simp argument list.
+  simp [← h,̵ ̵t̵h̵i̵s̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [8659/8674] Built Erdos708.Section1 (7.9s)
+✔ [8660/8674] Built Erdos708.Gap (17s)
+✔ [8661/8674] Built Erdos708.S2Basic (3.5s)
+✔ [8662/8674] Built Erdos708.S2Decomp (3.6s)
+✔ [8663/8674] Built Erdos708.S2Expand (3.3s)
+⚠ [8664/8674] Built Erdos708.S2Transfer (3.4s)
+warning: Erdos708/S2Transfer.lean:31:17: Variable name `q` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [8665/8674] Built Erdos708.Section2 (4.3s)
+✔ [8666/8674] Built Erdos708.Main (4.1s)
+⚠ [8667/8674] Built Erdos708.L6Basic (6.3s)
+warning: Erdos708/L6Basic.lean:72:29: Variable name `hr` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [8668/8674] Built Erdos708.L6Mid (36s)
+✔ [8669/8674] Built Erdos708.L6Small (43s)
+✔ [8670/8674] Built Erdos708.L6Tail (53s)
+✔ [8671/8674] Built Erdos708.L6Large (129s)
+✔ [8672/8674] Built Erdos708.L6Main (7.3s)
+✔ [8673/8674] Built Erdos708 (6.1s)
+Build completed successfully (8674 jobs).

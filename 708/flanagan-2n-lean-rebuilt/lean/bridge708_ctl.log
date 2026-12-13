@@ -1,0 +1,32 @@
+BridgeCtl708.lean:32:24: error: Type mismatch
+  hc
+has type
+  B.card ≤ 2 * A.card
+but is expected to have type
+  B.card ≤ 2 * A.card - 1
+BridgeCtl708.lean:35:23: error: Application type mismatch: The argument
+  hasCoveringSize_two_mul h n
+has type
+  HasCoveringSize n (2 * n - 1)
+but is expected to have type
+  2 * n ∈ {k | HasCoveringSize n k}
+in the application
+  Nat.sInf_le (hasCoveringSize_two_mul h n)
+BridgeCtl708.lean:60:37: error: Type mismatch
+  hc
+has type
+  B.card ≤ 2 * A.card
+but is expected to have type
+  B.card ≤ 2 * A.card - 1
+BridgeCtl708.lean:66:25: error: Application type mismatch: The argument
+  hasCoveringSize_two_mul h n
+has type
+  HasCoveringSize n (2 * n - 1)
+but is expected to have type
+  2 * n ∈ {k | HasCoveringSize n k}
+in the application
+  (hg n).right (hasCoveringSize_two_mul h n)
+'FC708a.erdos_708' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'FC708a.erdos_708_variants_two_n' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'FC708b.erdos_708_parts_i' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'FC708b.erdos_708_parts_ii' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

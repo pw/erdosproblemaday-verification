@@ -1,0 +1,5 @@
+Logarithm enclosures and small saving table passed
+Direct R with rational bounds: 497055 cuts. Smallest margin and (r,N) (Fraction(1, 4), 7, 7)
+Outward block check: 1997500 lengths in 332 certified intervals
+PASS
+exit 0

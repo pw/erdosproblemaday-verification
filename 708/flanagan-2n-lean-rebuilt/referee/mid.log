@@ -1,0 +1,6 @@
+C table H=3..9: ['5/4', '3/4', '7/4', '5/4', '17/8', '13/8', '13/8']
+min C(H) for 10<=H<=3000: 9/8
+B3 lower-bound violations (u<60, shifts<4096): 0
+(12) failures in (2500,2e6]: 0
+chord failures (a,b)=(3,2),(2,1): [0, 0]
+negative control (T x4, no prime discount) failures: 1997500

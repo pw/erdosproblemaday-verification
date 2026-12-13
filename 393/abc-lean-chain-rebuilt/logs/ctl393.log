@@ -1,0 +1,8 @@
+Ctl393.lean:19:2: error: Type mismatch
+  Erdos393.erdos_393.variants.luca fun ε hε => OAI.NumberTheory.ABC.abc ε hε
+has type
+  Tendsto Erdos393.f atTop atTop
+but is expected to have type
+  Tendsto f atTop atTop
+'FC393ctl.erdos_393' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+rc=1

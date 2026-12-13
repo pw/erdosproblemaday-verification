@@ -1,0 +1,12 @@
+CtlABC.lean:8:2: error: Type mismatch
+  OAI.NumberTheory.ABC.abc ε hε
+has type
+  {(a, b, c) |
+      0 < a ∧
+        0 < b ∧
+          0 < c ∧
+            {a, b, c}.Pairwise Nat.Coprime ∧
+              a + b = c ∧ ↑(OAI.NumberTheory.ABC.radical (a * b * c)) ^ (1 + ε) < ↑c}.Finite
+but is expected to have type
+  {(a, b, c) |
+      0 < a ∧ 0 < b ∧ 0 < c ∧ {a, b, c}.Pairwise Nat.Coprime ∧ a + b = c ∧ ↑(radical (a * b * c)) ^ 1 < ↑c}.Finite

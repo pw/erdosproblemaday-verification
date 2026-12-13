@@ -1,0 +1,5 @@
+'FC393L.span_asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FC393L.logarithmic_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FC393L.erdos_393' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FC393L.unbounded_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FC393L.not_infinitely_often_one' depends on axioms: [propext, Classical.choice, Quot.sound]

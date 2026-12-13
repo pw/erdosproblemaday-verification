@@ -1,0 +1,27 @@
+✔ [8924/8934] Built Erdos373Abc.Bridge (8.0s)
+✔ [8925/8934] Built Erdos977ABC.Basic (8.8s)
+⚠ [8926/8934] Built Erdos393Luca (10s)
+warning: Erdos393Luca.lean:466:51: Variable name `hε` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hε
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [8928/8934] Built Erdos977ABC (4.1s)
+⚠ [8930/8934] Built Erdos373Abc.Basic (5.7s)
+warning: Erdos373Abc/Basic.lean:334:16: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✖ [8931/8934] Building Erdos373Abc.Analysis (3.8s)
+trace: .> LEAN_PATH=/home/exedev/MathDyad/subs-1213/MAIN/e935/.lake/packages/Cli/.lake/build/lib/lean:/home/exedev/MathDyad/subs-1213/MAIN/e935/.lake/packages/batteries/.lake/build/lib/lean:/home/exedev/MathDyad/subs-1213/MAIN/e935/.lake/packages/Qq/.lake/build/lib/lean:/home/exedev/MathDyad/subs-1213/MAIN/e935/.lake/packages/aesop/.lake/build/lib/lean:/home/exedev/MathDyad/subs-1213/MAIN/e935/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/exedev/MathDyad/subs-1213/MAIN/e935/.lake/packages/importGraph/.lake/build/lib/lean:/home/exedev/MathDyad/subs-1213/MAIN/e935/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/exedev/MathDyad/subs-1213/MAIN/e935/.lake/packages/plausible/.lake/build/lib/lean:/home/exedev/MathDyad/subs-1213/MAIN/e935/.build/mathlib/.lake/build/lib/lean:/home/exedev/MathDyad/subs-1213/MAIN/e935/.lake/build/lib/lean /home/exedev/.elan/toolchains/leanprover--lean4---v4.34.1/bin/lean /home/exedev/MathDyad/subs-1213/MAIN/e935/Erdos373Abc/Analysis.lean -o /home/exedev/MathDyad/subs-1213/MAIN/e935/.lake/build/lib/lean/Erdos373Abc/Analysis.olean -i /home/exedev/MathDyad/subs-1213/MAIN/e935/.lake/build/lib/lean/Erdos373Abc/Analysis.ilean -c /home/exedev/MathDyad/subs-1213/MAIN/e935/.lake/build/ir/Erdos373Abc/Analysis.c --setup /home/exedev/MathDyad/subs-1213/MAIN/e935/.lake/build/ir/Erdos373Abc/Analysis.setup.json --json
+error: Erdos373Abc/Analysis.lean:38:12: Unknown constant `Nat.isEquivalent_primeCounting.isLittleO.bound`
+error: Erdos373Abc/Analysis.lean:37:88: unsolved goals
+⊢ ∃ X, 1 ≤ X ∧ ∀ (y : ℕ), X ≤ ↑y → ↑y.primeCounting ≤ 2 * ↑y / Real.log ↑y
+error: Erdos373Abc/Analysis.lean:109:44: Unknown constant `Nat.eventually_exists_prime_mem_Ioc_sub`
+Some required targets logged failures:
+- Erdos373Abc.Analysis
+error: build failed
+rc=1

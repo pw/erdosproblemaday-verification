@@ -1,0 +1,33 @@
+Bridge708.lean:66:6: warning: Variable name `g` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'FC708a.erdos_708' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Erdos708.check_ok._native.native_decide.ax_1_1,
+ Erdos708.lcheck_ok._native.native_decide.ax_1_1,
+ Erdos708.pp_sum_1000_q._native.native_decide.ax_1_1,
+ Erdos708.recip_sum_8192_q._native.native_decide.ax_1_1]
+'FC708a.erdos_708_variants_two_n' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Erdos708.check_ok._native.native_decide.ax_1_1,
+ Erdos708.lcheck_ok._native.native_decide.ax_1_1,
+ Erdos708.pp_sum_1000_q._native.native_decide.ax_1_1,
+ Erdos708.recip_sum_8192_q._native.native_decide.ax_1_1]
+'FC708b.erdos_708_parts_i' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Erdos708.check_ok._native.native_decide.ax_1_1,
+ Erdos708.lcheck_ok._native.native_decide.ax_1_1,
+ Erdos708.pp_sum_1000_q._native.native_decide.ax_1_1,
+ Erdos708.recip_sum_8192_q._native.native_decide.ax_1_1]
+'FC708b.erdos_708_parts_ii' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Erdos708.check_ok._native.native_decide.ax_1_1,
+ Erdos708.lcheck_ok._native.native_decide.ax_1_1,
+ Erdos708.pp_sum_1000_q._native.native_decide.ax_1_1,
+ Erdos708.recip_sum_8192_q._native.native_decide.ax_1_1]

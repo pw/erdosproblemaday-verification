@@ -1,0 +1,2 @@
+'FC977.erdos_977_variants_factorial' depends on axioms: [propext, Classical.choice, Quot.sound]
+rc=0
