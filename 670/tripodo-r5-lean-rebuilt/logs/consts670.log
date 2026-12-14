@@ -1,0 +1,17 @@
+seed A: |theta| at 0.495,1.005 = -0.991590,0.263270
+  crossings [0.6013999948316058, 0.9528813919180315]
+  nu = 0.989550749692673
+  J0(1/2)=0.5743389205  sqrtE(1/2)=0.5743418722  sqrtE(1)=0.8340856736
+  native slope Rw cos(w/4) = 1.00000669268   mixed slope min g/sqrtE = 1.0000020123
+  row spacing (1-3/J)beta = 0.5000045
+  coefficient sqrtE(1)/nu^2 = 0.8517938839
+  paper's chain 0.834086/0.98954^2 = 0.851812723993
+seed B: |theta| at 0.495,1.005 = -0.992772,0.260553
+  crossings [0.601504353730492, 0.9534876331166511]
+  nu = 0.989561446742395
+  J0(1/2)=0.5746955245  sqrtE(1/2)=0.5749952809  sqrtE(1)=0.8361336662
+  native slope Rw cos(w/4) = 1.00100094103   mixed slope min g/sqrtE = 1.00200000144
+  row spacing (1-3/J)beta = 0.50144952
+  coefficient sqrtE(1)/nu^2 = 0.853866896111
+  Q=1000000: sqrt5/(2Q)=1.118034e-6 <= eps 0.00000112? True;  sigma*rho-4eps=1.0000045888; cap coeff sigma*0.836137*(10002/9894)^2=0.853670369038;  ideal sigma*sqrtE1/nu^2=0.85304718389
+  Q=27: sqrt5/(2Q)=0.041408666 <= eps 0.04141? True;  sigma*rho-4eps=1.00049005; cap coeff sigma*0.836137*(10002/9894)^2=0.995481642306;  ideal sigma*sqrtE1/nu^2=0.994754933969
