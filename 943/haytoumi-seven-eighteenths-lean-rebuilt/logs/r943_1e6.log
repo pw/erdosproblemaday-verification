@@ -1,0 +1,9 @@
+routes agree: True 2028
+powerful <=N incl 0: 2028  zeta(3/2)/zeta(3)*sqrt(N)= 2173.2543
+r(0..10) [1, 2, 1, 0, 2, 2, 0, 0, 3, 4, 2] r(2000) 13
+n<=1e1: max r=4 at n=9;  r/n^(7/18)=1.7020; log r/log n=0.6309
+n<=1e2: max r=6 at n=36;  r/n^(7/18)=1.4891; log r/log n=0.5000
+n<=1e3: max r=13 at n=1000;  r/n^(7/18)=0.8857; log r/log n=0.3713
+n<=1e4: max r=21 at n=9000;  r/n^(7/18)=0.6088; log r/log n=0.3344
+n<=1e5: max r=45 at n=88200;  r/n^(7/18)=0.5370; log r/log n=0.3343
+n<=1e6: max r=69 at n=793800;  r/n^(7/18)=0.3504; log r/log n=0.3117

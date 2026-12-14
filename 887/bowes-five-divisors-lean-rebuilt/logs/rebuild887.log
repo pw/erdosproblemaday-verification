@@ -1,0 +1,73 @@
+== rebuild Mon Dec 14 09:55:38 UTC 2026
+LEANSLOT 3 acquired 09:56:08 pid=2400849
+ℹ [6148/6149] Built Erdos887 (85s)
+info: Erdos887.lean:168:0: 'Erdos887.coeffs_eq_of_two_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos887.lean:169:0: 'Erdos887.squareRootTuple_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos887.lean:170:0: 'Erdos887.zero_discriminant_iff_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos887.lean:171:0: 'Erdos887.log_degree_positive' depends on axioms: [propext, Quot.sound]
+info: Erdos887.lean:172:0: 'Erdos887.pell_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos887.lean:173:0: 'Erdos887.pell_five_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos887.lean:283:0: 'OAI.NumberTheory.Vojta.Erdos887Bridge.containment_of_generalType' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Erdos887.lean:284:0: 'OAI.NumberTheory.Vojta.Erdos887Bridge.exceptional_projection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Erdos887.lean:285:0: 'OAI.NumberTheory.Vojta.Erdos887Bridge.six_square_finite_of_model' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Erdos887.lean:406:0: 'Erdos887.eventual_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos887.lean:447:0: 'Erdos887.sixSquare_of_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos887.lean:529:0: 'Erdos887.encode_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos887.lean:587:0: 'Erdos887.genericFibre_over' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos887.lean:658:0: 'Erdos887.avoids' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos887.lean:780:0: 'Erdos887.sharpness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos887.lean:860:0: 'Erdos887.upper_of_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos887.lean:974:0: 'Erdos887.geometry_of_surface' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos887.lean:975:0: 'Erdos887.projection_projective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos887.lean:976:0: 'Erdos887.surfaceChart' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos887.lean:1035:0: 'Erdos887.branch_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos887.lean:1175:0: 'Erdos887.radical_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos887.lean:1231:0: 'Erdos887.six_generic_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos887.lean:1281:0: 'Erdos887.squarefree_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos887.lean:1442:0: 'Erdos887.Surface.prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos887.lean:1552:0: 'Erdos887.chart_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos887.lean:1553:0: 'Erdos887.surface_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos887.lean:1659:0: 'Erdos887.positive_dim' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos887.lean:1660:0: 'Erdos887.finite_of_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos887.lean:1777:0: 'Erdos887.big_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos887.lean:1778:0: 'Erdos887.log_of_forms' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos887.lean:1908:0: 'Erdos887.homogeneous_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos887.lean:1909:0: 'Erdos887.log_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos887.lean:1910:0: 'Erdos887.vanishing_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos887.lean:2016:0: 'Erdos887.curveForms' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos887.lean:2176:0: 'Erdos887.tripleForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos887.lean:2177:0: 'Erdos887.allCurveForms' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos887.lean:2279:0: 'Erdos887.surfaceForms' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos887.lean:2355:0: 'Erdos887.jacobian_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos887.lean:2448:0: 'Erdos887.charts_of_lifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos887.lean:2578:0: 'Erdos887.spanParameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos887.lean:2579:0: 'Erdos887.dim_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos887.lean:2660:0: 'Erdos887.curve_constants' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos887.lean:2725:0: 'Erdos887.lifts_of_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos887.lean:2826:0: 'Erdos887.gen_on_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos887.lean:2892:0: 'Erdos887.forms_of_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos887.lean:2954:0: 'Erdos887.generic_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos887.lean:3031:0: 'Erdos887.parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos887.lean:3072:0: 'Erdos887.resolutionCoordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos887.lean:3073:0: 'Erdos887.quadraticForms' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos887.lean:3127:0: 'Erdos887.upstreamStrongBL' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos887.lean:3128:0: 'Erdos887.sixSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos887.lean:3129:0: 'Erdos887.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos887.lean:3130:0: 'Erdos887.exact_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos887.lean:3131:0: 'Erdos887.erdos887' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos887.lean:3178:0: 'Erdos887Verification.six_polynomials' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos887.lean:3179:0: 'Erdos887Verification.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos887.lean:3180:0: 'Erdos887Verification.attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (6149 jobs).
+MEMGUARD done rc=0 min_avail_kb=55870408 wall=216s
+rc=0
+== bridge Mon Dec 14 09:59:44 UTC 2026
+LEANSLOT 3 acquired 09:59:44 pid=2406545
+MEMGUARD done rc=0 min_avail_kb=57678388 wall=20s
+== done Mon Dec 14 10:00:04 UTC 2026

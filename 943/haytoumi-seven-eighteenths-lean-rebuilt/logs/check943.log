@@ -1,0 +1,23 @@
+'Erdos943.sumRep_le_rpow_seven_eighteenths_of_one_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos943.sumRep_isBigO_rpow_seven_eighteenths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos943.erdos_943.variants.upper_bound_seven_eighteenths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos943.completionBound_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+@Erdos943.sumRep_le_rpow_seven_eighteenths_of_one_le : ∀ {ε : ℝ},
+  0 < ε → ∃ C, 0 < C ∧ ∀ (n : ℕ), 1 ≤ n → ↑(sumRep {n | n.Powerful} n) ≤ C * ↑n ^ (7 / 18 + ε)
+Check943.lean:8:33: error: failed to synthesize
+  Decidable (Powerful 0)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+Check943.lean:9:33: error: failed to synthesize
+  Decidable (Powerful 1)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+Check943.lean:10:34: error: failed to synthesize
+  Decidable (Powerful 72)
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+Check943.lean:11:36: error: failed to synthesize
+  Decidable ¬Powerful 12
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+CHECK rc=1

@@ -1,0 +1,18 @@
+== build3 09:35:09
+LEANSLOT 2 acquired 09:35:09 pid=2362903
+MEMGUARD done rc=0 min_avail_kb=56012312 wall=1607s
+== rc=0 10:01:56
+'E949.prepared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E949.negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E949.erdos949' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E949.independence949' depends on axioms: [propext, Classical.choice, Quot.sound]
+VERIFIED 528
+built Erdos949
+'E949.prepared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E949.CH.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E949.negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E949.erdos949' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E949.independence949' depends on axioms: [propext, Classical.choice, Quot.sound]
+built Audit949
+'E949.ground' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E949.History.lemma_three' depends on axioms: [propext, Classical.choice, Quot.sound]

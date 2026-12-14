@@ -1,0 +1,18 @@
+Neg887.lean:21:66: error: unsolved goals
+case e'_2
+C : ℝ
+hC : C > 0
+N : ℕ
+hN : ∀ (n : ℕ), N ≤ n → #({d ∈ n.divisors | √↑n < ↑d ∧ ↑d < √↑n + C * √√↑n}) ≤ 5
+n : ℕ
+hn : N + 1 ≤ n
+⊢ 4 = 5
+Neg887.lean:28:41: error: unexpected token '#print'; expected 'lemma'
+'fc_parts_ii' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Neg887.lean:31:14: error(lean.unknownIdentifier): Unknown constant `fc_least`
+'Erdos887Verification.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos887Verification.attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos887Verification.six_polynomials' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos887.upstreamStrongBL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAI.NumberTheory.Vojta.strong_bombieri_lang' depends on axioms: [propext, Classical.choice, Quot.sound]
+NEG rc=1

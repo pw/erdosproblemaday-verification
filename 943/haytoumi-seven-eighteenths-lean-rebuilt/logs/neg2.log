@@ -1,0 +1,13 @@
+Neg2.lean:6:17: error: Type mismatch
+  Erdos943.erdos_943.variants.upper_bound_seven_eighteenths
+has type
+  ∀ ε > 0, (fun n => ↑(sumRep {n | n.Powerful} n)) =O[atTop] fun n => ↑n ^ (7 / 18 + ε)
+but is expected to have type
+  ∀ ε > 0, (fun n => ↑(sumRep {n | n.Powerful} n)) =O[atTop] fun n => ↑n ^ (1 / 3 + ε)
+Neg2.lean:10:17: error: Type mismatch
+  Erdos943.erdos_943.variants.upper_bound_seven_eighteenths
+has type
+  ∀ ε > 0, (fun n => ↑(sumRep {n | n.Powerful} n)) =O[atTop] fun n => ↑n ^ (7 / 18 + ε)
+but is expected to have type
+  ∀ ε > 0, (fun n => ↑(sumRep {n | Full 3 n} n)) =O[atTop] fun n => ↑n ^ (7 / 18 + ε)
+NEG2 rc=1
