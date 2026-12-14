@@ -1,0 +1,31 @@
+### submitter_selfcheck start 10:38:31
+VERIFIED_OK: G18*(tris=66, tf8=522, tf9=0), Circ21(tris=91, tf10=441, tf11=0), n19_strata={4: 7, 5: 14, 6: 38, 7: 107, 8: 410}
+### submitter_selfcheck rc=0 end 10:38:36
+### hcheck start 10:38:36
+4 7 7 7 True
+5 14 14 14 True
+6 38 38 38 True
+7 107 107 107 True
+8 410 410 410 True
+total 576
+### hcheck rc=0 end 10:38:41
+### witness start 10:38:41
+Circ21{1,2,4,7,9,12,14,17,19,20}: n=21 m=105 degs=[10] omega=3 triangles=91 alpha_tri=10
+G18*: n=18 m=72 degs=[8] omega=3 triangles=66 alpha_tri=8
+CTL+ Paley17 (expect omega 3, alpha_tri 8): n=17 m=68 degs=[8] omega=3 triangles=68 alpha_tri=8
+CTL+ K_{3,3,3} (expect 6): n=9 m=27 degs=[6] omega=3 triangles=27 alpha_tri=6
+CTL- Circ21 + chord 3 (expect K4 or bigger set): n=21 m=126 degs=[12] omega=5 triangles=238 alpha_tri=8
+CTL- Circ21 minus chord 9 (expect alpha_tri>10): n=21 m=84 degs=[8] omega=3 triangles=49 alpha_tri=14
+### witness rc=0 end 10:38:41
+### audit_s1 start 10:38:41
+agree=269 disagree=0 predicate_true=0
+### audit_s1 rc=0 end 10:38:41
+### audit_s2 start 10:38:41
+agree=265 disagree=0 predicate_true=0
+### audit_s2 rc=0 end 10:38:42
+### audit2 start 10:38:42
+my-models checked=95 accepted_by_theirs=95 problems=0
+### audit2 rc=0 end 10:38:42
+### sbcheck start 10:38:42
+their_SB vs my_noSB (sat,sat):count {(False, False): 135, (True, True): 19}
+### sbcheck rc=0 end 10:39:02

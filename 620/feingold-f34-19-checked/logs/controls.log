@@ -1,0 +1,10 @@
+G18* N(0) induced edges: [(0, 3), (0, 5), (1, 4), (1, 6), (2, 5), (2, 6), (2, 7), (3, 6), (3, 7), (4, 7)]
+{"file": "my_12_6.cnf", "status": "SAT", "s": 0.2}
+{"file": "my_13_6.cnf", "status": "UNSAT", "s": 0.2, "drat": "VERIFIED"}
+{"file": "my_14_7.cnf", "status": "SAT", "s": 4.4}
+{"file": "my_15_7.cnf", "status": "UNSAT", "s": 129.4, "drat": "VERIFIED"}
+{"file": "my_18_8_d8_G18N0.cnf", "status": "SAT", "s": 50.5}
+{"file": "their_18_8_d8_G18N0.cnf", "status": "SAT", "s": 58.4}
+{"file": "their_13_6.cnf", "status": "UNSAT", "s": 0.3, "drat": "VERIFIED"}
+{"file": "n14_k7_control_sat.cnf", "status": "SAT", "s": 0.3}
+{"file": "n15_k7_lower_unsat.cnf", "status": "UNSAT", "s": 131.4, "drat": "VERIFIED"}

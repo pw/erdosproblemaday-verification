@@ -1,0 +1,189 @@
+{"d": 8, "h": 200, "edges": [[0, 5], [0, 6], [0, 7], [1, 5], [1, 6], [1, 7], [2, 5], [2, 6], [3, 7]], "status": "UNSAT", "solve_s": 2.78, "proof_bytes": 26770809, "drat": "VERIFIED", "check_s": 2.53}
+{"d": 7, "h": 88, "edges": [[0, 4], [0, 5], [0, 6], [1, 4], [1, 6], [2, 5], [2, 6], [3, 5], [3, 6]], "status": "UNSAT", "solve_s": 5.05, "proof_bytes": 29063927, "drat": "VERIFIED", "check_s": 3.6}
+{"d": 8, "h": 302, "edges": [[0, 4], [0, 5], [1, 5], [1, 6], [1, 7], [2, 6], [2, 7], [3, 6], [4, 7]], "status": "UNSAT", "solve_s": 14.68, "proof_bytes": 58396773, "drat": "VERIFIED", "check_s": 6.19}
+{"d": 8, "h": 169, "edges": [[0, 5], [0, 6], [0, 7], [1, 5], [1, 7], [2, 6], [2, 7], [3, 6], [3, 7]], "status": "UNSAT", "solve_s": 2.2, "proof_bytes": 30482752, "drat": "VERIFIED", "check_s": 2.93}
+{"d": 8, "h": 384, "edges": [[0, 4], [0, 5], [0, 6], [1, 4], [1, 6], [2, 5], [2, 6], [2, 7], [3, 6], [3, 7], [4, 7]], "status": "UNSAT", "solve_s": 5.58, "proof_bytes": 39694308, "drat": "VERIFIED", "check_s": 4.98}
+{"d": 8, "h": 280, "edges": [[0, 4], [0, 5], [0, 6], [1, 5], [1, 6], [1, 7], [2, 6], [3, 7], [4, 7]], "status": "UNSAT", "solve_s": 5.81, "proof_bytes": 39993767, "drat": "VERIFIED", "check_s": 5.5}
+{"d": 8, "h": 122, "edges": [[0, 5], [0, 6], [0, 7], [1, 6], [1, 7], [2, 6], [2, 7], [3, 6], [3, 7], [4, 6], [4, 7]], "status": "UNSAT", "solve_s": 0.3, "proof_bytes": 7059546, "drat": "VERIFIED", "check_s": 0.81}
+{"d": 8, "h": 73, "edges": [[0, 5], [0, 6], [1, 6], [1, 7], [5, 7]], "status": "UNSAT", "solve_s": 0.22, "proof_bytes": 4708, "drat": "VERIFIED", "check_s": 0.59}
+{"d": 6, "h": 23, "edges": [[0, 3], [1, 4], [2, 5]], "status": "UNSAT", "solve_s": 122.71, "proof_bytes": 85569862, "drat": "VERIFIED", "check_s": 83.29}
+{"d": 8, "h": 95, "edges": [[0, 5], [0, 6], [0, 7], [1, 6], [2, 6], [3, 7], [4, 7]], "status": "UNSAT", "solve_s": 2.0, "proof_bytes": 9418095, "drat": "VERIFIED", "check_s": 2.42}
+{"d": 8, "h": 1, "edges": [[0, 7]], "status": "UNSAT", "solve_s": 0.01, "proof_bytes": 5, "drat": "VERIFIED", "check_s": 0.2}
+{"d": 8, "h": 197, "edges": [[0, 5], [0, 6], [1, 5], [1, 6], [2, 6], [2, 7], [3, 6], [3, 7], [4, 6], [4, 7], [5, 7]], "status": "UNSAT", "solve_s": 4.51, "proof_bytes": 23291173, "drat": "VERIFIED", "check_s": 3.37}
+{"d": 8, "h": 167, "edges": [[0, 5], [0, 6], [0, 7], [1, 5], [2, 6], [2, 7], [3, 6], [3, 7]], "status": "UNSAT", "solve_s": 4.29, "proof_bytes": 23953732, "drat": "VERIFIED", "check_s": 2.98}
+{"d": 8, "h": 248, "edges": [[0, 4], [0, 6], [0, 7], [1, 5], [1, 6], [1, 7], [2, 6], [2, 7], [3, 7]], "status": "UNSAT", "solve_s": 1.02, "proof_bytes": 17863914, "drat": "VERIFIED", "check_s": 2.38}
+{"d": 8, "h": 222, "edges": [[0, 5], [0, 6], [0, 7], [1, 5], [1, 6], [1, 7], [2, 5], [2, 7], [3, 6], [3, 7], [4, 6], [4, 7]], "status": "UNSAT", "solve_s": 1.68, "proof_bytes": 25653465, "drat": "VERIFIED", "check_s": 3.02}
+{"d": 7, "h": 83, "edges": [[0, 4], [0, 5], [0, 6], [1, 4], [1, 5], [1, 6], [2, 5], [2, 6], [3, 6]], "status": "UNSAT", "solve_s": 11.18, "proof_bytes": 38076885, "drat": "VERIFIED", "check_s": 9.91}
+{"d": 8, "h": 272, "edges": [[0, 4], [0, 5], [1, 5], [1, 6], [2, 6], [2, 7], [4, 7]], "status": "UNSAT", "solve_s": 18.1, "proof_bytes": 54837399, "drat": "VERIFIED", "check_s": 14.81}
+{"d": 7, "h": 94, "edges": [[0, 4], [0, 5], [0, 6], [1, 4], [1, 5], [2, 4], [2, 6], [3, 5], [3, 6]], "status": "UNSAT", "solve_s": 7.91, "proof_bytes": 22764696, "drat": "VERIFIED", "check_s": 6.61}
+{"d": 8, "h": 397, "edges": [[0, 4], [0, 5], [0, 6], [0, 7], [1, 4], [1, 7], [2, 5], [2, 6], [2, 7], [3, 5], [3, 6], [3, 7]], "status": "UNSAT", "solve_s": 1.4, "proof_bytes": 18891991, "drat": "VERIFIED", "check_s": 2.59}
+{"d": 8, "h": 32, "edges": [[0, 6], [1, 6], [2, 7], [3, 7], [4, 7], [5, 7], [6, 7]], "status": "UNSAT", "solve_s": 0.28, "proof_bytes": 998, "drat": "VERIFIED", "check_s": 0.52}
+{"d": 8, "h": 327, "edges": [[0, 4], [0, 6], [1, 5], [1, 6], [1, 7], [2, 5], [3, 6], [3, 7], [4, 7]], "status": "UNSAT", "solve_s": 22.31, "proof_bytes": 50196684, "drat": "VERIFIED", "check_s": 20.4}
+{"d": 7, "h": 104, "edges": [[0, 3], [0, 4], [0, 5], [1, 4], [1, 5], [1, 6], [2, 5], [2, 6], [3, 6]], "status": "UNSAT", "solve_s": 74.89, "proof_bytes": 59392729, "drat": "VERIFIED", "check_s": 44.9}
+{"d": 8, "h": 398, "edges": [[0, 4], [0, 5], [0, 7], [1, 4], [1, 6], [1, 7], [2, 5], [2, 6], [2, 7], [3, 5], [3, 6], [3, 7]], "status": "UNSAT", "solve_s": 1.81, "proof_bytes": 13257380, "drat": "VERIFIED", "check_s": 2.79}
+{"d": 8, "h": 316, "edges": [[0, 4], [0, 6], [1, 5], [1, 6], [1, 7], [2, 5], [2, 6], [2, 7], [3, 7]], "status": "UNSAT", "solve_s": 10.01, "proof_bytes": 43335228, "drat": "VERIFIED", "check_s": 10.71}
+{"d": 8, "h": 217, "edges": [[0, 5], [0, 6], [0, 7], [1, 5], [1, 6], [1, 7], [2, 5], [2, 6], [2, 7], [3, 6], [3, 7], [4, 7]], "status": "UNSAT", "solve_s": 2.92, "proof_bytes": 38716815, "drat": "VERIFIED", "check_s": 7.39}
+{"d": 7, "h": 44, "edges": [[0, 4], [0, 5], [1, 5], [2, 6], [3, 6]], "status": "UNSAT", "solve_s": 68.9, "proof_bytes": 52127616, "drat": "VERIFIED", "check_s": 28.98}
+{"d": 8, "h": 27, "edges": [[0, 6], [1, 6], [2, 7], [3, 7], [4, 7], [5, 7]], "status": "UNSAT", "solve_s": 0.31, "proof_bytes": 998, "drat": "VERIFIED", "check_s": 0.99}
+{"d": 8, "h": 260, "edges": [[0, 4], [0, 6], [0, 7], [1, 5], [2, 6], [2, 7], [3, 6], [3, 7]], "status": "UNSAT", "solve_s": 8.49, "proof_bytes": 30764176, "drat": "VERIFIED", "check_s": 6.11}
+{"d": 8, "h": 185, "edges": [[0, 5], [0, 6], [1, 5], [1, 6], [2, 6], [2, 7], [3, 6], [4, 7], [5, 7]], "status": "UNSAT", "solve_s": 6.21, "proof_bytes": 37619911, "drat": "VERIFIED", "check_s": 4.81}
+{"d": 8, "h": 87, "edges": [[0, 5], [1, 6], [1, 7], [2, 6], [2, 7], [3, 7], [4, 7]], "status": "UNSAT", "solve_s": 1.81, "proof_bytes": 24359084, "drat": "VERIFIED", "check_s": 3.77}
+{"d": 8, "h": 323, "edges": [[0, 4], [0, 7], [1, 5], [1, 6], [1, 7], [2, 5], [2, 7], [3, 6], [3, 7]], "status": "UNSAT", "solve_s": 8.43, "proof_bytes": 55615442, "drat": "VERIFIED", "check_s": 13.98}
+{"d": 8, "h": 249, "edges": [[0, 4], [0, 6], [1, 5], [1, 6], [1, 7], [2, 6], [2, 7], [4, 7]], "status": "UNSAT", "solve_s": 7.01, "proof_bytes": 47654155, "drat": "VERIFIED", "check_s": 7.2}
+{"d": 8, "h": 201, "edges": [[0, 5], [0, 6], [0, 7], [1, 5], [1, 6], [1, 7], [2, 5], [2, 6], [2, 7], [3, 7]], "status": "UNSAT", "solve_s": 1.62, "proof_bytes": 17766429, "drat": "VERIFIED", "check_s": 3.29}
+{"d": 8, "h": 61, "edges": [[0, 5], [0, 7], [1, 6], [2, 7], [3, 7], [4, 7]], "status": "UNSAT", "solve_s": 0.59, "proof_bytes": 6810978, "drat": "VERIFIED", "check_s": 1.61}
+{"d": 8, "h": 137, "edges": [[0, 5], [0, 6], [1, 5], [2, 6], [3, 7], [4, 7]], "status": "UNSAT", "solve_s": 2.19, "proof_bytes": 20125014, "drat": "VERIFIED", "check_s": 3.12}
+{"d": 8, "h": 287, "edges": [[0, 4], [0, 5], [1, 5], [1, 7], [2, 6], [3, 6], [4, 7]], "status": "UNSAT", "solve_s": 16.6, "proof_bytes": 43230544, "drat": "VERIFIED", "check_s": 12.09}
+{"d": 5, "h": 7, "edges": [[0, 3], [1, 4], [2, 4]], "status": "UNSAT", "solve_s": 126.1, "proof_bytes": 91611424, "drat": "VERIFIED", "check_s": 76.19}
+{"d": 8, "h": 42, "edges": [[0, 6], [0, 7], [1, 6], [1, 7], [2, 6], [2, 7], [3, 7], [4, 7], [5, 7]], "status": "UNSAT", "solve_s": 0.22, "proof_bytes": 998, "drat": "VERIFIED", "check_s": 0.61}
+{"d": 6, "h": 22, "edges": [[0, 4], [0, 5], [1, 4], [1, 5], [2, 4], [2, 5], [3, 4], [3, 5]], "status": "UNSAT", "solve_s": 9.52, "proof_bytes": 41702396, "drat": "VERIFIED", "check_s": 9.59}
+{"d": 8, "h": 172, "edges": [[0, 5], [0, 6], [0, 7], [1, 5], [1, 7], [2, 6], [2, 7], [3, 6], [4, 7]], "status": "UNSAT", "solve_s": 3.79, "proof_bytes": 20612849, "drat": "VERIFIED", "check_s": 4.11}
+{"d": 8, "h": 214, "edges": [[0, 5], [0, 6], [0, 7], [1, 5], [1, 6], [1, 7], [2, 5], [2, 6], [2, 7], [3, 6], [4, 7]], "status": "UNSAT", "solve_s": 2.08, "proof_bytes": 30834659, "drat": "VERIFIED", "check_s": 4.21}
+{"d": 8, "h": 34, "edges": [[0, 6], [0, 7], [1, 6], [1, 7], [2, 6], [3, 7]], "status": "UNSAT", "solve_s": 0.39, "proof_bytes": 998, "drat": "VERIFIED", "check_s": 0.8}
+{"d": 8, "h": 157, "edges": [[0, 5], [0, 6], [0, 7], [1, 5], [1, 6], [1, 7], [2, 6], [2, 7], [3, 7], [4, 7]], "status": "UNSAT", "solve_s": 1.29, "proof_bytes": 22165946, "drat": "VERIFIED", "check_s": 3.8}
+{"d": 8, "h": 106, "edges": [[0, 5], [0, 6], [1, 6], [2, 6], [3, 7], [4, 7], [5, 7], [6, 7]], "status": "UNSAT", "solve_s": 0.41, "proof_bytes": 6421947, "drat": "VERIFIED", "check_s": 1.4}
+{"d": 8, "h": 89, "edges": [[0, 5], [1, 6], [2, 6], [3, 7], [4, 7], [6, 7]], "status": "UNSAT", "solve_s": 5.59, "proof_bytes": 24611347, "drat": "VERIFIED", "check_s": 4.73}
+{"d": 6, "h": 26, "edges": [[0, 3], [0, 4], [1, 4], [1, 5], [2, 5]], "status": "UNSAT", "solve_s": 91.4, "proof_bytes": 82928649, "drat": "VERIFIED", "check_s": 60.71}
+{"d": 8, "h": 293, "edges": [[0, 4], [0, 5], [0, 6], [0, 7], [1, 5], [1, 7], [2, 6], [2, 7], [3, 6], [3, 7]], "status": "UNSAT", "solve_s": 4.42, "proof_bytes": 33066603, "drat": "VERIFIED", "check_s": 5.69}
+{"d": 8, "h": 209, "edges": [[0, 5], [0, 6], [0, 7], [1, 5], [1, 6], [1, 7], [2, 5], [2, 7], [3, 6], [4, 7]], "status": "UNSAT", "solve_s": 2.82, "proof_bytes": 27654560, "drat": "VERIFIED", "check_s": 3.87}
+{"d": 8, "h": 406, "edges": [[0, 4], [0, 5], [0, 6], [0, 7], [1, 4], [1, 5], [1, 6], [1, 7], [2, 4], [2, 5], [2, 6], [2, 7], [3, 4], [3, 5], [3, 6], [3, 7]], "status": "UNSAT", "solve_s": 0.29, "proof_bytes": 7536, "drat": "VERIFIED", "check_s": 0.62}
+{"d": 8, "h": 315, "edges": [[0, 4], [0, 6], [0, 7], [1, 5], [1, 6], [1, 7], [2, 5], [2, 6], [3, 7]], "status": "UNSAT", "solve_s": 6.11, "proof_bytes": 38832025, "drat": "VERIFIED", "check_s": 5.28}
+{"d": 8, "h": 193, "edges": [[0, 5], [0, 6], [0, 7], [1, 5], [1, 7], [2, 6], [2, 7], [3, 6], [3, 7], [4, 6], [4, 7]], "status": "UNSAT", "solve_s": 3.39, "proof_bytes": 27990735, "drat": "VERIFIED", "check_s": 4.69}
+{"d": 8, "h": 335, "edges": [[0, 4], [0, 5], [0, 6], [0, 7], [1, 5], [1, 6], [1, 7], [2, 5], [2, 6], [2, 7], [3, 7]], "status": "UNSAT", "solve_s": 1.29, "proof_bytes": 16624973, "drat": "VERIFIED", "check_s": 2.21}
+{"d": 8, "h": 75, "edges": [[0, 5], [0, 6], [1, 6], [1, 7], [2, 7], [3, 7], [5, 7]], "status": "UNSAT", "solve_s": 0.41, "proof_bytes": 5245, "drat": "VERIFIED", "check_s": 0.78}
+{"d": 5, "h": 12, "edges": [[0, 3], [0, 4], [1, 3], [1, 4], [2, 3], [2, 4]], "status": "UNSAT", "solve_s": 38.6, "proof_bytes": 63094072, "drat": "VERIFIED", "check_s": 30.51}
+{"d": 8, "h": 94, "edges": [[0, 5], [0, 6], [0, 7], [1, 6], [1, 7], [2, 6], [2, 7], [3, 7]], "status": "UNSAT", "solve_s": 0.69, "proof_bytes": 10334575, "drat": "VERIFIED", "check_s": 1.89}
+{"d": 8, "h": 403, "edges": [[0, 4], [0, 5], [0, 6], [0, 7], [1, 4], [1, 5], [1, 7], [2, 4], [2, 6], [2, 7], [3, 5], [3, 6], [3, 7]], "status": "UNSAT", "solve_s": 1.2, "proof_bytes": 14558975, "drat": "VERIFIED", "check_s": 2.6}
+{"d": 8, "h": 236, "edges": [[0, 4], [0, 6], [0, 7], [1, 5], [1, 7], [2, 6], [3, 7]], "status": "UNSAT", "solve_s": 4.32, "proof_bytes": 37215368, "drat": "VERIFIED", "check_s": 6.19}
+{"d": 7, "h": 11, "edges": [[0, 5], [1, 6], [2, 6], [3, 6]], "status": "UNSAT", "solve_s": 3.39, "proof_bytes": 33182421, "drat": "VERIFIED", "check_s": 4.92}
+{"d": 7, "h": 42, "edges": [[0, 4], [0, 5], [1, 5], [1, 6], [2, 6]], "status": "UNSAT", "solve_s": 30.69, "proof_bytes": 57165002, "drat": "VERIFIED", "check_s": 14.72}
+{"d": 8, "h": 123, "edges": [[0, 5], [0, 6], [1, 6], [1, 7], [2, 6], [2, 7], [3, 6], [3, 7], [4, 6], [4, 7], [5, 7]], "status": "UNSAT", "solve_s": 0.47, "proof_bytes": 7441662, "drat": "VERIFIED", "check_s": 0.73}
+{"d": 8, "h": 314, "edges": [[0, 4], [0, 6], [1, 5], [1, 6], [1, 7], [2, 5], [2, 6], [3, 7]], "status": "UNSAT", "solve_s": 5.5, "proof_bytes": 45928522, "drat": "VERIFIED", "check_s": 5.3}
+{"d": 8, "h": 389, "edges": [[0, 4], [0, 5], [0, 7], [1, 4], [1, 5], [1, 7], [2, 5], [2, 6], [2, 7], [3, 6], [3, 7]], "status": "UNSAT", "solve_s": 2.71, "proof_bytes": 40985797, "drat": "VERIFIED", "check_s": 3.51}
+{"d": 8, "h": 191, "edges": [[0, 5], [0, 6], [0, 7], [1, 5], [2, 6], [2, 7], [3, 6], [3, 7], [4, 6], [4, 7]], "status": "UNSAT", "solve_s": 1.71, "proof_bytes": 28182224, "drat": "VERIFIED", "check_s": 2.3}
+{"d": 7, "h": 59, "edges": [[0, 4], [0, 5], [1, 5], [1, 6], [2, 5], [2, 6], [3, 6]], "status": "UNSAT", "solve_s": 9.27, "proof_bytes": 48161202, "drat": "VERIFIED", "check_s": 7.31}
+{"d": 8, "h": 4, "edges": [[0, 7], [1, 7], [2, 7], [3, 7]], "status": "UNSAT", "solve_s": 0.0, "proof_bytes": 5, "drat": "VERIFIED", "check_s": 0.09}
+{"d": 8, "h": 116, "edges": [[0, 5], [0, 6], [0, 7], [1, 6], [1, 7], [2, 6], [2, 7], [3, 6], [3, 7], [4, 7]], "status": "UNSAT", "solve_s": 0.21, "proof_bytes": 5918, "drat": "VERIFIED", "check_s": 0.48}
+{"d": 7, "h": 75, "edges": [[0, 4], [0, 5], [0, 6], [1, 4], [1, 6], [2, 5], [3, 6]], "status": "UNSAT", "solve_s": 12.21, "proof_bytes": 45205093, "drat": "VERIFIED", "check_s": 7.6}
+{"d": 8, "h": 83, "edges": [[0, 5], [1, 6], [2, 6], [3, 7], [4, 7]], "status": "UNSAT", "solve_s": 1.9, "proof_bytes": 23341590, "drat": "VERIFIED", "check_s": 2.0}
+{"d": 8, "h": 125, "edges": [[0, 5], [0, 6], [0, 7], [1, 5], [1, 6], [2, 7], [3, 7]], "status": "UNSAT", "solve_s": 0.3, "proof_bytes": 9895029, "drat": "VERIFIED", "check_s": 0.82}
+{"d": 7, "h": 102, "edges": [[0, 3], [0, 4], [1, 4], [1, 5], [2, 5], [2, 6], [3, 6]], "status": "UNSAT", "solve_s": 111.0, "proof_bytes": 89872272, "drat": "VERIFIED", "check_s": 52.19}
+{"d": 7, "h": 56, "edges": [[0, 4], [0, 6], [1, 5], [1, 6], [2, 5], [2, 6], [3, 6]], "status": "UNSAT", "solve_s": 12.52, "proof_bytes": 37263752, "drat": "VERIFIED", "check_s": 7.19}
+{"d": 8, "h": 100, "edges": [[0, 5], [0, 6], [1, 6], [1, 7], [2, 6], [2, 7], [5, 7]], "status": "UNSAT", "solve_s": 0.5, "proof_bytes": 5405783, "drat": "VERIFIED", "check_s": 0.91}
+{"d": 8, "h": 59, "edges": [[0, 5], [0, 7], [1, 6], [1, 7], [2, 7], [3, 7]], "status": "UNSAT", "solve_s": 0.38, "proof_bytes": 7195, "drat": "VERIFIED", "check_s": 0.52}
+{"d": 8, "h": 117, "edges": [[0, 5], [0, 6], [1, 6], [1, 7], [2, 6], [2, 7], [3, 6], [3, 7], [5, 7]], "status": "UNSAT", "solve_s": 0.31, "proof_bytes": 5498376, "drat": "VERIFIED", "check_s": 0.97}
+{"d": 6, "h": 20, "edges": [[0, 4], [0, 5], [1, 4], [1, 5], [2, 4], [3, 5]], "status": "UNSAT", "solve_s": 11.68, "proof_bytes": 43195026, "drat": "VERIFIED", "check_s": 8.04}
+{"d": 8, "h": 336, "edges": [[0, 4], [0, 5], [0, 6], [1, 5], [1, 6], [1, 7], [2, 5], [2, 6], [2, 7], [4, 7]], "status": "UNSAT", "solve_s": 5.58, "proof_bytes": 37470477, "drat": "VERIFIED", "check_s": 3.79}
+{"d": 8, "h": 251, "edges": [[0, 4], [0, 6], [1, 5], [1, 6], [2, 6], [2, 7], [3, 7], [4, 7]], "status": "UNSAT", "solve_s": 12.49, "proof_bytes": 46847646, "drat": "VERIFIED", "check_s": 7.31}
+{"d": 7, "h": 60, "edges": [[0, 4], [0, 5], [0, 6], [1, 5], [1, 6], [2, 5], [2, 6], [3, 6]], "status": "UNSAT", "solve_s": 8.21, "proof_bytes": 40528571, "drat": "VERIFIED", "check_s": 6.38}
+{"d": 8, "h": 136, "edges": [[0, 5], [0, 6], [0, 7], [1, 5], [1, 7], [2, 6], [2, 7], [3, 7]], "status": "UNSAT", "solve_s": 0.4, "proof_bytes": 8484155, "drat": "VERIFIED", "check_s": 0.98}
+{"d": 7, "h": 62, "edges": [[0, 4], [0, 5], [1, 5], [1, 6], [2, 5], [3, 6], [4, 6]], "status": "UNSAT", "solve_s": 17.58, "proof_bytes": 60191622, "drat": "VERIFIED", "check_s": 15.3}
+{"d": 8, "h": 350, "edges": [[0, 4], [0, 5], [0, 6], [0, 7], [1, 5], [1, 6], [1, 7], [2, 5], [2, 6], [2, 7], [3, 6], [3, 7]], "status": "UNSAT", "solve_s": 0.7, "proof_bytes": 16115239, "drat": "VERIFIED", "check_s": 1.41}
+{"d": 8, "h": 386, "edges": [[0, 4], [0, 5], [0, 6], [1, 4], [1, 5], [1, 6], [2, 5], [2, 6], [2, 7], [3, 7], [4, 7]], "status": "UNSAT", "solve_s": 3.09, "proof_bytes": 33325123, "drat": "VERIFIED", "check_s": 2.81}
+{"d": 8, "h": 40, "edges": [[0, 6], [0, 7], [1, 6], [2, 6], [3, 7], [4, 7], [5, 7]], "status": "UNSAT", "solve_s": 0.19, "proof_bytes": 998, "drat": "VERIFIED", "check_s": 0.37}
+{"d": 6, "h": 8, "edges": [[0, 4], [1, 5], [2, 5]], "status": "UNSAT", "solve_s": 23.22, "proof_bytes": 65896618, "drat": "VERIFIED", "check_s": 18.38}
+{"d": 8, "h": 225, "edges": [[0, 5], [0, 6], [0, 7], [1, 5], [1, 6], [1, 7], [2, 5], [2, 6], [2, 7], [3, 5], [3, 6], [4, 7]], "status": "UNSAT", "solve_s": 2.2, "proof_bytes": 31510765, "drat": "VERIFIED", "check_s": 3.25}
+{"d": 8, "h": 98, "edges": [[0, 5], [0, 6], [1, 6], [1, 7], [2, 6], [2, 7], [3, 7], [4, 7]], "status": "UNSAT", "solve_s": 0.4, "proof_bytes": 7240218, "drat": "VERIFIED", "check_s": 0.91}
+{"d": 7, "h": 87, "edges": [[0, 4], [0, 5], [1, 4], [1, 6], [2, 5], [2, 6], [3, 5], [3, 6]], "status": "UNSAT", "solve_s": 8.67, "proof_bytes": 37287819, "drat": "VERIFIED", "check_s": 6.54}
+{"d": 8, "h": 329, "edges": [[0, 4], [0, 6], [1, 5], [1, 6], [1, 7], [2, 5], [2, 7], [3, 6], [3, 7], [4, 7]], "status": "UNSAT", "solve_s": 5.05, "proof_bytes": 40236462, "drat": "VERIFIED", "check_s": 5.15}
+{"d": 8, "h": 380, "edges": [[0, 4], [0, 5], [0, 6], [1, 4], [1, 6], [2, 5], [2, 7], [3, 6], [3, 7], [4, 7]], "status": "UNSAT", "solve_s": 9.11, "proof_bytes": 47246936, "drat": "VERIFIED", "check_s": 7.22}
+{"d": 8, "h": 70, "edges": [[0, 5], [0, 6], [0, 7], [1, 6], [2, 7], [3, 7], [4, 7]], "status": "UNSAT", "solve_s": 0.3, "proof_bytes": 3797, "drat": "VERIFIED", "check_s": 0.52}
+{"d": 8, "h": 213, "edges": [[0, 5], [0, 6], [0, 7], [1, 5], [1, 6], [1, 7], [2, 5], [2, 6], [2, 7], [3, 6], [3, 7]], "status": "UNSAT", "solve_s": 0.91, "proof_bytes": 14551652, "drat": "VERIFIED", "check_s": 1.59}
+{"d": 4, "h": 5, "edges": [[0, 2], [0, 3], [1, 3]], "status": "rc-15", "solve_s": 282.13, "proof_bytes": -1, "drat": "skip", "check_s": 0}
+{"d": 8, "h": 180, "edges": [[0, 5], [0, 6], [0, 7], [1, 5], [1, 6], [1, 7], [2, 6], [2, 7], [3, 6], [4, 7]], "status": "UNSAT", "solve_s": 2.48, "proof_bytes": 28877821, "drat": "VERIFIED", "check_s": 2.39}
+{"d": 7, "h": 1, "edges": [[0, 6]], "status": "UNSAT", "solve_s": 0.19, "proof_bytes": 1034, "drat": "VERIFIED", "check_s": 0.5}
+{"d": 7, "h": 92, "edges": [[0, 4], [0, 5], [0, 6], [1, 4], [1, 5], [1, 6], [2, 4], [2, 5], [3, 6]], "status": "UNSAT", "solve_s": 4.13, "proof_bytes": 43407566, "drat": "VERIFIED", "check_s": 3.08}
+{"d": 8, "h": 290, "edges": [[0, 4], [0, 5], [1, 5], [1, 7], [2, 6], [3, 6], [4, 7], [6, 7]], "status": "UNSAT", "solve_s": 9.17, "proof_bytes": 59342247, "drat": "VERIFIED", "check_s": 7.58}
+{"d": 8, "h": 374, "edges": [[0, 4], [0, 5], [1, 4], [1, 6], [2, 5], [2, 7], [3, 6], [3, 7]], "status": "UNSAT", "solve_s": 9.01, "proof_bytes": 57673361, "drat": "VERIFIED", "check_s": 6.88}
+{"d": 8, "h": 149, "edges": [[0, 5], [0, 6], [1, 5], [1, 6], [2, 6], [2, 7], [3, 7]], "status": "UNSAT", "solve_s": 2.99, "proof_bytes": 36715856, "drat": "VERIFIED", "check_s": 3.41}
+{"d": 8, "h": 49, "edges": [[0, 6], [0, 7], [1, 6], [1, 7], [2, 6], [2, 7], [3, 6], [3, 7], [4, 7], [5, 7]], "status": "UNSAT", "solve_s": 0.3, "proof_bytes": 998, "drat": "VERIFIED", "check_s": 0.52}
+{"d": 8, "h": 6, "edges": [[0, 7], [1, 7], [2, 7], [3, 7], [4, 7], [5, 7]], "status": "UNSAT", "solve_s": 0.06, "proof_bytes": 5, "drat": "VERIFIED", "check_s": 0.04}
+{"d": 8, "h": 170, "edges": [[0, 5], [0, 6], [0, 7], [1, 5], [2, 6], [2, 7], [3, 6], [4, 7]], "status": "UNSAT", "solve_s": 3.58, "proof_bytes": 31860666, "drat": "VERIFIED", "check_s": 3.9}
+{"d": 8, "h": 176, "edges": [[0, 5], [0, 6], [0, 7], [1, 5], [1, 7], [2, 6], [2, 7], [3, 6], [3, 7], [4, 7]], "status": "UNSAT", "solve_s": 1.83, "proof_bytes": 30156883, "drat": "VERIFIED", "check_s": 1.87}
+{"d": 7, "h": 81, "edges": [[0, 4], [0, 5], [1, 4], [1, 5], [2, 5], [2, 6], [3, 6]], "status": "UNSAT", "solve_s": 6.88, "proof_bytes": 36084120, "drat": "VERIFIED", "check_s": 6.22}
+{"d": 8, "h": 66, "edges": [[0, 5], [0, 6], [0, 7], [1, 6], [2, 7], [3, 7]], "status": "UNSAT", "solve_s": 0.16, "proof_bytes": 5297, "drat": "VERIFIED", "check_s": 0.34}
+{"d": 8, "h": 300, "edges": [[0, 4], [0, 5], [1, 5], [1, 6], [1, 7], [2, 6], [2, 7], [3, 6], [3, 7]], "status": "UNSAT", "solve_s": 1.88, "proof_bytes": 41777625, "drat": "VERIFIED", "check_s": 2.63}
+{"d": 8, "h": 124, "edges": [[0, 5], [0, 6], [1, 5], [1, 6], [2, 7], [3, 7]], "status": "UNSAT", "solve_s": 0.91, "proof_bytes": 27691067, "drat": "VERIFIED", "check_s": 1.6}
+{"d": 8, "h": 174, "edges": [[0, 5], [0, 6], [0, 7], [1, 5], [2, 6], [2, 7], [3, 6], [3, 7], [4, 7]], "status": "UNSAT", "solve_s": 1.76, "proof_bytes": 24800182, "drat": "VERIFIED", "check_s": 2.41}
+{"d": 7, "h": 45, "edges": [[0, 4], [0, 5], [0, 6], [1, 5], [2, 6], [3, 6]], "status": "UNSAT", "solve_s": 21.22, "proof_bytes": 55550369, "drat": "VERIFIED", "check_s": 14.01}
+{"d": 8, "h": 292, "edges": [[0, 4], [0, 5], [0, 6], [1, 5], [1, 7], [2, 6], [2, 7], [3, 6], [3, 7]], "status": "UNSAT", "solve_s": 3.6, "proof_bytes": 37601855, "drat": "VERIFIED", "check_s": 3.29}
+{"d": 8, "h": 355, "edges": [[0, 4], [1, 5], [1, 6], [1, 7], [2, 5], [2, 6], [2, 7], [3, 5], [3, 6], [3, 7]], "status": "UNSAT", "solve_s": 0.69, "proof_bytes": 11631814, "drat": "VERIFIED", "check_s": 1.49}
+{"d": 7, "h": 46, "edges": [[0, 4], [0, 5], [1, 5], [1, 6], [2, 6], [3, 6]], "status": "UNSAT", "solve_s": 26.9, "proof_bytes": 57942891, "drat": "VERIFIED", "check_s": 12.8}
+{"d": 8, "h": 216, "edges": [[0, 5], [0, 6], [0, 7], [1, 5], [1, 6], [1, 7], [2, 5], [2, 6], [3, 6], [3, 7], [4, 7]], "status": "UNSAT", "solve_s": 1.47, "proof_bytes": 22266611, "drat": "VERIFIED", "check_s": 1.94}
+{"d": 8, "h": 320, "edges": [[0, 4], [1, 5], [1, 6], [2, 5], [2, 7], [3, 6], [3, 7]], "status": "UNSAT", "solve_s": 5.53, "proof_bytes": 47610609, "drat": "VERIFIED", "check_s": 5.37}
+{"d": 7, "h": 76, "edges": [[0, 4], [0, 5], [1, 4], [1, 6], [2, 5], [2, 6], [3, 6]], "status": "UNSAT", "solve_s": 11.34, "proof_bytes": 42133280, "drat": "VERIFIED", "check_s": 6.97}
+{"d": 7, "h": 5, "edges": [[0, 6], [1, 6], [2, 6], [3, 6], [4, 6]], "status": "UNSAT", "solve_s": 0.23, "proof_bytes": 1034, "drat": "VERIFIED", "check_s": 0.57}
+{"d": 6, "h": 24, "edges": [[0, 3], [0, 5], [1, 4], [2, 5]], "status": "UNSAT", "solve_s": 75.73, "proof_bytes": 90531704, "drat": "VERIFIED", "check_s": 48.1}
+{"d": 8, "h": 235, "edges": [[0, 4], [0, 6], [1, 5], [1, 7], [2, 6], [3, 7]], "status": "UNSAT", "solve_s": 3.42, "proof_bytes": 41834431, "drat": "VERIFIED", "check_s": 4.01}
+{"d": 6, "h": 25, "edges": [[0, 3], [0, 5], [1, 4], [1, 5], [2, 5]], "status": "UNSAT", "solve_s": 60.17, "proof_bytes": 84524494, "drat": "VERIFIED", "check_s": 37.0}
+{"d": 7, "h": 9, "edges": [[0, 5], [1, 6], [2, 6]], "status": "UNSAT", "solve_s": 2.79, "proof_bytes": 47112602, "drat": "VERIFIED", "check_s": 3.41}
+{"d": 8, "h": 115, "edges": [[0, 5], [0, 6], [1, 6], [1, 7], [2, 6], [2, 7], [3, 6], [3, 7], [4, 7]], "status": "UNSAT", "solve_s": 0.13, "proof_bytes": 5758, "drat": "VERIFIED", "check_s": 0.38}
+{"d": 7, "h": 25, "edges": [[0, 5], [1, 5], [2, 6], [3, 6], [4, 6], [5, 6]], "status": "UNSAT", "solve_s": 3.41, "proof_bytes": 38067135, "drat": "VERIFIED", "check_s": 3.13}
+{"d": 8, "h": 206, "edges": [[0, 5], [0, 6], [0, 7], [1, 5], [1, 6], [1, 7], [2, 5], [2, 7], [3, 6], [3, 7]], "status": "UNSAT", "solve_s": 0.94, "proof_bytes": 26247377, "drat": "VERIFIED", "check_s": 2.49}
+{"d": 7, "h": 36, "edges": [[0, 4], [1, 5], [2, 6]], "status": "UNSAT", "solve_s": 16.42, "proof_bytes": 55946887, "drat": "VERIFIED", "check_s": 8.37}
+{"d": 8, "h": 85, "edges": [[0, 5], [1, 6], [1, 7], [2, 6], [3, 7], [4, 7]], "status": "UNSAT", "solve_s": 0.35, "proof_bytes": 8192840, "drat": "VERIFIED", "check_s": 0.44}
+{"d": 7, "h": 101, "edges": [[0, 3], [0, 5], [1, 4], [1, 5], [2, 5], [2, 6], [3, 6], [4, 6]], "status": "UNSAT", "solve_s": 37.74, "proof_bytes": 95355062, "drat": "VERIFIED", "check_s": 28.6}
+{"d": 8, "h": 266, "edges": [[0, 4], [0, 6], [1, 5], [1, 6], [1, 7], [2, 6], [2, 7], [3, 6], [3, 7], [4, 7]], "status": "UNSAT", "solve_s": 0.37, "proof_bytes": 20868923, "drat": "VERIFIED", "check_s": 0.76}
+{"d": 6, "h": 12, "edges": [[0, 4], [0, 5], [1, 4], [1, 5]], "status": "UNSAT", "solve_s": 5.89, "proof_bytes": 52614508, "drat": "VERIFIED", "check_s": 4.71}
+{"d": 8, "h": 351, "edges": [[0, 4], [0, 5], [0, 6], [1, 5], [1, 6], [1, 7], [2, 5], [2, 6], [2, 7], [3, 6], [4, 7]], "status": "UNSAT", "solve_s": 2.11, "proof_bytes": 54933067, "drat": "VERIFIED", "check_s": 2.8}
+{"d": 8, "h": 215, "edges": [[0, 5], [0, 6], [0, 7], [1, 5], [1, 6], [2, 5], [2, 6], [3, 6], [3, 7], [4, 7]], "status": "UNSAT", "solve_s": 0.92, "proof_bytes": 23954853, "drat": "VERIFIED", "check_s": 1.0}
+{"d": 7, "h": 10, "edges": [[0, 5], [0, 6], [1, 6], [2, 6]], "status": "UNSAT", "solve_s": 1.47, "proof_bytes": 42856026, "drat": "VERIFIED", "check_s": 2.51}
+{"d": 8, "h": 118, "edges": [[0, 5], [0, 6], [1, 6], [1, 7], [2, 6], [2, 7], [3, 6], [4, 7], [5, 7]], "status": "UNSAT", "solve_s": 0.31, "proof_bytes": 21042160, "drat": "VERIFIED", "check_s": 0.67}
+{"d": 6, "h": 37, "edges": [[0, 3], [0, 4], [0, 5], [1, 3], [1, 4], [1, 5], [2, 3], [2, 4], [2, 5]], "status": "UNSAT", "solve_s": 2.67, "proof_bytes": 61807622, "drat": "VERIFIED", "check_s": 2.59}
+{"d": 8, "h": 376, "edges": [[0, 4], [0, 5], [0, 7], [1, 4], [1, 6], [1, 7], [2, 5], [2, 7], [3, 6], [3, 7]], "status": "UNSAT", "solve_s": 1.24, "proof_bytes": 30128633, "drat": "VERIFIED", "check_s": 1.35}
+{"d": 8, "h": 165, "edges": [[0, 5], [0, 7], [1, 5], [1, 7], [2, 6], [2, 7], [3, 6], [4, 7]], "status": "UNSAT", "solve_s": 0.75, "proof_bytes": 25409680, "drat": "VERIFIED", "check_s": 1.0}
+{"d": 8, "h": 82, "edges": [[0, 5], [0, 7], [1, 6], [1, 7], [2, 6], [2, 7], [3, 7]], "status": "UNSAT", "solve_s": 0.31, "proof_bytes": 28876179, "drat": "VERIFIED", "check_s": 0.94}
+{"d": 5, "h": 9, "edges": [[0, 3], [0, 4], [1, 3], [1, 4]], "status": "UNSAT", "solve_s": 12.29, "proof_bytes": 62020100, "drat": "VERIFIED", "check_s": 10.58}
+{"d": 8, "h": 267, "edges": [[0, 4], [0, 6], [1, 5], [1, 6], [2, 6], [2, 7], [3, 6], [3, 7], [4, 7], [5, 7]], "status": "UNSAT", "solve_s": 1.67, "proof_bytes": 42051148, "drat": "VERIFIED", "check_s": 1.73}
+{"d": 8, "h": 97, "edges": [[0, 5], [0, 6], [0, 7], [1, 6], [1, 7], [2, 6], [3, 7], [4, 7]], "status": "UNSAT", "solve_s": 0.38, "proof_bytes": 17168524, "drat": "VERIFIED", "check_s": 0.64}
+{"d": 8, "h": 282, "edges": [[0, 4], [0, 5], [0, 6], [1, 5], [1, 6], [1, 7], [2, 6], [2, 7], [3, 7], [4, 7]], "status": "UNSAT", "solve_s": 0.39, "proof_bytes": 14776478, "drat": "VERIFIED", "check_s": 0.7}
+{"d": 8, "h": 3, "edges": [[0, 7], [1, 7], [2, 7]], "status": "UNSAT", "solve_s": 0.0, "proof_bytes": 5, "drat": "VERIFIED", "check_s": 0.04}
+{"d": 7, "h": 22, "edges": [[0, 5], [0, 6], [1, 5], [2, 6], [3, 6], [4, 6]], "status": "UNSAT", "solve_s": 1.5, "proof_bytes": 33235565, "drat": "VERIFIED", "check_s": 1.58}
+{"d": 8, "h": 226, "edges": [[0, 5], [0, 6], [0, 7], [1, 5], [1, 6], [1, 7], [2, 5], [2, 6], [2, 7], [3, 5], [3, 6], [3, 7], [4, 7]], "status": "UNSAT", "solve_s": 0.3, "proof_bytes": 20124557, "drat": "VERIFIED", "check_s": 0.77}
+{"d": 8, "h": 80, "edges": [[0, 5], [0, 7], [1, 6], [1, 7], [2, 6], [3, 7]], "status": "UNSAT", "solve_s": 0.22, "proof_bytes": 14694453, "drat": "VERIFIED", "check_s": 0.59}
+{"d": 8, "h": 119, "edges": [[0, 5], [0, 6], [1, 6], [1, 7], [2, 6], [2, 7], [3, 6], [3, 7], [4, 7], [5, 7]], "status": "UNSAT", "solve_s": 0.13, "proof_bytes": 3439, "drat": "VERIFIED", "check_s": 0.23}
+{"d": 7, "h": 67, "edges": [[0, 4], [0, 5], [1, 5], [1, 6], [2, 5], [2, 6], [3, 5], [3, 6], [4, 6]], "status": "UNSAT", "solve_s": 2.93, "proof_bytes": 40644335, "drat": "VERIFIED", "check_s": 2.13}
+{"d": 8, "h": 372, "edges": [[0, 4], [0, 5], [0, 6], [1, 4], [1, 7], [2, 5], [2, 7], [3, 6], [3, 7]], "status": "UNSAT", "solve_s": 2.09, "proof_bytes": 46794882, "drat": "VERIFIED", "check_s": 2.59}
+{"d": 5, "h": 5, "edges": [[0, 3], [1, 4]], "status": "UNSAT", "solve_s": 35.77, "proof_bytes": 97643643, "drat": "VERIFIED", "check_s": 24.46}
+{"d": 7, "h": 38, "edges": [[0, 4], [0, 6], [1, 5], [1, 6], [2, 6]], "status": "UNSAT", "solve_s": 10.49, "proof_bytes": 54834168, "drat": "VERIFIED", "check_s": 6.54}
+{"d": 8, "h": 111, "edges": [[0, 5], [1, 6], [1, 7], [2, 6], [2, 7], [3, 6], [3, 7], [4, 7]], "status": "UNSAT", "solve_s": 0.52, "proof_bytes": 26298767, "drat": "VERIFIED", "check_s": 1.0}
+{"d": 8, "h": 339, "edges": [[0, 4], [0, 5], [0, 6], [0, 7], [1, 5], [1, 6], [2, 5], [2, 7], [3, 6], [3, 7]], "status": "UNSAT", "solve_s": 2.17, "proof_bytes": 30461529, "drat": "VERIFIED", "check_s": 1.48}
+{"d": 8, "h": 400, "edges": [[0, 4], [0, 5], [0, 6], [0, 7], [1, 4], [1, 5], [1, 6], [1, 7], [2, 5], [2, 6], [2, 7], [3, 5], [3, 6], [3, 7]], "status": "UNSAT", "solve_s": 0.18, "proof_bytes": 11468704, "drat": "VERIFIED", "check_s": 0.47}
+{"d": 8, "h": 26, "edges": [[0, 6], [0, 7], [1, 6], [1, 7], [2, 7], [3, 7], [4, 7]], "status": "UNSAT", "solve_s": 0.08, "proof_bytes": 998, "drat": "VERIFIED", "check_s": 0.2}
+{"d": 7, "h": 72, "edges": [[0, 4], [0, 5], [0, 6], [1, 4], [1, 6], [2, 5], [2, 6]], "status": "UNSAT", "solve_s": 3.63, "proof_bytes": 48173233, "drat": "VERIFIED", "check_s": 2.98}
+{"d": 8, "h": 147, "edges": [[0, 5], [0, 6], [0, 7], [1, 5], [1, 6], [1, 7], [2, 6], [2, 7]], "status": "UNSAT", "solve_s": 0.14, "proof_bytes": 9552509, "drat": "VERIFIED", "check_s": 0.41}
+{"d": 8, "h": 340, "edges": [[0, 4], [0, 5], [0, 6], [1, 5], [1, 6], [1, 7], [2, 5], [2, 7], [3, 6], [3, 7]], "status": "UNSAT", "solve_s": 1.64, "proof_bytes": 42020719, "drat": "VERIFIED", "check_s": 1.94}
+{"d": 8, "h": 60, "edges": [[0, 5], [1, 6], [2, 7], [3, 7], [4, 7]], "status": "UNSAT", "solve_s": 0.17, "proof_bytes": 12380181, "drat": "VERIFIED", "check_s": 0.52}
+{"d": 8, "h": 242, "edges": [[0, 4], [0, 6], [1, 5], [1, 7], [2, 6], [2, 7], [4, 7]], "status": "UNSAT", "solve_s": 2.82, "proof_bytes": 37331016, "drat": "VERIFIED", "check_s": 2.01}
+{"d": 7, "h": 21, "edges": [[0, 5], [1, 5], [2, 6], [3, 6], [4, 6]], "status": "UNSAT", "solve_s": 2.96, "proof_bytes": 36705328, "drat": "VERIFIED", "check_s": 2.59}
+{"d": 7, "h": 95, "edges": [[0, 4], [0, 5], [0, 6], [1, 4], [1, 5], [1, 6], [2, 4], [2, 6], [3, 5], [3, 6]], "status": "UNSAT", "solve_s": 1.6, "proof_bytes": 39975603, "drat": "VERIFIED", "check_s": 1.93}
+{"d": 6, "h": 1, "edges": [[0, 5]], "status": "UNSAT", "solve_s": 2.07, "proof_bytes": 29741697, "drat": "VERIFIED", "check_s": 1.47}
+{"d": 8, "h": 71, "edges": [[0, 5], [0, 6], [1, 6], [1, 7], [2, 7], [3, 7], [4, 7]], "status": "UNSAT", "solve_s": 0.11, "proof_bytes": 6552, "drat": "VERIFIED", "check_s": 0.21}
+{"d": 7, "h": 30, "edges": [[0, 5], [0, 6], [1, 5], [1, 6], [2, 5], [3, 6], [4, 6]], "status": "UNSAT", "solve_s": 1.29, "proof_bytes": 29001890, "drat": "VERIFIED", "check_s": 1.34}
+{"d": 8, "h": 238, "edges": [[0, 4], [0, 6], [0, 7], [1, 5], [2, 6], [2, 7], [3, 7]], "status": "UNSAT", "solve_s": 0.6, "proof_bytes": 27421510, "drat": "VERIFIED", "check_s": 0.98}
+{"d": 8, "h": 394, "edges": [[0, 4], [0, 5], [0, 6], [1, 4], [1, 5], [1, 6], [2, 5], [2, 6], [2, 7], [3, 6], [3, 7], [4, 7]], "status": "UNSAT", "solve_s": 1.49, "proof_bytes": 38340840, "drat": "VERIFIED", "check_s": 1.75}
+{"d": 8, "h": 338, "edges": [[0, 4], [0, 5], [0, 6], [1, 5], [1, 6], [1, 7], [2, 5], [2, 6], [2, 7], [3, 7], [4, 7]], "status": "UNSAT", "solve_s": 1.6, "proof_bytes": 36869386, "drat": "VERIFIED", "check_s": 1.52}
+{"d": 7, "h": 71, "edges": [[0, 4], [0, 5], [1, 4], [1, 6], [2, 5], [2, 6]], "status": "UNSAT", "solve_s": 7.72, "proof_bytes": 53160384, "drat": "VERIFIED", "check_s": 5.9}
+{"d": 8, "h": 162, "edges": [[0, 5], [0, 6], [1, 5], [1, 6], [2, 6], [3, 7], [4, 7], [5, 7], [6, 7]], "status": "UNSAT", "solve_s": 0.17, "proof_bytes": 5562262, "drat": "VERIFIED", "check_s": 0.35}
+{"d": 8, "h": 15, "edges": [[0, 6], [0, 7], [1, 7], [2, 7], [3, 7], [4, 7]], "status": "UNSAT", "solve_s": 0.14, "proof_bytes": 998, "drat": "VERIFIED", "check_s": 0.21}
+{"d": 8, "h": 143, "edges": [[0, 5], [0, 6], [1, 5], [2, 6], [2, 7], [3, 7], [5, 7]], "status": "UNSAT", "solve_s": 0.54, "proof_bytes": 22915811, "drat": "VERIFIED", "check_s": 1.03}
+{"d": 8, "h": 365, "edges": [[0, 4], [0, 5], [0, 6], [0, 7], [1, 4], [1, 5], [1, 7], [2, 6], [2, 7], [3, 6], [3, 7]], "status": "UNSAT", "solve_s": 0.37, "proof_bytes": 19978616, "drat": "VERIFIED", "check_s": 0.83}
+{"d": 8, "h": 166, "edges": [[0, 5], [0, 7], [1, 5], [1, 7], [2, 6], [2, 7], [3, 6], [3, 7], [4, 7]], "status": "UNSAT", "solve_s": 1.22, "proof_bytes": 34318022, "drat": "VERIFIED", "check_s": 1.46}
+{"d": 7, "h": 33, "edges": [[0, 5], [0, 6], [1, 5], [1, 6], [2, 5], [2, 6], [3, 5], [4, 6]], "status": "UNSAT", "solve_s": 1.12, "proof_bytes": 28367482, "drat": "VERIFIED", "check_s": 1.22}
+{"d": 8, "h": 181, "edges": [[0, 5], [0, 6], [1, 5], [1, 6], [2, 6], [2, 7], [3, 6], [3, 7], [4, 7]], "status": "UNSAT", "solve_s": 1.22, "proof_bytes": 27724267, "drat": "VERIFIED", "check_s": 1.34}
+{"d": 8, "h": 192, "edges": [[0, 5], [0, 6], [1, 5], [1, 7], [2, 6], [2, 7], [3, 6], [3, 7], [4, 6], [4, 7]], "status": "UNSAT", "solve_s": 1.65, "proof_bytes": 28737923, "drat": "VERIFIED", "check_s": 1.21}
+{"d": 8, "h": 102, "edges": [[0, 5], [0, 6], [1, 6], [1, 7], [2, 6], [2, 7], [3, 7], [5, 7]], "status": "UNSAT", "solve_s": 0.42, "proof_bytes": 23560540, "drat": "VERIFIED", "check_s": 0.92}
+{"d": 8, "h": 354, "edges": [[0, 4], [0, 5], [1, 5], [1, 6], [1, 7], [2, 5], [2, 6], [2, 7], [3, 6], [3, 7], [4, 6], [4, 7]], "status": "UNSAT", "solve_s": 1.78, "proof_bytes": 40688557, "drat": "VERIFIED", "check_s": 1.8}
+{"d": 8, "h": 11, "edges": [[0, 6], [0, 7], [1, 7], [2, 7]], "status": "UNSAT", "solve_s": 0.08, "proof_bytes": 998, "drat": "VERIFIED", "check_s": 0.19}
+{"d": 8, "h": 221, "edges": [[0, 5], [0, 6], [0, 7], [1, 5], [1, 6], [2, 5], [2, 7], [3, 6], [3, 7], [4, 6], [4, 7]], "status": "UNSAT", "solve_s": 1.41, "proof_bytes": 28985447, "drat": "VERIFIED", "check_s": 1.59}
+{"d": 8, "h": 134, "edges": [[0, 5], [0, 6], [0, 7], [1, 5], [1, 7], [2, 6], [3, 7]], "status": "UNSAT", "solve_s": 0.49, "proof_bytes": 14439369, "drat": "VERIFIED", "check_s": 0.79}
+{"d": 8, "h": 297, "edges": [[0, 4], [0, 5], [0, 6], [1, 5], [2, 6], [2, 7], [3, 6], [3, 7], [5, 7]], "status": "UNSAT", "solve_s": 3.12, "proof_bytes": 48612896, "drat": "VERIFIED", "check_s": 3.07}
+{"d": 8, "h": 38, "edges": [[0, 6], [0, 7], [1, 6], [1, 7], [2, 6], [2, 7], [3, 7], [4, 7]], "status": "UNSAT", "solve_s": 0.08, "proof_bytes": 998, "drat": "VERIFIED", "check_s": 0.26}
+{"d": 8, "h": 369, "edges": [[0, 4], [0, 5], [0, 6], [1, 4], [1, 5], [1, 6], [2, 6], [2, 7], [3, 6], [3, 7], [4, 7], [5, 7]], "status": "UNSAT", "solve_s": 1.71, "proof_bytes": 28419761, "drat": "VERIFIED", "check_s": 1.43}
+{"d": 7, "h": 49, "edges": [[0, 4], [0, 5], [1, 5], [1, 6], [2, 6], [4, 6]], "status": "UNSAT", "solve_s": 11.25, "proof_bytes": 49920139, "drat": "VERIFIED", "check_s": 7.3}
+{"d": 8, "h": 22, "edges": [[0, 6], [0, 7], [1, 6], [2, 7], [3, 7]], "status": "UNSAT", "solve_s": 0.08, "proof_bytes": 998, "drat": "VERIFIED", "check_s": 0.21}
+{"d": 6, "h": 13, "edges": [[0, 4], [0, 5], [1, 4], [2, 5]], "status": "UNSAT", "solve_s": 6.59, "proof_bytes": 55466703, "drat": "VERIFIED", "check_s": 6.05}
+{"d": 6, "h": 4, "edges": [[0, 5], [1, 5], [2, 5], [3, 5]], "status": "UNSAT", "solve_s": 2.38, "proof_bytes": 38882708, "drat": "VERIFIED", "check_s": 2.05}
+{"d": 8, "h": 140, "edges": [[0, 5], [0, 6], [0, 7], [1, 5], [1, 7], [2, 6], [3, 7], [4, 7]], "status": "UNSAT", "solve_s": 0.35, "proof_bytes": 11311083, "drat": "VERIFIED", "check_s": 0.56}
+{"d": 8, "h": 78, "edges": [[0, 5], [0, 7], [1, 6], [1, 7], [2, 6], [2, 7]], "status": "UNSAT", "solve_s": 0.13, "proof_bytes": 5328811, "drat": "VERIFIED", "check_s": 0.33}
+{"d": 8, "h": 184, "edges": [[0, 5], [0, 6], [1, 5], [1, 6], [2, 6], [2, 7], [3, 6], [3, 7], [5, 7]], "status": "UNSAT", "solve_s": 1.16, "proof_bytes": 26038795, "drat": "VERIFIED", "check_s": 1.22}
