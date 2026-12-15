@@ -1,0 +1,17 @@
+# trust grep, 15 Dec 2026, over the 157 files of Submission/prover-9 (Epoch bc034f9); files: 157, lines: 20644
+# pattern: ^\s*(axiom|unsafe|opaque)\b|native_decide|implemented_by|@\[extern|csimp|ofReduceBool|sorry|admit|Lean\.Elab|elab_rules|macro_rules|run_cmd|#eval|debug\.skipKernelTC
+AtlasCode.lean:25:/-- Unique raw index at admitted points. -/
+ActivityTile.lean:25:/-- Every admitted payload allows all `s²` choices of the guard digits. -/
+ActivityTile.lean:27:  let admitted := univ.filter fun d : Fin t.radix => (t.wholeTag d).isSome
+ActivityTile.lean:29:    (live t.toSlot).card = admitted.card := by
+ActivityTile.lean:35:      simp [admitted, digitEquiv_fst]
+TailHelper.lean:15:/-- A finite nonnegative edge-weighted bipartite graph admits an ordered matching
+Physical.lean:194:/-- All admitted physical digits and the digit pair sets at a signed target. -/
+Physical.lean:212:of its payload whenever the word is admitted. -/
+Spec.lean:29:theorem Erdos66.erdos_66.disproof : ¬ (type_of% @Erdos66.erdos_66) := sorry
+Signature30.lean:229:/-- With both vectors of guard digits fixed, all admitted local representations
+TileData.lean:10:`tag` assigns one tag per admitted point; distinct points may share a tag. `raw` forgets the ABBA colour but keeps the parabola/singleton index. -/
+TileSection7.lean:7:*two* admitted digits. In the full support a row contains at most `2*K*s`
+TileSection7.lean:139:/-- Every admitted payload has exactly `s²` placements in the physical digit. -/
+TileSection7.lean:181:/-- One activated label admits at most `2p` values, with no dependence on `s` or hash entropy. -/
+# every hit above is the English word 'admitted'/'admits' (in comments, and one local variable named `admitted` in ActivityTile.lean), or Spec.lean's unused harness stub Erdos66.erdos_66.disproof := sorry

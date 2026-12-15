@@ -1,0 +1,13 @@
+First attempt on FC 91804c0 (Lean 4.34.1): elaboration errors (Mathlib API drift, e.g. prod_le_prod's signature), so the submission was rebuilt on Epoch's pinned FC_COMMIT f5f23b4 instead.
+✖ [9229/9367] Building Submission.FarProducts (7.0s)
+error: Submission/FarProducts.lean:42:6: Function expected at
+error: Submission/FarProducts.lean:88:9: failed to synthesize instance of type class
+✖ [9233/9367] Building Submission.FarNorm (6.5s)
+error: Submission/FarNorm.lean:83:74: Type mismatch
+error: Submission/FarNorm.lean:83:8: failed to synthesize instance of type class
+error: Submission/FarNorm.lean:84:8: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+error: Submission/FarNorm.lean:93:56: Type mismatch
+error: Submission/FarNorm.lean:93:8: failed to synthesize instance of type class
+error: Submission/FarNorm.lean:94:8: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+✖ [9235/9367] Building Submission.Chernoff (5.7s)
+error: Submission/Chernoff.lean:58:10: Function expected at

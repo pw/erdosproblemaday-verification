@@ -1,0 +1,12 @@
+LEANSLOT 1 acquired 10:47:41 pid=3255342
+SeatEP66.lean:3:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+SeatEP66.lean:6:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+'Erdos66.erdos_66' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SeatEP66.erdos_66' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SeatEP66.quarter' depends on axioms: [propext, Classical.choice, Quot.sound]
+MEMGUARD done rc=0 min_avail_kb=60747436 wall=5s
+bridge rc=0

@@ -1,0 +1,12 @@
+LEANSLOT 1 acquired 10:47:46 pid=3255490
+SeatEP66Neg.lean:3:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+SeatEP66Neg.lean:8:2: error: Type mismatch
+  Erdos66.Endgame.exists_limit
+has type
+  ∃ A, Tendsto (fun n => ↑(sumRep A n) / Real.log ↑n) atTop (𝓝 (1 / 4))
+but is expected to have type
+  ∃ A, Tendsto (fun n => ↑(sumRep A n) / Real.log ↑n) atTop (𝓝 (1 / 2))
+MEMGUARD done rc=1 min_avail_kb=60590764 wall=5s
+neg rc=1 (must be nonzero)
