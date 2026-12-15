@@ -1,0 +1,36 @@
+Neg_deep.lean:943:4: error: Application type mismatch: The argument
+  projects S (clique i j u)
+has type
+  S.graph (x i).fst (x j).fst
+but is expected to have type
+  S.leaf t ?m.249
+in the application
+  S.free (left i a) (left j b) (left k c) (projects S (clique i j u))
+Neg_deep.lean:943:56: error: Application type mismatch: The argument
+  v
+has type
+  j ≠ k
+but is expected to have type
+  i ≠ j
+in the application
+  clique i j v
+Neg_deep.lean:943:84: error: Application type mismatch: The argument
+  w
+has type
+  i ≠ k
+but is expected to have type
+  j ≠ k
+in the application
+  clique j k w
+Neg_deep.lean:2015:27: error: Type mismatch
+  s.snd.free i j k
+has type
+  s.snd.leaf i → s.snd.leaf j → s.snd.leaf k → E i j → E j k → E i k → False
+but is expected to have type
+  s.snd.leaf i → s.snd.leaf j → s.snd.leaf k → s.snd.leaf l✝ → E i j → E j k → E i k → E i l✝ → E j l✝ → E k l✝ → False
+the following variables have been introduced by the implicit lambda feature
+  l✝ : I
+you can disable implicit lambdas using `@` or writing a lambda expression with `{}` or `[]` binder annotations.
+'erdos595_arrow' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'erdos595_theorem_one' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'erdos_595' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

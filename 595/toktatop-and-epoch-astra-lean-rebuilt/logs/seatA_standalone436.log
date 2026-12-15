@@ -1,0 +1,29 @@
+LEANSLOT 3 acquired 09:08:36 pid=3117399
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'erdos595_arrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'erdos595_theorem_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'erdos_595' depends on axioms: [propext, Classical.choice, Quot.sound]
+	Command being timed: "lean -DwarningAsError=true -t0 Erdos595.lean -o Erdos595.olean"
+	User time (seconds): 6.02
+	System time (seconds): 0.56
+	Percent of CPU this job got: 183%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.59
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 606204
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 16244
+	Voluntary context switches: 9327
+	Involuntary context switches: 1031
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 5368
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+MEMGUARD done rc=0 min_avail_kb=61178636 wall=5s

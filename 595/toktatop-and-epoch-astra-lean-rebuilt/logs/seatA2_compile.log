@@ -1,0 +1,12 @@
+LEANSLOT 2 acquired 09:38:04 pid=3158372
+'erdos595_arrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'erdos595_theorem_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'erdos_595' depends on axioms: [propext, Classical.choice, Quot.sound]
+'erdos_595' depends on axioms: [propext, Classical.choice, Quot.sound]
+'erdos595_theorem_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'erdos595_arrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m1.980s
+user	0m3.851s
+sys	0m0.318s
+MEMGUARD done rc=0 min_avail_kb=58839796 wall=3s

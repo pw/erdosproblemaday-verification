@@ -1,0 +1,18 @@
+name = "seatA595"
+defaultTargets = ["Erdos595", "Official595", "CheckStatement", "Bridge", "NegControl"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "d13f23b723b8a846827a245b89c10fc7d3f11612"
+
+[[lean_lib]]
+name = "Erdos595"
+[[lean_lib]]
+name = "Official595"
+[[lean_lib]]
+name = "CheckStatement"
+[[lean_lib]]
+name = "Bridge"
+[[lean_lib]]
+name = "NegControl"

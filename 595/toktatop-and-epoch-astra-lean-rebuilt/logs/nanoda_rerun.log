@@ -1,0 +1,20 @@
+6a12ef99e6cd712856a712a86d689c20b1ac8dd30e65de6501e2c63572646c40  proof.ndjson
+== cfg.json
+Checked 1985 declarations with no typechecker errors, 1 pretty printer errors: [
+    "Unable to print axioms",
+]
+rc=0
+== cfg_noquot.json
+Error: export file declares unpermitted axiom "Quot.sound"
+
+run with `-h` or `--help` for help
+rc=1
+== cfg_tamper.json
+
+thread 'thread_1' (3195871) panicked at src/tc.rs:955:71:
+assertion failed: self.def_eq(u, v)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+thread 'main' (3195866) panicked at src/tc.rs:173:26:
+A thread in `check_all_declars` panicked while being joined: Any { .. }
+rc=101

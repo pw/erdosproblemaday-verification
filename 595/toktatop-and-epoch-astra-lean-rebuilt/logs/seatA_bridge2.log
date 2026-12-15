@@ -1,0 +1,18 @@
+LEANSLOT 2 acquired 09:33:47 pid=3148380
+ℹ [993/1004] Replayed Erdos595
+info: Erdos595.lean:2278:0: 'erdos595_arrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos595.lean:2279:0: 'erdos595_theorem_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos595.lean:2280:0: 'erdos_595' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1002/1004] Replayed Official595
+info: Official595.lean:77:0: Erdos595.erdos_595.{u_1} :
+  ∃ V, ∃ (_ : Infinite.{u_1 + 1} V), ∃ G, CliqueFree.{u_1} G 4 ∧ ¬Erdos595.IsCountableUnionOfTriangleFree.{u_1} G
+info: Official595.lean:78:0: 'Erdos595.erdos_595' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1003/1004] Built Bridge (13s)
+info: Bridge.lean:53:0: SeatAFC.erdos_595.{u_1} : ∃ V,
+  ∃ (_ : Infinite.{u_1 + 1} V), ∃ G, CliqueFree.{u_1} G 4 ∧ ¬SeatAFC.IsCountableUnionOfTriangleFree.{u_1} G
+info: Bridge.lean:54:0: 'SeatAFC.erdos_595' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bridge.lean:55:0: 'SeatAFC.erdos_595_direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bridge.lean:56:0: 'Erdos595.erdos_595' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Bridge.lean:57:0: 'erdos595_theorem_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (1004 jobs).
+MEMGUARD done rc=0 min_avail_kb=56335976 wall=22s

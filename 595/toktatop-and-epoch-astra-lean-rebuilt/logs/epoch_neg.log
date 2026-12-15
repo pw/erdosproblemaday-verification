@@ -1,0 +1,10 @@
+SeatEPNeg.lean:2:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+SeatEPNeg.lean:7:2: error: Type mismatch
+  Erdos595.erdos_595
+has type
+  ∃ V, ∃ (_ : Infinite V), ∃ G, G.CliqueFree 4 ∧ ¬Erdos595.IsCountableUnionOfTriangleFree G
+but is expected to have type
+  ∃ V, ∃ (_ : Infinite V), ∃ G, G.CliqueFree 3 ∧ ¬Erdos595.IsCountableUnionOfTriangleFree G
+neg rc=1

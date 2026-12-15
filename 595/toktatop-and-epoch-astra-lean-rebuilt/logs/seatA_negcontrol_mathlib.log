@@ -1,0 +1,21 @@
+LEANSLOT 2 acquired 09:34:09 pid=3154143
+ℹ [1001/1004] Replayed Erdos595
+info: Erdos595.lean:2278:0: 'erdos595_arrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos595.lean:2279:0: 'erdos595_theorem_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos595.lean:2280:0: 'erdos_595' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1002/1004] Replayed Official595
+info: Official595.lean:77:0: Erdos595.erdos_595.{u_1} :
+  ∃ V, ∃ (_ : Infinite.{u_1 + 1} V), ∃ G, CliqueFree.{u_1} G 4 ∧ ¬Erdos595.IsCountableUnionOfTriangleFree.{u_1} G
+info: Official595.lean:78:0: 'Erdos595.erdos_595' depends on axioms: [propext, Classical.choice, Quot.sound]
+✖ [1003/1004] Building NegControl (5.6s)
+trace: .> LEAN_PATH=/home/exedev/MathDyad/subs-1215/A/lean/ws/.lake/packages/Cli/.lake/build/lib/lean:/home/exedev/MathDyad/subs-1215/A/lean/ws/.lake/packages/batteries/.lake/build/lib/lean:/home/exedev/MathDyad/subs-1215/A/lean/ws/.lake/packages/Qq/.lake/build/lib/lean:/home/exedev/MathDyad/subs-1215/A/lean/ws/.lake/packages/aesop/.lake/build/lib/lean:/home/exedev/MathDyad/subs-1215/A/lean/ws/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/exedev/MathDyad/subs-1215/A/lean/ws/.lake/packages/importGraph/.lake/build/lib/lean:/home/exedev/MathDyad/subs-1215/A/lean/ws/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/exedev/MathDyad/subs-1215/A/lean/ws/.lake/packages/plausible/.lake/build/lib/lean:/home/exedev/MathDyad/subs-1215/A/lean/ws/.lake/packages/mathlib/.lake/build/lib/lean:/home/exedev/MathDyad/subs-1215/A/lean/ws/.lake/build/lib/lean /home/exedev/.elan/toolchains/leanprover--lean4---v4.34.1/bin/lean /home/exedev/MathDyad/subs-1215/A/lean/ws/NegControl.lean -o /home/exedev/MathDyad/subs-1215/A/lean/ws/.lake/build/lib/lean/NegControl.olean -i /home/exedev/MathDyad/subs-1215/A/lean/ws/.lake/build/lib/lean/NegControl.ilean -c /home/exedev/MathDyad/subs-1215/A/lean/ws/.lake/build/ir/NegControl.c --setup /home/exedev/MathDyad/subs-1215/A/lean/ws/.lake/build/ir/NegControl.setup.json --json
+error: NegControl.lean:6:2: Type mismatch
+  Erdos595.erdos_595
+has type
+  ∃ V, ∃ (_ : Infinite V), ∃ G, G.CliqueFree 4 ∧ ¬Erdos595.IsCountableUnionOfTriangleFree G
+but is expected to have type
+  ∃ V, ∃ (_ : Infinite V), ∃ G, G.CliqueFree 3 ∧ ¬Erdos595.IsCountableUnionOfTriangleFree G
+Some required targets logged failures:
+- NegControl
+error: build failed
+MEMGUARD done rc=1 min_avail_kb=56057964 wall=15s

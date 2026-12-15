@@ -1,0 +1,7 @@
+Checked 1985 declarations with no typechecker errors, 1 pretty printer errors: [
+    "Unable to print axioms",
+]
+
+real	0m0.278s
+user	0m0.536s
+sys	0m0.078s

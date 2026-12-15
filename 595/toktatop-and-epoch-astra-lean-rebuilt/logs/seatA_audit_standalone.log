@@ -1,0 +1,6 @@
+erdos_595 : ∃ V G,
+  (¬∃ f, Function.Injective f) ∧
+    (∀ (x y : V), G x y → G y x) ∧
+      (∀ (x : V), ¬G x x) ∧
+        (∀ (v : Fin 4 → V), (∀ (i j : Fin 4), i ≠ j → G (v i) (v j)) → False) ∧
+          ¬∃ R, (∀ (n : Nat) (x y z : V), R n x y → R n y z → R n x z → False) ∧ ∀ (x y : V), G x y → ∃ n, R n x y

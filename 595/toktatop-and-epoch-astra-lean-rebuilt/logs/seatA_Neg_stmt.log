@@ -1,0 +1,11 @@
+Neg_stmt.lean:2274:52: error: Application type mismatch: The argument
+  a.right.right.left
+has type
+  ∀ (x : Fin 4 → V), (∀ (i j : Fin 4), i ≠ j → G (x i) (x j)) → False
+but is expected to have type
+  ∀ (v : Fin 3 → V), (∀ (i j : Fin 3), i ≠ j → G (v i) (v j)) → False
+in the application
+  And.intro a.right.right.left
+'erdos595_arrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'erdos595_theorem_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'erdos_595' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
