@@ -1,0 +1,5 @@
+LEANSLOT 1 acquired 09:32:47 pid=4074118
+'SeatA.fc_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SeatA.fc_6_32' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos112.K63.k3_le_quad1'' depends on axioms: [propext, Classical.choice, Quot.sound]
+MEMGUARD done rc=0 min_avail_kb=52441780 wall=27s

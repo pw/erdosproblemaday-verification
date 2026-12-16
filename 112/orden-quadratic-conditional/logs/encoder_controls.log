@@ -1,0 +1,6 @@
+u=0 a=5 b=4 |I|=19 true graph pinned: cadical exit 10 = SAT
+u=0 a=5 b=4 |I|=19 TAMPERED: cadical exit 20 = UNSAT
+u=7 a=5 b=5 |I|=18 true graph pinned: cadical exit 10 = SAT
+u=7 a=5 b=5 |I|=18 TAMPERED: cadical exit 20 = UNSAT
+u=13 a=5 b=5 |I|=18 true graph pinned: cadical exit 10 = SAT
+u=13 a=5 b=5 |I|=18 TAMPERED: cadical exit 20 = UNSAT

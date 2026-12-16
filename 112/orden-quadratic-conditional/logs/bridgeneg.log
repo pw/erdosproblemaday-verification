@@ -1,0 +1,10 @@
+LEANSLOT 1 acquired 09:33:21 pid=4075164
+BridgeNeg.lean:75:21: error: Application type mismatch: The argument
+  hb
+has type
+  Bound (j + 1) ((j + 1) * j + 1)
+but is expected to have type
+  Bound (j + 1) ((j + 1) * j)
+in the application
+  erp_of_bound hb
+MEMGUARD done rc=1 min_avail_kb=51205100 wall=26s
