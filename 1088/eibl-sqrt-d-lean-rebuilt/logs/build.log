@@ -1,0 +1,606 @@
+# Trimmed copy of the full lake build log (3,146,246 lines, 621.8 MB, sha256 9d870382b2864f2d7b351121532585e6e10a70739c4bc82599667ee809f848ac).
+# Removed: 3145642 identical-shape lines of the form 'warning: <file>: imports <module> from package <pkg>, which is designed for use with the module system; consider adding `module` to the start of this file'. Every other line is kept, in order.
+LEANSLOT 2 acquired 09:08:23 pid=4024387
+info: Erdos1088Lean: no previous manifest, creating one from scratch
+info: mathlib: materializing new dependency
+info: mathlib: fetching revision 'bd28ba337e02cc6e270fa45a6aa4178dd1584864' from https://github.com/leanprover-community/mathlib4
+info: mathlib: checking out revision 'bd28ba337e02cc6e270fa45a6aa4178dd1584864'
+info: toolchain not updated; already up-to-date
+info: plausible: materializing new dependency
+info: plausible: fetching revision '10a034bc597af9a00d9a375e525ec4a2cc927a07' from https://github.com/leanprover-community/plausible
+info: plausible: checking out revision '10a034bc597af9a00d9a375e525ec4a2cc927a07'
+info: LeanSearchClient: materializing new dependency
+info: LeanSearchClient: fetching revision 'ea7f49dfb79d83c4be55752d361cac9a90586fb4' from https://github.com/leanprover-community/LeanSearchClient
+info: LeanSearchClient: checking out revision 'ea7f49dfb79d83c4be55752d361cac9a90586fb4'
+info: importGraph: materializing new dependency
+info: importGraph: fetching revision '8ed31b1765ebc5b43f2076e6c166c578db04cc12' from https://github.com/leanprover-community/import-graph
+info: importGraph: checking out revision '8ed31b1765ebc5b43f2076e6c166c578db04cc12'
+info: proofwidgets: materializing new dependency
+info: proofwidgets: fetching revision '5ba14dbfd751c6cabd0e00ec7e483dbb058a4d1a' from https://github.com/leanprover-community/ProofWidgets4
+info: proofwidgets: checking out revision '5ba14dbfd751c6cabd0e00ec7e483dbb058a4d1a'
+info: aesop: materializing new dependency
+info: aesop: fetching revision 'b6c08e4ab3d2e53692e6ff1d59c05756b30633a7' from https://github.com/leanprover-community/aesop
+info: aesop: checking out revision 'b6c08e4ab3d2e53692e6ff1d59c05756b30633a7'
+info: Qq: materializing new dependency
+info: Qq: fetching revision '7a1919c71246628c549c802b971212a21af77eb3' from https://github.com/leanprover-community/quote4
+info: Qq: checking out revision '7a1919c71246628c549c802b971212a21af77eb3'
+info: batteries: materializing new dependency
+info: batteries: fetching revision '7ff8340f517efe4a0ffb8c43926d8e464bfe982b' from https://github.com/leanprover-community/batteries
+info: batteries: checking out revision '7ff8340f517efe4a0ffb8c43926d8e464bfe982b'
+info: Cli: materializing new dependency
+info: Cli: fetching revision 'ede83ee5d3be8ccd213d851768a67f53536c52b1' from https://github.com/leanprover/lean4-cli
+info: Cli: checking out revision 'ede83ee5d3be8ccd213d851768a67f53536c52b1'
+info: mathlib: running post-update hooks
+✔ [3/10] Built Cache.Cli (317ms)
+✔ [5/10] Built Cache.Lean (424ms)
+✔ [13/67] Built Cache.Env (499ms)
+✔ [15/67] Built Cache.Cli:c.o (978ms)
+✔ [16/67] Built Cache.Lean:c.o (1.0s)
+✔ [17/67] Built Cache.Env:c.o (210ms)
+✔ [18/67] Built Cache.Infra (495ms)
+✔ [20/67] Built Cache.Infra:c.o (297ms)
+✔ [21/67] Built Cache.IO (2.3s)
+✔ [23/67] Built Cache.Location (710ms)
+✔ [25/67] Built Batteries.Tactic.OpenPrivate:c.o (1.9s)
+✔ [26/67] Built Cache.Location:c.o (312ms)
+✔ [27/67] Built Cache.Hashing (832ms)
+✔ [29/67] Built Cache.Hashing:c.o (665ms)
+✔ [30/67] Built Cache.IO:c.o (1.7s)
+✔ [31/67] Built Cache.Requests (1.0s)
+✔ [33/67] Built Cache.Marker (627ms)
+✔ [35/67] Built Cache.Marker:c.o (267ms)
+✔ [36/67] Built Cache.Upload.Curl (994ms)
+✔ [38/67] Built Cache.Upload.Rclone (989ms)
+✔ [40/67] Built Cache.Query (920ms)
+✔ [42/67] Built Cache.Upload.Curl:c.o (284ms)
+✔ [43/67] Built Cache.Upload.Rclone:c.o (378ms)
+✔ [44/67] Built Cache.Query:c.o (309ms)
+✔ [45/67] Built Cache.Upload.Azure (513ms)
+✔ [47/67] Built Cache.Upload.S3 (607ms)
+✔ [49/67] Built Cache.Upload.Azure:c.o (262ms)
+✔ [50/67] Built Cache.Upload.S3:c.o (389ms)
+✔ [51/67] Built Cache.Warning (697ms)
+✔ [53/67] Built Cache.Upload.Defs (534ms)
+✔ [55/67] Built Cache.Upload.Defs:c.o (275ms)
+✔ [56/67] Built Cache.Warning:c.o (513ms)
+✔ [57/67] Built Cache.Upload (404ms)
+✔ [59/67] Built Cache.Upload:c.o (198ms)
+✔ [60/67] Built Cache.Requests:c.o (4.8s)
+✔ [61/67] Built Cache.Lake (1.6s)
+✔ [63/67] Built Cache.Main (2.4s)
+✔ [65/67] Built Cache.Lake:c.o (2.0s)
+✔ [66/67] Built Cache.Main:c.o (2.5s)
+✔ [67/67] Built cache:exe (7.2s)
+Current branch: HEAD
+Using cache from origin: (some leanprover-community/mathlib4)
+Decompressing 9002 already-cached file(s) (200 already decompressed)
+No files to download
+Decompressed 9002 already-cached file(s)
+Completed successfully in 147908 ms!
+Current branch: HEAD
+Using cache from origin: (some leanprover-community/mathlib4)
+No files to download
+Already decompressed 9202 file(s)
+MEMGUARD done rc=0 min_avail_kb=56836996 wall=266s
+LEANSLOT 2 acquired 09:12:49 pid=4024382
+⚠ [5203/5243] Built Erdos1088.Statement (46s)
+⚠ [5204/5243] Ran Erdos1088.Statement:irArts
+⚠ [5205/5243] Built Erdos1088.Basic (46s)
+⚠ [5206/5243] Ran Erdos1088.Basic:irArts
+⚠ [5207/5243] Built Erdos1088.Halves (17s)
+warning: Erdos1088/Halves.lean:48:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [5208/5243] Ran Erdos1088.Halves:irArts
+⚠ [5209/5243] Built Erdos1088.LowerBound (18s)
+warning: Erdos1088/LowerBound.lean:44:13: Unused tactic linter: `push_cast` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Erdos1088/LowerBound.lean:56:52: This simp argument is unused:
+  Finset.sum_const_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h1, Finset.sum_add_distrib, Finset.sum_ite_mem, Finset.univ_inter, Finset.sum_const, nsmul_eq_mul,
+    Finset.sum_ite, zero_add, add_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos1088/LowerBound.lean:56:75: This simp argument is unused:
+  zero_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h1, Finset.sum_add_distrib, Finset.sum_ite_mem, Finset.univ_inter, Finset.sum_const, nsmul_eq_mul,
+    Finset.sum_ite, Finset.sum_const_zero, add_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos1088/LowerBound.lean:56:85: This simp argument is unused:
+  add_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h1, Finset.sum_add_distrib, Finset.sum_ite_mem, Finset.univ_inter, Finset.sum_const, nsmul_eq_mul,
+    Finset.sum_ite, Finset.sum_const_zero, zero_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos1088/LowerBound.lean:77:59: This simp argument is unused:
+  PiLp.toLp_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [sumL, LinearMap.coe_mk, AddHom.coe_mk, cst, Finset.sum_const, Finset.card_univ, Fintype.card_fin,
+    nsmul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos1088/LowerBound.lean:117:18: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Erdos1088/LowerBound.lean:150:30: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: Erdos1088/LowerBound.lean:108:49: This simp argument is unused:
+  PiLp.toLp_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [H, LinearMap.mem_ker, sumL, LinearMap.coe_mk, AddHom.coe_mk, PiLp.sub_apply,
+    Finset.sum_sub_distrib, ind_apply, c, cst, Finset.sum_boole, Finset.sum_const, Finset.card_univ, Fintype.card_fin,
+    nsmul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [5210/5243] Ran Erdos1088.LowerBound:irArts
+⚠ [5211/5243] Built Erdos1088.Groth (26s)
+warning: Erdos1088/Groth.lean:40:30: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: Erdos1088/Groth.lean:40:59: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: Erdos1088/Groth.lean:62:30: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: Erdos1088/Groth.lean:62:59: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: Erdos1088/Groth.lean:337:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [5212/5243] Ran Erdos1088.Groth:irArts
+⚠ [5213/5243] Built Erdos1088.Lemma1 (28s)
+warning: Erdos1088/Lemma1.lean:51:10: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Erdos1088/Lemma1.lean:64:4: Unused tactic linter: `try` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [5214/5243] Ran Erdos1088.Lemma1:irArts
+⚠ [5215/5243] Built Erdos1088.Lemma2 (24s)
+warning: Erdos1088/Lemma2.lean:34:17: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Erdos1088/Lemma2.lean:43:17: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Erdos1088/Lemma2.lean:91:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos1088/Lemma2.lean:95:19: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos1088/Lemma2.lean:207:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [5216/5243] Ran Erdos1088.Lemma2:irArts
+⚠ [5217/5243] Built Erdos1088.Lemma2b (23s)
+warning: Erdos1088/Lemma2b.lean:270:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Erdos1088/Lemma2b.lean:307:39: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: Erdos1088/Lemma2b.lean:288:60: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Erdos1088/Lemma2b.lean:288:60: Unused tactic linter: `exact le_rfl` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [5218/5243] Ran Erdos1088.Lemma2b:irArts
+⚠ [5219/5243] Built Erdos1088.Lemma2c (118s)
+warning: Erdos1088/Lemma2c.lean:74:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos1088/Lemma2c.lean:78:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos1088/Lemma2c.lean:96:31: This simp argument is unused:
+  ← Finset.sum_sub_distrib
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.mul_sum, ← Finset.sum_add_distrib]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos1088/Lemma2c.lean:227:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos1088/Lemma2c.lean:285:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos1088/Lemma2c.lean:317:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos1088/Lemma2c.lean:388:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos1088/Lemma2c.lean:401:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos1088/Lemma2c.lean:415:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [5220/5243] Ran Erdos1088.Lemma2c:irArts
+⚠ [5221/5243] Built Erdos1088.Lemma2d (25s)
+⚠ [5222/5243] Ran Erdos1088.Lemma2d:irArts
+⚠ [5223/5243] Built Erdos1088.Rect1 (9.7s)
+warning: Erdos1088/Rect1.lean:62:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos1088/Rect1.lean:115:43: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos1088/Rect1.lean:154:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos1088/Rect1.lean:168:72: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos1088/Rect1.lean:180:72: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [5224/5243] Ran Erdos1088.Rect1:irArts
+⚠ [5225/5243] Built Erdos1088.Rect2 (13s)
+⚠ [5226/5243] Ran Erdos1088.Rect2:irArts
+⚠ [5227/5243] Built Erdos1088.Rect3 (22s)
+warning: Erdos1088/Rect3.lean:61:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos1088/Rect3.lean:81:49: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Erdos1088/Rect3.lean:81:2: Unused tactic linter: `all_goals` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Erdos1088/Rect3.lean:100:18: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Erdos1088/Rect3.lean:125:18: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Erdos1088/Rect3.lean:350:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos1088/Rect3.lean:168:33: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Erdos1088/Rect3.lean:168:33: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [5228/5243] Ran Erdos1088.Rect3:irArts
+⚠ [5229/5243] Built Erdos1088.Comb1 (8.2s)
+warning: Erdos1088/Comb1.lean:20:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Erdos1088/Comb1.lean:21:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Erdos1088/Comb1.lean:136:6: Unused tactic linter: `skip` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [5230/5243] Ran Erdos1088.Comb1:irArts
+⚠ [5231/5243] Built Erdos1088.Comb2 (21s)
+warning: Erdos1088/Comb2.lean:166:57: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos1088/Comb2.lean:208:54: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos1088/Comb2.lean:235:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [5232/5243] Ran Erdos1088.Comb2:irArts
+⚠ [5233/5243] Built Erdos1088.Comb3 (57s)
+warning: Erdos1088/Comb3.lean:28:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos1088/Comb3.lean:68:22: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: Erdos1088/Comb3.lean:70:22: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: Erdos1088/Comb3.lean:72:72: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: Erdos1088/Comb3.lean:72:81: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: Erdos1088/Comb3.lean:72:72: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: Erdos1088/Comb3.lean:72:81: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: Erdos1088/Comb3.lean:72:72: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: Erdos1088/Comb3.lean:72:81: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: Erdos1088/Comb3.lean:72:72: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: Erdos1088/Comb3.lean:72:81: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: Erdos1088/Comb3.lean:111:53: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos1088/Comb3.lean:204:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos1088/Comb3.lean:258:25: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: Erdos1088/Comb3.lean:260:30: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: Erdos1088/Comb3.lean:265:25: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: Erdos1088/Comb3.lean:267:30: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: Erdos1088/Comb3.lean:267:39: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: Erdos1088/Comb3.lean:270:30: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: Erdos1088/Comb3.lean:270:39: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: Erdos1088/Comb3.lean:274:36: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: Erdos1088/Comb3.lean:279:25: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: Erdos1088/Comb3.lean:281:30: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: Erdos1088/Comb3.lean:300:27: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: Erdos1088/Comb3.lean:303:32: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: Erdos1088/Comb3.lean:354:12: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos1088/Comb3.lean:397:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [5234/5243] Ran Erdos1088.Comb3:irArts
+⚠ [5235/5243] Built Erdos1088.Geom (10s)
+warning: Erdos1088/Geom.lean:101:29: `Submodule.coe_norm` has been deprecated: use `norm_coe`
+warning: Erdos1088/Geom.lean:127:73: This simp argument is unused:
+  real_inner_comm u0 b
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [sqd, norm_sub_sq_real, inner_sub_left, inner_sub_right, real_inner_comm a b, real_inner_comm a w0,
+    real_inner_comm u0 w0]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos1088/Geom.lean:128:8: This simp argument is unused:
+  real_inner_comm a b
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [sqd, norm_sub_sq_real, inner_sub_left, inner_sub_right, real_inner_comm u0 b, real_inner_comm a w0,
+    real_inner_comm u0 w0]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos1088/Geom.lean:128:29: This simp argument is unused:
+  real_inner_comm a w0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [sqd, norm_sub_sq_real, inner_sub_left, inner_sub_right, real_inner_comm u0 b, real_inner_comm a b,
+    real_inner_comm u0 w0]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos1088/Geom.lean:128:51: This simp argument is unused:
+  real_inner_comm u0 w0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [sqd, norm_sub_sq_real, inner_sub_left, inner_sub_right, real_inner_comm u0 b, real_inner_comm a b,
+    real_inner_comm a w0]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos1088/Geom.lean:162:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [5236/5243] Ran Erdos1088.Geom:irArts
+⚠ [5237/5243] Built Erdos1088.Bounds (18s)
+⚠ [5238/5243] Ran Erdos1088.Bounds:irArts
+⚠ [5239/5243] Built Erdos1088.Main (13s)
+warning: Erdos1088/Main.lean:28:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos1088/Main.lean:37:2: Unused tactic linter: `push_cast at hX` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [5240/5243] Ran Erdos1088.Main:irArts
+⚠ [5241/5243] Built Erdos1088 (20s)
+⚠ [5242/5243] Ran Erdos1088:irArts
+Build completed successfully (5243 jobs).
+MEMGUARD done rc=0 min_avail_kb=45802824 wall=527s

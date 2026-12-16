@@ -1,0 +1,26 @@
+def Erdos1088.IsRainbow.{u_1} : {V : Type u_1} → [PseudoMetricSpace V] → Finset V → Prop :=
+fun {V} [PseudoMetricSpace V] S =>
+  ∀ x ∈ S, ∀ y ∈ S, ∀ u ∈ S, ∀ v ∈ S, x ≠ y → u ≠ v → dist x y = dist u v → s(x, y) = s(u, v)
+def Erdos1088.UpperBoundStatement : Prop :=
+∀ (n : ℕ),
+  ∃ C,
+    ∀ (d : ℕ),
+      1 ≤ d →
+        ∀ (X : Finset (EuclideanSpace ℝ (Fin d))), 2 ^ (C * √↑d) ≤ ↑X.card → ∃ S ⊆ X, S.card = n ∧ Erdos1088.IsRainbow S
+def Erdos1088.ErdosQuestionStatement : Prop :=
+∀ (n : ℕ) (ε : ℝ),
+  0 < ε →
+    ∃ d₀,
+      ∀ (d : ℕ),
+        d₀ ≤ d →
+          ∀ (X : Finset (EuclideanSpace ℝ (Fin d))),
+            2 ^ (ε * ↑d) ≤ ↑X.card → ∃ S ⊆ X, S.card = n ∧ Erdos1088.IsRainbow S
+def Erdos1088.LowerBoundStatement : Prop :=
+∀ (n d : ℕ),
+  3 ≤ n →
+    n.choose 2 - 1 ≤ d →
+      ∃ X, X.card = (d + 1).choose (n.choose 2 - 1) + 1 ∧ ∀ S ⊆ X, S.card = n → ¬Erdos1088.IsRainbow S
+'Erdos1088.upperBound_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1088.erdosQuestion_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1088.lowerBound_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+rc=0

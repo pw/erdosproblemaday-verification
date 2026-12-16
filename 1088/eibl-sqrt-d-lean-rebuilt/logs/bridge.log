@@ -1,0 +1,6 @@
+'FCBridge.erdos_1088' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FCBridge.f_le_sqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1088.upperBound_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1088.erdosQuestion_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1088.lowerBound_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+rc=0
