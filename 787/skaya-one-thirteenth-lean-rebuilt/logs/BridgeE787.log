@@ -1,0 +1,10 @@
+LEANSLOT 1 acquired 10:00:44 pid=3195686
+BridgeE787.lean:92:13: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+'SeatE787.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SeatE787.fc_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SeatE787.guaranteed_eq_fc' depends on axioms: [propext, Classical.choice, Quot.sound]
+MEMGUARD done rc=0 min_avail_kb=60514244 wall=6s
+BridgeE787 rc=0

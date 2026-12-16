@@ -1,0 +1,372 @@
+START Tue Dec 15 09:07:22 UTC 2026
+LEANSLOT 1 acquired 09:07:22 pid=3114756
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+MEMGUARD done rc=0 min_avail_kb=61941888 wall=1s
+Decompressing 9116 already-cached file(s) (1 already decompressed)
+No files to download
+Decompressed 9116 already-cached file(s)
+Completed successfully in 57058 ms!
+MEMGUARD done rc=0 min_avail_kb=61041860 wall=93s
+CACHE DONE Tue Dec 15 09:08:56 UTC 2026
+info: Erdos787Analytic/Sub569Num.lean:816:0: 'RootNum569.hpow569' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos787Analytic/Sub569Num.lean:817:0: 'RootNum569.newRank_C2_le_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos787Analytic/Sub569Num.lean:818:0: 'RootNum569.newRank_G2k_le_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos787Analytic/Sub569Num.lean:819:0: 'RootNum569.rowRank_le_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos787Analytic/Sub569Num.lean:820:0: 'RootNum569.smooth_C2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos787Analytic/Sub569Num.lean:821:0: 'RootNum569.smooth_G2k' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos787Analytic/Sub569Num.lean:822:0: 'RootNum569.smooth_Row' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos787Analytic/Sub569Num.lean:823:0: 'RootNum569.log_one_add_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18866/18867] Built Erdos787Analytic.Sub569Step (103s)
+warning: Erdos787Analytic/Sub569Step.lean:97:18: Variable name `ht` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos787Analytic/Sub569Step.lean:722:14: `mul_le_one₀` has been deprecated: No replacement, use constituent lemmas from proof.
+warning: Erdos787Analytic/Sub569Step.lean:723:11: `mul_le_one₀` has been deprecated: No replacement, use constituent lemmas from proof.
+warning: Erdos787Analytic/Sub569Step.lean:902:18: `mul_le_one₀` has been deprecated: No replacement, use constituent lemmas from proof.
+warning: Erdos787Analytic/Sub569Step.lean:960:23: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos787Analytic/Sub569Step.lean:1249:14: `mul_le_one₀` has been deprecated: No replacement, use constituent lemmas from proof.
+warning: Erdos787Analytic/Sub569Step.lean:1250:11: `mul_le_one₀` has been deprecated: No replacement, use constituent lemmas from proof.
+warning: Erdos787Analytic/Sub569Step.lean:1567:18: `mul_le_one₀` has been deprecated: No replacement, use constituent lemmas from proof.
+warning: Erdos787Analytic/Sub569Step.lean:1703:19: `mul_le_one₀` has been deprecated: No replacement, use constituent lemmas from proof.
+warning: Erdos787Analytic/Sub569Step.lean:651:22: Unused tactic linter: `push_cast` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Erdos787Analytic/Sub569Step.lean:651:33: Unused tactic linter: `push_cast at h` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+info: Erdos787Analytic/Sub569Step.lean:1898:0: 'RootStep569.one_step569' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos787Analytic/Sub569Step.lean:1899:0: 'RootStep569.stepHyp569_of_one_step569' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos787Analytic/Sub569Step.lean:1900:0: 'RootStep569.endpoint_unconditional569' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (18867 jobs).
+MEMGUARD done rc=0 min_avail_kb=42848988 wall=3071s
+BUILD rc=0 Tue Dec 15 10:00:07 UTC 2026
+LEANSLOT 1 acquired 10:00:07 pid=3194679
+'RootStep569.one_step569' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RootStep569.stepHyp569_of_one_step569' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RootStep569.endpoint_unconditional569' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Independent787.fixed_config' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Independent787.same_extremum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Independent787.every_host' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem RootStep569.endpoint_unconditional569 : ∃ c,
+  0 < c ∧
+    ∃ N0,
+      ∀ n ≥ N0,
+        c * Real.log ↑n ^ (14 / 13) * Real.log (Real.log ↑n) ^ (-(22 / 13)) ≤ ↑(Sub205Gdef.g787 n) ∧
+          c * Real.log ↑n ^ (14 / 13) * Real.log (Real.log ↑n) ^ (-(22 / 13)) ≤ ↑(Sub205Gdef.g787Real n) :=
+RootIter569.endpoint569 RootStep569.stepHyp569_of_one_step569 fun k hk =>
+  have hk2 := Decidable.byContradiction fun a => RootStep569.endpoint_unconditional569._proof_1_1 k hk a;
+  have h := RootNum569.log_alpha0_le hk2;
+  have hpos :=
+    RootNum569.alpha0569_pos
+      (Decidable.byContradiction fun a => RootStep569.endpoint_unconditional569._proof_1_2 k hk a);
+  have heq :=
+    of_eq_true
+      (Eq.trans
+        (Mathlib.Tactic.FieldSimp.eq_eq_cancel_eq
+          (Mathlib.Tactic.FieldSimp.eq_mul_of_eq_eq_eq_mul (Eq.trans (congr_arg Inv.inv rfl) rfl)
+            (Eq.trans
+              (Mathlib.Tactic.FieldSimp.NF.inv_eq_eval
+                (Eq.trans (Eq.refl (RootNum569.alpha0569 k))
+                  (Mathlib.Tactic.FieldSimp.NF.atom_eq_eval (RootNum569.alpha0569 k))))
+              (Eq.symm
+                (Mathlib.Tactic.FieldSimp.NF.eval_cons_mul_eval (-1) (RootNum569.alpha0569 k)
+                  (one_mul (Mathlib.Tactic.FieldSimp.NF.eval [])))))
+            rfl (Mathlib.Tactic.FieldSimp.eq_div_of_eq_one_of_subst (Eq.symm (div_one 1)) rfl))
+          (Mathlib.Tactic.FieldSimp.eq_mul_of_eq_eq_eq_mul
+            (Eq.trans (congr_arg₂ HDiv.hDiv (Eq.trans (congr_arg₂ HDiv.hDiv rfl rfl) rfl) rfl) rfl)
+            (Eq.trans
+              (Mathlib.Tactic.FieldSimp.NF.div_eq_eval
+                (Mathlib.Tactic.FieldSimp.NF.div_eq_eval
+                  (Eq.trans (Eq.refl 2) (Mathlib.Tactic.FieldSimp.NF.atom_eq_eval 2))
+                  (Eq.trans (Eq.refl (RootNum569.alpha0569 k))
+                    (Mathlib.Tactic.FieldSimp.NF.atom_eq_eval (RootNum569.alpha0569 k)))
+                  (Mathlib.Tactic.FieldSimp.NF.div_eq_eval₁ (1, 2)
+                    (Mathlib.Tactic.FieldSimp.NF.one_div_eq_eval ((1, RootNum569.alpha0569 k) ::ᵣ []))))
+                (Eq.trans (Eq.refl 2) (Mathlib.Tactic.FieldSimp.NF.atom_eq_eval 2))
+                (Mathlib.Tactic.FieldSimp.NF.div_eq_eval₂ 1 1 2 (div_one ((-1, RootNum569.alpha0569 k) ::ᵣ []).eval)))
+              (Eq.symm
+                (Mathlib.Tactic.FieldSimp.NF.eval_mul_eval_cons_zero
+                  (Mathlib.Tactic.FieldSimp.NF.eval_cons_mul_eval (-1) (RootNum569.alpha0569 k)
+                    (one_mul (Mathlib.Tactic.FieldSimp.NF.eval [])))
+                  (Mathlib.Tactic.FieldSimp.NF.eval_cons_of_pow_eq_zero (of_decide_eq_true (id (Eq.refl true)))
+                    (Mathlib.Meta.NormNum.isNat_eq_false (Mathlib.Meta.NormNum.isNat_ofNat ℝ (Eq.refl 2))
+                      (Mathlib.Meta.NormNum.isNat_ofNat ℝ Nat.cast_zero) (Eq.refl false))
+                    []))))
+            rfl (Mathlib.Tactic.FieldSimp.eq_div_of_eq_one_of_subst (Eq.symm (div_one 1)) rfl))
+          (Mathlib.Tactic.FieldSimp.NF.cons_ne_zero (-1) (ne_of_gt hpos) one_ne_zero))
+        (eq_self 1));
+  id
+    (Eq.mpr (id (congrArg (fun _a => Real.log _a ≤ RootNum569.L569 k) heq))
+      (Eq.mpr
+        (id
+          (congrArg (fun _a => _a ≤ RootNum569.L569 k)
+            (Real.log_div
+              (div_ne_zero
+                (Mathlib.Meta.NormNum.isNat_eq_false (Mathlib.Meta.NormNum.isNat_ofNat ℝ (Eq.refl 2))
+                  (Mathlib.Meta.NormNum.isNat_ofNat ℝ Nat.cast_zero) (Eq.refl false))
+                (LT.lt.ne' hpos))
+              (Mathlib.Meta.NormNum.isNat_eq_false (Mathlib.Meta.NormNum.isNat_ofNat ℝ (Eq.refl 2))
+                (Mathlib.Meta.NormNum.isNat_ofNat ℝ Nat.cast_zero) (Eq.refl false)))))
+        (have hlog2 :=
+          Real.log_nonneg
+            (Mathlib.Meta.NormNum.isNat_le_true (Mathlib.Meta.NormNum.isNat_ofNat ℝ Nat.cast_one)
+              (Mathlib.Meta.NormNum.isNat_ofNat ℝ (Eq.refl 2)) (Eq.refl true));
+        le_of_not_gt fun a =>
+          Mathlib.Tactic.Linarith.lt_irrefl
+            (Eq.mp
+              (congrArg (fun _a => _a < 0)
+                (Mathlib.Tactic.Ring.of_eq
+                  (Mathlib.Tactic.Ring.Common.add_congr
+                    (Mathlib.Tactic.Ring.Common.add_congr
+                      (Mathlib.Tactic.Ring.Common.sub_congr
+                        (Mathlib.Tactic.Ring.Common.mul_congr
+                          (Mathlib.Tactic.Ring.cast_pos (Mathlib.Meta.NormNum.isNat_ofNat ℝ Nat.cast_one))
+                          (Mathlib.Tactic.Ring.Common.atom_pf (RootNum569.L569 k) rfl
+                            (Eq.mpr
+                              (id
+                                (congrArg
+                                  (fun _a =>
+                                    RootNum569.L569 k ^ Nat.rawCast 1 * Nat.rawCast 1 =
+                                      RootNum569.L569 k ^ Nat.rawCast 1 * _a)
+                                  (Eq.symm rfl)))
+                              (Eq.refl (RootNum569.L569 k ^ Nat.rawCast 1 * Nat.rawCast 1))))
+                          (Mathlib.Tactic.Ring.Common.add_mul
+                            (Mathlib.Tactic.Ring.Common.mul_add
+                              (Mathlib.Tactic.Ring.Common.mul_pf_right (RootNum569.L569 k) (Nat.rawCast 1)
+                                (Mathlib.Meta.NormNum.IsNat.to_raw_eq
+                                  (Mathlib.Meta.NormNum.isNat_mul (Eq.refl HMul.hMul)
+                                    (Mathlib.Meta.NormNum.IsNat.of_raw ℝ 1) (Mathlib.Meta.NormNum.IsNat.of_raw ℝ 1)
+                                    (Eq.refl 1))))
+                              (Mathlib.Tactic.Ring.Common.mul_zero (Nat.rawCast 1))
+                              (Mathlib.Tactic.Ring.Common.add_pf_add_zero
+                                (RootNum569.L569 k ^ Nat.rawCast 1 * Nat.rawCast 1 + 0)))
+                            (Mathlib.Tactic.Ring.Common.zero_mul
+                              (RootNum569.L569 k ^ Nat.rawCast 1 * Nat.rawCast 1 + 0))
+                            (Mathlib.Tactic.Ring.Common.add_pf_add_zero
+                              (RootNum569.L569 k ^ Nat.rawCast 1 * Nat.rawCast 1 + 0))))
+                        (Mathlib.Tactic.Ring.Common.sub_congr
+                          (Mathlib.Tactic.Ring.Common.mul_congr
+                            (Mathlib.Tactic.Ring.cast_pos (Mathlib.Meta.NormNum.isNat_ofNat ℝ Nat.cast_one))
+                            (Mathlib.Tactic.Ring.Common.atom_pf (Real.log (2 / RootNum569.alpha0569 k)) rfl
+                              (Eq.mpr
+                                (id
+                                  (congrArg
+                                    (fun _a =>
+                                      Real.log (2 / RootNum569.alpha0569 k) ^ Nat.rawCast 1 * Nat.rawCast 1 =
+                                        Real.log (2 / RootNum569.alpha0569 k) ^ Nat.rawCast 1 * _a)
+                                    (Eq.symm rfl)))
+                                (Eq.refl (Real.log (2 / RootNum569.alpha0569 k) ^ Nat.rawCast 1 * Nat.rawCast 1))))
+                            (Mathlib.Tactic.Ring.Common.add_mul
+                              (Mathlib.Tactic.Ring.Common.mul_add
+                                (Mathlib.Tactic.Ring.Common.mul_pf_right (Real.log (2 / RootNum569.alpha0569 k))
+                                  (Nat.rawCast 1)
+                                  (Mathlib.Meta.NormNum.IsNat.to_raw_eq
+                                    (Mathlib.Meta.NormNum.isNat_mul (Eq.refl HMul.hMul)
+                                      (Mathlib.Meta.NormNum.IsNat.of_raw ℝ 1) (Mathlib.Meta.NormNum.IsNat.of_raw ℝ 1)
+                                      (Eq.refl 1))))
+                                (Mathlib.Tactic.Ring.Common.mul_zero (Nat.rawCast 1))
+                                (Mathlib.Tactic.Ring.Common.add_pf_add_zero
+                                  (Real.log (2 / RootNum569.alpha0569 k) ^ Nat.rawCast 1 * Nat.rawCast 1 + 0)))
+                              (Mathlib.Tactic.Ring.Common.zero_mul
+                                (Real.log (2 / RootNum569.alpha0569 k) ^ Nat.rawCast 1 * Nat.rawCast 1 + 0))
+                              (Mathlib.Tactic.Ring.Common.add_pf_add_zero
+                                (Real.log (2 / RootNum569.alpha0569 k) ^ Nat.rawCast 1 * Nat.rawCast 1 + 0))))
+                          (Mathlib.Tactic.Ring.Common.mul_congr
+                            (Mathlib.Tactic.Ring.cast_pos (Mathlib.Meta.NormNum.isNat_ofNat ℝ Nat.cast_one))
+                            (Mathlib.Tactic.Ring.Common.atom_pf (Real.log 2) rfl
+                              (Eq.mpr
+                                (id
+                                  (congrArg
+                                    (fun _a =>
+                                      Real.log 2 ^ Nat.rawCast 1 * Nat.rawCast 1 = Real.log 2 ^ Nat.rawCast 1 * _a)
+                                    (Eq.symm rfl)))
+                                (Eq.refl (Real.log 2 ^ Nat.rawCast 1 * Nat.rawCast 1))))
+                            (Mathlib.Tactic.Ring.Common.add_mul
+                              (Mathlib.Tactic.Ring.Common.mul_add
+                                (Mathlib.Tactic.Ring.Common.mul_pf_right (Real.log 2) (Nat.rawCast 1)
+                                  (Mathlib.Meta.NormNum.IsNat.to_raw_eq
+                                    (Mathlib.Meta.NormNum.isNat_mul (Eq.refl HMul.hMul)
+                                      (Mathlib.Meta.NormNum.IsNat.of_raw ℝ 1) (Mathlib.Meta.NormNum.IsNat.of_raw ℝ 1)
+                                      (Eq.refl 1))))
+                                (Mathlib.Tactic.Ring.Common.mul_zero (Nat.rawCast 1))
+                                (Mathlib.Tactic.Ring.Common.add_pf_add_zero
+                                  (Real.log 2 ^ Nat.rawCast 1 * Nat.rawCast 1 + 0)))
+                              (Mathlib.Tactic.Ring.Common.zero_mul (Real.log 2 ^ Nat.rawCast 1 * Nat.rawCast 1 + 0))
+                              (Mathlib.Tactic.Ring.Common.add_pf_add_zero
+                                (Real.log 2 ^ Nat.rawCast 1 * Nat.rawCast 1 + 0))))
+                          (Mathlib.Tactic.Ring.Common.sub_pf
+                            (Mathlib.Tactic.Ring.Common.neg_add
+                              (Mathlib.Tactic.Ring.Common.neg_mul (Real.log 2) (Nat.rawCast 1)
+                                (Mathlib.Meta.NormNum.IsInt.to_raw_eq
+                                  (Mathlib.Meta.NormNum.isInt_neg (Eq.refl Neg.neg)
+                                    (Mathlib.Meta.NormNum.IsNat.to_isInt (Mathlib.Meta.NormNum.IsNat.of_raw ℝ 1))
+                                    (Eq.refl (Int.negOfNat 1)))))
+                              Mathlib.Tactic.Ring.Common.neg_zero)
+                            (Mathlib.Tactic.Ring.Common.add_pf_add_lt
+                              (Real.log (2 / RootNum569.alpha0569 k) ^ Nat.rawCast 1 * Nat.rawCast 1)
+                              (Mathlib.Tactic.Ring.Common.add_pf_zero_add
+                                (Real.log 2 ^ Nat.rawCast 1 * (Int.negOfNat 1).rawCast + 0)))))
+                        (Mathlib.Tactic.Ring.Common.sub_pf
+                          (Mathlib.Tactic.Ring.Common.neg_add
+                            (Mathlib.Tactic.Ring.Common.neg_mul (Real.log (2 / RootNum569.alpha0569 k)) (Nat.rawCast 1)
+                              (Mathlib.Meta.NormNum.IsInt.to_raw_eq
+                                (Mathlib.Meta.NormNum.isInt_neg (Eq.refl Neg.neg)
+                                  (Mathlib.Meta.NormNum.IsNat.to_isInt (Mathlib.Meta.NormNum.IsNat.of_raw ℝ 1))
+                                  (Eq.refl (Int.negOfNat 1)))))
+                            (Mathlib.Tactic.Ring.Common.neg_add
+                              (Mathlib.Tactic.Ring.Common.neg_mul (Real.log 2) (Nat.rawCast 1)
+                                (Mathlib.Meta.NormNum.IsNat.to_raw_eq
+                                  (Mathlib.Meta.NormNum.IsInt.to_isNat
+                                    (Mathlib.Meta.NormNum.isInt_neg (Eq.refl Neg.neg)
+                                      (Mathlib.Meta.NormNum.IsInt.of_raw ℝ (Int.negOfNat 1)) (Eq.refl (Int.ofNat 1))))))
+                              Mathlib.Tactic.Ring.Common.neg_zero))
+                          (Mathlib.Tactic.Ring.Common.add_pf_add_lt (RootNum569.L569 k ^ Nat.rawCast 1 * Nat.rawCast 1)
+                            (Mathlib.Tactic.Ring.Common.add_pf_zero_add
+                              (Real.log (2 / RootNum569.alpha0569 k) ^ Nat.rawCast 1 * (Int.negOfNat 1).rawCast +
+                                (Real.log 2 ^ Nat.rawCast 1 * Nat.rawCast 1 + 0))))))
+                      (Mathlib.Tactic.Ring.Common.sub_congr
+                        (Mathlib.Tactic.Ring.Common.mul_congr
+                          (Mathlib.Tactic.Ring.cast_pos (Mathlib.Meta.NormNum.isNat_ofNat ℝ Nat.cast_one))
+                          (Mathlib.Tactic.Ring.Common.atom_pf (Real.log (2 / RootNum569.alpha0569 k)) rfl
+                            (Eq.mpr
+                              (id
+                                (congrArg
+                                  (fun _a =>
+                                    Real.log (2 / RootNum569.alpha0569 k) ^ Nat.rawCast 1 * Nat.rawCast 1 =
+                                      Real.log (2 / RootNum569.alpha0569 k) ^ Nat.rawCast 1 * _a)
+                                  (Eq.symm rfl)))
+                              (Eq.refl (Real.log (2 / RootNum569.alpha0569 k) ^ Nat.rawCast 1 * Nat.rawCast 1))))
+                          (Mathlib.Tactic.Ring.Common.add_mul
+                            (Mathlib.Tactic.Ring.Common.mul_add
+                              (Mathlib.Tactic.Ring.Common.mul_pf_right (Real.log (2 / RootNum569.alpha0569 k))
+                                (Nat.rawCast 1)
+                                (Mathlib.Meta.NormNum.IsNat.to_raw_eq
+                                  (Mathlib.Meta.NormNum.isNat_mul (Eq.refl HMul.hMul)
+                                    (Mathlib.Meta.NormNum.IsNat.of_raw ℝ 1) (Mathlib.Meta.NormNum.IsNat.of_raw ℝ 1)
+                                    (Eq.refl 1))))
+                              (Mathlib.Tactic.Ring.Common.mul_zero (Nat.rawCast 1))
+                              (Mathlib.Tactic.Ring.Common.add_pf_add_zero
+                                (Real.log (2 / RootNum569.alpha0569 k) ^ Nat.rawCast 1 * Nat.rawCast 1 + 0)))
+                            (Mathlib.Tactic.Ring.Common.zero_mul
+                              (Real.log (2 / RootNum569.alpha0569 k) ^ Nat.rawCast 1 * Nat.rawCast 1 + 0))
+                            (Mathlib.Tactic.Ring.Common.add_pf_add_zero
+                              (Real.log (2 / RootNum569.alpha0569 k) ^ Nat.rawCast 1 * Nat.rawCast 1 + 0))))
+                        (Mathlib.Tactic.Ring.Common.mul_congr
+                          (Mathlib.Tactic.Ring.cast_pos (Mathlib.Meta.NormNum.isNat_ofNat ℝ Nat.cast_one))
+                          (Mathlib.Tactic.Ring.Common.atom_pf (RootNum569.L569 k) rfl
+                            (Eq.mpr
+                              (id
+                                (congrArg
+                                  (fun _a =>
+                                    RootNum569.L569 k ^ Nat.rawCast 1 * Nat.rawCast 1 =
+                                      RootNum569.L569 k ^ Nat.rawCast 1 * _a)
+                                  (Eq.symm rfl)))
+                              (Eq.refl (RootNum569.L569 k ^ Nat.rawCast 1 * Nat.rawCast 1))))
+                          (Mathlib.Tactic.Ring.Common.add_mul
+                            (Mathlib.Tactic.Ring.Common.mul_add
+                              (Mathlib.Tactic.Ring.Common.mul_pf_right (RootNum569.L569 k) (Nat.rawCast 1)
+                                (Mathlib.Meta.NormNum.IsNat.to_raw_eq
+                                  (Mathlib.Meta.NormNum.isNat_mul (Eq.refl HMul.hMul)
+                                    (Mathlib.Meta.NormNum.IsNat.of_raw ℝ 1) (Mathlib.Meta.NormNum.IsNat.of_raw ℝ 1)
+                                    (Eq.refl 1))))
+                              (Mathlib.Tactic.Ring.Common.mul_zero (Nat.rawCast 1))
+                              (Mathlib.Tactic.Ring.Common.add_pf_add_zero
+                                (RootNum569.L569 k ^ Nat.rawCast 1 * Nat.rawCast 1 + 0)))
+                            (Mathlib.Tactic.Ring.Common.zero_mul
+                              (RootNum569.L569 k ^ Nat.rawCast 1 * Nat.rawCast 1 + 0))
+                            (Mathlib.Tactic.Ring.Common.add_pf_add_zero
+                              (RootNum569.L569 k ^ Nat.rawCast 1 * Nat.rawCast 1 + 0))))
+                        (Mathlib.Tactic.Ring.Common.sub_pf
+                          (Mathlib.Tactic.Ring.Common.neg_add
+                            (Mathlib.Tactic.Ring.Common.neg_mul (RootNum569.L569 k) (Nat.rawCast 1)
+                              (Mathlib.Meta.NormNum.IsInt.to_raw_eq
+                                (Mathlib.Meta.NormNum.isInt_neg (Eq.refl Neg.neg)
+                                  (Mathlib.Meta.NormNum.IsNat.to_isInt (Mathlib.Meta.NormNum.IsNat.of_raw ℝ 1))
+                                  (Eq.refl (Int.negOfNat 1)))))
+                            Mathlib.Tactic.Ring.Common.neg_zero)
+                          (Mathlib.Tactic.Ring.Common.add_pf_add_gt
+                            (RootNum569.L569 k ^ Nat.rawCast 1 * (Int.negOfNat 1).rawCast)
+                            (Mathlib.Tactic.Ring.Common.add_pf_add_zero
+                              (Real.log (2 / RootNum569.alpha0569 k) ^ Nat.rawCast 1 * Nat.rawCast 1 + 0)))))
+                      (Mathlib.Tactic.Ring.Common.add_pf_add_overlap_zero
+                        (Mathlib.Tactic.Ring.Common.add_overlap_pf_zero (RootNum569.L569 k) (Nat.rawCast 1)
+                          (Mathlib.Meta.NormNum.IsInt.to_isNat
+                            (Mathlib.Meta.NormNum.isInt_add (Eq.refl HAdd.hAdd)
+                              (Mathlib.Meta.NormNum.IsNat.to_isInt (Mathlib.Meta.NormNum.IsNat.of_raw ℝ 1))
+                              (Mathlib.Meta.NormNum.IsInt.of_raw ℝ (Int.negOfNat 1)) (Eq.refl (Int.ofNat 0)))))
+                        (Mathlib.Tactic.Ring.Common.add_pf_add_overlap_zero
+                          (Mathlib.Tactic.Ring.Common.add_overlap_pf_zero (Real.log (2 / RootNum569.alpha0569 k))
+                            (Nat.rawCast 1)
+                            (Mathlib.Meta.NormNum.IsInt.to_isNat
+                              (Mathlib.Meta.NormNum.isInt_add (Eq.refl HAdd.hAdd)
+                                (Mathlib.Meta.NormNum.IsInt.of_raw ℝ (Int.negOfNat 1))
+                                (Mathlib.Meta.NormNum.IsNat.to_isInt (Mathlib.Meta.NormNum.IsNat.of_raw ℝ 1))
+                                (Eq.refl (Int.ofNat 0)))))
+                          (Mathlib.Tactic.Ring.Common.add_pf_add_zero
+                            (Real.log 2 ^ Nat.rawCast 1 * Nat.rawCast 1 + 0)))))
+                    (Mathlib.Tactic.Ring.Common.sub_congr
+                      (Mathlib.Tactic.Ring.cast_zero (Mathlib.Meta.NormNum.isNat_ofNat ℝ Nat.cast_zero))
+                      (Mathlib.Tactic.Ring.Common.atom_pf (Real.log 2) rfl
+                        (Eq.mpr
+                          (id
+                            (congrArg
+                              (fun _a => Real.log 2 ^ Nat.rawCast 1 * Nat.rawCast 1 = Real.log 2 ^ Nat.rawCast 1 * _a)
+                              (Eq.symm rfl)))
+                          (Eq.refl (Real.log 2 ^ Nat.rawCast 1 * Nat.rawCast 1))))
+                      (Mathlib.Tactic.Ring.Common.sub_pf
+                        (Mathlib.Tactic.Ring.Common.neg_add
+                          (Mathlib.Tactic.Ring.Common.neg_mul (Real.log 2) (Nat.rawCast 1)
+                            (Mathlib.Meta.NormNum.IsInt.to_raw_eq
+                              (Mathlib.Meta.NormNum.isInt_neg (Eq.refl Neg.neg)
+                                (Mathlib.Meta.NormNum.IsNat.to_isInt (Mathlib.Meta.NormNum.IsNat.of_raw ℝ 1))
+                                (Eq.refl (Int.negOfNat 1)))))
+                          Mathlib.Tactic.Ring.Common.neg_zero)
+                        (Mathlib.Tactic.Ring.Common.add_pf_zero_add
+                          (Real.log 2 ^ Nat.rawCast 1 * (Int.negOfNat 1).rawCast + 0))))
+                    (Mathlib.Tactic.Ring.Common.add_pf_add_overlap_zero
+                      (Mathlib.Tactic.Ring.Common.add_overlap_pf_zero (Real.log 2) (Nat.rawCast 1)
+                        (Mathlib.Meta.NormNum.IsInt.to_isNat
+                          (Mathlib.Meta.NormNum.isInt_add (Eq.refl HAdd.hAdd)
+                            (Mathlib.Meta.NormNum.IsNat.to_isInt (Mathlib.Meta.NormNum.IsNat.of_raw ℝ 1))
+                            (Mathlib.Meta.NormNum.IsInt.of_raw ℝ (Int.negOfNat 1)) (Eq.refl (Int.ofNat 0)))))
+                      (Mathlib.Tactic.Ring.Common.add_pf_zero_add 0)))
+                  (Mathlib.Tactic.Ring.cast_zero (Mathlib.Meta.NormNum.isNat_ofNat ℝ Nat.cast_zero))))
+              (Mathlib.Tactic.Linarith.add_lt_of_neg_of_le
+                (Mathlib.Tactic.Linarith.add_lt_of_neg_of_le
+                  (Eq.mp
+                    (congrArg (fun _a => _a < 0)
+                      (Mathlib.Tactic.Linarith.without_one_mul
+                        (Mathlib.Tactic.CancelDenoms.sub_subst rfl (Mathlib.Tactic.CancelDenoms.sub_subst rfl rfl))))
+                    (Mathlib.Tactic.Linarith.sub_neg_of_lt a))
+                  (Eq.mp
+                    (congrArg (fun _a => _a ≤ 0)
+                      (Mathlib.Tactic.Linarith.without_one_mul (Mathlib.Tactic.CancelDenoms.sub_subst rfl rfl)))
+                    (Mathlib.Tactic.Linarith.sub_nonpos_of_le h)))
+                (Mathlib.Tactic.Linarith.sub_nonpos_of_le hlog2))))))
+Independent787.every_host :
+  ∃ c,
+    0 < c ∧
+      ∃ N₀,
+        ∀ (n : ℕ),
+          N₀ ≤ n →
+            (∀ (A : Finset ℝ),
+                A.card = n →
+                  ∃ B ⊆ A,
+                    (∀ x ∈ B, ∀ y ∈ B, x ≠ y → x + y ∉ A) ∧
+                      c * Real.log ↑n ^ (14 / 13) / Real.log (Real.log ↑n) ^ (22 / 13) ≤ ↑B.card) ∧
+              ∀ (A : Finset ℤ),
+                A.card = n →
+                  ∃ B ⊆ A,
+                    (∀ x ∈ B, ∀ y ∈ B, x ≠ y → x + y ∉ A) ∧
+                      c * Real.log ↑n ^ (14 / 13) / Real.log (Real.log ↑n) ^ (22 / 13) ≤ ↑B.card
+MEMGUARD done rc=0 min_avail_kb=60358240 wall=5s
+AUDIT rc=0 Tue Dec 15 10:00:12 UTC 2026

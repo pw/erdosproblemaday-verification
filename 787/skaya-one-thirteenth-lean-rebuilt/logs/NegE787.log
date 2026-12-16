@@ -1,0 +1,70 @@
+LEANSLOT 1 acquired 10:00:50 pid=3195855
+NegE787.lean:12:2: error: Type mismatch
+  Independent787.every_host
+[Error pretty printing: (deterministic) timeout at `isDefEq`, maximum number of heartbeats (200000) has been reached
+
+Note: Use `set_option maxHeartbeats <num>` to set the limit.(invalid MessageData.lazy, missing context)]
+NegE787.lean:21:2: error: Type mismatch
+  Independent787.every_host
+has type
+  ∃ c,
+    0 < c ∧
+      ∃ N₀,
+        ∀ (n : ℕ),
+          N₀ ≤ n →
+            (∀ (A : Finset ℝ),
+                A.card = n →
+                  ∃ B ⊆ A,
+                    (∀ x ∈ B, ∀ y ∈ B, x ≠ y → x + y ∉ A) ∧
+                      c * Real.log ↑n ^ (14 / 13) / Real.log (Real.log ↑n) ^ (22 / 13) ≤ ↑B.card) ∧
+              ∀ (A : Finset ℤ),
+                A.card = n →
+                  ∃ B ⊆ A,
+                    (∀ x ∈ B, ∀ y ∈ B, x ≠ y → x + y ∉ A) ∧
+                      c * Real.log ↑n ^ (14 / 13) / Real.log (Real.log ↑n) ^ (22 / 13) ≤ ↑B.card
+but is expected to have type
+  ∃ c,
+    0 < c ∧
+      ∃ N₀,
+        ∀ (n : ℕ),
+          N₀ ≤ n →
+            (∀ (A : Finset ℝ),
+                A.card = n → ∃ B ⊆ A, (∀ x ∈ B, ∀ y ∈ B, x ≠ y → x + y ∉ A) ∧ c * Real.log ↑n ^ (14 / 13) ≤ ↑B.card) ∧
+              ∀ (A : Finset ℤ),
+                A.card = n → ∃ B ⊆ A, (∀ x ∈ B, ∀ y ∈ B, x ≠ y → x + y ∉ A) ∧ c * Real.log ↑n ^ (14 / 13) ≤ ↑B.card
+NegE787.lean:32:2: error: Type mismatch
+  Independent787.every_host
+has type
+  ∃ c,
+    0 < c ∧
+      ∃ N₀,
+        ∀ (n : ℕ),
+          N₀ ≤ n →
+            (∀ (A : Finset ℝ),
+                A.card = n →
+                  ∃ B ⊆ A,
+                    (∀ x ∈ B, ∀ y ∈ B, x ≠ y → x + y ∉ A) ∧
+                      c * Real.log ↑n ^ (14 / 13) / Real.log (Real.log ↑n) ^ (22 / 13) ≤ ↑B.card) ∧
+              ∀ (A : Finset ℤ),
+                A.card = n →
+                  ∃ B ⊆ A,
+                    (∀ x ∈ B, ∀ y ∈ B, x ≠ y → x + y ∉ A) ∧
+                      c * Real.log ↑n ^ (14 / 13) / Real.log (Real.log ↑n) ^ (22 / 13) ≤ ↑B.card
+but is expected to have type
+  ∃ c,
+    0 < c ∧
+      ∃ N₀,
+        ∀ (n : ℕ),
+          N₀ ≤ n →
+            (∀ (A : Finset ℝ),
+                A.card = n →
+                  ∃ B ⊆ A,
+                    (∀ x ∈ B, ∀ y ∈ B, x + y ∉ A) ∧
+                      c * Real.log ↑n ^ (14 / 13) / Real.log (Real.log ↑n) ^ (22 / 13) ≤ ↑B.card) ∧
+              ∀ (A : Finset ℤ),
+                A.card = n →
+                  ∃ B ⊆ A,
+                    (∀ x ∈ B, ∀ y ∈ B, x + y ∉ A) ∧
+                      c * Real.log ↑n ^ (14 / 13) / Real.log (Real.log ↑n) ^ (22 / 13) ≤ ↑B.card
+MEMGUARD done rc=1 min_avail_kb=60893932 wall=14s
+NegE787 rc=1
