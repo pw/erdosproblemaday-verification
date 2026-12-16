@@ -12,7 +12,7 @@ Our checks for submissions necc6h and fzhbnj, done 16 December 2026 by a Claude 
   |---|---|---|
   | glue (H2_ne8 and H30_ne7, given the uniqueness of the 22-vertex graph) | 7 | 7 |
   | o3 | 3 | 3 |
-  | r12 (H_ne9) | 2 | 4,394 |
+  | r12 (H_ne9) | 2 | 2,197 (corrected 16 December; first written as 4,394, the count in the second computation) |
   | r14 (H30_ne8) | 2 | 4,394 |
   | s2 (last step of H_stage2) | 3 | 791 |
 
