@@ -1,0 +1,42 @@
+=== CheckB
+LEANSLOT 3 acquired 09:30:04 pid=4067780
+'Pinned41508.realBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hull59.pinned' depends on axioms: [propext, Classical.choice, Quot.sound]
+CheckB.lean:8:53: warning: Variable name `hn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+CheckB.lean:9:5: warning: Variable name `convex` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _convex
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+CheckB.lean:25:64: warning: `Set.mem_diff` has been deprecated: Use `Set.mem_sdiff` instead
+
+Hint: Replace the deprecated name:
+  Set.mem_s̲diff
+CheckB.lean:26:20: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+MEMGUARD done rc=0 min_avail_kb=53036804 wall=24s
+CheckB rc=0
+=== NegB (must fail)
+LEANSLOT 3 acquired 09:30:28 pid=4070545
+NegB.lean:7:16: error: Type mismatch
+  Hull59.pinned S hn h
+has type
+  ∃ a ∈ S, ⌈41508 / 100000 * ↑S.card - 1 / 2⌉₊ ≤ (Finset.image (dist a) (S.erase a)).card
+but is expected to have type
+  ∃ a ∈ S, ⌈42 / 100 * ↑S.card - 1 / 2⌉₊ ≤ (Finset.image (dist a) (S.erase a)).card
+NegB.lean:11:46: error: unsolved goals
+S : Finset (EuclideanSpace ℝ (Fin 2))
+hn : 3 ≤ S.card
+a : EuclideanSpace ℝ (Fin 2)
+ha : a ∈ S
+⊢ a ∉ (convexHull ℝ) (↑S \ {a})
+MEMGUARD done rc=1 min_avail_kb=52495200 wall=12s
+NegB rc=1
