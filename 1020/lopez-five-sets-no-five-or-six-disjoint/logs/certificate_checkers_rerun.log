@@ -1,0 +1,38 @@
+Forbidden matching size 5
+r=5 k=5 a=5168/1927 margin=384269/96350000 rows=[51287, 5943, 8154, 11040, 0] OK
+OK 76424 rows, 53130 coordinates, 21285 saturated. Weight 5168/1927, margin at least 768538/100000/1927.
+Rows with t=0,...,4: 51287 5943 8154 11040 0
+Positive control, split the first weight:
+r=5 k=5 a=5168/1927 margin=384269/96350000 rows=[51288, 5943, 8154, 11040, 0] OK
+OK 76425 rows, 53130 coordinates, 21285 saturated. Weight 5168/1927, margin at least 768538/100000/1927.
+Rows with t=0,...,4: 51288 5943 8154 11040 0
+Rejected by both verifiers: missing saturated inequality
+Rejected by both verifiers: different coefficient
+Rejected by both verifiers: exaggerated margin
+Rejected by both verifiers: unknown ID
+Rejected by both verifiers: forbidden repeats
+Rejected by both verifiers: negative weight
+Rejected by both verifiers: reversed inclusion
+Rejected by both verifiers: zero scale
+All checks passed.
+Forbidden matching size 6
+r=5 k=6 a=2024/625 margin=88173/31250000 rows=[180683, 7511, 9019, 18843, 17011, 0] OK
+OK 233067 rows, 142506 coordinates, 55629 saturated. Weight 2024/625, margin at least 176346/100000/625.
+Counts by t: 180683 7511 9019 18843 17011 0
+Positive control, split the first weight:
+r=5 k=6 a=2024/625 margin=88173/31250000 rows=[180684, 7511, 9019, 18843, 17011, 0] OK
+OK 233068 rows, 142506 coordinates, 55629 saturated. Weight 2024/625, margin at least 176346/100000/625.
+Counts by t: 180684 7511 9019 18843 17011 0
+Rejected by both verifiers: missing saturated inequality
+Rejected by both verifiers: different coefficient
+Rejected by both verifiers: exaggerated margin
+Rejected by both verifiers: unknown ID
+Rejected by both verifiers: forbidden repeats
+Rejected by both verifiers: negative weight
+Rejected by both verifiers: reversed inclusion
+Rejected by both verifiers: zero scale
+All checks passed.
+
+real	0m17.393s
+user	0m15.272s
+sys	0m1.620s

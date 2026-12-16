@@ -1,0 +1,10 @@
+k=5 n=24 clique=42504 star=27000 larger=clique
+k=5 n=25 clique=42504 star=32781 larger=clique
+k=5 n=26 clique=42504 star=39446 larger=clique
+k=5 n=27 clique=42504 star=47081 larger=star
+k=5 n=28 clique=42504 star=55776 larger=star
+k=6 n=29 clique=118755 star=76251 larger=clique
+k=6 n=30 clique=118755 star=89376 larger=clique
+k=6 n=31 clique=118755 star=104131 larger=clique
+k=6 n=32 clique=118755 star=120646 larger=star
+k=6 n=33 clique=118755 star=139056 larger=star

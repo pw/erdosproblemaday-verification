@@ -1,0 +1,396 @@
+﻿2026-12-16T10:29:25.5988616Z Current runner version: '2.338.2'
+2026-12-16T10:29:25.6008923Z ##[group]Runner Image Provisioner
+2026-12-16T10:29:25.6009644Z Hosted Compute Agent
+2026-12-16T10:29:25.6010354Z Version: 20261111.635
+2026-12-16T10:29:25.6010887Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-16T10:29:25.6011416Z Build Date: 2026-11-11T01:49:01Z
+2026-12-16T10:29:25.6011904Z Worker ID: {29197d51-0fad-413b-a3da-b183060dbea9}
+2026-12-16T10:29:25.6012508Z Region: us-west-2
+2026-12-16T10:29:25.6012915Z Cloud: AWS
+2026-12-16T10:29:25.6013310Z ##[endgroup]
+2026-12-16T10:29:25.6014321Z ##[group]Operating System
+2026-12-16T10:29:25.6014757Z Ubuntu
+2026-12-16T10:29:25.6015169Z 24.04.5
+2026-12-16T10:29:25.6015533Z LTS
+2026-12-16T10:29:25.6015907Z ##[endgroup]
+2026-12-16T10:29:25.6016310Z ##[group]Runner Image
+2026-12-16T10:29:25.6016750Z Image: ubuntu-24.04
+2026-12-16T10:29:25.6017210Z Version: 20261129.29.1
+2026-12-16T10:29:25.6018125Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+2026-12-16T10:29:25.6019255Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+2026-12-16T10:29:25.6020015Z ##[endgroup]
+2026-12-16T10:29:25.6021092Z ##[group]GITHUB_TOKEN Permissions
+2026-12-16T10:29:25.6022741Z Contents: read
+2026-12-16T10:29:25.6023186Z Metadata: read
+2026-12-16T10:29:25.6023584Z ##[endgroup]
+2026-12-16T10:29:25.6025141Z Secret source: Actions
+2026-12-16T10:29:25.6025820Z Cache mode: write
+2026-12-16T10:29:25.6026322Z Prepare workflow directory
+2026-12-16T10:29:25.6260446Z Prepare all required actions
+2026-12-16T10:29:25.6313646Z Getting action download info
+2026-12-16T10:29:26.1059353Z Download action repository 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+2026-12-16T10:29:27.7463153Z Complete job name: Final theorems, axiom checks and kernel replay
+2026-12-16T10:29:27.8221872Z ##[group]Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+2026-12-16T10:29:27.8223423Z with:
+2026-12-16T10:29:27.8224254Z   persist-credentials: false
+2026-12-16T10:29:27.8225251Z   repository: Javilop/erdos-1020-five-sets
+2026-12-16T10:29:27.8232054Z   token: ***
+2026-12-16T10:29:27.8232888Z   ssh-strict: true
+2026-12-16T10:29:27.8233686Z   ssh-user: git
+2026-12-16T10:29:27.8234472Z   clean: true
+2026-12-16T10:29:27.8235258Z   sparse-checkout-cone-mode: true
+2026-12-16T10:29:27.8236179Z   fetch-depth: 1
+2026-12-16T10:29:27.8236976Z   fetch-tags: false
+2026-12-16T10:29:27.8237763Z   show-progress: true
+2026-12-16T10:29:27.8238566Z   lfs: false
+2026-12-16T10:29:27.8239310Z   submodules: false
+2026-12-16T10:29:27.8240247Z   set-safe-directory: true
+2026-12-16T10:29:27.8241247Z   allow-unsafe-pr-checkout: false
+2026-12-16T10:29:27.8242345Z ##[endgroup]
+2026-12-16T10:29:30.1197263Z Syncing repository: Javilop/erdos-1020-five-sets
+2026-12-16T10:29:30.1199157Z ##[group]Getting Git version info
+2026-12-16T10:29:30.1199652Z Working directory is '/home/runner/work/erdos-1020-five-sets/erdos-1020-five-sets'
+2026-12-16T10:29:30.1200737Z [command]/usr/bin/git version
+2026-12-16T10:29:30.3318875Z git version 2.56.1
+2026-12-16T10:29:30.3342261Z ##[endgroup]
+2026-12-16T10:29:30.3351260Z Temporarily overriding HOME='/home/runner/work/_temp/8a41e4cf-8abf-4327-ba3c-0ef8330d86d9' before making global git config changes
+2026-12-16T10:29:30.3352201Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-16T10:29:30.3356082Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/erdos-1020-five-sets/erdos-1020-five-sets
+2026-12-16T10:29:30.3754817Z Deleting the contents of '/home/runner/work/erdos-1020-five-sets/erdos-1020-five-sets'
+2026-12-16T10:29:30.3757233Z ##[group]Determining repository object format
+2026-12-16T10:29:30.3758580Z ##[endgroup]
+2026-12-16T10:29:30.3759113Z ##[group]Initializing the repository
+2026-12-16T10:29:30.3763068Z [command]/usr/bin/git init /home/runner/work/erdos-1020-five-sets/erdos-1020-five-sets
+2026-12-16T10:29:30.4787963Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-16T10:29:30.4788613Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-16T10:29:30.4789250Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-16T10:29:30.4789602Z hint: call:
+2026-12-16T10:29:30.4789874Z hint:
+2026-12-16T10:29:30.4790583Z hint: 	git config --global init.defaultBranch <name>
+2026-12-16T10:29:30.4790889Z hint:
+2026-12-16T10:29:30.4791198Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-16T10:29:30.4791627Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-16T10:29:30.4791989Z hint:
+2026-12-16T10:29:30.4792245Z hint: 	git branch -m <name>
+2026-12-16T10:29:30.4792491Z hint:
+2026-12-16T10:29:30.4792911Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-16T10:29:30.4799636Z Initialized empty Git repository in /home/runner/work/erdos-1020-five-sets/erdos-1020-five-sets/.git/
+2026-12-16T10:29:30.4808233Z [command]/usr/bin/git remote add origin https://github.com/Javilop/erdos-1020-five-sets
+2026-12-16T10:29:30.4862180Z ##[endgroup]
+2026-12-16T10:29:30.4862803Z ##[group]Disabling automatic garbage collection
+2026-12-16T10:29:30.4864882Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-16T10:29:30.4892705Z ##[endgroup]
+2026-12-16T10:29:30.4893315Z ##[group]Setting up auth
+2026-12-16T10:29:30.4894106Z Removing SSH command configuration
+2026-12-16T10:29:30.4898138Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-16T10:29:30.4931596Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-16T10:29:30.8378361Z Removing HTTP extra header
+2026-12-16T10:29:30.8382490Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-16T10:29:30.8408627Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-16T10:29:30.8566974Z Removing includeIf entries pointing to credentials config files
+2026-12-16T10:29:30.8572887Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-16T10:29:30.8608403Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-16T10:29:30.8770583Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-feb22232-181a-4acd-a9bc-458dfc3dc047.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-16T10:29:30.8803402Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/erdos-1020-five-sets/erdos-1020-five-sets/.git.path /home/runner/work/_temp/git-credentials-feb22232-181a-4acd-a9bc-458dfc3dc047.config
+2026-12-16T10:29:30.8827405Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/erdos-1020-five-sets/erdos-1020-five-sets/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-feb22232-181a-4acd-a9bc-458dfc3dc047.config
+2026-12-16T10:29:30.8852423Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-feb22232-181a-4acd-a9bc-458dfc3dc047.config
+2026-12-16T10:29:30.8876538Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-feb22232-181a-4acd-a9bc-458dfc3dc047.config
+2026-12-16T10:29:30.8897480Z ##[endgroup]
+2026-12-16T10:29:30.8897889Z ##[group]Fetching the repository
+2026-12-16T10:29:30.8902815Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +92822dbeeae269482938ab50d24ccd14707871b8:refs/remotes/origin/main
+2026-12-16T10:29:31.5165340Z From https://github.com/Javilop/erdos-1020-five-sets
+2026-12-16T10:29:31.5166060Z  * [new ref]         92822dbeeae269482938ab50d24ccd14707871b8 -> origin/main
+2026-12-16T10:29:31.5174940Z [command]/usr/bin/git branch --list --remote origin/main
+2026-12-16T10:29:31.5214832Z   origin/main
+2026-12-16T10:29:31.5222173Z [command]/usr/bin/git rev-parse refs/remotes/origin/main
+2026-12-16T10:29:31.5273438Z 92822dbeeae269482938ab50d24ccd14707871b8
+2026-12-16T10:29:31.5275310Z ##[endgroup]
+2026-12-16T10:29:31.5275859Z ##[group]Determining the checkout info
+2026-12-16T10:29:31.5276523Z ##[endgroup]
+2026-12-16T10:29:31.5280416Z [command]/usr/bin/git sparse-checkout disable
+2026-12-16T10:29:31.5342362Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-16T10:29:31.5366180Z ##[group]Checking out the ref
+2026-12-16T10:29:31.5368771Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+2026-12-16T10:29:31.5515173Z Switched to a new branch 'main'
+2026-12-16T10:29:31.5525439Z branch 'main' set up to track 'origin/main'.
+2026-12-16T10:29:31.5531250Z ##[endgroup]
+2026-12-16T10:29:31.5571520Z [command]/usr/bin/git log -1 --format=%H
+2026-12-16T10:29:31.5594515Z 92822dbeeae269482938ab50d24ccd14707871b8
+2026-12-16T10:29:31.5601958Z ##[group]Removing auth
+2026-12-16T10:29:31.5602472Z Removing SSH command configuration
+2026-12-16T10:29:31.5605343Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-16T10:29:31.5629950Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-16T10:29:31.5790532Z Removing HTTP extra header
+2026-12-16T10:29:31.5793813Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-16T10:29:31.5821242Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-16T10:29:31.5986101Z Removing includeIf entries pointing to credentials config files
+2026-12-16T10:29:31.5986625Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-16T10:29:31.6013683Z includeif.gitdir:/home/runner/work/erdos-1020-five-sets/erdos-1020-five-sets/.git.path
+2026-12-16T10:29:31.6014556Z includeif.gitdir:/home/runner/work/erdos-1020-five-sets/erdos-1020-five-sets/.git/worktrees/*.path
+2026-12-16T10:29:31.6015366Z includeif.gitdir:/github/workspace/.git.path
+2026-12-16T10:29:31.6015839Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-16T10:29:31.6034852Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/erdos-1020-five-sets/erdos-1020-five-sets/.git.path
+2026-12-16T10:29:31.6051217Z /home/runner/work/_temp/git-credentials-feb22232-181a-4acd-a9bc-458dfc3dc047.config
+2026-12-16T10:29:31.6054287Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/erdos-1020-five-sets/erdos-1020-five-sets/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-feb22232\-181a\-4acd\-a9bc\-458dfc3dc047\.config
+2026-12-16T10:29:31.6078545Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/erdos-1020-five-sets/erdos-1020-five-sets/.git/worktrees/*.path
+2026-12-16T10:29:31.6097275Z /home/runner/work/_temp/git-credentials-feb22232-181a-4acd-a9bc-458dfc3dc047.config
+2026-12-16T10:29:31.6103342Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/erdos-1020-five-sets/erdos-1020-five-sets/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-feb22232\-181a\-4acd\-a9bc\-458dfc3dc047\.config
+2026-12-16T10:29:31.6131384Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+2026-12-16T10:29:31.6152829Z /github/runner_temp/git-credentials-feb22232-181a-4acd-a9bc-458dfc3dc047.config
+2026-12-16T10:29:31.6157773Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-feb22232\-181a\-4acd\-a9bc\-458dfc3dc047\.config
+2026-12-16T10:29:31.6182690Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-16T10:29:31.6201473Z /github/runner_temp/git-credentials-feb22232-181a-4acd-a9bc-458dfc3dc047.config
+2026-12-16T10:29:31.6206116Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-feb22232\-181a\-4acd\-a9bc\-458dfc3dc047\.config
+2026-12-16T10:29:31.6230853Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-16T10:29:31.6384193Z Removing credentials config '/home/runner/work/_temp/git-credentials-feb22232-181a-4acd-a9bc-458dfc3dc047.config'
+2026-12-16T10:29:31.6391931Z ##[endgroup]
+2026-12-16T10:29:31.6664096Z Prepare all required actions
+2026-12-16T10:29:31.6664718Z Getting action download info
+2026-12-16T10:29:31.9582912Z Download action repository 'actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333' (SHA:9000827ccba6bdab643e8b6fd33ac0654aef8333)
+2026-12-16T10:29:32.2882594Z Download action repository 'actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9' (SHA:cf430e030ddbb5b0abf93d22962f4752f3646cd9)
+2026-12-16T10:29:32.5495500Z ##[group]Run ./.github/actions/build-lean
+2026-12-16T10:29:32.5495804Z with:
+2026-12-16T10:29:32.5496024Z   group: report
+2026-12-16T10:29:32.5496275Z ##[endgroup]
+2026-12-16T10:29:32.5555065Z ##[start-action display=Install pinned Lean;id=__self.__run]
+2026-12-16T10:29:32.5587088Z ##[group]Run bash ci/install-lean.sh "$GROUP"
+2026-12-16T10:29:32.5587475Z [36;1mbash ci/install-lean.sh "$GROUP"[0m
+2026-12-16T10:29:33.0671136Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-16T10:29:33.0671727Z env:
+2026-12-16T10:29:33.0672110Z   GROUP: report
+2026-12-16T10:29:33.0672356Z ##[endgroup]
+2026-12-16T10:29:35.4985116Z lean-4.33.1-linux.tar.zst: OK
+2026-12-16T10:29:39.6508143Z Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+2026-12-16T10:29:39.6509143Z Filesystem            Size  Used Avail Use% Mounted on
+2026-12-16T10:29:39.6509570Z /dev/mapper/cow-root  145G   59G   86G  41% /
+2026-12-16T10:29:39.6524938Z ##[end-action id=__self.__run;outcome=success;conclusion=success;duration_ms=7096]
+2026-12-16T10:29:39.6528330Z ##[start-action display=Check release sources and fetch pinned libraries;id=__self.__run_2]
+2026-12-16T10:29:39.6548531Z ##[end-action id=__self.__run_2;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-16T10:29:39.6551071Z ##[start-action display=Get shared modules from this run;id=__self.__actions_download-artifact]
+2026-12-16T10:29:39.6558358Z ##[end-action id=__self.__actions_download-artifact;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-16T10:29:39.6560771Z ##[start-action display=Get the tables for this part;id=__self.__actions_download-artifact_2]
+2026-12-16T10:29:39.6564801Z ##[end-action id=__self.__actions_download-artifact_2;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-16T10:29:39.6566699Z ##[start-action display=Collect objects from this run only;id=__self.__actions_download-artifact_3]
+2026-12-16T10:29:39.6619590Z ##[group]Run actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+2026-12-16T10:29:39.6619955Z with:
+2026-12-16T10:29:39.6620573Z   pattern: objects-*
+2026-12-16T10:29:39.6620826Z   path: /home/runner/work/_temp/incoming
+2026-12-16T10:29:39.6621115Z   merge-multiple: true
+2026-12-16T10:29:39.6621386Z   repository: Javilop/erdos-1020-five-sets
+2026-12-16T10:29:39.6621644Z   run-id: 49763653174
+2026-12-16T10:29:39.6621903Z   skip-decompress: false
+2026-12-16T10:29:39.6622141Z   digest-mismatch: error
+2026-12-16T10:29:39.6622411Z ##[endgroup]
+2026-12-16T10:29:40.1275692Z Found 9 artifact(s)
+2026-12-16T10:29:40.1276727Z Filtering artifacts by pattern 'objects-*'
+2026-12-16T10:29:40.1289469Z Preparing to download the following artifacts:
+2026-12-16T10:29:40.1290381Z - objects-K5-part2 (ID: 16987895706, Size: 8158472, Expected Digest: sha256:fc23252442b262c155770e60b2e0e77cc947462801e93bb474008b8786d3bd79)
+2026-12-16T10:29:40.1291477Z - objects-K6-part1 (ID: 16987771721, Size: 11025542, Expected Digest: sha256:eb17ea1b3ef7627943c49c815cddcef4fb01aab20686b19c23761054acc32247)
+2026-12-16T10:29:40.1292270Z - objects-K6-part4 (ID: 16987750592, Size: 11087424, Expected Digest: sha256:ed45c07cb0400f2dd59c59cec396fbb84cf396127c9c5bc3b27911e77ee22d9e)
+2026-12-16T10:29:40.1293117Z - objects-K5-part1 (ID: 16986897540, Size: 8104440, Expected Digest: sha256:5667c470399ab1d681c5f6fc6575a2b795b7d2336b565adc65a5ff09dad60df6)
+2026-12-16T10:29:40.1293914Z - objects-K6-part3 (ID: 16986532873, Size: 11082304, Expected Digest: sha256:9140ead1721da4d39edbd195fa4901f21b222cd89d8654af1000d41b91b37b9e)
+2026-12-16T10:29:40.1294946Z - objects-K6-part2 (ID: 16986203983, Size: 11035086, Expected Digest: sha256:298a1f505d1bf7f9606ecd090795d1daefcc63e06b1fb8b345e4fdf50ca9919c)
+2026-12-16T10:29:40.1295785Z - objects-K6 (ID: 16985782657, Size: 253360243, Expected Digest: sha256:d05d9522959859cc827f7982056d21ea93aafc6ec93d498aa7b1b44018cb9b49)
+2026-12-16T10:29:40.1296606Z - objects-K5 (ID: 16984806789, Size: 104860584, Expected Digest: sha256:e2a987a61b56ec8a11a5dcc758aae82505a5ffac28db95d1f76cd5aa9b9e6bf3)
+2026-12-16T10:29:40.1297293Z - objects-common (ID: 16982231919, Size: 262096657, Expected Digest: sha256:9924e2d0fc34a80d70f78482dde4b7d780ae91d4e8fe138dfce4bf543c07394a)
+2026-12-16T10:29:40.7219103Z Redirecting to blob download url: https://productionresultssa19.blob.core.windows.net/actions-results/2360e8cf-cd18-4d77-822d-df5e14544705/workflow-job-run-9f22021b-48d3-59c9-ae8d-08aa1fee7c58/artifacts/9d23e25c9475ea88b2416a47bbf8aa9e4a02c26ee30780d834eb3be56e8b762e.zip
+2026-12-16T10:29:40.7220318Z Starting download of artifact to: /home/runner/work/_temp/incoming
+2026-12-16T10:29:40.7342436Z Redirecting to blob download url: https://productionresultssa19.blob.core.windows.net/actions-results/2360e8cf-cd18-4d77-822d-df5e14544705/workflow-job-run-fdc38bc8-b880-50ef-8763-79652575abfc/artifacts/2a73d9a7664703295465234d6b23f243f84bdd4e94b73774109fc2fb7bf9ca09.zip
+2026-12-16T10:29:40.7343406Z Starting download of artifact to: /home/runner/work/_temp/incoming
+2026-12-16T10:29:40.7389581Z Redirecting to blob download url: https://productionresultssa19.blob.core.windows.net/actions-results/2360e8cf-cd18-4d77-822d-df5e14544705/workflow-job-run-a9a329b1-32a8-571a-8734-b987f9227cbc/artifacts/5d56b17962ec8f2173c209b5115fcf41c7d50cbdd27d14e263a2edf135e6fd6d.zip
+2026-12-16T10:29:40.7390783Z Starting download of artifact to: /home/runner/work/_temp/incoming
+2026-12-16T10:29:40.7413623Z Redirecting to blob download url: https://productionresultssa19.blob.core.windows.net/actions-results/2360e8cf-cd18-4d77-822d-df5e14544705/workflow-job-run-c73bd841-e9ea-5c00-842b-82ea6e0308e4/artifacts/01af75510a4a860ea7fc419773fc2efe8224d5c192ee87b8f9f92824bb8ea121.zip
+2026-12-16T10:29:40.7415180Z Starting download of artifact to: /home/runner/work/_temp/incoming
+2026-12-16T10:29:40.7462387Z Redirecting to blob download url: https://productionresultssa19.blob.core.windows.net/actions-results/2360e8cf-cd18-4d77-822d-df5e14544705/workflow-job-run-0249a849-8ff9-5aef-a678-c4a847ddd30b/artifacts/740b4834a0cd87d6b12c488f3b133eb61c9a962593bd5dece8d8d786e283f09a.zip
+2026-12-16T10:29:40.7463424Z Starting download of artifact to: /home/runner/work/_temp/incoming
+2026-12-16T10:29:40.7617743Z Redirecting to blob download url: https://productionresultssa19.blob.core.windows.net/actions-results/2360e8cf-cd18-4d77-822d-df5e14544705/workflow-job-run-083ab06f-5d95-53aa-b4f0-8c9e29b11ae9/artifacts/8bc8180fcd72d9237fc83b0d33379184268deae7fad2edbab9d36e01c006cfc2.zip
+2026-12-16T10:29:40.7618745Z Starting download of artifact to: /home/runner/work/_temp/incoming
+2026-12-16T10:29:40.7774785Z Redirecting to blob download url: https://productionresultssa19.blob.core.windows.net/actions-results/2360e8cf-cd18-4d77-822d-df5e14544705/workflow-job-run-4d67b05b-89a1-5ebb-b903-e557369f384f/artifacts/4fdeeb24d13ed44a23bd044d9657d4e5cc4195e71d94e5e2ed79cb76d0351023.zip
+2026-12-16T10:29:40.7776680Z Starting download of artifact to: /home/runner/work/_temp/incoming
+2026-12-16T10:29:40.7907720Z Redirecting to blob download url: https://productionresultssa19.blob.core.windows.net/actions-results/2360e8cf-cd18-4d77-822d-df5e14544705/workflow-job-run-033c68be-d6ce-5cbc-99fa-7d0cfc32d0cb/artifacts/c55530a1e20d2e16a8e33d8813d5711c7d88983f9528a50e9838c45c2324ec53.zip
+2026-12-16T10:29:40.7909152Z Starting download of artifact to: /home/runner/work/_temp/incoming
+2026-12-16T10:29:40.8454881Z Redirecting to blob download url: https://productionresultssa19.blob.core.windows.net/actions-results/2360e8cf-cd18-4d77-822d-df5e14544705/workflow-job-run-bbf9d15f-cfc9-5d83-9df0-ef6ca5fa6f01/artifacts/66f8fdbf1d8cf8a405e6fa7b3cecedd2fa6a57165a857baa5bba92e569d76474.zip
+2026-12-16T10:29:40.8455934Z Starting download of artifact to: /home/runner/work/_temp/incoming
+2026-12-16T10:29:41.0914077Z (node:2198) [DEP0005] DeprecationWarning: Buffer() is deprecated due to security and usability issues. Please use the Buffer.alloc(), Buffer.allocUnsafe(), or Buffer.from() methods instead.
+2026-12-16T10:29:41.0915005Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-16T10:29:42.4828459Z SHA256 digest of downloaded artifact is ed45c07cb0400f2dd59c59cec396fbb84cf396127c9c5bc3b27911e77ee22d9e
+2026-12-16T10:29:42.4829282Z Artifact download completed successfully.
+2026-12-16T10:29:42.5781219Z SHA256 digest of downloaded artifact is 298a1f505d1bf7f9606ecd090795d1daefcc63e06b1fb8b345e4fdf50ca9919c
+2026-12-16T10:29:42.5782483Z Artifact download completed successfully.
+2026-12-16T10:29:42.5807213Z SHA256 digest of downloaded artifact is 9140ead1721da4d39edbd195fa4901f21b222cd89d8654af1000d41b91b37b9e
+2026-12-16T10:29:42.5808140Z Artifact download completed successfully.
+2026-12-16T10:29:42.6473078Z SHA256 digest of downloaded artifact is fc23252442b262c155770e60b2e0e77cc947462801e93bb474008b8786d3bd79
+2026-12-16T10:29:42.6473983Z Artifact download completed successfully.
+2026-12-16T10:29:42.6801779Z SHA256 digest of downloaded artifact is 5667c470399ab1d681c5f6fc6575a2b795b7d2336b565adc65a5ff09dad60df6
+2026-12-16T10:29:42.6802351Z Artifact download completed successfully.
+2026-12-16T10:29:42.9803086Z SHA256 digest of downloaded artifact is eb17ea1b3ef7627943c49c815cddcef4fb01aab20686b19c23761054acc32247
+2026-12-16T10:29:42.9804134Z Artifact download completed successfully.
+2026-12-16T10:29:47.4935493Z SHA256 digest of downloaded artifact is e2a987a61b56ec8a11a5dcc758aae82505a5ffac28db95d1f76cd5aa9b9e6bf3
+2026-12-16T10:29:47.4936105Z Artifact download completed successfully.
+2026-12-16T10:29:58.1988846Z SHA256 digest of downloaded artifact is d05d9522959859cc827f7982056d21ea93aafc6ec93d498aa7b1b44018cb9b49
+2026-12-16T10:29:58.1989518Z Artifact download completed successfully.
+2026-12-16T10:30:04.3731108Z SHA256 digest of downloaded artifact is 9924e2d0fc34a80d70f78482dde4b7d780ae91d4e8fe138dfce4bf543c07394a
+2026-12-16T10:30:04.3732600Z Artifact download completed successfully.
+2026-12-16T10:30:04.3733183Z Total of 9 artifact(s) downloaded
+2026-12-16T10:30:04.3735536Z Download artifact has finished successfully
+2026-12-16T10:30:04.3812623Z ##[end-action id=__self.__actions_download-artifact_3;outcome=success;conclusion=success;duration_ms=24724]
+2026-12-16T10:30:04.3816727Z ##[start-action display=Expand and hash the Lean data modules;id=__self.__run_3]
+2026-12-16T10:30:04.3837014Z ##[group]Run python3 -B prepare.py
+2026-12-16T10:30:04.3837792Z [36;1mpython3 -B prepare.py[0m
+2026-12-16T10:30:04.3866874Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-16T10:30:04.3867290Z ##[endgroup]
+2026-12-16T10:30:06.4551103Z chunks 383 stages 96 source BatchL96 audit BatchC96
+2026-12-16T10:30:06.5827229Z k=5   verified 263 generated Lean data modules
+2026-12-16T10:30:12.3685615Z chunks 1166 stages 292 source SixBatchL292 audit SixBatchC292
+2026-12-16T10:30:12.7189007Z k=6   verified 727 generated Lean data modules
+2026-12-16T10:30:12.9112497Z 1036 Lean source modules match the manifest.
+2026-12-16T10:30:12.9188022Z ##[end-action id=__self.__run_3;outcome=success;conclusion=success;duration_ms=8537]
+2026-12-16T10:30:12.9192432Z ##[start-action display=Compile and check;id=__self.__run_4]
+2026-12-16T10:30:12.9209110Z ##[group]Run ulimit -s 65536
+2026-12-16T10:30:12.9209548Z [36;1mulimit -s 65536[0m
+2026-12-16T10:30:12.9209927Z [36;1mpython3 -u -B ci/lean_ci.py "$GROUP"[0m
+2026-12-16T10:30:12.9239486Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-16T10:30:12.9239941Z env:
+2026-12-16T10:30:12.9240402Z   GROUP: report
+2026-12-16T10:30:12.9240715Z ##[endgroup]
+2026-12-16T10:30:14.7994666Z report Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release) 92822dbeeae269482938ab50d24ccd14707871b8
+2026-12-16T10:30:20.3733278Z Checked 1032 inputs. Building 4 modules.
+2026-12-16T10:30:22.9177354Z 'Five.counted' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-16T10:30:22.9177917Z 'Five.local55' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-16T10:30:22.9178488Z 'Five.erdos_1020_5_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-16T10:30:22.9178961Z 
+2026-12-16T10:30:22.9181996Z 1/4  FiveSets  2.54 s
+2026-12-16T10:30:24.0391070Z 'Five.value55' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-16T10:30:24.0392152Z 'Five.extremizers55' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-16T10:30:24.0392890Z 'Five.before55' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-16T10:30:24.0393409Z 'Five.after55' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-16T10:30:24.0393680Z 
+2026-12-16T10:30:24.0393820Z 2/4  Exact55  1.12 s
+2026-12-16T10:30:29.3177801Z 'FiveSix.counted' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-16T10:30:29.3178595Z 'FiveSix.local56' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-16T10:30:29.3179136Z 'FiveSix.erdos_1020_5_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-16T10:30:29.3179458Z 
+2026-12-16T10:30:29.3183268Z 3/4  FiveSixSets  5.28 s
+2026-12-16T10:30:30.6861778Z 'FiveSix.value56' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-16T10:30:30.6862573Z 'FiveSix.extremizers56' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-16T10:30:30.6863184Z 'FiveSix.before56' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-16T10:30:30.6863741Z 'FiveSix.after56' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-16T10:30:30.6864031Z 
+2026-12-16T10:30:30.6864193Z 4/4  Exact56  1.37 s
+2026-12-16T10:30:31.9961872Z replaying FiveSets
+2026-12-16T10:30:33.2441022Z replaying Exact55
+2026-12-16T10:30:34.7628325Z replaying FiveSixSets
+2026-12-16T10:30:36.2737096Z replaying Exact56
+2026-12-16T10:30:37.6772000Z theorem Erdos1020.check_1020 : ∀ (r : ℕ),
+2026-12-16T10:30:37.6772569Z   3 ≤ r →
+2026-12-16T10:30:37.6772891Z     ∀ (n k : ℕ),
+2026-12-16T10:30:37.6773224Z       0 < k →
+2026-12-16T10:30:37.6773623Z         r * k - 1 ≤ n →
+2026-12-16T10:30:37.6774228Z           r = 5 → k = 5 ∨ k = 6 → f n r k = max ((r * k - 1).choose r) (n.choose r - (n - k + 1).choose r) :=
+2026-12-16T10:30:37.6774710Z fun r hr n k hk hrk size cases =>
+2026-12-16T10:30:37.6775125Z   Eq.ndrec (motive := fun r =>
+2026-12-16T10:30:37.6775727Z     3 ≤ r → r * k - 1 ≤ n → f n r k = max ((r * k - 1).choose r) (n.choose r - (n - k + 1).choose r))
+2026-12-16T10:30:37.6776217Z     (fun hr hrk =>
+2026-12-16T10:30:37.6776553Z       Or.casesOn cases
+2026-12-16T10:30:37.6776854Z         (fun h =>
+2026-12-16T10:30:37.6777196Z           Eq.ndrec (motive := fun k =>
+2026-12-16T10:30:37.6777766Z             0 < k → 5 * k - 1 ≤ n → f n 5 k = max ((5 * k - 1).choose 5) (n.choose 5 - (n - k + 1).choose 5))
+2026-12-16T10:30:37.6778746Z             (fun hk hrk => Five.erdos_1020_5_5 n hrk) (Eq.symm h) hk hrk)
+2026-12-16T10:30:37.6779139Z         fun h =>
+2026-12-16T10:30:37.6779437Z         Eq.ndrec (motive := fun k =>
+2026-12-16T10:30:37.6780002Z           0 < k → 5 * k - 1 ≤ n → f n 5 k = max ((5 * k - 1).choose 5) (n.choose 5 - (n - k + 1).choose 5))
+2026-12-16T10:30:37.6780682Z           (fun hk hrk => FiveSix.erdos_1020_5_6 n hrk) (Eq.symm h) hk hrk)
+2026-12-16T10:30:37.6781101Z     (Eq.symm size) hr hrk
+2026-12-16T10:30:37.6781569Z 'Erdos1020.check_1020' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-16T10:30:37.6781910Z 
+2026-12-16T10:30:39.3060468Z replaying Check1020
+2026-12-16T10:30:39.3060895Z 
+2026-12-16T10:30:40.6554750Z Five.counted {H G : TwoLevels.Family 24} (h : TwoLevels.Allowed 24 4 5 H G) :
+2026-12-16T10:30:40.6556056Z   Finset.card H * 516800000 ≤ (Nat.choose 24 5 - Finset.card G) * 192700000
+2026-12-16T10:30:40.6557026Z 'Five.counted' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-16T10:30:40.6557676Z Five.local55 : TwoLevels.LocalBound 5 5
+2026-12-16T10:30:40.6558213Z 'Five.local55' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-16T10:30:40.6558745Z Five.erdos_1020_5_5 (n : ℕ) (hn : 24 ≤ n) :
+2026-12-16T10:30:40.6559203Z   Erdos1020.f n 5 5 = max (Nat.choose 24 5) (n.choose 5 - (n - 5 + 1).choose 5)
+2026-12-16T10:30:40.6559751Z 'Five.erdos_1020_5_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-16T10:30:40.6560739Z Five.value55 (n : ℕ) : Erdos1020.f n 5 5 = if n ≤ 26 then (min n 24).choose 5 else n.choose 5 - (n - 5 + 1).choose 5
+2026-12-16T10:30:40.6561339Z 'Five.value55' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-16T10:30:40.6561982Z Five.extremizers55 {n : ℕ} (F : Finset (Finset (Fin n))) (s : Set.Sized 5 ↑F) (no : ¬F.HasHypergraphMatching 5)
+2026-12-16T10:30:40.6562724Z   (sz : F.card = Erdos1020.f n 5 5) : (n ≤ 26 → TwoLevels.IsComplete F 5 (min n 24)) ∧ (26 < n → TwoLevels.isStar F 5 4)
+2026-12-16T10:30:40.6563381Z 'Five.extremizers55' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-16T10:30:40.6563826Z Five.before55 : Erdos1020.f 26 5 5 = 42504
+2026-12-16T10:30:40.6564305Z 'Five.before55' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-16T10:30:40.6564824Z Five.after55 : Erdos1020.f 27 5 5 = 47081
+2026-12-16T10:30:40.6565316Z 'Five.after55' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-16T10:30:40.6565833Z FiveSix.counted {H G : TwoLevels.Family 29} (h : TwoLevels.Allowed 29 4 6 H G) :
+2026-12-16T10:30:40.6566420Z   Finset.card H * 202400000 ≤ (Nat.choose 29 5 - Finset.card G) * 62500000
+2026-12-16T10:30:40.6566965Z 'FiveSix.counted' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-16T10:30:40.6567408Z FiveSix.local56 : TwoLevels.LocalBound 5 6
+2026-12-16T10:30:40.6567888Z 'FiveSix.local56' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-16T10:30:40.6568367Z FiveSix.erdos_1020_5_6 (n : ℕ) (hn : 29 ≤ n) :
+2026-12-16T10:30:40.6568802Z   Erdos1020.f n 5 6 = max (Nat.choose 29 5) (n.choose 5 - (n - 6 + 1).choose 5)
+2026-12-16T10:30:40.6569345Z 'FiveSix.erdos_1020_5_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-16T10:30:40.6569973Z FiveSix.value56 (n : ℕ) : Erdos1020.f n 5 6 = if n ≤ 31 then (min n 29).choose 5 else n.choose 5 - (n - 6 + 1).choose 5
+2026-12-16T10:30:40.6570686Z 'FiveSix.value56' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-16T10:30:40.6571331Z FiveSix.extremizers56 {n : ℕ} (F : Finset (Finset (Fin n))) (s : Set.Sized 5 ↑F) (no : ¬F.HasHypergraphMatching 6)
+2026-12-16T10:30:40.6572081Z   (sz : F.card = Erdos1020.f n 5 6) : (n ≤ 31 → TwoLevels.IsComplete F 5 (min n 29)) ∧ (31 < n → TwoLevels.isStar F 5 5)
+2026-12-16T10:30:40.6572675Z 'FiveSix.extremizers56' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-16T10:30:40.6573126Z FiveSix.before56 : Erdos1020.f 31 5 6 = 118755
+2026-12-16T10:30:40.6573632Z 'FiveSix.before56' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-16T10:30:40.6574287Z FiveSix.after56 : Erdos1020.f 32 5 6 = 120646
+2026-12-16T10:30:40.6574736Z 'FiveSix.after56' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-16T10:30:40.6575012Z 
+2026-12-16T10:30:41.6580454Z Rejected altered value 5 26 42505
+2026-12-16T10:30:42.6577886Z Rejected altered value 5 27 47082
+2026-12-16T10:30:43.8469375Z Rejected altered value 6 31 118756
+2026-12-16T10:30:45.0288092Z Rejected altered value 6 32 120647
+2026-12-16T10:30:45.0289543Z Commit 92822dbeeae269482938ab50d24ccd14707871b8
+2026-12-16T10:30:45.0290367Z Run 49763653174
+2026-12-16T10:30:45.0290925Z 1036 project modules built from source, 40 axiom queries, 40 distinct reports.
+2026-12-16T10:30:45.0291682Z Kernel replay of the four final modules and the separate review bridge passed.
+2026-12-16T10:30:45.0292424Z Verified the two specializations (5,5) and (5,6). Four altered values rejected.
+2026-12-16T10:30:45.0293062Z 
+2026-12-16T10:30:45.0501635Z ##[end-action id=__self.__run_4;outcome=success;conclusion=success;duration_ms=32130]
+2026-12-16T10:30:45.0504579Z ##[start-action display=Share intermediate objects within the run;id=__self.__actions_upload-artifact]
+2026-12-16T10:30:45.0510604Z ##[end-action id=__self.__actions_upload-artifact;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-16T10:30:45.0512906Z ##[start-action display=Publish readable logs and the full inventory;id=__self.__actions_upload-artifact_2]
+2026-12-16T10:30:45.0549979Z ##[group]Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+2026-12-16T10:30:45.0550633Z with:
+2026-12-16T10:30:45.0550942Z   name: axiom-report
+2026-12-16T10:30:45.0551306Z   path: /home/runner/work/_temp/outgoing/
+2026-12-16T10:30:45.0551655Z   if-no-files-found: error
+2026-12-16T10:30:45.0551986Z   retention-days: 90
+2026-12-16T10:30:45.0552321Z   compression-level: 6
+2026-12-16T10:30:45.0552643Z   overwrite: false
+2026-12-16T10:30:45.0552984Z   include-hidden-files: false
+2026-12-16T10:30:45.0553338Z   archive: true
+2026-12-16T10:30:45.0553625Z ##[endgroup]
+2026-12-16T10:30:45.1672707Z With the provided path, there will be 10 files uploaded
+2026-12-16T10:30:45.1675486Z Artifact name is valid!
+2026-12-16T10:30:45.1676818Z Root directory input is valid!
+2026-12-16T10:30:45.6716327Z Uploading artifact: axiom-report.zip
+2026-12-16T10:30:45.6744370Z Beginning upload of artifact content to blob storage
+2026-12-16T10:30:46.2424426Z Uploaded bytes 88986
+2026-12-16T10:30:46.3314671Z Finished uploading artifact content to blob storage!
+2026-12-16T10:30:46.3315542Z SHA256 digest of uploaded artifact is 6b1cdb8ce52d398d60b2b9abb9d283521e6effa99d7795ac6be40fcaea95cac9
+2026-12-16T10:30:46.3316301Z Finalizing artifact upload
+2026-12-16T10:30:46.9302795Z Artifact axiom-report successfully finalized. Artifact ID 16987373053
+2026-12-16T10:30:46.9303878Z Artifact axiom-report has been successfully uploaded! Final size is 88986 bytes. Artifact ID is 16987373053
+2026-12-16T10:30:46.9305301Z Artifact download URL: https://github.com/Javilop/erdos-1020-five-sets/actions/runs/49763653174/artifacts/16987373053
+2026-12-16T10:30:46.9375851Z ##[end-action id=__self.__actions_upload-artifact_2;outcome=success;conclusion=success;duration_ms=1886]
+2026-12-16T10:30:46.9468643Z Post job cleanup.
+2026-12-16T10:30:47.0134444Z [command]/usr/bin/git version
+2026-12-16T10:30:47.0166017Z git version 2.56.1
+2026-12-16T10:30:47.0192531Z Temporarily overriding HOME='/home/runner/work/_temp/2e6cc744-0c60-4592-afd5-16f3a5cb63e3' before making global git config changes
+2026-12-16T10:30:47.0193428Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-16T10:30:47.0196648Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/erdos-1020-five-sets/erdos-1020-five-sets
+2026-12-16T10:30:47.0226882Z Removing SSH command configuration
+2026-12-16T10:30:47.0232918Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-16T10:30:47.0261533Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-16T10:30:47.0418701Z Removing HTTP extra header
+2026-12-16T10:30:47.0423594Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-16T10:30:47.0447850Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-16T10:30:47.0629149Z Removing includeIf entries pointing to credentials config files
+2026-12-16T10:30:47.0635078Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-16T10:30:47.0655878Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-16T10:30:47.0939165Z Cleaning up orphan processes
