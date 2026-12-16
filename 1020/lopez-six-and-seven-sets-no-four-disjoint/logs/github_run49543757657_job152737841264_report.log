@@ -1,0 +1,657 @@
+﻿2026-12-15T17:12:26.9279058Z Current runner version: '2.338.2'
+2026-12-15T17:12:26.9317447Z ##[group]Runner Image Provisioner
+2026-12-15T17:12:26.9318922Z Hosted Compute Agent
+2026-12-15T17:12:26.9320119Z Version: 20261111.635
+2026-12-15T17:12:26.9321217Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-15T17:12:26.9322849Z Build Date: 2026-11-11T01:49:01Z
+2026-12-15T17:12:26.9324282Z Worker ID: {f1dcaa60-2fd5-4784-bfcb-8370619254a2}
+2026-12-15T17:12:26.9325765Z Region: southcentralus
+2026-12-15T17:12:26.9327317Z Cloud: Azure
+2026-12-15T17:12:26.9328392Z ##[endgroup]
+2026-12-15T17:12:26.9330690Z ##[group]Operating System
+2026-12-15T17:12:26.9331921Z Ubuntu
+2026-12-15T17:12:26.9332839Z 24.04.5
+2026-12-15T17:12:26.9333857Z LTS
+2026-12-15T17:12:26.9334773Z ##[endgroup]
+2026-12-15T17:12:26.9335693Z ##[group]Runner Image
+2026-12-15T17:12:26.9337342Z Image: ubuntu-24.04
+2026-12-15T17:12:26.9338441Z Version: 20261129.29.1
+2026-12-15T17:12:26.9340762Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+2026-12-15T17:12:26.9343547Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+2026-12-15T17:12:26.9345308Z ##[endgroup]
+2026-12-15T17:12:26.9347306Z ##[group]GITHUB_TOKEN Permissions
+2026-12-15T17:12:26.9350354Z Contents: read
+2026-12-15T17:12:26.9351295Z Metadata: read
+2026-12-15T17:12:26.9352287Z ##[endgroup]
+2026-12-15T17:12:26.9355571Z Secret source: Actions
+2026-12-15T17:12:26.9357457Z Cache mode: write
+2026-12-15T17:12:26.9358989Z Prepare workflow directory
+2026-12-15T17:12:26.9741691Z Prepare all required actions
+2026-12-15T17:12:26.9793526Z Getting action download info
+2026-12-15T17:12:27.3809489Z Download action repository 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+2026-12-15T17:12:27.5852267Z Complete job name: Conclusion, Remate31 and final axiom log
+2026-12-15T17:12:27.6952488Z ##[group]Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+2026-12-15T17:12:27.6953649Z with:
+2026-12-15T17:12:27.6954111Z   persist-credentials: false
+2026-12-15T17:12:27.6954678Z   repository: Javilop/erdos-1020-six-sets
+2026-12-15T17:12:27.6958837Z   token: ***
+2026-12-15T17:12:27.6959271Z   ssh-strict: true
+2026-12-15T17:12:27.6959713Z   ssh-user: git
+2026-12-15T17:12:27.6960132Z   clean: true
+2026-12-15T17:12:27.6960585Z   sparse-checkout-cone-mode: true
+2026-12-15T17:12:27.6961118Z   fetch-depth: 1
+2026-12-15T17:12:27.6961548Z   fetch-tags: false
+2026-12-15T17:12:27.6961996Z   show-progress: true
+2026-12-15T17:12:27.6962453Z   lfs: false
+2026-12-15T17:12:27.6962869Z   submodules: false
+2026-12-15T17:12:27.6963327Z   set-safe-directory: true
+2026-12-15T17:12:27.6963836Z   allow-unsafe-pr-checkout: false
+2026-12-15T17:12:27.6964622Z ##[endgroup]
+2026-12-15T17:12:27.9832821Z Syncing repository: Javilop/erdos-1020-six-sets
+2026-12-15T17:12:27.9836406Z ##[group]Getting Git version info
+2026-12-15T17:12:27.9838334Z Working directory is '/home/runner/work/erdos-1020-six-sets/erdos-1020-six-sets'
+2026-12-15T17:12:27.9840825Z [command]/usr/bin/git version
+2026-12-15T17:12:27.9969297Z git version 2.56.1
+2026-12-15T17:12:27.9988319Z ##[endgroup]
+2026-12-15T17:12:28.0000145Z Temporarily overriding HOME='/home/runner/work/_temp/39b51740-83df-4514-abe3-7ce764f1f85c' before making global git config changes
+2026-12-15T17:12:28.0003357Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-15T17:12:28.0012224Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/erdos-1020-six-sets/erdos-1020-six-sets
+2026-12-15T17:12:28.0071661Z Deleting the contents of '/home/runner/work/erdos-1020-six-sets/erdos-1020-six-sets'
+2026-12-15T17:12:28.0083728Z ##[group]Determining repository object format
+2026-12-15T17:12:28.0085282Z ##[endgroup]
+2026-12-15T17:12:28.0086536Z ##[group]Initializing the repository
+2026-12-15T17:12:28.0089667Z [command]/usr/bin/git init /home/runner/work/erdos-1020-six-sets/erdos-1020-six-sets
+2026-12-15T17:12:28.0248849Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-15T17:12:28.0261304Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-15T17:12:28.0263339Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-15T17:12:28.0264780Z hint: call:
+2026-12-15T17:12:28.0265515Z hint:
+2026-12-15T17:12:28.0266450Z hint: 	git config --global init.defaultBranch <name>
+2026-12-15T17:12:28.0267767Z hint:
+2026-12-15T17:12:28.0268634Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-15T17:12:28.0269844Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-15T17:12:28.0270686Z hint:
+2026-12-15T17:12:28.0271206Z hint: 	git branch -m <name>
+2026-12-15T17:12:28.0271873Z hint:
+2026-12-15T17:12:28.0272627Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-15T17:12:28.0278619Z Initialized empty Git repository in /home/runner/work/erdos-1020-six-sets/erdos-1020-six-sets/.git/
+2026-12-15T17:12:28.0326480Z [command]/usr/bin/git remote add origin https://github.com/Javilop/erdos-1020-six-sets
+2026-12-15T17:12:28.0388284Z ##[endgroup]
+2026-12-15T17:12:28.0390471Z ##[group]Disabling automatic garbage collection
+2026-12-15T17:12:28.0394066Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-15T17:12:28.0483941Z ##[endgroup]
+2026-12-15T17:12:28.0485948Z ##[group]Setting up auth
+2026-12-15T17:12:28.0487395Z Removing SSH command configuration
+2026-12-15T17:12:28.0489213Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-15T17:12:28.0563382Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-15T17:12:28.0986335Z Removing HTTP extra header
+2026-12-15T17:12:28.0993621Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-15T17:12:28.1051179Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-15T17:12:28.1329469Z Removing includeIf entries pointing to credentials config files
+2026-12-15T17:12:28.1335109Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-15T17:12:28.1389609Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-15T17:12:28.1678181Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-67d1459a-d2af-4220-9f93-33fab60a0e78.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-15T17:12:28.1738030Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/erdos-1020-six-sets/erdos-1020-six-sets/.git.path /home/runner/work/_temp/git-credentials-67d1459a-d2af-4220-9f93-33fab60a0e78.config
+2026-12-15T17:12:28.1788479Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/erdos-1020-six-sets/erdos-1020-six-sets/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-67d1459a-d2af-4220-9f93-33fab60a0e78.config
+2026-12-15T17:12:28.1838160Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-67d1459a-d2af-4220-9f93-33fab60a0e78.config
+2026-12-15T17:12:28.1886015Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-67d1459a-d2af-4220-9f93-33fab60a0e78.config
+2026-12-15T17:12:28.1954224Z ##[endgroup]
+2026-12-15T17:12:28.1955142Z ##[group]Fetching the repository
+2026-12-15T17:12:28.1957096Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +2191758237a9c33f36eb29c2670edd63911321a3:refs/remotes/origin/main
+2026-12-15T17:12:33.4235224Z From https://github.com/Javilop/erdos-1020-six-sets
+2026-12-15T17:12:33.4237806Z  * [new ref]         2191758237a9c33f36eb29c2670edd63911321a3 -> origin/main
+2026-12-15T17:12:33.4245185Z [command]/usr/bin/git branch --list --remote origin/main
+2026-12-15T17:12:33.4334447Z   origin/main
+2026-12-15T17:12:33.4344418Z [command]/usr/bin/git rev-parse refs/remotes/origin/main
+2026-12-15T17:12:33.4382138Z 2191758237a9c33f36eb29c2670edd63911321a3
+2026-12-15T17:12:33.4388873Z ##[endgroup]
+2026-12-15T17:12:33.4390386Z ##[group]Determining the checkout info
+2026-12-15T17:12:33.4394145Z ##[endgroup]
+2026-12-15T17:12:33.4395324Z [command]/usr/bin/git sparse-checkout disable
+2026-12-15T17:12:33.4469392Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-15T17:12:33.4517917Z ##[group]Checking out the ref
+2026-12-15T17:12:33.4519518Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+2026-12-15T17:12:34.5151477Z Updating files:  23% (388/1671)
+2026-12-15T17:12:34.5630529Z Updating files:  24% (402/1671)
+2026-12-15T17:12:34.5858824Z Updating files:  25% (418/1671)
+2026-12-15T17:12:34.5900339Z Updating files:  26% (435/1671)
+2026-12-15T17:12:34.5947425Z Updating files:  27% (452/1671)
+2026-12-15T17:12:34.6434528Z Updating files:  28% (468/1671)
+2026-12-15T17:12:34.6475476Z Updating files:  29% (485/1671)
+2026-12-15T17:12:34.6534549Z Updating files:  30% (502/1671)
+2026-12-15T17:12:34.6620944Z Updating files:  31% (519/1671)
+2026-12-15T17:12:34.7167561Z Updating files:  32% (535/1671)
+2026-12-15T17:12:34.8354106Z Updating files:  33% (552/1671)
+2026-12-15T17:12:34.9841160Z Updating files:  34% (569/1671)
+2026-12-15T17:12:35.1187294Z Updating files:  35% (585/1671)
+2026-12-15T17:12:35.1950719Z Updating files:  36% (602/1671)
+2026-12-15T17:12:35.2886002Z Updating files:  37% (619/1671)
+2026-12-15T17:12:35.3181635Z Updating files:  38% (635/1671)
+2026-12-15T17:12:35.3192277Z Updating files:  39% (652/1671)
+2026-12-15T17:12:35.3222700Z Updating files:  40% (669/1671)
+2026-12-15T17:12:35.3263838Z Updating files:  41% (686/1671)
+2026-12-15T17:12:35.3320440Z Updating files:  42% (702/1671)
+2026-12-15T17:12:35.3359137Z Updating files:  43% (719/1671)
+2026-12-15T17:12:35.3393849Z Updating files:  44% (736/1671)
+2026-12-15T17:12:35.3433295Z Updating files:  45% (752/1671)
+2026-12-15T17:12:35.3471808Z Updating files:  46% (769/1671)
+2026-12-15T17:12:35.3546463Z Updating files:  47% (786/1671)
+2026-12-15T17:12:35.3556970Z Updating files:  48% (803/1671)
+2026-12-15T17:12:35.3563842Z Updating files:  49% (819/1671)
+2026-12-15T17:12:35.3571065Z Updating files:  50% (836/1671)
+2026-12-15T17:12:35.3578888Z Updating files:  51% (853/1671)
+2026-12-15T17:12:35.3614474Z Updating files:  52% (869/1671)
+2026-12-15T17:12:35.3757685Z Updating files:  53% (886/1671)
+2026-12-15T17:12:35.3779323Z Updating files:  54% (903/1671)
+2026-12-15T17:12:35.3832002Z Updating files:  55% (920/1671)
+2026-12-15T17:12:35.4725634Z Updating files:  56% (936/1671)
+2026-12-15T17:12:35.4954388Z Updating files:  56% (951/1671)
+2026-12-15T17:12:35.5796180Z Updating files:  57% (953/1671)
+2026-12-15T17:12:35.6122474Z Updating files:  58% (970/1671)
+2026-12-15T17:12:35.6151580Z Updating files:  59% (986/1671)
+2026-12-15T17:12:35.6161272Z Updating files:  60% (1003/1671)
+2026-12-15T17:12:35.6172116Z Updating files:  61% (1020/1671)
+2026-12-15T17:12:35.6187657Z Updating files:  62% (1037/1671)
+2026-12-15T17:12:35.6328211Z Updating files:  63% (1053/1671)
+2026-12-15T17:12:35.6529361Z Updating files:  64% (1070/1671)
+2026-12-15T17:12:35.6650624Z Updating files:  65% (1087/1671)
+2026-12-15T17:12:35.6917729Z Updating files:  66% (1103/1671)
+2026-12-15T17:12:35.7181291Z Updating files:  67% (1120/1671)
+2026-12-15T17:12:35.7582404Z Updating files:  68% (1137/1671)
+2026-12-15T17:12:35.9148313Z Updating files:  69% (1153/1671)
+2026-12-15T17:12:36.1271461Z Updating files:  70% (1170/1671)
+2026-12-15T17:12:36.2232938Z Updating files:  71% (1187/1671)
+2026-12-15T17:12:36.3020780Z Updating files:  72% (1204/1671)
+2026-12-15T17:12:36.4154609Z Updating files:  73% (1220/1671)
+2026-12-15T17:12:36.4582030Z Updating files:  74% (1237/1671)
+2026-12-15T17:12:36.6277732Z Updating files:  74% (1241/1671)
+2026-12-15T17:12:36.7405633Z Updating files:  75% (1254/1671)
+2026-12-15T17:12:36.8506626Z Updating files:  76% (1270/1671)
+2026-12-15T17:12:36.9548726Z Updating files:  77% (1287/1671)
+2026-12-15T17:12:37.0279333Z Updating files:  78% (1304/1671)
+2026-12-15T17:12:37.0756489Z Updating files:  79% (1321/1671)
+2026-12-15T17:12:37.1211600Z Updating files:  80% (1337/1671)
+2026-12-15T17:12:37.1875623Z Updating files:  81% (1354/1671)
+2026-12-15T17:12:37.2970569Z Updating files:  82% (1371/1671)
+2026-12-15T17:12:37.4050844Z Updating files:  83% (1387/1671)
+2026-12-15T17:12:37.4383190Z Updating files:  84% (1404/1671)
+2026-12-15T17:12:37.4581138Z Updating files:  85% (1421/1671)
+2026-12-15T17:12:37.4790771Z Updating files:  85% (1430/1671)
+2026-12-15T17:12:37.5597277Z Updating files:  86% (1438/1671)
+2026-12-15T17:12:37.6157424Z Updating files:  87% (1454/1671)
+2026-12-15T17:12:37.6517130Z Updating files:  88% (1471/1671)
+2026-12-15T17:12:37.6779051Z Updating files:  89% (1488/1671)
+2026-12-15T17:12:37.6812838Z Updating files:  90% (1504/1671)
+2026-12-15T17:12:37.6824042Z Updating files:  91% (1521/1671)
+2026-12-15T17:12:37.6837320Z Updating files:  92% (1538/1671)
+2026-12-15T17:12:37.6846290Z Updating files:  93% (1555/1671)
+2026-12-15T17:12:37.6868441Z Updating files:  94% (1571/1671)
+2026-12-15T17:12:37.6878677Z Updating files:  95% (1588/1671)
+2026-12-15T17:12:37.6888045Z Updating files:  96% (1605/1671)
+2026-12-15T17:12:37.6898663Z Updating files:  97% (1621/1671)
+2026-12-15T17:12:37.6931267Z Updating files:  98% (1638/1671)
+2026-12-15T17:12:37.7015369Z Updating files:  99% (1655/1671)
+2026-12-15T17:12:37.7015871Z Updating files: 100% (1671/1671)
+2026-12-15T17:12:37.7016329Z Updating files: 100% (1671/1671), done.
+2026-12-15T17:12:37.7047571Z Switched to a new branch 'main'
+2026-12-15T17:12:37.7053820Z branch 'main' set up to track 'origin/main'.
+2026-12-15T17:12:37.7167120Z ##[endgroup]
+2026-12-15T17:12:37.7227839Z [command]/usr/bin/git log -1 --format=%H
+2026-12-15T17:12:37.7269452Z 2191758237a9c33f36eb29c2670edd63911321a3
+2026-12-15T17:12:37.7283758Z ##[group]Removing auth
+2026-12-15T17:12:37.7284219Z Removing SSH command configuration
+2026-12-15T17:12:37.7284940Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-15T17:12:37.7330317Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-15T17:12:37.7590478Z Removing HTTP extra header
+2026-12-15T17:12:37.7594478Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-15T17:12:37.7642625Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-15T17:12:37.7894454Z Removing includeIf entries pointing to credentials config files
+2026-12-15T17:12:37.7898159Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-15T17:12:37.7940281Z includeif.gitdir:/home/runner/work/erdos-1020-six-sets/erdos-1020-six-sets/.git.path
+2026-12-15T17:12:37.7941414Z includeif.gitdir:/home/runner/work/erdos-1020-six-sets/erdos-1020-six-sets/.git/worktrees/*.path
+2026-12-15T17:12:37.7941977Z includeif.gitdir:/github/workspace/.git.path
+2026-12-15T17:12:37.7942597Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-15T17:12:37.7951370Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/erdos-1020-six-sets/erdos-1020-six-sets/.git.path
+2026-12-15T17:12:37.7989836Z /home/runner/work/_temp/git-credentials-67d1459a-d2af-4220-9f93-33fab60a0e78.config
+2026-12-15T17:12:37.8002082Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/erdos-1020-six-sets/erdos-1020-six-sets/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-67d1459a\-d2af\-4220\-9f93\-33fab60a0e78\.config
+2026-12-15T17:12:37.8052244Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/erdos-1020-six-sets/erdos-1020-six-sets/.git/worktrees/*.path
+2026-12-15T17:12:37.8090662Z /home/runner/work/_temp/git-credentials-67d1459a-d2af-4220-9f93-33fab60a0e78.config
+2026-12-15T17:12:37.8102775Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/erdos-1020-six-sets/erdos-1020-six-sets/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-67d1459a\-d2af\-4220\-9f93\-33fab60a0e78\.config
+2026-12-15T17:12:37.8165529Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+2026-12-15T17:12:37.8207513Z /github/runner_temp/git-credentials-67d1459a-d2af-4220-9f93-33fab60a0e78.config
+2026-12-15T17:12:37.8218072Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-67d1459a\-d2af\-4220\-9f93\-33fab60a0e78\.config
+2026-12-15T17:12:37.8270556Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-15T17:12:37.8307508Z /github/runner_temp/git-credentials-67d1459a-d2af-4220-9f93-33fab60a0e78.config
+2026-12-15T17:12:37.8315357Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-67d1459a\-d2af\-4220\-9f93\-33fab60a0e78\.config
+2026-12-15T17:12:37.8363470Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-15T17:12:37.8618774Z Removing credentials config '/home/runner/work/_temp/git-credentials-67d1459a-d2af-4220-9f93-33fab60a0e78.config'
+2026-12-15T17:12:37.8630021Z ##[endgroup]
+2026-12-15T17:12:37.9018664Z Prepare all required actions
+2026-12-15T17:12:37.9019322Z Getting action download info
+2026-12-15T17:12:38.1314498Z Download action repository 'actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333' (SHA:9000827ccba6bdab643e8b6fd33ac0654aef8333)
+2026-12-15T17:12:38.5724734Z Download action repository 'actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9' (SHA:cf430e030ddbb5b0abf93d22962f4752f3646cd9)
+2026-12-15T17:12:38.6873796Z ##[group]Run ./.github/actions/build-lean
+2026-12-15T17:12:38.6874086Z with:
+2026-12-15T17:12:38.6874276Z   group: report
+2026-12-15T17:12:38.6874480Z   continuation: false
+2026-12-15T17:12:38.6874711Z ##[endgroup]
+2026-12-15T17:12:38.6944320Z ##[start-action display=Install pinned Lean;id=__self.__run]
+2026-12-15T17:12:38.6984636Z ##[group]Run bash ci/install-lean.sh "$GROUP"
+2026-12-15T17:12:38.6985072Z [36;1mbash ci/install-lean.sh "$GROUP"[0m
+2026-12-15T17:12:38.7033013Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-15T17:12:38.7033397Z env:
+2026-12-15T17:12:38.7033601Z   GROUP: report
+2026-12-15T17:12:38.7033826Z ##[endgroup]
+2026-12-15T17:12:44.0575148Z lean-4.33.1-linux.tar.zst: OK
+2026-12-15T17:12:49.6128418Z Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+2026-12-15T17:12:49.6214645Z Filesystem      Size  Used Avail Use% Mounted on
+2026-12-15T17:12:49.6215478Z /dev/root       145G   63G   82G  44% /
+2026-12-15T17:12:49.6257324Z ##[end-action id=__self.__run;outcome=success;conclusion=success;duration_ms=10931]
+2026-12-15T17:12:49.6261868Z ##[start-action display=Check release sources and fetch pinned libraries;id=__self.__run_2]
+2026-12-15T17:12:49.6281472Z ##[end-action id=__self.__run_2;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-15T17:12:49.6283607Z ##[start-action display=Get shared modules from this run;id=__self.__actions_download-artifact]
+2026-12-15T17:12:49.6292733Z ##[end-action id=__self.__actions_download-artifact;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-15T17:12:49.6294936Z ##[start-action display=Get the previous part of this chain;id=__self.__actions_download-artifact_2]
+2026-12-15T17:12:49.6299190Z ##[end-action id=__self.__actions_download-artifact_2;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-15T17:12:49.6301260Z ##[start-action display=Collect objects from this run only;id=__self.__actions_download-artifact_3]
+2026-12-15T17:12:49.6685836Z ##[group]Run actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+2026-12-15T17:12:49.6686258Z with:
+2026-12-15T17:12:49.6686460Z   pattern: objects-*
+2026-12-15T17:12:49.6686698Z   path: /home/runner/work/_temp/incoming
+2026-12-15T17:12:49.6687312Z   merge-multiple: true
+2026-12-15T17:12:49.6687563Z   repository: Javilop/erdos-1020-six-sets
+2026-12-15T17:12:49.6687830Z   run-id: 49543757657
+2026-12-15T17:12:49.6688061Z   skip-decompress: false
+2026-12-15T17:12:49.6688285Z   digest-mismatch: error
+2026-12-15T17:12:49.6688509Z ##[endgroup]
+2026-12-15T17:12:50.1503367Z Found 19 artifact(s)
+2026-12-15T17:12:50.1504137Z Filtering artifacts by pattern 'objects-*'
+2026-12-15T17:12:50.1527065Z Preparing to download the following artifacts:
+2026-12-15T17:12:50.1528428Z - objects-Impob (ID: 16909016317, Size: 81538192, Expected Digest: sha256:d0f016b52436322b082c77f08df3b72516d7dddedb37e92b9ed5bdf73f70f63f)
+2026-12-15T17:12:50.1530142Z - objects-Impia (ID: 16907993451, Size: 136319011, Expected Digest: sha256:0d36608a5e697ee6b2a039bb17867ecadc133821addb5980e264a598b76ffc7c)
+2026-12-15T17:12:50.1531838Z - objects-Impib (ID: 16905351731, Size: 84353077, Expected Digest: sha256:2855646378f6e994c787f882dd174b481e33b3241f8ee61395c28106980519f1)
+2026-12-15T17:12:50.1533494Z - objects-ImpoutCPlus (ID: 16903279249, Size: 113582304, Expected Digest: sha256:34c82ef275a24bb3c6558749639a23fe31fdadcf138db1472ab4d0cc34e5f00e)
+2026-12-15T17:12:50.1536433Z - objects-AbsentResult (ID: 16897717619, Size: 17390772, Expected Digest: sha256:ad680bda85c962045636f6b4a2228e7390b5f944a9a80a33ff7aeed40d65f2e2)
+2026-12-15T17:12:50.1538278Z - objects-ImpoutBPlus (ID: 16897110659, Size: 106861257, Expected Digest: sha256:428fc8569a325e8f63dbff19e8a70c9cf6167e43ae8f4d78a2ffe9cfc5d0f04b)
+2026-12-15T17:12:50.1539535Z - objects-PresentResult (ID: 16896364967, Size: 12333101, Expected Digest: sha256:55d9e256da90af0d89a372972903f11b313877f6e47bf465e9cd4b7f4e5c8a23)
+2026-12-15T17:12:50.1541106Z - objects-Impib-first (ID: 16895298443, Size: 64432248, Expected Digest: sha256:38b2e11f1d791ccde1566f87cfa61da4ec65f70fbaf6389f1b907c18227577dc)
+2026-12-15T17:12:50.1542466Z - objects-ImpinAPlus (ID: 16893486598, Size: 166498030, Expected Digest: sha256:e478e56a4b3c79ad04282216992d0228c42020ab92d82be699db67aa25011724)
+2026-12-15T17:12:50.1544379Z - objects-Caso6 (ID: 16892921234, Size: 125068924, Expected Digest: sha256:e70b12cd88a6da83dcc8f0eaa7b3e3cdd126e60963a1cc0add49f5fa5e9485f4)
+2026-12-15T17:12:50.1546067Z - objects-AbsentResult-first (ID: 16892170174, Size: 56677796, Expected Digest: sha256:28ea608e943e1c90e8edbdc068d3f29127833437b876c8008c85c53079a728eb)
+2026-12-15T17:12:50.1547300Z - objects-Impia-first (ID: 16891334398, Size: 99821116, Expected Digest: sha256:327302c240fafc71dd203e702c5840df6150d047d1260e49024b4d496c60a0de)
+2026-12-15T17:12:50.1548251Z - objects-ImpinCPlus (ID: 16891074169, Size: 161858648, Expected Digest: sha256:6062b7299238ffbfa74dd219461f44cba64425b629127782793b1cb8cfd2e6a3)
+2026-12-15T17:12:50.1549216Z - objects-Impob-first (ID: 16889571628, Size: 50471395, Expected Digest: sha256:690bbc44315d00420f4e21561dd31139d76dcb3ad61b3afffbd5b45e9e878943)
+2026-12-15T17:12:50.1550417Z - objects-PresentResult-first (ID: 16887092518, Size: 35772345, Expected Digest: sha256:11765cb7811dfde2948b4286cfb3dfae3ba69133a33336677000732d3ea48675)
+2026-12-15T17:12:50.1551450Z - objects-ImpoutCPlus-first (ID: 16886639207, Size: 88721424, Expected Digest: sha256:8b7b2638da177f3a562148a264854bde0deb70ed466777e76f6f118a1b5e877d)
+2026-12-15T17:12:50.1552414Z - objects-auxiliary (ID: 16886437521, Size: 186184930, Expected Digest: sha256:65e730f9b3f98335ff6c72e938a3673584a33fa88ec896950f7c8b9854aa70d1)
+2026-12-15T17:12:50.1553579Z - objects-links (ID: 16884318883, Size: 18289547, Expected Digest: sha256:05c7a22693d7451b56b2153672934bf6e91beb22d6b620ceace6d0e1bccd1671)
+2026-12-15T17:12:50.1554481Z - objects-common (ID: 16883135555, Size: 253851884, Expected Digest: sha256:1a4bddb1c4c6a31bd81bbf203614ab243587c2e5040f114de49205edc05c0418)
+2026-12-15T17:12:50.5721767Z Redirecting to blob download url: https://productionresultssa8.blob.core.windows.net/actions-results/85a172c8-bda3-4f4c-a295-a6b05b8aadfa/workflow-job-run-d536dd50-8ade-5435-9205-7d207b6bd953/artifacts/ce222a4233d70d6398023379490af224c3577e50dd53fb65becaaf75bea88a58.zip
+2026-12-15T17:12:50.5723615Z Starting download of artifact to: /home/runner/work/_temp/incoming
+2026-12-15T17:12:50.5773546Z Redirecting to blob download url: https://productionresultssa8.blob.core.windows.net/actions-results/85a172c8-bda3-4f4c-a295-a6b05b8aadfa/workflow-job-run-69dafee6-996d-51fd-abf1-24754a43a858/artifacts/b26df97712d6e34970233f56da8705d1584c20a3f59b3742ff17dce4ccb09e66.zip
+2026-12-15T17:12:50.5775832Z Starting download of artifact to: /home/runner/work/_temp/incoming
+2026-12-15T17:12:50.5808243Z Redirecting to blob download url: https://productionresultssa8.blob.core.windows.net/actions-results/85a172c8-bda3-4f4c-a295-a6b05b8aadfa/workflow-job-run-d8af6024-3f8b-57a9-8014-bd9e56ef56f5/artifacts/4ee7df7387b2b89136ca49fe8a3f11baeba32b7909315b3662ece01154cb4781.zip
+2026-12-15T17:12:50.5810690Z Starting download of artifact to: /home/runner/work/_temp/incoming
+2026-12-15T17:12:50.5853765Z Redirecting to blob download url: https://productionresultssa8.blob.core.windows.net/actions-results/85a172c8-bda3-4f4c-a295-a6b05b8aadfa/workflow-job-run-473ed50d-2746-5fe1-a85b-fd465190077c/artifacts/b294faae700cb5aee8e1a5c60a92615b92668c3c63f12b1021cb85987408c291.zip
+2026-12-15T17:12:50.5856200Z Starting download of artifact to: /home/runner/work/_temp/incoming
+2026-12-15T17:12:50.5862281Z Redirecting to blob download url: https://productionresultssa8.blob.core.windows.net/actions-results/85a172c8-bda3-4f4c-a295-a6b05b8aadfa/workflow-job-run-7c297770-3582-581d-bd78-87464f614700/artifacts/de6c757c7a25beeff3b3c8cab1294b656709cd2ae23fc369e8c40267a5869293.zip
+2026-12-15T17:12:50.5864819Z Starting download of artifact to: /home/runner/work/_temp/incoming
+2026-12-15T17:12:50.5870224Z Redirecting to blob download url: https://productionresultssa8.blob.core.windows.net/actions-results/85a172c8-bda3-4f4c-a295-a6b05b8aadfa/workflow-job-run-696e7e76-1ff6-5c17-ac2e-7cd8a0562d82/artifacts/c9b948726520a2a6b51cdc86c9e8a5325a94015c37ef778b41d2593eb6ba2b93.zip
+2026-12-15T17:12:50.5872710Z Starting download of artifact to: /home/runner/work/_temp/incoming
+2026-12-15T17:12:50.5886465Z Redirecting to blob download url: https://productionresultssa8.blob.core.windows.net/actions-results/85a172c8-bda3-4f4c-a295-a6b05b8aadfa/workflow-job-run-50be88a6-6849-5866-b87c-7daba3f2c1ac/artifacts/135d88e022b092b0b5a6d14974e1ba1866f1b1e6db7e013e92beb4d20a47813a.zip
+2026-12-15T17:12:50.5890657Z Starting download of artifact to: /home/runner/work/_temp/incoming
+2026-12-15T17:12:50.5897575Z Redirecting to blob download url: https://productionresultssa8.blob.core.windows.net/actions-results/85a172c8-bda3-4f4c-a295-a6b05b8aadfa/workflow-job-run-72cbea0e-c27f-583b-b227-9ca4fa6c7fa8/artifacts/f01e0d7a0d4cf2d659f095126d0f46f7967600728d9e911b51f724550ee0e7ea.zip
+2026-12-15T17:12:50.5900299Z Starting download of artifact to: /home/runner/work/_temp/incoming
+2026-12-15T17:12:50.5908266Z Redirecting to blob download url: https://productionresultssa8.blob.core.windows.net/actions-results/85a172c8-bda3-4f4c-a295-a6b05b8aadfa/workflow-job-run-c4ae79e5-9e14-5324-b7d6-57db67d89bfa/artifacts/d7ab43a5430d501bf017bcd88857ad84e9a2cf4738fad7e50448681cb47c5c62.zip
+2026-12-15T17:12:50.5910956Z Starting download of artifact to: /home/runner/work/_temp/incoming
+2026-12-15T17:12:50.5918313Z Redirecting to blob download url: https://productionresultssa8.blob.core.windows.net/actions-results/85a172c8-bda3-4f4c-a295-a6b05b8aadfa/workflow-job-run-deb4d54d-b3af-5a15-bf70-ac137228efb9/artifacts/701e399267a92adf17d29a53270eaed7fe84995f4b3727825285df99f5ae96bc.zip
+2026-12-15T17:12:50.5921545Z Starting download of artifact to: /home/runner/work/_temp/incoming
+2026-12-15T17:12:50.5928987Z Redirecting to blob download url: https://productionresultssa8.blob.core.windows.net/actions-results/85a172c8-bda3-4f4c-a295-a6b05b8aadfa/workflow-job-run-7a59efdb-ae99-5b3e-b84f-6e40178513a3/artifacts/51bd588a0a3be292665f5e8cccd6d069c9d9750d56fb28e560e1e8000010adf6.zip
+2026-12-15T17:12:50.5931419Z Starting download of artifact to: /home/runner/work/_temp/incoming
+2026-12-15T17:12:50.5947749Z Redirecting to blob download url: https://productionresultssa8.blob.core.windows.net/actions-results/85a172c8-bda3-4f4c-a295-a6b05b8aadfa/workflow-job-run-26db0934-102e-5f70-930c-0c33e331bf66/artifacts/98f6f93fb2c98635e954283986b088267266e620a7512cbca67597c00d382d4a.zip
+2026-12-15T17:12:50.5950711Z Starting download of artifact to: /home/runner/work/_temp/incoming
+2026-12-15T17:12:50.5983005Z Redirecting to blob download url: https://productionresultssa8.blob.core.windows.net/actions-results/85a172c8-bda3-4f4c-a295-a6b05b8aadfa/workflow-job-run-bfd6fc25-69ae-5d6e-94c8-93289e9f911f/artifacts/8ab8a688f5113fcaf83b98ca11385a7084af27d1fd829d1a8a82345d8fae38d4.zip
+2026-12-15T17:12:50.5985567Z Starting download of artifact to: /home/runner/work/_temp/incoming
+2026-12-15T17:12:50.6006067Z Redirecting to blob download url: https://productionresultssa8.blob.core.windows.net/actions-results/85a172c8-bda3-4f4c-a295-a6b05b8aadfa/workflow-job-run-6b9c6dca-b0d6-527e-9e6f-15d519d17a5b/artifacts/f74c739fd67e8806a5b846bfba67f91952fc80457e018edbb3e8fc0b53514365.zip
+2026-12-15T17:12:50.6008907Z Starting download of artifact to: /home/runner/work/_temp/incoming
+2026-12-15T17:12:50.6037471Z Redirecting to blob download url: https://productionresultssa8.blob.core.windows.net/actions-results/85a172c8-bda3-4f4c-a295-a6b05b8aadfa/workflow-job-run-ee1b3132-c6b6-5311-b8e4-deb4d039d3fd/artifacts/2a73d9a7664703295465234d6b23f243f84bdd4e94b73774109fc2fb7bf9ca09.zip
+2026-12-15T17:12:50.6040366Z Starting download of artifact to: /home/runner/work/_temp/incoming
+2026-12-15T17:12:50.6052674Z Redirecting to blob download url: https://productionresultssa8.blob.core.windows.net/actions-results/85a172c8-bda3-4f4c-a295-a6b05b8aadfa/workflow-job-run-118a6063-0c53-5f04-aade-863b0983ff73/artifacts/9c3dd9b9bd0917f01845c191f8513b49edae5a8ce2fde786c98257754ec221be.zip
+2026-12-15T17:12:50.6055338Z Starting download of artifact to: /home/runner/work/_temp/incoming
+2026-12-15T17:12:50.6116590Z Redirecting to blob download url: https://productionresultssa8.blob.core.windows.net/actions-results/85a172c8-bda3-4f4c-a295-a6b05b8aadfa/workflow-job-run-76016bb6-deb9-51e6-9a05-8b336cc5e6a6/artifacts/d55ee724f6e9aa59ac7f6b887713d51b6ce8097b5f9f9dcb7d6fe2df375970f4.zip
+2026-12-15T17:12:50.6119464Z Starting download of artifact to: /home/runner/work/_temp/incoming
+2026-12-15T17:12:50.6613344Z Redirecting to blob download url: https://productionresultssa8.blob.core.windows.net/actions-results/85a172c8-bda3-4f4c-a295-a6b05b8aadfa/workflow-job-run-1f144e66-42ea-52b1-bc30-53db2aacd7d8/artifacts/87512a08b928d117457628a0d41932b240b537386cfe7dba824826231c92d3fb.zip
+2026-12-15T17:12:50.6615487Z Starting download of artifact to: /home/runner/work/_temp/incoming
+2026-12-15T17:12:50.7118419Z Redirecting to blob download url: https://productionresultssa8.blob.core.windows.net/actions-results/85a172c8-bda3-4f4c-a295-a6b05b8aadfa/workflow-job-run-fc83b3a9-4d26-54c3-80c0-67e1319a0dc2/artifacts/5cae40a7bcf3addc0aa58aa8c27928091c7ffa09bd18810891ef081bf2ce6fd5.zip
+2026-12-15T17:12:50.7121597Z Starting download of artifact to: /home/runner/work/_temp/incoming
+2026-12-15T17:12:50.7580825Z (node:2411) [DEP0005] DeprecationWarning: Buffer() is deprecated due to security and usability issues. Please use the Buffer.alloc(), Buffer.allocUnsafe(), or Buffer.from() methods instead.
+2026-12-15T17:12:50.7582829Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-15T17:12:52.1725689Z SHA256 digest of downloaded artifact is 55d9e256da90af0d89a372972903f11b313877f6e47bf465e9cd4b7f4e5c8a23
+2026-12-15T17:12:52.1727147Z Artifact download completed successfully.
+2026-12-15T17:12:52.5578485Z SHA256 digest of downloaded artifact is ad680bda85c962045636f6b4a2228e7390b5f944a9a80a33ff7aeed40d65f2e2
+2026-12-15T17:12:52.5579754Z Artifact download completed successfully.
+2026-12-15T17:12:52.6384389Z SHA256 digest of downloaded artifact is 05c7a22693d7451b56b2153672934bf6e91beb22d6b620ceace6d0e1bccd1671
+2026-12-15T17:12:52.6385578Z Artifact download completed successfully.
+2026-12-15T17:12:53.8529739Z SHA256 digest of downloaded artifact is 11765cb7811dfde2948b4286cfb3dfae3ba69133a33336677000732d3ea48675
+2026-12-15T17:12:53.8530788Z Artifact download completed successfully.
+2026-12-15T17:12:54.7854248Z SHA256 digest of downloaded artifact is 690bbc44315d00420f4e21561dd31139d76dcb3ad61b3afffbd5b45e9e878943
+2026-12-15T17:12:54.7855587Z Artifact download completed successfully.
+2026-12-15T17:12:55.1037194Z SHA256 digest of downloaded artifact is 28ea608e943e1c90e8edbdc068d3f29127833437b876c8008c85c53079a728eb
+2026-12-15T17:12:55.1038398Z Artifact download completed successfully.
+2026-12-15T17:12:55.5068739Z SHA256 digest of downloaded artifact is 38b2e11f1d791ccde1566f87cfa61da4ec65f70fbaf6389f1b907c18227577dc
+2026-12-15T17:12:55.5070132Z Artifact download completed successfully.
+2026-12-15T17:12:56.2672527Z SHA256 digest of downloaded artifact is d0f016b52436322b082c77f08df3b72516d7dddedb37e92b9ed5bdf73f70f63f
+2026-12-15T17:12:56.2673704Z Artifact download completed successfully.
+2026-12-15T17:12:56.3745534Z SHA256 digest of downloaded artifact is 2855646378f6e994c787f882dd174b481e33b3241f8ee61395c28106980519f1
+2026-12-15T17:12:56.3746662Z Artifact download completed successfully.
+2026-12-15T17:12:56.8966202Z SHA256 digest of downloaded artifact is 327302c240fafc71dd203e702c5840df6150d047d1260e49024b4d496c60a0de
+2026-12-15T17:12:56.8968507Z Artifact download completed successfully.
+2026-12-15T17:12:57.1871335Z SHA256 digest of downloaded artifact is 428fc8569a325e8f63dbff19e8a70c9cf6167e43ae8f4d78a2ffe9cfc5d0f04b
+2026-12-15T17:12:57.1872615Z Artifact download completed successfully.
+2026-12-15T17:12:57.3038943Z SHA256 digest of downloaded artifact is 34c82ef275a24bb3c6558749639a23fe31fdadcf138db1472ab4d0cc34e5f00e
+2026-12-15T17:12:57.3039678Z Artifact download completed successfully.
+2026-12-15T17:12:57.7615283Z SHA256 digest of downloaded artifact is 0d36608a5e697ee6b2a039bb17867ecadc133821addb5980e264a598b76ffc7c
+2026-12-15T17:12:57.7615990Z Artifact download completed successfully.
+2026-12-15T17:12:58.2971233Z SHA256 digest of downloaded artifact is 8b7b2638da177f3a562148a264854bde0deb70ed466777e76f6f118a1b5e877d
+2026-12-15T17:12:58.2972174Z Artifact download completed successfully.
+2026-12-15T17:12:59.2918165Z SHA256 digest of downloaded artifact is e478e56a4b3c79ad04282216992d0228c42020ab92d82be699db67aa25011724
+2026-12-15T17:12:59.2919075Z Artifact download completed successfully.
+2026-12-15T17:12:59.4615167Z SHA256 digest of downloaded artifact is 6062b7299238ffbfa74dd219461f44cba64425b629127782793b1cb8cfd2e6a3
+2026-12-15T17:12:59.4616081Z Artifact download completed successfully.
+2026-12-15T17:13:02.0974501Z SHA256 digest of downloaded artifact is e70b12cd88a6da83dcc8f0eaa7b3e3cdd126e60963a1cc0add49f5fa5e9485f4
+2026-12-15T17:13:02.0976250Z Artifact download completed successfully.
+2026-12-15T17:13:04.8424735Z SHA256 digest of downloaded artifact is 1a4bddb1c4c6a31bd81bbf203614ab243587c2e5040f114de49205edc05c0418
+2026-12-15T17:13:04.8425828Z Artifact download completed successfully.
+2026-12-15T17:13:07.4894069Z SHA256 digest of downloaded artifact is 65e730f9b3f98335ff6c72e938a3673584a33fa88ec896950f7c8b9854aa70d1
+2026-12-15T17:13:07.4894992Z Artifact download completed successfully.
+2026-12-15T17:13:07.4895539Z Total of 19 artifact(s) downloaded
+2026-12-15T17:13:07.4900142Z Download artifact has finished successfully
+2026-12-15T17:13:07.5119620Z ##[end-action id=__self.__actions_download-artifact_3;outcome=success;conclusion=success;duration_ms=17881]
+2026-12-15T17:13:07.5125193Z ##[start-action display=Compile and check;id=__self.__run_3]
+2026-12-15T17:13:07.6290232Z ##[group]Run ulimit -s 65536
+2026-12-15T17:13:07.6290668Z [36;1mulimit -s 65536[0m
+2026-12-15T17:13:07.6291101Z [36;1mpython3 -u -B ci/lean_ci.py "$GROUP"[0m
+2026-12-15T17:13:07.6336492Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-15T17:13:07.6337211Z env:
+2026-12-15T17:13:07.6337505Z   GROUP: report
+2026-12-15T17:13:07.6337822Z ##[endgroup]
+2026-12-15T17:13:08.1361344Z report Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release) 2191758237a9c33f36eb29c2670edd63911321a3
+2026-12-15T17:13:32.6816109Z Checked 1375 inputs. Building 127 modules.
+2026-12-15T17:13:34.6537271Z 1/127  Cierre26  1.97 s
+2026-12-15T17:17:51.0350145Z 2/127  Margen6  256.38 s
+2026-12-15T17:17:53.0066516Z 3/127  Modelos6  1.97 s
+2026-12-15T17:17:54.4125135Z 4/127  Nivel6  1.41 s
+2026-12-15T17:17:55.9335290Z 'Four.erdos6' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-15T17:17:55.9336239Z 'Four.erdos_1020_6_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-15T17:17:55.9337389Z 'Four.f25' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-15T17:17:55.9338347Z 'Four.lts_even_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-15T17:17:55.9339270Z 'Four.extremizers6' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-15T17:17:55.9340114Z 'Four.distance6' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-15T17:17:55.9340599Z 
+2026-12-15T17:17:55.9340772Z 5/127  Cierre  1.52 s
+2026-12-15T17:18:15.9843314Z 6/127  BasesReales  20.05 s
+2026-12-15T17:18:17.4930834Z 7/127  EscalonSiete  1.51 s
+2026-12-15T17:18:19.2455684Z 8/127  Estabilidad  1.75 s
+2026-12-15T17:18:20.7128332Z 9/127  Fraccional  1.47 s
+2026-12-15T17:18:22.3238981Z 10/127  Envolvente  1.61 s
+2026-12-15T17:18:24.0227273Z 11/127  CotasLP  1.70 s
+2026-12-15T17:18:25.6843628Z 12/127  Indicador  1.66 s
+2026-12-15T17:18:27.3191243Z 13/127  CensoReal  1.63 s
+2026-12-15T17:18:29.1568879Z 14/127  IntercambioReal  1.84 s
+2026-12-15T17:18:30.6571342Z 15/127  Optimo3  1.50 s
+2026-12-15T17:18:32.1216514Z 16/127  Optimo4  1.46 s
+2026-12-15T17:18:33.6492391Z 17/127  Pico5  1.53 s
+2026-12-15T17:18:35.2042203Z 18/127  Optimo5  1.55 s
+2026-12-15T17:18:36.7894192Z 19/127  Precedente  1.58 s
+2026-12-15T17:18:38.8786133Z 20/127  Puntos25  2.09 s
+2026-12-15T17:18:41.0160509Z 21/127  Pico6  2.14 s
+2026-12-15T17:18:42.6283582Z 22/127  Textos  1.61 s
+2026-12-15T17:18:44.0997891Z 23/127  CuatroResultados  1.47 s
+2026-12-15T17:18:45.8693556Z 24/127  Candidatos  1.77 s
+2026-12-15T17:18:47.5292810Z 25/127  Lectura  1.66 s
+2026-12-15T17:18:49.1114442Z 26/127  Rigidez  1.58 s
+2026-12-15T17:18:50.7972631Z 27/127  Intervalo  1.69 s
+2026-12-15T17:18:52.3676402Z 28/127  Caracterizacion  1.57 s
+2026-12-15T17:18:54.0639699Z 29/127  Recuento  1.70 s
+2026-12-15T17:18:55.5838806Z 30/127  Distancias  1.52 s
+2026-12-15T17:18:57.2547654Z 31/127  FactorReal  1.67 s
+2026-12-15T17:18:58.9462975Z 32/127  Numero  1.69 s
+2026-12-15T17:19:00.6714021Z 33/127  NumeroOrdinario  1.72 s
+2026-12-15T17:19:02.8536436Z 34/127  Rango25  2.18 s
+2026-12-15T17:19:04.5017029Z 35/127  Saturadas  1.65 s
+2026-12-15T17:19:05.9286130Z 36/127  Tipos3  1.43 s
+2026-12-15T17:19:07.2916255Z 37/127  Tabla3  1.36 s
+2026-12-15T17:19:08.6785569Z 38/127  Cima3  1.39 s
+2026-12-15T17:19:10.1058483Z 39/127  Tipos4  1.43 s
+2026-12-15T17:19:11.5099610Z 40/127  Tabla4  1.40 s
+2026-12-15T17:19:12.9488847Z 41/127  Cima4  1.44 s
+2026-12-15T17:19:14.5138975Z 42/127  Tipos5  1.56 s
+2026-12-15T17:19:16.0182011Z 43/127  Tabla5  1.50 s
+2026-12-15T17:19:17.5525523Z 44/127  Cima5  1.53 s
+2026-12-15T17:19:19.1840694Z 45/127  PreguntaJung  1.63 s
+2026-12-15T17:19:20.7855644Z 46/127  Cuentas  1.60 s
+2026-12-15T17:19:22.5831210Z 47/127  Todas  1.80 s
+2026-12-15T17:19:24.8177163Z 48/127  SieteLibre  2.23 s
+2026-12-15T17:19:26.5667576Z 49/127  TramoFinal  1.75 s
+2026-12-15T17:19:28.4289169Z 50/127  ExtremoReal  1.86 s
+2026-12-15T17:19:30.1248327Z 51/127  PrefijoReal  1.70 s
+2026-12-15T17:19:31.6484591Z 52/127  Exactitud  1.52 s
+2026-12-15T17:19:33.3530579Z 53/127  ColaCuenta  1.70 s
+2026-12-15T17:19:35.1709511Z 54/127  Ancla  1.82 s
+2026-12-15T17:19:36.8515977Z 55/127  TercioReal  1.68 s
+2026-12-15T17:19:38.4171908Z 56/127  Socios  1.57 s
+2026-12-15T17:19:40.0385782Z 57/127  Tasa  1.62 s
+2026-12-15T17:19:41.6525546Z 58/127  Tablero  1.61 s
+2026-12-15T17:19:43.1656070Z 59/127  Giro  1.51 s
+2026-12-15T17:19:44.8049569Z 60/127  MargenParticion  1.64 s
+2026-12-15T17:19:46.5560752Z 61/127  DistanciaTotal  1.75 s
+2026-12-15T17:19:48.7795389Z 62/127  TransferenciaSiete  2.22 s
+2026-12-15T17:19:51.2678524Z 63/127  RangoSiete  2.49 s
+2026-12-15T17:19:53.9648113Z 64/127  Valor6  2.70 s
+2026-12-15T17:19:56.7572317Z 65/127  Optimo6  2.79 s
+2026-12-15T17:19:59.6117871Z 66/127  Tipos6  2.85 s
+2026-12-15T17:20:02.5210441Z 67/127  Tabla6  2.91 s
+2026-12-15T17:20:05.5185467Z 68/127  Articulo  3.00 s
+2026-12-15T17:20:08.3161456Z 69/127  Cima6  2.80 s
+2026-12-15T17:20:11.2386202Z 70/127  Corolarios  2.92 s
+2026-12-15T17:20:14.4408628Z 71/127  PrimerUmbral  3.20 s
+2026-12-15T17:20:17.5568632Z 72/127  CuentasTotales  3.12 s
+2026-12-15T17:20:20.4641960Z 73/127  Cambio25  2.91 s
+2026-12-15T17:20:23.6050066Z 74/127  SieteTotal  3.14 s
+2026-12-15T17:20:26.9213337Z 75/127  CotaBase  3.32 s
+2026-12-15T17:20:30.4073354Z 76/127  NumeroSiete  3.49 s
+2026-12-15T17:20:33.5731452Z 77/127  EnunciadoSiete  3.17 s
+2026-12-15T17:20:37.0034069Z 78/127  TardiaSiete  3.43 s
+2026-12-15T17:20:40.5339605Z 79/127  EnlaceTriple  3.53 s
+2026-12-15T17:20:43.8679465Z 80/127  Avance33  3.33 s
+2026-12-15T17:20:46.8725969Z 81/127  FronteraSiete  3.00 s
+2026-12-15T17:20:50.2439809Z 82/127  SeisMejorado  3.37 s
+2026-12-15T17:20:53.5795636Z 83/127  SeisPaso  3.34 s
+2026-12-15T17:20:57.0389799Z 84/127  Avance32  3.46 s
+2026-12-15T17:21:00.1837558Z 85/127  BalanceSiete  3.14 s
+2026-12-15T17:21:03.4712287Z 86/127  Bandas  3.29 s
+2026-12-15T17:21:06.7889626Z 'Four.Article.finite29' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-15T17:21:06.7890936Z 'Four.Article.count30' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-15T17:21:06.7892160Z 'Four.Article.count31' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-15T17:21:06.7893226Z 'Four.Article.numbers32' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-15T17:21:06.7894434Z 'Four.Article.seven_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-15T17:21:06.7895860Z 'Four.Article.erdos_1020_7_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-15T17:21:06.7897371Z 'Four.Article.seven_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-15T17:21:06.7898896Z 'Four.Article.seven_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-15T17:21:06.7900590Z 'Four.Article.seven_population' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-15T17:21:06.7901845Z 'Four.Article.seven_nontrivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-15T17:21:06.7902813Z 'Four.Article.seven_restricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-15T17:21:06.7903582Z 'Four.Article.seven_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-15T17:21:06.7904653Z 'Four.Article.conjecture_three_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-15T17:21:06.7905518Z 'Four.Article.seven_nontrivial_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-15T17:21:06.7906270Z 'Four.Article.count_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-15T17:21:06.7907264Z 'Four.Next.through_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-15T17:21:06.7907964Z 'Four.Next.extended_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-15T17:21:06.7908637Z 'Four.Next.total25' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-15T17:21:06.7909329Z 
+2026-12-15T17:21:06.7909485Z 87/127  Conclusion  3.32 s
+2026-12-15T17:21:10.1344301Z 88/127  Exceso31  3.34 s
+2026-12-15T17:21:13.3965007Z 89/127  Resultado31  3.26 s
+2026-12-15T17:21:16.8813812Z 'Four.Article.improved_margin30' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-15T17:21:16.8815462Z 'Four.Article.restricted_upper30' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-15T17:21:16.8817403Z 'Four.Article.labelled30' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-15T17:21:16.8819075Z 'Four.Article.finiteLink' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-15T17:21:16.8820523Z 'Four.Article.exact31' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-15T17:21:16.8821893Z 'Four.Article.boundary31' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-15T17:21:16.8823255Z 'Four.Article.labelled31' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-15T17:21:16.8824699Z 'Four.Article.value_from31' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-15T17:21:16.8826534Z 'Four.Article.classify_from31' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-15T17:21:16.8828342Z 'Four.Article.three_from31' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-15T17:21:16.8829509Z 'Four.Article.nontrivial_count_from31' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-15T17:21:16.8830510Z 'Four.Article.count_from31' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-15T17:21:16.8831131Z 
+2026-12-15T17:21:16.8831275Z 90/127  Remate31  3.49 s
+2026-12-15T17:21:18.7421947Z 91/127  Votacion  1.86 s
+2026-12-15T17:21:20.4021685Z 92/127  Holgura  1.66 s
+2026-12-15T17:21:22.1126485Z 93/127  Diferencias  1.71 s
+2026-12-15T17:21:23.8590137Z 94/127  Forzadas  1.75 s
+2026-12-15T17:21:25.5589680Z 95/127  Cosecha  1.70 s
+2026-12-15T17:21:27.2693560Z 96/127  Pendiente  1.71 s
+2026-12-15T17:21:28.7824258Z 97/127  Simetria  1.51 s
+2026-12-15T17:21:30.2914730Z 98/127  Reetiquetar  1.51 s
+2026-12-15T17:21:31.8871842Z 99/127  VotacionExacta  1.60 s
+2026-12-15T17:21:33.5936195Z 100/127  Frecuencia  1.71 s
+2026-12-15T17:21:35.1778826Z 101/127  CosteFijo  1.58 s
+2026-12-15T17:21:36.7589584Z 102/127  Cruces  1.58 s
+2026-12-15T17:21:38.4255708Z 103/127  Escapar  1.67 s
+2026-12-15T17:21:40.1626245Z 104/127  PerdidaGlobal  1.74 s
+2026-12-15T17:21:41.7878602Z 105/127  Cuadratica  1.62 s
+2026-12-15T17:21:43.9406037Z 106/127  Escala  2.15 s
+2026-12-15T17:21:45.7682264Z 107/127  Penultimo  1.83 s
+2026-12-15T17:21:47.5285818Z 108/127  CasiCompleta  1.76 s
+2026-12-15T17:21:49.4323219Z 109/127  Franjas  1.90 s
+2026-12-15T17:21:51.1011657Z 110/127  Rebanadas  1.67 s
+2026-12-15T17:21:52.7455208Z 111/127  CuatroMedias  1.64 s
+2026-12-15T17:21:54.5261643Z 112/127  CuatroFranjas  1.78 s
+2026-12-15T17:21:56.2612512Z 113/127  Cuaderno  1.73 s
+2026-12-15T17:21:57.8883069Z 114/127  Cobrar  1.63 s
+2026-12-15T17:21:59.5192083Z 115/127  Ajustar  1.63 s
+2026-12-15T17:22:01.0675857Z 116/127  Ejecutar  1.55 s
+2026-12-15T17:22:02.5325077Z 117/127  Partir2  1.46 s
+2026-12-15T17:22:04.0043038Z 118/127  Partir3  1.47 s
+2026-12-15T17:22:05.6760169Z 119/127  Partir4  1.67 s
+2026-12-15T17:22:08.4858228Z 120/127  Partir5  2.81 s
+2026-12-15T17:22:16.3286739Z 121/127  Partir6  7.84 s
+2026-12-15T17:22:27.7993512Z 122/127  Recibos7  11.47 s
+2026-12-15T17:22:30.1749629Z 123/127  Inicio7  2.38 s
+2026-12-15T17:22:49.8514845Z 124/127  Salida7  19.68 s
+2026-12-15T17:22:51.9203828Z 125/127  TestigoDoce  2.07 s
+2026-12-15T17:22:53.8545460Z 126/127  FactorParticion  1.93 s
+2026-12-15T17:22:57.0207067Z 127/127  Completo  3.17 s
+2026-12-15T17:23:01.0854496Z replaying Conclusion
+2026-12-15T17:23:05.2873721Z replaying Remate31
+2026-12-15T17:23:08.3685737Z Four.Article.seven_literal (n : ℕ) :
+2026-12-15T17:23:08.3686937Z   IsGreatest {m | ∃ F, (∀ a ∈ F, a.card = 7) ∧ SevenCheck.overlap F ∧ F.card = m}
+2026-12-15T17:23:08.3691478Z     (if n < 28 then n.choose 7 else max (Nat.choose 27 7) (n.choose 7 - (n - 3).choose 7))
+2026-12-15T17:23:08.3692824Z 'Four.Article.seven_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-15T17:23:08.3694222Z Four.Article.erdos_1020_7_4 {n : ℕ} (hn : 27 ≤ n) :
+2026-12-15T17:23:08.3695425Z   Erdos1020.f n 7 4 = max (Nat.choose 27 7) (n.choose 7 - (n - 4 + 1).choose 7)
+2026-12-15T17:23:08.3696674Z 'Four.Article.erdos_1020_7_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-15T17:23:08.3698731Z Four.Article.seven_cases {n : ℕ} (hn : 29 ≤ n) (F : Finset (Finset (Fin n))) (h : ∀ a ∈ F, a.card = 7)
+2026-12-15T17:23:08.3700128Z   (o : SevenCheck.overlap F) :
+2026-12-15T17:23:08.3701643Z   F.card = n.choose 7 - (n - 3).choose 7 ↔ ∃ C, C.card = 3 ∧ ∀ (a : Finset (Fin n)), a ∈ F ↔ a.card = 7 ∧ ∃ p ∈ a, p ∈ C
+2026-12-15T17:23:08.3703049Z 'Four.Article.seven_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-15T17:23:08.3704158Z Four.Article.finiteLink : Four.Next.Window.LinkClaim
+2026-12-15T17:23:08.3705250Z 'Four.Article.finiteLink' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-15T17:23:08.3706261Z Four.Article.exact31 : Four.Restricted 31 7
+2026-12-15T17:23:08.3707436Z 'Four.Article.exact31' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-15T17:23:08.3708407Z Four.Article.boundary31 :
+2026-12-15T17:23:08.3709577Z   Four.coveredOut 31 7 = 1391272 ∧ (Four.restrictedLayer 31 7 (Four.coveredOut 31 7)).card = 15966779400
+2026-12-15T17:23:08.3710917Z 'Four.Article.boundary31' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-15T17:23:08.3712085Z Four.Article.labelled31 {m : ℕ} (hm : 1391272 ≤ m) :
+2026-12-15T17:23:08.3713143Z   (Four.Next.allAt 31 7 m).card = 4495 * Nat.choose 1445535 m + if m = 1391272 then 15966779400 else 0
+2026-12-15T17:23:08.3714732Z 'Four.Article.labelled31' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-15T17:23:08.3715890Z Four.Article.value_from31 {n : ℕ} (hn : 31 ≤ n) :
+2026-12-15T17:23:08.3717335Z   IsGreatest {b | ∃ F, (∀ a ∈ F, a.card = 7) ∧ SevenCheck.overlap F ∧ SevenCheck.no_three F ∧ F.card = b}
+2026-12-15T17:23:08.3718458Z     (n.choose 7 - (n - 3).choose 7 + 1 - (n - 10).choose 6)
+2026-12-15T17:23:08.3719518Z 'Four.Article.value_from31' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-15T17:23:08.3720882Z Four.Article.classify_from31 {n : ℕ} (hn : 31 ≤ n) (F : Finset (Finset (Fin n))) :
+2026-12-15T17:23:08.3721868Z   (∀ a ∈ F, a.card = 7) ∧
+2026-12-15T17:23:08.3722557Z       ¬F.HasHypergraphMatching 4 ∧
+2026-12-15T17:23:08.3723674Z         (∀ (C : Finset (Fin n)), C.card = 3 → ∃ a ∈ F, Disjoint a C) ∧ F.card = Four.coveredOut n 7 ↔
+2026-12-15T17:23:08.3724652Z     ∃ L c E,
+2026-12-15T17:23:08.3725183Z       L.card = 2 ∧
+2026-12-15T17:23:08.3725756Z         c ∉ L ∧
+2026-12-15T17:23:08.3726316Z           E.card = 7 ∧
+2026-12-15T17:23:08.3727093Z             Disjoint E (insert c L) ∧
+2026-12-15T17:23:08.3728250Z               ∀ (a : Finset (Fin n)), a ∈ F ↔ a.card = 7 ∧ (¬Disjoint a L ∨ c ∈ a ∧ ¬Disjoint a E ∨ a = E)
+2026-12-15T17:23:08.3729570Z 'Four.Article.classify_from31' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-15T17:23:08.3730855Z Four.Article.three_from31 {n : ℕ} (hn : n = 28 ∨ 31 ≤ n) :
+2026-12-15T17:23:08.3731716Z   Four.exactlyThree n 7 = Four.fkValue n 7 ∧
+2026-12-15T17:23:08.3732542Z     Four.exactlyThree n 7 = Four.coveredOut n 7 ∧
+2026-12-15T17:23:08.3733357Z       ∀ (F : Finset (Finset (Fin n))),
+2026-12-15T17:23:08.3734081Z         (∀ a ∈ F, a.card = 7) ∧
+2026-12-15T17:23:08.3734768Z             F.HasHypergraphMatching 3 ∧
+2026-12-15T17:23:08.3735557Z               ¬F.HasHypergraphMatching 4 ∧
+2026-12-15T17:23:08.3736722Z                 (∀ (C : Finset (Fin n)), C.card = 3 → ∃ A ∈ F, Disjoint A C) ∧ F.card = Four.exactlyThree n 7 ↔
+2026-12-15T17:23:08.3737886Z           Four.Models F 7
+2026-12-15T17:23:08.3738782Z 'Four.Article.three_from31' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-15T17:23:08.3740298Z Four.Article.nontrivial_count_from31 {n : ℕ} (hn : 31 ≤ n) :
+2026-12-15T17:23:08.3741462Z   (Four.restrictedLayer n 7 (Four.coveredOut n 7)).card = n.choose 2 * ((n - 2) * (n - 3).choose 7)
+2026-12-15T17:23:08.3742875Z 'Four.Article.nontrivial_count_from31' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-15T17:23:08.3744301Z Four.Article.count_from31 {n m : ℕ} (hn : 31 ≤ n) (hm : Four.expected n 7 ≤ m) :
+2026-12-15T17:23:08.3745205Z   (Four.Next.allAt n 7 m).card =
+2026-12-15T17:23:08.3746181Z     n.choose 3 * (Four.star n 7).choose m + if m = Four.expected n 7 then Four.population n 7 else 0
+2026-12-15T17:23:08.3747650Z 'Four.Article.count_from31' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-15T17:23:08.3748760Z Four.Article.improved_margin30 : Four.Next.margin7 30 24141
+2026-12-15T17:23:08.3749888Z 'Four.Article.improved_margin30' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-15T17:23:08.3751312Z Four.Article.restricted_upper30 {F : Four.Family 30} (L : Four.Legal F 7) (large : Four.LargeCover F) :
+2026-12-15T17:23:08.3752444Z   Finset.card F ≤ 1123629
+2026-12-15T17:23:08.3753388Z 'Four.Article.restricted_upper30' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-15T17:23:08.3754972Z Four.Article.labelled30 {m : ℕ} (hm : 1123630 ≤ m) : (Four.Next.allAt 30 7 m).card = 4060 * Nat.choose 1147770 m
+2026-12-15T17:23:08.3756309Z 'Four.Article.labelled30' depends on axioms: [propext, Classical.choice, Quot.sound]
+2026-12-15T17:23:08.3757188Z 
+2026-12-15T17:23:08.3757508Z Commit 2191758237a9c33f36eb29c2670edd63911321a3
+2026-12-15T17:23:08.3758204Z Run 49543757657
+2026-12-15T17:23:08.3758985Z 1502 project modules built from source, 539 axiom queries, 532 distinct reports.
+2026-12-15T17:23:08.3759969Z Kernel replay of Conclusion and Remate31 passed.
+2026-12-15T17:23:08.3760706Z 
+2026-12-15T17:23:08.4017907Z ##[end-action id=__self.__run_3;outcome=success;conclusion=success;duration_ms=600889]
+2026-12-15T17:23:08.4022566Z ##[start-action display=Share intermediate objects within the run;id=__self.__actions_upload-artifact]
+2026-12-15T17:23:08.4044820Z ##[end-action id=__self.__actions_upload-artifact;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-15T17:23:08.4047885Z ##[start-action display=Publish readable logs and the full inventory;id=__self.__actions_upload-artifact_2]
+2026-12-15T17:23:08.4095579Z ##[group]Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+2026-12-15T17:23:08.4096104Z with:
+2026-12-15T17:23:08.4096399Z   name: axiom-report
+2026-12-15T17:23:08.4096747Z   path: /home/runner/work/_temp/outgoing/
+2026-12-15T17:23:08.4097319Z   if-no-files-found: error
+2026-12-15T17:23:08.4097672Z   retention-days: 90
+2026-12-15T17:23:08.4098001Z   compression-level: 6
+2026-12-15T17:23:08.4098314Z   overwrite: false
+2026-12-15T17:23:08.4098632Z   include-hidden-files: false
+2026-12-15T17:23:08.4098983Z   archive: true
+2026-12-15T17:23:08.4099279Z ##[endgroup]
+2026-12-15T17:23:08.5701382Z With the provided path, there will be 4 files uploaded
+2026-12-15T17:23:08.5703354Z Artifact name is valid!
+2026-12-15T17:23:08.5704168Z Root directory input is valid!
+2026-12-15T17:23:08.8561419Z Uploading artifact: axiom-report.zip
+2026-12-15T17:23:08.8604647Z Beginning upload of artifact content to blob storage
+2026-12-15T17:23:09.1233086Z Uploaded bytes 137106
+2026-12-15T17:23:09.1625111Z Finished uploading artifact content to blob storage!
+2026-12-15T17:23:09.1626544Z SHA256 digest of uploaded artifact is b65f408408597a3ac24c1b594e4557766f95425c3ec5e300997d9c4c4533918a
+2026-12-15T17:23:09.1627870Z Finalizing artifact upload
+2026-12-15T17:23:09.6281946Z Artifact axiom-report successfully finalized. Artifact ID 16909018637
+2026-12-15T17:23:09.6283566Z Artifact axiom-report has been successfully uploaded! Final size is 137106 bytes. Artifact ID is 16909018637
+2026-12-15T17:23:09.6287454Z Artifact download URL: https://github.com/Javilop/erdos-1020-six-sets/actions/runs/49543757657/artifacts/16909018637
+2026-12-15T17:23:09.6403331Z ##[end-action id=__self.__actions_upload-artifact_2;outcome=success;conclusion=success;duration_ms=1235]
+2026-12-15T17:23:09.6522083Z Post job cleanup.
+2026-12-15T17:23:09.7444921Z [command]/usr/bin/git version
+2026-12-15T17:23:09.7491557Z git version 2.56.1
+2026-12-15T17:23:09.7563286Z Temporarily overriding HOME='/home/runner/work/_temp/064a21cf-055e-4ccc-b2c1-4321c7a70dbe' before making global git config changes
+2026-12-15T17:23:09.7564883Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-15T17:23:09.7568516Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/erdos-1020-six-sets/erdos-1020-six-sets
+2026-12-15T17:23:09.7610589Z Removing SSH command configuration
+2026-12-15T17:23:09.7618414Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-15T17:23:09.7663587Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-15T17:23:09.7964161Z Removing HTTP extra header
+2026-12-15T17:23:09.7972250Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-15T17:23:09.8019891Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-15T17:23:09.8310891Z Removing includeIf entries pointing to credentials config files
+2026-12-15T17:23:09.8317036Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-15T17:23:09.8374434Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-15T17:23:09.8854899Z Cleaning up orphan processes
