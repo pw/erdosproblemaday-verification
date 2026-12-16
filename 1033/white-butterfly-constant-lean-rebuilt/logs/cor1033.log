@@ -1,0 +1,5 @@
+'erdos_1033_full_conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'erdos_1033_scaled_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'seatF_nat_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'seatF_seven_fifths' depends on axioms: [propext, Classical.choice, Quot.sound]
+rc=0

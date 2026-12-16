@@ -1,0 +1,8 @@
+n= 3 h= 6 y0*n=4.391632 h>=y0*n:True h<y0*n+2:True h-y0*n=1.608368
+n= 4 h= 8 y0*n=5.855509 h>=y0*n:True h<y0*n+2:False h-y0*n=2.144491
+n= 5 h= 9 y0*n=7.319386 h>=y0*n:True h<y0*n+2:True h-y0*n=1.680614
+n= 6 h=10 y0*n=8.783263 h>=y0*n:True h<y0*n+2:True h-y0*n=1.216737
+n= 7 h=12 y0*n=10.247141 h>=y0*n:True h<y0*n+2:True h-y0*n=1.752859
+n= 8 h=13 y0*n=11.711018 h>=y0*n:True h<y0*n+2:True h-y0*n=1.288982
+n= 9 h=14 y0*n=13.174895 h>=y0*n:True h<y0*n+2:True h-y0*n=0.825105
+n=10 h=16 y0*n=14.638772 h>=y0*n:True h<y0*n+2:True h-y0*n=1.361228

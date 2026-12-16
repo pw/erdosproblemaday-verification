@@ -1,0 +1,92 @@
+lean/SeatFCorollaryNeg.lean:22:4: error: `grind` failed
+case grind
+n : Nat
+hn : 0 < n
+G : FiniteSimpleGraph n
+he : 4 * edgeCount G > n ^ 2
+u v w : Fin n
+ht : Triangle G u v w
+hle : realY0 * ↑n ≤ ↑(Erdos1033.FiniteGraphMoments.FinGraph.triDegSum G u v w)
+hlo : 1463877226961 / 1000000000000 < realY0
+hnR : 0 < ↑n
+h1 : 1463877226961 / 1000000000000 * ↑n < realY0 * ↑n
+hpos : 0 < 1000000000000
+h2 : 1463877226961 / 1000000000000 * 1000000000000 = 1463877226961
+h3 :
+  1463877226961 / 1000000000000 * ↑n * 1000000000000 <
+    ↑(Erdos1033.FiniteGraphMoments.FinGraph.triDegSum G u v w) * 1000000000000
+h : ¬1463877226963 * ↑n < 1000000000000 * ↑(Erdos1033.FiniteGraphMoments.FinGraph.triDegSum G u v w)
+⊢ False
+[grind] Goal diagnostics
+  [facts] Asserted facts
+    [prop] 1 ≤ n
+    [prop] n ^ 2 + 1 ≤ 4 * Erdos1033.FiniteGraphMoments.FinGraph.edgeCount G
+    [prop] G.adj u v = true ∧ G.adj u w = true ∧ G.adj v w = true
+    [prop] Erdos1033.Real1033.rootWitness.y₀ * ↑n ≤ ↑(Erdos1033.FiniteGraphMoments.FinGraph.triDegSum G u v w)
+    [prop] 1463877226961 * 1000000000000⁻¹ < Erdos1033.Real1033.rootWitness.y₀
+    [prop] 1000000000000 * 1000000000000⁻¹ = 1
+    [prop] 0 < ↑n
+    [prop] 1463877226961 * 1000000000000⁻¹ * ↑n < Erdos1033.Real1033.rootWitness.y₀ * ↑n
+    [prop] 0 < 1000000000000
+    [prop] 1463877226961 * 1000000000000⁻¹ * 1000000000000 = 1463877226961
+    [prop] 1463877226961 * 1000000000000⁻¹ * ↑n * 1000000000000 <
+          ↑(Erdos1033.FiniteGraphMoments.FinGraph.triDegSum G u v w) * 1000000000000
+    [prop] ¬1463877226963 * ↑n < 1000000000000 * ↑(Erdos1033.FiniteGraphMoments.FinGraph.triDegSum G u v w)
+    [prop] 0 ≤ ↑(Erdos1033.FiniteGraphMoments.FinGraph.triDegSum G u v w)
+    [prop] 0 ≤ ↑n
+    [prop] 0 ≤ ↑n
+    [prop] 0 ≤ ↑n
+    [prop] 0 ≤ ↑(Erdos1033.FiniteGraphMoments.FinGraph.triDegSum G u v w)
+    [prop] 0 ≤ ↑n
+    [prop] 0 ≤ ↑(Erdos1033.FiniteGraphMoments.FinGraph.triDegSum G u v w)
+    [prop] 0 ≤ ↑(Erdos1033.FiniteGraphMoments.FinGraph.triDegSum G u v w)
+    [prop] 0 ≤ ↑n
+  [eqc] True propositions
+    [prop] G.adj u v = true ∧ G.adj u w = true ∧ G.adj v w = true
+    [prop] G.adj u w = true ∧ G.adj v w = true
+    [prop] Std.IsLinearOrder R
+    [prop] Std.IsPreorder R
+    [prop] G.adj u v = true
+    [prop] G.adj u w = true
+    [prop] G.adj v w = true
+    [prop] Std.LawfulOrderLT R
+    [prop] 0 ≤ ↑n
+    [prop] 0 ≤ ↑(Erdos1033.FiniteGraphMoments.FinGraph.triDegSum G u v w)
+    [prop] Erdos1033.Real1033.rootWitness.y₀ * ↑n ≤ ↑(Erdos1033.FiniteGraphMoments.FinGraph.triDegSum G u v w)
+    [prop] 1 ≤ n
+    [prop] n ^ 2 + 1 ≤ 4 * Erdos1033.FiniteGraphMoments.FinGraph.edgeCount G
+    [prop] 0 < ↑n
+    [prop] 0 < 1000000000000
+    [prop] 1463877226961 * 1000000000000⁻¹ < Erdos1033.Real1033.rootWitness.y₀
+    [prop] 1463877226961 * 1000000000000⁻¹ * ↑n < Erdos1033.Real1033.rootWitness.y₀ * ↑n
+    [prop] 1463877226961 * 1000000000000⁻¹ * ↑n * 1000000000000 <
+          ↑(Erdos1033.FiniteGraphMoments.FinGraph.triDegSum G u v w) * 1000000000000
+    [prop] OrderedRing R
+  [eqc] False propositions
+    [prop] 1463877226963 * ↑n < 1000000000000 * ↑(Erdos1033.FiniteGraphMoments.FinGraph.triDegSum G u v w)
+  [eqc] Equivalence classes
+    [eqc] {true, G.adj u v, G.adj u w, G.adj v w}
+    [eqc] {1, 1000000000000 * 1000000000000⁻¹}
+    [eqc] {1463877226961, 1463877226961 * 1000000000000⁻¹ * 1000000000000}
+    [eqc] others
+      [eqc] {↑(Erdos1033.FiniteGraphMoments.FinGraph.triDegSum G u v w) * 1000000000000,
+          1000000000000 * ↑(Erdos1033.FiniteGraphMoments.FinGraph.triDegSum G u v w)}
+  [ematch] E-matching patterns
+    [thm] Nat.pow_pos: [@HPow.hPow `[Nat] `[Nat] `[Nat] `[instHPow] #2 #1]
+    [thm] Nat.div_pow_of_pos: [@HPow.hPow `[Nat] `[Nat] `[Nat] `[instHPow] #2 #1]
+  [cutsat] Assignment satisfying linear constraints
+    [assign] n := 1
+    [assign] Erdos1033.FiniteGraphMoments.FinGraph.edgeCount G := 1
+    [assign] Erdos1033.FiniteGraphMoments.FinGraph.triDegSum G u v w := 8
+    [assign] 「↑n ^ 2」 := 0
+    [assign] 「n ^ 2」 := 0
+  [linarith] Linarith assignment for `R`
+    [assign] Erdos1033.Real1033.rootWitness.y₀ := 3
+  [ring] Ring `R`
+    [basis] Basis
+      [_] 1000000000000 * 1000000000000⁻¹ + -1 = 0
+'erdos_1033_full_conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'erdos_1033_scaled_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'seatF_nat_form' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'seatF_seven_fifths' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+rc=1
