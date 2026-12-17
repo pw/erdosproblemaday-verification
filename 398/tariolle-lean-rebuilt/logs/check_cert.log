@@ -1,0 +1,5 @@
+32 primes min/max 1000003 1000919 distinct 32 all prime True all 3 mod 4 True bigM==product True
+rows 977 covered n 999992 min 8 max 999999 contiguous 8..999999 True
+failures 0 primes used 21 max n per... uses per prime min/max 1 499210
+positive control n=999999 (1000003, 516881) True | negative control a+1: False | a=0: False
+planted n=10 p=1000003 sols [] accept None

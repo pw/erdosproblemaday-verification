@@ -1,0 +1,9 @@
+LEANSLOT 1 acquired 09:35:02 pid=515984
+syntactic Expr equality of types (FC-retyped vs submitted): true
+'SeatABridge.fc_398' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos398.erdos_398' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BrocardKernel.complete' does not depend on any axioms
+'OAI.NumberTheory.Beal.Spectral.inequality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'brocard_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+MEMGUARD done rc=0 min_avail_kb=61155436 wall=17s
+BRIDGE_RC=0

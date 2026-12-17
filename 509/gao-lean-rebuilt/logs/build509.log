@@ -1,0 +1,423 @@
+START Thu Dec 17 09:09:15 UTC 2026
+LEANSLOT 3 acquired 09:09:15 pid=466106
+info: mathlib: cloning https://github.com/leanprover-community/mathlib4
+info: mathlib: checking out revision '0df444a360eaa60ab8c11dca51a86af692955474'
+info: plausible: cloning https://github.com/leanprover-community/plausible
+info: plausible: checking out revision 'b7eb3304aeae834b12dda98993a37f6a41f6f0bb'
+info: LeanSearchClient: cloning https://github.com/leanprover-community/LeanSearchClient
+info: LeanSearchClient: checking out revision '5f4d51b81cbd3f6b32b156bfad9056621a040404'
+info: importGraph: cloning https://github.com/leanprover-community/import-graph
+info: importGraph: checking out revision '16f02aa7642864af59f1ff0e384a015994db9118'
+info: proofwidgets: cloning https://github.com/leanprover-community/ProofWidgets4
+info: proofwidgets: checking out revision '4be2e3d5087eeb272cf5a8853b8f9dd025ef5957'
+info: aesop: cloning https://github.com/leanprover-community/aesop
+info: aesop: checking out revision '3448c0bcc5ce01b2d1546e483ec3620e32df3d0e'
+info: Qq: cloning https://github.com/leanprover-community/quote4
+info: Qq: checking out revision '92c15be17b7caf78c2ad767ec40f89052d908d81'
+info: batteries: cloning https://github.com/leanprover-community/batteries
+info: batteries: checking out revision '4488d40d070b9700d4d5a6aa342f0d40c31b2a2d'
+info: Cli: cloning https://github.com/leanprover/lean4-cli
+info: Cli: checking out revision '6130a47896ce867c6a4a55373441e59e565bad0f'
+✔ [5/27] Built Cache.Cli (1.1s)
+✔ [6/27] Built Cache.Lean (1.3s)
+✔ [7/27] Built Cache.Lean:c.o (579ms)
+✔ [8/27] Built Cache.Cli:c.o (876ms)
+✔ [9/27] Built Cache.Infra (1.9s)
+✔ [10/27] Built Cache.Infra:c.o (594ms)
+✔ [11/27] Built Batteries.Tactic.OpenPrivate (2.8s)
+✔ [12/27] Built Batteries.Tactic.OpenPrivate:c.o (2.8s)
+✔ [13/27] Built Cache.IO (4.1s)
+✔ [14/27] Built Cache.Hashing (2.1s)
+✔ [15/27] Built Cache.IO:c.o (3.4s)
+✔ [16/27] Built Cache.Hashing:c.o (1.4s)
+✔ [17/27] Built Cache.Requests (5.9s)
+✔ [18/27] Built Cache.Marker (1.9s)
+✔ [19/27] Built Cache.Marker:c.o (405ms)
+✔ [20/27] Built Cache.Query (2.3s)
+✔ [21/27] Built Cache.Query:c.o (812ms)
+✔ [22/27] Built Cache.Warning (2.3s)
+✔ [23/27] Built Cache.Requests:c.o (6.7s)
+✔ [24/27] Built Cache.Warning:c.o (606ms)
+✔ [25/27] Built Cache.Main (3.5s)
+✔ [26/27] Built Cache.Main:c.o (2.3s)
+✔ [27/27] Built cache:exe (5.0s)
+Current branch: HEAD
+Using cache from origin: (some leanprover-community/mathlib4)
+Decompressing 8689 already-cached file(s) (1 already decompressed)
+No files to download
+Decompressed 8689 already-cached file(s)
+Completed successfully in 65011 ms!
+MEMGUARD done rc=0 min_avail_kb=60775392 wall=182s
+CACHE rc=0 Thu Dec 17 09:12:17 UTC 2026
+LEANSLOT 3 acquired 09:12:17 pid=473085
+ℹ [3104/3219] Built Cover (6.6s)
+info: Cover.lean:179:0: 'Split509.finite_cover_of_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Cover.lean:180:0: 'Split509.erdos_509_of_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3105/3219] Built Analysis (7.2s)
+info: Analysis.lean:232:0: 'Split509.energy_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Analysis.lean:233:0: 'Split509.translate_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Analysis.lean:234:0: 'Split509.capacity_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Analysis.lean:235:0: 'Split509.upper_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Analysis.lean:236:0: 'Split509.match_J' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Analysis.lean:237:0: 'Split509.jump_Js' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Analysis.lean:238:0: 'Split509.jump_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Analysis.lean:239:0: 'Split509.remainder_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Analysis.lean:240:0: 'Split509.remainder_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Analysis.lean:241:0: 'Split509.vertical_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Analysis.lean:242:0: 'Split509.flux_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Analysis.lean:243:0: 'Split509.cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3106/3219] Built Star (8.4s)
+info: Star.lean:143:0: 'Split509.paired_submean' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Star.lean:144:0: 'Split509.excludes_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Star.lean:145:0: 'Split509.barrier_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Star.lean:146:0: 'Split509.no_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Star.lean:147:0: 'Split509.rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3107/3219] Built Comparison (3.9s)
+info: Comparison.lean:82:0: 'Split509.Comparison.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Comparison.lean:83:0: 'Split509.split_of_comparisons' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Comparison.lean:84:0: 'Split509.finite_cover_of_comparisons' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Comparison.lean:85:0: 'Split509.erdos_509_of_comparisons' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3108/3219] Built Lemniscate (5.1s)
+✔ [3109/3219] Built ExactCapacity (3.4s)
+✔ [3110/3219] Built Slit (4.2s)
+✔ [3111/3219] Built Enclosure (3.5s)
+✔ [3112/3219] Built Transplant (3.6s)
+ℹ [3113/3219] Built Fekete (4.8s)
+info: Fekete.lean:139:0: 'Split509.clipped_submean' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fekete.lean:140:0: 'Split509.normalized_greedy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Fekete.lean:141:0: 'Split509.cap_from_circleEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3114/3219] Built Transfer (4.0s)
+✔ [3115/3219] Built Remainder (5.1s)
+✔ [3116/3219] Built Vertical (5.6s)
+ℹ [3117/3219] Built Radial (4.9s)
+info: Radial.lean:119:0: 'Split509.radial_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3118/3219] Built Stretch (5.9s)
+✔ [3119/3219] Built Energy (6.5s)
+ℹ [3120/3219] Built Annular (6.1s)
+info: Annular.lean:110:0: 'Split509.ann_pair_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3121/3219] Built Rearrangement (4.6s)
+✔ [3122/3219] Built Construction (4.3s)
+ℹ [3123/3219] Built Gram (4.3s)
+info: Gram.lean:100:0: 'Split509.finite_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3124/3219] Built Reduction (4.7s)
+ℹ [3125/3219] Built Variational (4.6s)
+info: Variational.lean:82:0: 'Split509.cap_upper_trial' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3126/3219] Built Audit (3.0s)
+info: Audit.lean:6:0: Split509.fromGreen {q : Polynomial ℂ} {r p c : ℝ} (hn : q.natDegree ≠ 0) (hr : 0 < r) (hp : -2 < p) (hc : 0 < c)
+  (hs : StarInput (profile q r) p) (ht : Regularity (profile q r) p) (he : Planar (profile q r) p r c) :
+  Comparison c (r * ratio p)
+info: Audit.lean:7:0: Split509.erdos_509_of_analysis (H : PolynomialAnalysis) (f : Polynomial ℂ) :
+  f.Monic → f.natDegree ≠ 0 → ∃ ι, Nonempty (BoundedDiscCover {z | ‖Polynomial.eval z f‖ ≤ 1} 2 ι)
+info: Audit.lean:8:0: 'Split509.body_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:9:0: 'Split509.green_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:10:0: 'Split509.green_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:11:0: 'Split509.green_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:12:0: 'Split509.green_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:13:0: 'Split509.green_submean' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:14:0: 'Split509.green_infinity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:15:0: 'Split509.norm_resultant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:16:0: 'Split509.resultant_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:17:0: 'Split509.cap_body' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:18:0: 'Split509.cap_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:19:0: 'Split509.project_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:20:0: 'Split509.enclosure' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:21:0: 'Split509.side_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:22:0: 'Split509.cut_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:23:0: 'Split509.finite_pieces' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:24:0: 'Split509.alternative_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:25:0: 'Split509.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:26:0: 'Split509.erdos_509_of_body_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:27:0: 'Split509.slit_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:28:0: 'Split509.slit_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:29:0: 'Split509.slit_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:30:0: 'Split509.slit_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:31:0: 'Split509.U_is_slit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:32:0: 'Split509.transplant_slit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:33:0: 'Split509.trial_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:34:0: 'Split509.star_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:35:0: 'Split509.star_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:36:0: 'Split509.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:37:0: 'Split509.hinge_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:38:0: 'Split509.hinge_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:39:0: 'Split509.stretch_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:40:0: 'Split509.stretch_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:41:0: 'Split509.angle_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:42:0: 'Split509.RegularSlice.finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:43:0: 'Split509.RegularSlice.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:44:0: 'Split509.RegularSlice.representation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:45:0: 'Split509.exhaust' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:46:0: 'Split509.square_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:47:0: 'Split509.Planar.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:48:0: 'Split509.slice_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:49:0: 'Split509.fromGreen' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:50:0: 'Split509.side_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:51:0: 'Split509.strict_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:52:0: 'Split509.split_of_analysis' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:53:0: 'Split509.finite_cover_of_analysis' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:54:0: 'Split509.erdos_509_of_analysis' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3127/3219] Built TrialInfinity (4.7s)
+info: TrialInfinity.lean:144:0: 'Split509.trial_lower_at_infinity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3128/3219] Built Bridge (3.1s)
+info: Bridge.lean:122:0: 'Split509.trial_side_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3129/3219] Built Joukowski (4.3s)
+info: Joukowski.lean:165:0: 'Split509.ref_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3130/3219] Built RegUpper (4.6s)
+info: RegUpper.lean:248:0: 'Split509.F_upper_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3131/3219] Built SlitFlux (3.2s)
+info: SlitFlux.lean:108:0: 'Split509.slit_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3132/3219] Built RegIntegral (3.6s)
+info: RegIntegral.lean:87:0: 'Split509.Chart.integral_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3133/3219] Built Sections (2.3s)
+info: Sections.lean:118:0: 'Split509.sample_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Sections.lean:119:0: 'Split509.threshold_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3134/3219] Built RegLower (3.0s)
+info: RegLower.lean:160:0: 'Split509.F_lower_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegLower.lean:161:0: 'Split509.U_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3135/3219] Built StarOptimal (2.5s)
+info: StarOptimal.lean:89:0: 'Split509.star_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3136/3219] Built StarEnvelope (1.0s)
+info: StarEnvelope.lean:137:0: 'Split509.star_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3137/3219] Built Centered (2.2s)
+info: Centered.lean:165:0: 'Split509.pulled_balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Centered.lean:166:0: 'Split509.Balanced.decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3138/3219] Built GreenGrad (2.3s)
+info: GreenGrad.lean:76:0: 'Split509.Balanced.green_grad' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3139/3219] Built StarTail (5.0s)
+info: StarTail.lean:168:0: 'Split509.Balanced.W_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: StarTail.lean:169:0: 'Split509.Balanced.star_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3140/3219] Built StarMean (8.7s)
+info: StarMean.lean:81:0: 'Split509.drift_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: StarMean.lean:184:0: 'Split509.Balanced.star_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3141/3219] Built Projected (2.7s)
+info: Projected.lean:112:0: 'Split509.Balanced.boundary_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3142/3219] Built WeakGreen (3.2s)
+info: WeakGreen.lean:124:0: 'Split509.Weak.ed_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3143/3219] Built WeakHarmonic (2.8s)
+info: WeakHarmonic.lean:85:0: 'Split509.Weak.weak_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3144/3219] Built Chord (3.5s)
+info: Chord.lean:98:0: 'Split509.Balanced.W_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3145/3219] Built WeakGraph (3.1s)
+info: WeakGraph.lean:139:0: 'Split509.Weak.ed_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WeakGraph.lean:140:0: 'Split509.Weak.dxds' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3146/3219] Built Normalized (4.5s)
+info: Normalized.lean:173:0: 'Split509.normalized_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3147/3219] Built WeakBalance (4.2s)
+info: WeakBalance.lean:104:0: 'Split509.Weak.local_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3148/3219] Built RegDensity (4.4s)
+info: RegDensity.lean:174:0: 'Split509.Chart.upper_PDE' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegDensity.lean:175:0: 'Split509.F_upper_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3149/3219] Built LocalTransfer (9.6s)
+info: LocalTransfer.lean:162:0: 'Split509.local_side_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3150/3219] Built Quadratic (15s)
+info: Quadratic.lean:202:0: 'Split509.Balanced.quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3151/3219] Built ConvexLine (9.0s)
+info: ConvexLine.lean:192:0: 'Split509.Balanced.convex_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3152/3219] Built WeakPrimitive (7.8s)
+info: WeakPrimitive.lean:106:0: 'Split509.Weak.dx_prim' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3153/3219] Built LocalTrial (27s)
+info: LocalTrial.lean:150:0: 'Split509.trial_local_from_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3154/3219] Built RegCrease (9.8s)
+info: RegCrease.lean:246:0: 'Split509.Chart.jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegCrease.lean:247:0: 'Split509.Chart.singular_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegCrease.lean:248:0: 'Split509.Chart.low_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3155/3219] Built WLip (10s)
+info: WLip.lean:97:0: 'Split509.Balanced.W_lip' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3156/3219] Built HQuad (5.7s)
+info: HQuad.lean:77:0: 'Split509.Balanced.H_quad' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3157/3219] Built ConvexPlane (4.7s)
+info: ConvexPlane.lean:76:0: 'Split509.Balanced.convex_comp_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3158/3219] Built WeakMask (4.4s)
+info: WeakMask.lean:90:0: 'Split509.Weak.mask_twice_lim' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3159/3219] Built FluxVertical (40s)
+info: FluxVertical.lean:125:0: 'Split509.Weak.remove_vertical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FluxVertical.lean:126:0: 'Split509.Weak.diff_slice_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FluxVertical.lean:127:0: 'Split509.Weak.diff_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FluxVertical.lean:128:0: 'Split509.Weak.diff_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FluxVertical.lean:129:0: 'Split509.Weak.diff_fubini' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3160/3219] Built LocalEnergy (4.9s)
+info: LocalEnergy.lean:66:0: 'Split509.Balanced.trial_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LocalEnergy.lean:67:0: 'Split509.Balanced.green_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LocalEnergy.lean:68:0: 'Split509.slit_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3161/3219] Built RegTail (5.4s)
+info: RegTail.lean:160:0: 'Split509.Chart.high_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3162/3219] Built RegCoeff (4.1s)
+ℹ [3163/3219] Built FluxPrimitive (5.6s)
+info: FluxPrimitive.lean:96:0: 'Split509.Weak.prim_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FluxPrimitive.lean:97:0: 'Split509.Weak.prim_lip' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FluxPrimitive.lean:98:0: 'Split509.Weak.prim_prim_lip' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FluxPrimitive.lean:99:0: 'Split509.Weak.diff_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3164/3219] Built WeakEnergy (6.3s)
+info: WeakEnergy.lean:118:0: 'Split509.Weak.Energy.pull_lim' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WeakEnergy.lean:119:0: 'Split509.Weak.green_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WeakEnergy.lean:120:0: 'Split509.Weak.slit_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3165/3219] Built RefEnergy (7.3s)
+info: RefEnergy.lean:67:0: 'Split509.ref_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RefEnergy.lean:68:0: 'Split509.ref_energy_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RefEnergy.lean:69:0: 'Split509.local_energy_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3166/3219] Built RegFlux (9.5s)
+info: RegFlux.lean:157:0: 'Split509.Chart.flux_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegFlux.lean:158:0: 'Split509.Chart.normal_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3167/3219] Built RegBound (8.6s)
+info: RegBound.lean:55:0: 'Split509.Chart.coeff_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3168/3219] Built GapStripe (18s)
+info: GapStripe.lean:117:0: 'Split509.G_central' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GapStripe.lean:118:0: 'Split509.Balanced.gap_stripe' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3169/3219] Built HDuality (8.7s)
+info: HDuality.lean:135:0: 'Split509.Balanced.H_duality' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3170/3219] Built WeakTensor (8.7s)
+info: WeakTensor.lean:150:0: 'Split509.Weak.TensorTest.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3171/3219] Built FluxSlit (10s)
+info: FluxSlit.lean:124:0: 'Split509.Flux.ref_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FluxSlit.lean:125:0: 'Split509.Flux.pr_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3172/3219] Built DiskAssembly (10s)
+info: DiskAssembly.lean:137:0: 'Split509.split_of_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DiskAssembly.lean:138:0: Split509.finite_cover_of_energy (H : EnergyComparison) (q : ℂ[X]) (hm : q.Monic) (hn : q.natDegree ≠ 0) :
+  Cover (level q) 2 q.natDegree
+info: DiskAssembly.lean:139:0: Split509.erdos_509_of_energy (H : EnergyComparison) (f : ℂ[X]) :
+  f.Monic → f.natDegree ≠ 0 → ∃ ι, Nonempty (BoundedDiscCover {z | ‖eval z f‖ ≤ 1} 2 ι)
+info: DiskAssembly.lean:140:0: 'Split509.erdos_509_of_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3173/3219] Built RegMoving (9.6s)
+info: RegMoving.lean:153:0: 'Split509.Chart.grid_jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3174/3219] Built HLip (8.9s)
+info: HLip.lean:96:0: 'Split509.Balanced.H_lip' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3175/3219] Built WeakCurl (9.4s)
+info: WeakCurl.lean:151:0: 'Split509.Weak.TensorTest.curl_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3176/3219] Built RegPole (13s)
+info: RegPole.lean:212:0: 'Split509.Chart.slit_deriv_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegPole.lean:213:0: 'Split509.Chart.coeff_pole' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3177/3219] Built FluxAxis (12s)
+info: FluxAxis.lean:92:0: 'Split509.Flux.off_seam' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FluxAxis.lean:93:0: 'Split509.Flux.axis_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3178/3219] Built RegBottom (8.1s)
+info: RegBottom.lean:83:0: 'Split509.Chart.bottom_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegBottom.lean:84:0: 'Split509.Chart.bottom_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3179/3219] Built WeakDuality (8.3s)
+info: WeakDuality.lean:59:0: 'Split509.Weak.TensorTest.duality' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3180/3219] Built HTail (9.7s)
+info: HTail.lean:123:0: 'Split509.Balanced.W_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HTail.lean:124:0: 'Split509.Balanced.H_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3181/3219] Built FluxLower (11s)
+info: FluxLower.lean:149:0: 'Split509.Flux.lower_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3182/3219] Built WeakParity (9.8s)
+info: WeakParity.lean:99:0: 'Split509.Weak.even_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3183/3219] Built HBounds (8.9s)
+info: HBounds.lean:61:0: 'Split509.Balanced.H_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HBounds.lean:62:0: 'Split509.Balanced.H_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3184/3219] Built RegGrid (12s)
+info: RegGrid.lean:223:0: 'Split509.Chart.grid_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegGrid.lean:224:0: 'Split509.Chart.scaled_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3185/3219] Built FluxUpper (9.6s)
+info: FluxUpper.lean:98:0: 'Split509.Flux.energy_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FluxUpper.lean:137:0: 'Split509.Balanced.energy_diff_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3186/3219] Built WeakConvolution (9.2s)
+info: WeakConvolution.lean:91:0: 'Split509.Weak.smear_adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WeakConvolution.lean:92:0: 'Split509.Weak.smear_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3187/3219] Built RegPositive (9.8s)
+info: RegPositive.lean:193:0: 'Split509.Chart.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3188/3219] Built FluxLimit (11s)
+info: FluxLimit.lean:82:0: 'Split509.Flux.re_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FluxLimit.lean:83:0: 'Split509.Flux.ref_radial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FluxLimit.lean:143:0: 'Split509.Weak.physical_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3189/3219] Built FluxKernel (11s)
+info: FluxKernel.lean:141:0: 'Split509.Flux.horizontal_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3190/3219] Built WeakKernel (8.9s)
+info: WeakKernel.lean:86:0: 'Split509.Weak.smear_lim' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3191/3219] Built RegLeft (10s)
+info: RegLeft.lean:194:0: 'Split509.Chart.low_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegLeft.lean:195:0: 'Split509.Chart.lower_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3192/3219] Built FluxPull (8.1s)
+info: FluxPull.lean:105:0: 'Split509.Weak.trial_pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FluxPull.lean:106:0: 'Split509.Weak.ref_pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3193/3219] Built WeakRaw (7.7s)
+info: WeakRaw.lean:97:0: 'Split509.Weak.cutRaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3194/3219] Built FluxLip (8.8s)
+info: FluxLip.lean:78:0: 'Split509.Balanced.H_tail_lip' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3195/3219] Built WeakExhaust (6.8s)
+ℹ [3196/3219] Built RegLayers (10s)
+info: RegLayers.lean:100:0: 'Split509.Chart.side_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegLayers.lean:101:0: 'Split509.Chart.top_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3197/3219] Built GraphContinuity (10s)
+info: GraphContinuity.lean:111:0: 'Split509.Weak.cut_cont_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GraphContinuity.lean:112:0: 'Split509.Weak.Energy.smear_graph_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3198/3219] Built WeakAdjoint (11s)
+info: WeakAdjoint.lean:127:0: 'Split509.Weak.Raw.adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3199/3219] Built FluxRadius (12s)
+info: FluxRadius.lean:211:0: 'Split509.Balanced.H_tail_lip2' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3200/3219] Built FluxExhaust (8.8s)
+info: FluxExhaust.lean:38:0: 'Split509.Weak.energy_of_exhaust' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3201/3219] Built Curtain (10s)
+info: Curtain.lean:138:0: 'Split509.Weak.Curtain.strip_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Curtain.lean:139:0: 'Split509.Weak.Curtain.window_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3202/3219] Built FluxBoxes (12s)
+info: FluxBoxes.lean:95:0: 'Split509.Weak.error_majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3203/3219] Built GraphDominated (9.5s)
+info: GraphDominated.lean:70:0: 'Split509.Weak.Energy.smear_graph_lim' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3204/3219] Built WeakWindow (9.2s)
+info: WeakWindow.lean:84:0: 'Split509.Weak.Kernel.weight_ders' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3205/3219] Built WeakMollifier (8.3s)
+info: WeakMollifier.lean:51:0: 'Split509.Weak.kernel_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3206/3219] Built GraphLimit (8.9s)
+info: GraphLimit.lean:44:0: 'Split509.Weak.graph_limit_of_pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3207/3219] Built CurtainJet (10s)
+info: CurtainJet.lean:141:0: 'Split509.Weak.Curtain.box_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CurtainJet.lean:142:0: 'Split509.Weak.Curtain.jet_sub_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3208/3219] Built FluxPhi (8.1s)
+info: FluxPhi.lean:55:0: 'Split509.Weak.side_Phi' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FluxPhi.lean:56:0: 'Split509.Weak.top_Phi' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3209/3219] Built WeakTiny (8.6s)
+info: WeakTiny.lean:59:0: 'Split509.Weak.tiny_Phi' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WeakTiny.lean:60:0: 'Split509.Weak.tiny_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3210/3219] Built GraphPull (7.8s)
+info: GraphPull.lean:24:0: 'Split509.Weak.graph_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3211/3219] Built CurtainWall (10s)
+info: CurtainWall.lean:149:0: 'Split509.Weak.Curtain.wall_lip' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CurtainWall.lean:150:0: 'Split509.Weak.Curtain.wall_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3212/3219] Built WeakError (9.2s)
+info: WeakError.lean:143:0: 'Split509.Weak.Exhaust.graph_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3213/3219] Built CurtainExhaust (9.1s)
+info: CurtainExhaust.lean:78:0: 'Split509.Weak.exists_exhaust' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3214/3219] Built WeakTinyError (9.5s)
+info: WeakTinyError.lean:49:0: 'Split509.Weak.tiny_err' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3215/3219] Built RegError (9.8s)
+info: RegError.lean:45:0: 'Split509.Weak.side_err' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegError.lean:46:0: 'Split509.Weak.top_err' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3216/3219] Built WeakConclusion (4.8s)
+info: WeakConclusion.lean:82:0: 'Split509.Balanced.energy_nonpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3217/3219] Built Erdos509 (4.6s)
+info: Erdos509.lean:64:0: Split509.energyComparison_verified : Split509.EnergyComparison
+info: Erdos509.lean:65:0: Split509.bodySplit_verified : Split509.BodySplit
+info: Erdos509.lean:66:0: Split509.erdos_509_finite (f : ℂ[X]) (hm : f.Monic) (hn : f.natDegree ≠ 0) :
+  Split509.Cover (Split509.level f) 2 f.natDegree
+info: Erdos509.lean:67:0: Split509.erdos_509 (f : ℂ[X]) :
+  f.Monic → f.natDegree ≠ 0 → ∃ ι, Nonempty (Split509.BoundedDiscCover {z | ‖eval z f‖ ≤ 1} 2 ι)
+info: Erdos509.lean:68:0: Erdos509.erdos_509 (f : ℂ[X]) :
+  f.Monic → f.natDegree ≠ 0 → ∃ ι, Nonempty (Erdos509.BoundedDiscCover {z | ‖eval z f‖ ≤ 1} 2 ι)
+info: Erdos509.lean:69:0: def Split509.Cover : Set ℂ → ℝ → ℕ → Prop :=
+fun S r n => ∃ ι x C R, Fintype.card ι ≤ n ∧ (∀ (i : ι), 0 < R i) ∧ ∑ i, R i ≤ r ∧ ∀ z ∈ S, ∃ i, dist z (C i) ≤ R i
+info: Erdos509.lean:70:0: structure Erdos509.BoundedDiscCover.{u, v} {M : Type u} [MetricSpace M] (S : Set M) (r : ℝ) (ι : Type v) :
+  Type (max u v)
+number of parameters: 5
+fields:
+  Erdos509.BoundedDiscCover.C : ι → M
+  Erdos509.BoundedDiscCover.R : ι → ℝ
+  Erdos509.BoundedDiscCover.h_cover : S ⊆ ⋃ i, Metric.closedBall (self.C i) (self.R i)
+  Erdos509.BoundedDiscCover.h_summable : Summable fun i => self.R i
+  Erdos509.BoundedDiscCover.h_bdd : ∑' (i : ι), self.R i ≤ r
+  Erdos509.BoundedDiscCover.h_pos : ∀ (i : ι), 0 < self.R i
+constructor:
+  Erdos509.BoundedDiscCover.mk.{u, v} {M : Type u} [MetricSpace M] {S : Set M} {r : ℝ} {ι : Type v} (C : ι → M)
+    (R : ι → ℝ) (h_cover : S ⊆ ⋃ i, Metric.closedBall (C i) (R i)) (h_summable : Summable fun i => R i)
+    (h_bdd : ∑' (i : ι), R i ≤ r) (h_pos : ∀ (i : ι), 0 < R i) : Erdos509.BoundedDiscCover S r ι
+info: Erdos509.lean:71:0: 'Split509.energyComparison_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:72:0: 'Split509.bodySplit_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:73:0: 'Split509.erdos_509_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:74:0: 'Split509.erdos_509' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:75:0: 'Erdos509.ofComplexCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos509.lean:76:0: 'Erdos509.erdos_509' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3218/3219] Built Sharp (4.5s)
+info: Sharp.lean:86:0: Erdos509.erdos_509_sharp (b : ℝ) :
+  b < 2 → ∃ f, f.Monic ∧ f.natDegree ≠ 0 ∧ ¬∃ ι, Nonempty (BoundedDiscCover {z | ‖eval z f‖ ≤ 1} b ι)
+info: Sharp.lean:87:0: 'Erdos509.erdos_509_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3219 jobs).
+MEMGUARD done rc=0 min_avail_kb=59179656 wall=290s
+BUILD rc=0 Thu Dec 17 09:17:07 UTC 2026

@@ -1,0 +1,4 @@
+n 4 passing (p,a) pairs, exhaustive over 32 primes x all a: 0
+n 5 passing (p,a) pairs, exhaustive over 32 primes x all a: 0
+n 7 passing (p,a) pairs, exhaustive over 32 primes x all a: 0
+planted n=10 (1000039, 155985) accept True corrupt a+1 accept False

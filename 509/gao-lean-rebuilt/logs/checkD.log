@@ -1,0 +1,37 @@
+LEANSLOT 2 acquired 09:18:11 pid=484258
+FCRetypeD.erdos_509 : ∀ (f : ℂ[X]),
+  f.Monic → f.natDegree ≠ 0 → ∃ ι, Nonempty (FCRetypeD.BoundedDiscCover {z | ‖eval z f‖ ≤ 1} 2 ι)
+Split509.erdos_509_finite : ∀ (f : ℂ[X]), f.Monic → f.natDegree ≠ 0 → Split509.Cover (Split509.level f) 2 f.natDegree
+Erdos509.erdos_509_sharp : ∀ b < 2,
+  ∃ f, f.Monic ∧ f.natDegree ≠ 0 ∧ ¬∃ ι, Nonempty (Erdos509.BoundedDiscCover {z | ‖eval z f‖ ≤ 1} b ι)
+def Split509.Cover : Set ℂ → ℝ → ℕ → Prop :=
+fun S r n => ∃ ι x C R, Fintype.card ι ≤ n ∧ (∀ (i : ι), 0 < R i) ∧ ∑ i, R i ≤ r ∧ ∀ z ∈ S, ∃ i, dist z (C i) ≤ R i
+def Split509.level : ℂ[X] → Set ℂ :=
+fun f => {z | ‖eval z f‖ ≤ 1}
+def Split509.EnergyComparison : Prop :=
+∀ {q : ℂ[X]} {r p : ℝ},
+  Split509.Balanced q r →
+    -2 < p →
+      p < 2 →
+        Split509.StarInput (Split509.profile q r) p →
+          MeasureTheory.Integrable (Split509.energyGap q r p) MeasureTheory.volume ∧
+            ∫ (z : ℂ), Split509.energyGap q r p z ≤ 0
+def Split509.BodySplit : Prop :=
+∀ (q : ℂ[X]) (r : ℝ),
+  q.Monic →
+    q.natDegree ≠ 0 →
+      0 < r →
+        (∃ c, Split509.body q r ⊆ Metric.closedBall c (2 * r)) ∨
+          ∃ u ∈ Split509.parts (Split509.body q r),
+            Disjoint ((closedConvexHull ℝ) u.1) ((closedConvexHull ℝ) u.2) ∧ Split509.cap u.1 + Split509.cap u.2 ≤ r
+'FCRetypeD.erdos_509' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FCRetypeD.erdos_509'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FCRetypeD.erdos_509_finite_plain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FCRetypeD.not_19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.erdos_509_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.erdos_509' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos509.erdos_509_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.energyComparison_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Split509.bodySplit_verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+MEMGUARD done rc=0 min_avail_kb=59866544 wall=14s
+CHECK rc=0

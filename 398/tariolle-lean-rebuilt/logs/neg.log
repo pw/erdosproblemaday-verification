@@ -1,0 +1,22 @@
+LEANSLOT 1 acquired 09:35:19 pid=516485
+SeatANeg.lean:5:67: error: Type mismatch
+  Erdos398.erdos_398
+has type
+  {n | ∃ m, n ! + 1 = m ^ 2} = {4, 5, 7}
+but is expected to have type
+  {n | ∃ m, n ! + 1 = m ^ 2} = {4, 5}
+SeatANeg.lean:6:72: error: Type mismatch
+  Erdos398.erdos_398
+has type
+  {n | ∃ m, n ! + 1 = m ^ 2} = {4, 5, 7}
+but is expected to have type
+  {n | ∃ m, n ! + 2 = m ^ 2} = {4, 5, 7}
+SeatANeg.lean:7:59: error: Type mismatch
+  BrocardKernel.complete
+has type
+  BrocardKernel.Cert 8 1000000 40320
+    822148691049087833959184931804743994976543573507262595469776492151481302255796039461823051648154824869500809158340571914624989183667380070178248106897897634735154462001803555339296174556205344
+but is expected to have type
+  BrocardKernel.Cert 8 1000000 40321 0
+MEMGUARD done rc=1 min_avail_kb=61383484 wall=6s
+NEG_RC=1

@@ -1,0 +1,13 @@
+LEANSLOT 2 acquired 09:35:56 pid=517157
+'Erdos592.Clock.at_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos592.Clock.at_three : Erdos592.Clock.OddClock 3 35 → OrdinalCardinalRamsey (ω ^ ω ^ 3) (ω ^ ω ^ 3) 3
+def Erdos592.Clock.OddClock : ℕ → ℕ → Prop :=
+fun d n => ∀ (p : Erdos592.Trees.Ns), Erdos592.Trees.Small d p → List.length p % 2 = 1 → Erdos592.Clock.Clocked d n p
+AtThree.lean:7:156: error: Type mismatch
+  Erdos592.Clock.at_three h
+has type
+  OrdinalCardinalRamsey (ω ^ ω ^ 3) (ω ^ ω ^ 3) 3
+but is expected to have type
+  OrdinalCardinalRamsey (ω ^ ω ^ 4) (ω ^ ω ^ 4) 3
+EXIT 1
+MEMGUARD done rc=0 min_avail_kb=61703536 wall=2s

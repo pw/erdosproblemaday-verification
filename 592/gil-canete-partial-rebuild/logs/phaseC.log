@@ -1,0 +1,34 @@
+group 0 ports so far 4
+group 20 ports so far 1250
+group 40 ports so far 1419
+group 60 ports so far 1483
+group 80 ports so far 1511
+group 100 ports so far 1531
+group 120 ports so far 1551
+group 140 ports so far 1571
+SEATF ports done 141 groups 1571 ports
+LastMask 10378 chars; at 73538815 bytes
+Ordinary 1519879 chars; at 242878158 bytes
+scan before 1042645 39804
+Prefixes 13630 chars; at 348895568 bytes
+Ignore on 753335 rows
+scan after 530969 40164
+Suffixes 20861 chars; at 485146414 bytes
+targets 15164
+arcs 104302 373919
+Insertion 18232 chars; at 591975619 bytes
+Annotated 170400 chars; at 654225360 bytes
+Symmetric 873875 chars; at 673224390 bytes
+Preparing inside A A 9722 8
+Boards prepared
+Contained 7650 chars; at 692654270 bytes
+Preparing outside A A 17466 8
+Boards prepared
+Disjoint 7722 chars; at 720892295 bytes
+Supply 911 chars; at 721449382 bytes
+Agency 150030 chars; at 737255452 bytes
+Complete 2090 chars; at 740167960 bytes
+Vouchers 186428 chars; at 740326886 bytes
+Conclusion 801927 chars; at 741108532 bytes
+SEATF assembled source sha256 c3e336a7bb165629af50ad7313370f99d06f95aafe7e2b8ccca4b3dd0e8f1965 MATCH
+SEATF certificates 3019a0daa9a23dd9ee3a77c49e7890b595699c3948c21fd5e5a10c80a4834b4a MATCH 19728 tables 741618870 bytes

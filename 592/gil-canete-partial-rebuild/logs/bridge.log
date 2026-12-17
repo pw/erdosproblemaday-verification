@@ -1,0 +1,16 @@
+LEANSLOT 3 acquired 09:21:41 pid=484295
+=== BridgeE592
+'answer_iff_seatAnswer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'bridge_from_enrique_seatAnswer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'seat_pred_is_fc' depends on axioms: [propext, Classical.choice, Quot.sound]
+bridge_from_enrique_seatAnswer : (∀ (β : Ordinal.{u_1}),
+    β.card ≤ ℵ₀ → (OrdinalCardinalRamsey (ω ^ β) (ω ^ β) 3 ↔ Erdos592.erdos_592.answer β)) →
+  ∀ (β : Ordinal.{u_1}), β.card ≤ ℵ₀ → (OrdinalCardinalRamsey (ω ^ β) (ω ^ β) 3 ↔ seatAnswer β)
+EXIT BridgeE592 0
+=== NegE592
+/home/exedev/MathDyad/subs-1217/F/lean/bridge/NegE592.lean:78:58: error: Insufficient number of fields for `⟨...⟩` constructor: Constructor `True.intro` does not have explicit fields, but 3 were provided
+/home/exedev/MathDyad/subs-1217/F/lean/bridge/NegE592.lean:86:55: error(lean.unknownIdentifier): Unknown identifier `hξ`
+/home/exedev/MathDyad/subs-1217/F/lean/bridge/NegE592.lean:86:69: error(lean.unknownIdentifier): Unknown identifier `hη`
+/home/exedev/MathDyad/subs-1217/F/lean/bridge/NegE592.lean:86:83: error(lean.unknownIdentifier): Unknown identifier `hζ`
+EXIT NegE592 1
+MEMGUARD done rc=0 min_avail_kb=60284356 wall=16s

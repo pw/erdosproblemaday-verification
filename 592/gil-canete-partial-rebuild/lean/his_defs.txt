@@ -1,0 +1,10 @@
+def addend (a : Ordinal.{u}) : Prop := ∃ ξ : Ordinal.{u}, a = ω^ξ
+def oneOrEpsilon (a : Ordinal.{u}) : Prop := a = 1 ∨ a = ω^a
+
+/-- Count every summand with its multiplicity. -/
+def erdos_592.answer (β : Ordinal.{u}) : Prop :=
+  β ≤ 2 ∨
+  (∃ a : Ordinal.{u}, addend a ∧ β = ω^a) ∨
+  (∃ a b : Ordinal.{u}, addend a ∧ addend b ∧ b ≤ a ∧ β = ω^(a+b)) ∨
+  (∃ a b c : Ordinal.{u}, oneOrEpsilon a ∧ oneOrEpsilon b ∧ oneOrEpsilon c ∧
+    b ≤ a ∧ c ≤ b ∧ β = ω^(a+b+c))

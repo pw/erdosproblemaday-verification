@@ -1,4 +1,7 @@
-# Erdős #592: J. Sánchez Foschiatti's Lean classification, rebuilt (erdosproblemaday.com)
+# Erdős #592: Joaquín Sanchez Foschiatti's Lean classification (written by an OpenAI Codex agent), rebuilt (erdosproblemaday.com)
+
+Write-up: https://erdosproblemaday.com/day/592-countable-partition-ordinals-full-classification-lean-rebuilt
+Review: https://erdosproblemaday.com/submission/apgehz
 
 **Claim (submission apgehz, 15 Dec 2026; repository JoaFoschiatti/erdos-592-lean at commit b6c438f).**
 For every countable ordinal β, ω^β → (ω^β, 3)² holds exactly when β ∈ {0, 1, 2}, or β = ω^γ where γ, written in

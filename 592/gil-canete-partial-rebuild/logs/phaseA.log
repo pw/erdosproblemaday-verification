@@ -1,0 +1,143 @@
+SHA256SUMS_OK
+INPUTS_OK
+Thu Dec 17 09:21:03 2026 study g++ -std=c++17 -O3 -include numeric batches.cpp -o batches
+Thu Dec 17 09:21:10 2026 study ./batches ../issuer319/clocks.cert
+5000 lines, 1224 states, 1.2e-07 s
+10000 lines, 159 states, 18.7042 s
+13624 lines, 1 states, 30.0218 s
+15000 lines, 393 states, 30.6199 s
+20000 lines, 199 states, 45.7018 s
+25000 lines, 500 states, 52.8204 s
+30000 lines, 5048 states, 74.8116 s
+35000 lines, 2078 states, 103.806 s
+40000 lines, 17402 states, 131.397 s
+42833 lines, 9 states, 147.719 s
+43455 lines, 15 states, 148.406 s
+45000 lines, 1058 states, 151.198 s
+47402 lines, 23 states, 153.925 s
+49823 lines, 117 states, 156.213 s
+50000 lines, 32 states, 156.224 s
+53415 lines, 69 states, 164.518 s
+55000 lines, 2527 states, 169.5 s
+57174 lines, 37 states, 176.62 s
+60000 lines, 804 states, 180.509 s
+64948 lines, 1 states, 219.109 s
+PASS. All odd words. Libraries 26, full 34671, universal 11492, existential 15164, peak 29478, bound 35
+Thu Dec 17 09:25:07 2026 blocks310 g++ -std=c++17 -O3 -include numeric blocks.cpp -o blocks
+Completed batch
+Thu Dec 17 09:25:15 2026 issuer319 g++ -std=c++17 -O3 -include numeric mapping.cpp -o mapping
+Thu Dec 17 09:25:19 2026 issuer319 g++ -std=c++17 -O3 -include numeric atoms.cpp -o atoms
+Thu Dec 17 09:25:26 2026 issuer319 ./atoms clocks.cert 1 5500000 raw
+guides 34854 literals 108190 active 52408 atoms 527455 time 1.3e-07
+raw 3224802 maximum subset 45 time 15.0844
+minimized 779001 time 28.8876
+nontrivial 1060425 distinct 313273 closed 639747 time 30.0822
+merge 21562 all distinct 649095 closed 747924 time 31.7793
+heads 21285 registers 217823
+Thu Dec 17 09:26:01 2026 issuer319 /usr/bin/python3 -B wire.py
+(779001, 6) (747924, 3) (747924, 4)
+Seed bytes 9834681 46836005 52754260
+Thu Dec 17 09:26:10 2026 issuer319 /usr/bin/python3 -B material.py Draw
+packet 0 747208 10
+packet 1 733712 14
+packet 2 650458 13
+written Draw 12864
+Thu Dec 17 09:26:16 2026 issuer319 /usr/bin/python3 -B tickets.py Tickets Draw
+Tickets 7791 527454
+Thu Dec 17 09:26:16 2026 issuer319 /usr/bin/python3 -B glue.py Dressed
+written Dressed 3199
+Thu Dec 17 09:26:27 2026 issuer319 /usr/bin/python3 -B cards.py Cards
+written Cards 444
+Thu Dec 17 09:26:37 2026 issuer319 /usr/bin/python3 -B plays.py Plays
+written Plays 2911
+Thu Dec 17 09:26:50 2026 issuer319 /usr/bin/python3 -B levels.py Levels
+written Levels 50585
+Thu Dec 17 09:27:06 2026 issuer319 /usr/bin/python3 -B gather.py Gather
+written Gather 36949
+Thu Dec 17 09:27:22 2026 issuer319 /usr/bin/python3 -B basis.py Basis
+written Basis 6325
+Thu Dec 17 09:27:33 2026 issuer319 /usr/bin/python3 -B simple.py Tuned Basis
+F 27443
+L 3727
+R 3684
+written Tuned 10860
+Completed issuer
+Thu Dec 17 09:27:42 2026 outer g++ -std=c++17 -O3 -include numeric forge.cpp -o forge
+Thu Dec 17 09:27:53 2026 outer g++ -std=c++17 -O3 -include numeric pairs.cpp -o pairs
+Thu Dec 17 09:27:57 2026 outer g++ -std=c++17 -O3 -include numeric image.cpp -o image
+Thu Dec 17 09:28:02 2026 outer g++ -std=c++17 -O3 -include numeric scanners.cpp -o scanners
+Thu Dec 17 09:28:07 2026 outer ./forge ../issuer319/clocks.cert ../study/batches.dat live
+5000 lines 4680 goals 4 ordinary 190608 marked 15475 rests 0 join 1.4e-07
+10000 lines 9469 goals 4 ordinary 235133 marked 28864 rests 0 join 0.696177
+15000 lines 13701 goals 469195 ordinary 235609 marked 2107671 rests 0 join 10.9006
+20000 lines 18469 goals 595552 ordinary 235609 marked 2132818 rests 0 join 11.4975
+25000 lines 22674 goals 941873 ordinary 235609 marked 3556564 rests 0 join 18.4921
+30000 lines 27461 goals 1105544 ordinary 235609 marked 3567660 rests 0 join 18.9097
+35000 lines 32278 goals 1195999 ordinary 235609 marked 3577284 rests 0 join 19.2052
+40000 lines 37147 goals 1285022 ordinary 235609 marked 3593272 rests 0 join 19.4201
+45000 lines 42030 goals 1417184 ordinary 347918 marked 3606794 rests 249364 join 23.0139
+50000 lines 46832 goals 1527997 ordinary 405590 marked 3632293 rests 366499 join 24.4262
+55000 lines 51708 goals 1707105 ordinary 534442 marked 3665417 rests 698922 join 27.8985
+60000 lines 56533 goals 1839610 ordinary 607512 marked 3775996 rests 1018614 join 30.9987
+Port total 3877464 groups 1714 terminal 3664
+zone 0 raw 11908130 interned 1997431 55.0924
+size 1997431 time 72.7149
+zone 1 raw 4075190 interned 680676 72.9071
+size 680675 time 75.1076
+PASS compilation 75.3094
+Thu Dec 17 09:29:23 2026 outer /usr/bin/python3 -B orders.py index
+guide 0 (34671, 16) used 27443 x 27354
+guide 1 (13268, 16) used 3727 x 5610
+guide 2 (13388, 16) used 3684 x 3993
+PASS order references
+Thu Dec 17 09:29:29 2026 outer ./pairs pairsData
+part size 556807 initial 15164 distinct 373916 2187 time 0.303524
+13624 4176 436513 436520
+42833 2 1370438 436579
+43455 2 1383596 1383612
+47402 2 1475823 1475868
+49823 2 1524472 1525347
+53415 2 1669046 1670570
+57174 2 1770501 1771923
+64948 2 1990471 1997429
+inside size 9722 initial 8 distinct 9708 11 time 0.309988
+13624 4176 436513 436520
+42833 2 1370438 436579
+43455 2 1383596 1383612
+47402 2 1475823 1475868
+49823 2 1524472 1525347
+53415 2 1669046 1670570
+57174 2 1770501 1771923
+64948 2 1990471 1997429
+outside size 17466 initial 8 distinct 9708 9553 time 0.312538
+full size 3039090 initial 104013 distinct 701429 147287 time 2.91082
+bars size 9862 initial 281 distinct 9464 8484 9502 time 3.00947
+ordinary size 1021368 initial 1616 distinct 726972 151451 766891 time 3.52924
+Thu Dec 17 09:29:33 2026 outer ./image imageData
+ranked 373915 of 680675 0.0141077
+states 499999 519645 3 2.20374
+projection 607531 width 3 3.00995
+1*373915 2*205123 3*28492  terms 869637
+minimized 448107 5.71275
+targets size 401636 initial 15164 distinct 401636 401636 time 5.91325
+image size 104302 initial 373919 distinct 103497 28626 51125 time 5.99232
+Thu Dec 17 09:29:39 2026 outer ./scanners scanData
+before size 1042645 initial 39804 distinct 2 4 318660 40925 time 0.702383
+after size 530969 initial 40164 distinct 2 4 3 180171 3918 time 1.07913
+unmarked size 753335 initial 530969 distinct 174220 3651 9018 30207 time 1.4901
+Thu Dec 17 09:29:41 2026 outer /usr/bin/python3 -B pages.py Atlas
+written Atlas 1799
+Thu Dec 17 09:29:42 2026 outer /usr/bin/python3 -B lanes.py Partitions part 12500000
+Preparing part B B 556807 15164
+Boards prepared
+written Partitions 6760
+Thu Dec 17 09:29:46 2026 outer /usr/bin/python3 -B lanes.py Incline full 12500000
+Preparing full A K 3039090 104013
+Boards prepared
+written Incline 14456
+Thu Dec 17 09:30:22 2026 outer /usr/bin/python3 -B directions.py Lattice bars
+written Lattice 8821
+Thu Dec 17 09:30:25 2026 outer /usr/bin/python3 -B directions.py Domains ordinary
+written Domains 12335
+Completed tables
+SEATF phase A: all 114 non-automaton module sources match proof.json

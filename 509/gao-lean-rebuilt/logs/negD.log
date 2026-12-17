@@ -1,0 +1,25 @@
+LEANSLOT 2 acquired 09:18:25 pid=486243
+NegD.lean:19:49: error: Application type mismatch: The argument
+  c.h_bdd
+has type
+  ∑' (i : ι), c.R i ≤ 2
+but is expected to have type
+  ∑' (i : ι), c.R i ≤ 1.9
+in the application
+  BoundedDiscCover.mk c.C c.R ⋯ ⋯ ⋯
+NegD.lean:23:2: error: Type mismatch
+  Split509.erdos_509_finite f hm hn
+has type
+  Split509.Cover (Split509.level f) 2 f.natDegree
+but is expected to have type
+  Split509.Cover (Split509.level f) 2 (f.natDegree - 1)
+NegD.lean:29:22: error: Application type mismatch: The argument
+  c.h_cover
+has type
+  {z | ‖eval z f‖ ≤ 1} ⊆ ⋃ i, Metric.closedBall (c.C i) (c.R i)
+but is expected to have type
+  {z | ‖eval z f‖ ≤ 1} ⊆ ⋃ i, Metric.ball (c.C i) (c.R i)
+in the application
+  Exists.intro c.R c.h_cover
+MEMGUARD done rc=1 min_avail_kb=60149248 wall=11s
+NEG rc=1

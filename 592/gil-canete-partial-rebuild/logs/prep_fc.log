@@ -1,0 +1,53 @@
+LEANSLOT 2 acquired 09:13:35 pid=475486
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+info: mathlib: cloning https://github.com/leanprover-community/mathlib4
+info: mathlib: checking out revision '0df444a360eaa60ab8c11dca51a86af692955474'
+info: plausible: cloning https://github.com/leanprover-community/plausible
+info: plausible: checking out revision 'b7eb3304aeae834b12dda98993a37f6a41f6f0bb'
+info: LeanSearchClient: cloning https://github.com/leanprover-community/LeanSearchClient
+info: LeanSearchClient: checking out revision '5f4d51b81cbd3f6b32b156bfad9056621a040404'
+info: importGraph: cloning https://github.com/leanprover-community/import-graph
+info: importGraph: checking out revision '16f02aa7642864af59f1ff0e384a015994db9118'
+info: proofwidgets: cloning https://github.com/leanprover-community/ProofWidgets4
+info: proofwidgets: checking out revision '4be2e3d5087eeb272cf5a8853b8f9dd025ef5957'
+info: aesop: cloning https://github.com/leanprover-community/aesop
+info: aesop: checking out revision '3448c0bcc5ce01b2d1546e483ec3620e32df3d0e'
+info: Qq: cloning https://github.com/leanprover-community/quote4
+info: Qq: checking out revision '92c15be17b7caf78c2ad767ec40f89052d908d81'
+info: batteries: cloning https://github.com/leanprover-community/batteries
+info: batteries: checking out revision '4488d40d070b9700d4d5a6aa342f0d40c31b2a2d'
+info: Cli: cloning https://github.com/leanprover/lean4-cli
+info: Cli: checking out revision '6130a47896ce867c6a4a55373441e59e565bad0f'
+✔ [5/27] Built Cache.Cli (1.0s)
+✔ [6/27] Built Cache.Lean (1.5s)
+✔ [7/27] Built Cache.Cli:c.o (488ms)
+✔ [8/27] Built Cache.Infra (1.4s)
+✔ [9/27] Built Cache.Lean:c.o (320ms)
+✔ [10/27] Built Cache.Infra:c.o (496ms)
+✔ [11/27] Built Batteries.Tactic.OpenPrivate (2.5s)
+✔ [12/27] Built Batteries.Tactic.OpenPrivate:c.o (3.1s)
+✔ [13/27] Built Cache.IO (4.5s)
+✔ [14/27] Built Cache.Hashing (2.5s)
+✔ [15/27] Built Cache.Hashing:c.o (1.1s)
+✔ [16/27] Built Cache.IO:c.o (4.2s)
+✔ [17/27] Built Cache.Requests (6.4s)
+✔ [18/27] Built Cache.Marker (2.9s)
+✔ [19/27] Built Cache.Marker:c.o (303ms)
+✔ [20/27] Built Cache.Query (2.7s)
+✔ [21/27] Built Cache.Query:c.o (798ms)
+✔ [22/27] Built Cache.Warning (2.4s)
+✔ [23/27] Built Cache.Requests:c.o (8.2s)
+✔ [24/27] Built Cache.Warning:c.o (767ms)
+✔ [25/27] Built Cache.Main (3.9s)
+✔ [26/27] Built Cache.Main:c.o (2.8s)
+✔ [27/27] Built cache:exe (4.4s)
+Current branch: HEAD
+Using cache from origin: (some leanprover-community/mathlib4)
+Decompressing 8689 already-cached file(s) (1 already decompressed)
+No files to download
+Decompressed 8689 already-cached file(s)
+Completed successfully in 83024 ms!
+✔ [1031/1031] Built FormalConjecturesForMathlib.SetTheory.Cardinal.SimpleGraph (1.9s)
+Build completed successfully (1031 jobs).
+PREP_DONE
+MEMGUARD done rc=0 min_avail_kb=59988116 wall=203s

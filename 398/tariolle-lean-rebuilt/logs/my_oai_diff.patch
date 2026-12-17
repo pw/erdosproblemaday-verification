@@ -1,0 +1,1569 @@
+Only in lean/br/OAI: Combinatorics
+Only in lean/br/OAI/NumberTheory/ABC: LogRootDiscriminant.lean
+diff -r -u up43/OAI/NumberTheory/ABC/Witt/Basic.lean lean/br/OAI/NumberTheory/ABC/Witt/Basic.lean
+--- up43/OAI/NumberTheory/ABC/Witt/Basic.lean	2026-12-17 09:12:15.850939170 +0000
++++ lean/br/OAI/NumberTheory/ABC/Witt/Basic.lean	2026-12-17 09:04:07.542403665 +0000
+@@ -1,3 +1,7 @@
++-- Changed for this repository in 2026 from openai/math commit
++-- d8a83e95f2784780115951f4e26343f0de305676 (lean/ directory, Apache-2.0):
++-- proof and import updates for Lean v4.36.0 and Mathlib v4.36.0 only.
++-- Full diff against the upstream file: provenance/oai-port-v4.36.0.patch.
+ module
+ 
+ public import OAI.NumberTheory.ABC.Witt.Vec
+@@ -213,7 +217,7 @@
+     ∃ z, x = ofFull (verschiebung^[n] z) := by
+   constructor
+   · intro h
+-    refine ⟨⟨fun k => (mathEquiv x).out.coeff (k+n)⟩, ?_⟩
++    refine ⟨WittVector.mk p fun k => (mathEquiv x).out.coeff (k+n), ?_⟩
+     ext ⟨j, hj⟩
+     rw [slot_ofFull]
+     by_cases hj' : j < n
+Only in lean/br/OAI/NumberTheory/ABC/Witt: Defs.lean
+Only in lean/br/OAI/NumberTheory/ABC/Witt: Eval.lean
+Only in lean/br/OAI/NumberTheory/ABC/Witt: Shape.lean
+Only in lean/br/OAI/NumberTheory/ABC/Witt: Vec.lean
+Only in lean/br/OAI/NumberTheory/ABC/Witt: Weight.lean
+Only in lean/br/OAI/NumberTheory/Beal: Angle
+Only in lean/br/OAI/NumberTheory/Beal: Angle.lean
+Only in lean/br/OAI/NumberTheory/Beal: Asymptotic
+Only in lean/br/OAI/NumberTheory/Beal: Asymptotic.lean
+Only in lean/br/OAI/NumberTheory/Beal: Band.lean
+Only in lean/br/OAI/NumberTheory/Beal/Bose: Angular.lean
+Only in lean/br/OAI/NumberTheory/Beal/Bose: Branch.lean
+Only in lean/br/OAI/NumberTheory/Beal/Bose: Conservation.lean
+Only in lean/br/OAI/NumberTheory/Beal/Bose: Coordinate.lean
+Only in lean/br/OAI/NumberTheory/Beal/Bose: Cost.lean
+Only in lean/br/OAI/NumberTheory/Beal/Bose: Existence.lean
+Only in lean/br/OAI/NumberTheory/Beal/Bose: Floor.lean
+Only in lean/br/OAI/NumberTheory/Beal/Bose: Gauss.lean
+Only in lean/br/OAI/NumberTheory/Beal/Bose: Laws.lean
+diff -r -u up43/OAI/NumberTheory/Beal/Bose/Measure.lean lean/br/OAI/NumberTheory/Beal/Bose/Measure.lean
+--- up43/OAI/NumberTheory/Beal/Bose/Measure.lean	2026-12-17 09:12:15.913939901 +0000
++++ lean/br/OAI/NumberTheory/Beal/Bose/Measure.lean	2026-12-17 09:04:07.542961522 +0000
+@@ -1,3 +1,7 @@
++-- Changed for this repository in 2026 from openai/math commit
++-- d8a83e95f2784780115951f4e26343f0de305676 (lean/ directory, Apache-2.0):
++-- proof and import updates for Lean v4.36.0 and Mathlib v4.36.0 only.
++-- Full diff against the upstream file: provenance/oai-port-v4.36.0.patch.
+ module
+ 
+ public import OAI.NumberTheory.Beal.Bose
+@@ -152,7 +156,6 @@
+   rw [ν, Measure.map_apply (by fun_prop) measurableSet_Ioc, ← h.Ioc_eq]
+   apply measure_congr
+   filter_upwards [h.pos] with z hz
+-  apply propext
+   change log (z / b) ∈ Ioc x y ↔ z ∈ Ioc (b * exp x) (b * exp y)
+   rw [mem_Ioc, mem_Ioc, lt_log_iff_exp_lt (div_pos hz hb), log_le_iff_le_exp (div_pos hz hb),
+     lt_div_iff₀' hb, div_le_iff₀' hb]
+diff -r -u up43/OAI/NumberTheory/Beal/Bose/Newton.lean lean/br/OAI/NumberTheory/Beal/Bose/Newton.lean
+--- up43/OAI/NumberTheory/Beal/Bose/Newton.lean	2026-12-17 09:12:15.917939947 +0000
++++ lean/br/OAI/NumberTheory/Beal/Bose/Newton.lean	2026-12-17 09:04:07.542961522 +0000
+@@ -1,3 +1,7 @@
++-- Changed for this repository in 2026 from openai/math commit
++-- d8a83e95f2784780115951f4e26343f0de305676 (lean/ directory, Apache-2.0):
++-- proof and import updates for Lean v4.36.0 and Mathlib v4.36.0 only.
++-- Full diff against the upstream file: provenance/oai-port-v4.36.0.patch.
+ module
+ public import OAI.NumberTheory.Beal.Cone.Costs
+ public import OAI.NumberTheory.Beal.Degree.Power
+@@ -48,11 +52,11 @@
+     (hk : ∀ v ≠ w, ∃ d, t d v = 0) :
+     ∃ g ∈ M.space, L.av (g w) = exp (-(Fintype.card D * s)) ∧ ∀ v ≠ w, g v = 0 := by
+   refine ⟨∏ d, u • t d, hM.subring.prod_mem (fun d _ => ht d), ?_, ?_⟩
+-  · rw [prod_apply, map_prod]
++  · rw [Finset.prod_apply, map_prod]
+     simp [hnorm, hu, ← exp_nat_mul]
+   · intro v hv
+     obtain ⟨d, hd⟩ := hk v hv
+-    rw [prod_apply]
++    rw [Finset.prod_apply]
+     exact prod_eq_zero (mem_univ d) (by simp [hd])
+ 
+ private theorem factor_mem {y : X → L.K} (hy : u • y ∈ M.space)
+Only in lean/br/OAI/NumberTheory/Beal/Bose: Query.lean
+Only in lean/br/OAI/NumberTheory/Beal/Bose: RadialBounds.lean
+Only in lean/br/OAI/NumberTheory/Beal/Bose: Recovery.lean
+Only in lean/br/OAI/NumberTheory/Beal/Bose: Regular.lean
+Only in lean/br/OAI/NumberTheory/Beal/Bose: ResidueLabels.lean
+Only in lean/br/OAI/NumberTheory/Beal/Bose: SeedBasic.lean
+Only in lean/br/OAI/NumberTheory/Beal/Bose: SeedTest.lean
+Only in lean/br/OAI/NumberTheory/Beal/Bose: Shears.lean
+Only in lean/br/OAI/NumberTheory/Beal/Bose: Slice.lean
+Only in lean/br/OAI/NumberTheory/Beal/Bose: Slot.lean
+Only in lean/br/OAI/NumberTheory/Beal/Bose: Universality.lean
+Only in lean/br/OAI/NumberTheory/Beal/Bose: Weak.lean
+Only in lean/br/OAI/NumberTheory/Beal/Bose: WeightedPowers.lean
+Only in lean/br/OAI/NumberTheory/Beal/Bose: Zoom.lean
+Only in lean/br/OAI/NumberTheory/Beal: Bose.lean
+Only in lean/br/OAI/NumberTheory/Beal/Calibration: Calibrate.lean
+Only in lean/br/OAI/NumberTheory/Beal/Calibration: Calibrated.lean
+Only in lean/br/OAI/NumberTheory/Beal/Calibration: Fee.lean
+Only in lean/br/OAI/NumberTheory/Beal/Calibration: LatticeApproximation.lean
+Only in lean/br/OAI/NumberTheory/Beal/Calibration: MarkerBounds.lean
+Only in lean/br/OAI/NumberTheory/Beal/Calibration: Move.lean
+Only in lean/br/OAI/NumberTheory/Beal/Calibration: MoveBounds.lean
+diff -r -u up43/OAI/NumberTheory/Beal/Calibration/MoveCosts.lean lean/br/OAI/NumberTheory/Beal/Calibration/MoveCosts.lean
+--- up43/OAI/NumberTheory/Beal/Calibration/MoveCosts.lean	2026-12-17 09:12:15.924940027 +0000
++++ lean/br/OAI/NumberTheory/Beal/Calibration/MoveCosts.lean	2026-12-17 09:04:07.543957774 +0000
+@@ -1,3 +1,7 @@
++-- Changed for this repository in 2026 from openai/math commit
++-- d8a83e95f2784780115951f4e26343f0de305676 (lean/ directory, Apache-2.0):
++-- proof and import updates for Lean v4.36.0 and Mathlib v4.36.0 only.
++-- Full diff against the upstream file: provenance/oai-port-v4.36.0.patch.
+ module
+ 
+ public import OAI.NumberTheory.Beal.Calibration.MoveBounds
+@@ -241,7 +245,7 @@
+     intro hz
+     exact hne (by simp [liftedL, corr, hz])
+   · left
+-    simpa [liftedL, one_apply] using hne
++    simpa [liftedL, Matrix.one_apply] using hne
+ 
+ end
+ 
+@@ -320,7 +324,7 @@
+     ∃ V : (Act.xOnly M h).Vol w, V.pred = ∑ σ, P σ := by
+   have hmat (σ : K →+* ℂ) : (Act.xOnly M h).mat.map (emb σ) =
+       fromBlocks (M.map (emb σ)) ((0 : ℝ) • M.map (emb σ)) 0 1 := by
+-    ext (i | i) (j | j) <;> simp [Act.xOnly, one_apply, apply_ite (emb σ)]
++    ext (i | i) (j | j) <;> simp [Act.xOnly, Matrix.one_apply, apply_ite (emb σ)]
+   simpa using exists_lift (Act.xOnly M h) w 0 h r (fun σ => M.map (emb σ)) P
+     hmat (det_map M hdet) rfl (by simp) hi hr hpred
+ 
+@@ -369,7 +373,7 @@
+ 
+ lemma rows_cipher :
+     (cipher s).map (emb σ) = fromRows (C s σ) (Y s) := by
+-  ext (i | i) (j | j) <;> simp [cipher, C, Y, linear, one_apply, apply_ite (emb σ)]
++  ext (i | i) (j | j) <;> simp [cipher, C, Y, linear, Matrix.one_apply, apply_ite (emb σ)]
+ 
+ lemma proj_eq :
+     proj s σ = fromCols (H s σ) (s.Xi σ)⁻¹ := by
+@@ -449,7 +453,7 @@
+ lemma basisA_det : (basisA s v σ).det = 1 := det_map _ (cipherFlag_det s v) σ
+ 
+ lemma basisA_head : (basisA s v σ).submatrix Sum.inl id = C s σ := by
+-  ext i (j | j) <;> simp [basisA, cipherFlag, C, linear, one_apply, apply_ite (emb σ)]
++  ext i (j | j) <;> simp [basisA, cipherFlag, C, linear, Matrix.one_apply, apply_ite (emb σ)]
+ 
+ def seg : XCoord m ⊕ Unit → Coord m := Sum.map id (fun _ => 0)
+ 
+@@ -541,7 +545,7 @@
+     (flagH_front s v hu) (fun σ => pred_flag s v σ U t)
+   · intro σ
+     change (Act.mix s U t v).mat.map (emb σ) = _
+-    ext (i | i) (j | j) <;> simp [Act.mix, basisA, one_apply, apply_ite (emb σ)]
++    ext (i | i) (j | j) <;> simp [Act.mix, basisA, Matrix.one_apply, apply_ite (emb σ)]
+   · exact fun _ i => (Act.mix_h_mem s v ht hu (.inl i)).1
+ 
+ lemma tendsto_toll : Tendsto (fun D : ℕ => toll (-2 * log D) 1) atTop (𝓝 0) := by
+@@ -600,7 +604,7 @@
+   row i := by
+     funext j
+     rw [backward, Matrix.mul_apply, Fintype.sum_sum_type, add_comm]
+-    simp [one_apply, -Fintype.sum_sum_type, -Fin.sum_univ_two]
++    simp [Matrix.one_apply, -Fintype.sum_sum_type, -Fin.sum_univ_two]
+ 
+ variable (σ : K →+* ℂ)
+ 
+Only in lean/br/OAI/NumberTheory/Beal/Calibration: Polar.lean
+Only in lean/br/OAI/NumberTheory/Beal/Calibration: PolarProof.lean
+Only in lean/br/OAI/NumberTheory/Beal/Calibration: PolarRow.lean
+Only in lean/br/OAI/NumberTheory/Beal/Calibration: Primed.lean
+Only in lean/br/OAI/NumberTheory/Beal/Calibration: PrimedEval.lean
+Only in lean/br/OAI/NumberTheory/Beal/Calibration: State.lean
+Only in lean/br/OAI/NumberTheory/Beal/Calibration: StateBounds.lean
+Only in lean/br/OAI/NumberTheory/Beal/Calibration: StateIdentities.lean
+Only in lean/br/OAI/NumberTheory/Beal/Calibration: Sweep.lean
+Only in lean/br/OAI/NumberTheory/Beal/Calibration: SweepBookkeeping.lean
+Only in lean/br/OAI/NumberTheory/Beal/Calibration: SweepDefinitions.lean
+Only in lean/br/OAI/NumberTheory/Beal/Calibration: SweepDither.lean
+Only in lean/br/OAI/NumberTheory/Beal/Calibration: SweepInstantiate.lean
+Only in lean/br/OAI/NumberTheory/Beal/Calibration: SweepNoise.lean
+Only in lean/br/OAI/NumberTheory/Beal/Calibration: SweepPrime.lean
+Only in lean/br/OAI/NumberTheory/Beal/Calibration: SweepProtocol.lean
+Only in lean/br/OAI/NumberTheory/Beal/Calibration: SweepReduction.lean
+Only in lean/br/OAI/NumberTheory/Beal/Calibration: SweepSetup.lean
+Only in lean/br/OAI/NumberTheory/Beal/Calibration: SweepTag.lean
+Only in lean/br/OAI/NumberTheory/Beal/Calibration: Taper.lean
+Only in lean/br/OAI/NumberTheory/Beal/Calibration: TaperAuxPlace.lean
+Only in lean/br/OAI/NumberTheory/Beal/Calibration: TaperCollect.lean
+Only in lean/br/OAI/NumberTheory/Beal/Calibration: TaperCrop.lean
+Only in lean/br/OAI/NumberTheory/Beal/Calibration: TaperDefinitions.lean
+Only in lean/br/OAI/NumberTheory/Beal/Calibration: TaperHarvest.lean
+Only in lean/br/OAI/NumberTheory/Beal/Calibration: TaperRamp.lean
+Only in lean/br/OAI/NumberTheory/Beal/Calibration: TaperReadings.lean
+Only in lean/br/OAI/NumberTheory/Beal/Calibration: TaperReserve.lean
+Only in lean/br/OAI/NumberTheory/Beal/Calibration: TaperThermal.lean
+Only in lean/br/OAI/NumberTheory/Beal/Calibration: TreeClose.lean
+Only in lean/br/OAI/NumberTheory/Beal/Calibration: TreeDefinitions.lean
+Only in lean/br/OAI/NumberTheory/Beal/Calibration: TreeFrame.lean
+Only in lean/br/OAI/NumberTheory/Beal/Calibration: TreeMove.lean
+Only in lean/br/OAI/NumberTheory/Beal/Calibration: TreePrice.lean
+Only in lean/br/OAI/NumberTheory/Beal/Calibration: TreeSelect.lean
+Only in lean/br/OAI/NumberTheory/Beal/Calibration: TreeValidity.lean
+Only in lean/br/OAI/NumberTheory/Beal/Cone: AtSite.lean
+Only in lean/br/OAI/NumberTheory/Beal/Cone: Back.lean
+diff -r -u up43/OAI/NumberTheory/Beal/Cone/Batch.lean lean/br/OAI/NumberTheory/Beal/Cone/Batch.lean
+--- up43/OAI/NumberTheory/Beal/Cone/Batch.lean	2026-12-17 09:12:15.927940061 +0000
++++ lean/br/OAI/NumberTheory/Beal/Cone/Batch.lean	2026-12-17 09:04:07.545805338 +0000
+@@ -1,3 +1,7 @@
++-- Changed for this repository in 2026 from openai/math commit
++-- d8a83e95f2784780115951f4e26343f0de305676 (lean/ directory, Apache-2.0):
++-- proof and import updates for Lean v4.36.0 and Mathlib v4.36.0 only.
++-- Full diff against the upstream file: provenance/oai-port-v4.36.0.patch.
+ module
+ public import OAI.NumberTheory.Beal.Cone.Price
+ public import OAI.NumberTheory.ExtendedRiemannHypothesis.Price.View.Push
+@@ -29,7 +33,7 @@
+ theorem Body.gen_sum {L : PriceModel} [Fintype I] {b : I → Body L X} {t : I → Fam L.K X}
+     (h : ∀ i, (b i).Gen (t i)) : (∑ i, b i).Gen (Fam.tpi t) := by
+   induction he : Fintype.card I using Nat.strong_induction_on generalizing I with
+-  | h n ih =>
++  | ind n ih =>
+     cases isEmpty_or_nonempty I with
+     | inl hempty =>
+       rw [Fintype.sum_empty]
+Only in lean/br/OAI/NumberTheory/Beal/Cone: Body.lean
+Only in lean/br/OAI/NumberTheory/Beal/Cone: Concentration.lean
+Only in lean/br/OAI/NumberTheory/Beal/Cone: Convexity.lean
+Only in lean/br/OAI/NumberTheory/Beal/Cone: Costs.lean
+Only in lean/br/OAI/NumberTheory/Beal/Cone: Deficit.lean
+Only in lean/br/OAI/NumberTheory/Beal/Cone: Entropy.lean
+Only in lean/br/OAI/NumberTheory/Beal/Cone: Environment.lean
+Only in lean/br/OAI/NumberTheory/Beal/Cone: Family.lean
+Only in lean/br/OAI/NumberTheory/Beal/Cone: Frame.lean
+diff -r -u up43/OAI/NumberTheory/Beal/Cone/Geometry.lean lean/br/OAI/NumberTheory/Beal/Cone/Geometry.lean
+--- up43/OAI/NumberTheory/Beal/Cone/Geometry.lean	2026-12-17 09:12:15.932940118 +0000
++++ lean/br/OAI/NumberTheory/Beal/Cone/Geometry.lean	2026-12-17 09:04:07.545805338 +0000
+@@ -1,7 +1,12 @@
++-- Changed for this repository in 2026 from openai/math commit
++-- d8a83e95f2784780115951f4e26343f0de305676 (lean/ directory, Apache-2.0):
++-- proof and import updates for Lean v4.36.0 and Mathlib v4.36.0 only.
++-- Full diff against the upstream file: provenance/oai-port-v4.36.0.patch.
+ module
+ 
+ public import OAI.NumberTheory.Beal.Cone.Sector
+ import OAI.NumberTheory.Transcendence.Tensor.Flat.Geometry
++import Mathlib.Analysis.SpecialFunctions.Sqrt
+ 
+ /-!
+ ## Slope integration and sectorial widths
+@@ -147,7 +152,8 @@
+   simpa [temp, sub_eq_add_neg, add_comm, Fin.sum_univ_two] using e
+ 
+ private lemma normDeriv (u : ℝ) : HasDerivAt (fun x => √(1+x^2)) (u / √(1+u^2)) u := by
+-    convert (((hasDerivAt_id' u).fun_pow 2).const_add 1).sqrt (by positivity) using 1
++    convert HasDerivAt.sqrt (((hasDerivAt_id' u).fun_pow 2).const_add 1) (by positivity)
++      using 1
+     norm_num
+     field_simp
+ 
+Only in lean/br/OAI/NumberTheory/Beal/Cone: Hold.lean
+Only in lean/br/OAI/NumberTheory/Beal/Cone: Leg.lean
+Only in lean/br/OAI/NumberTheory/Beal/Cone: Limit.lean
+Only in lean/br/OAI/NumberTheory/Beal/Cone: Mix.lean
+Only in lean/br/OAI/NumberTheory/Beal/Cone: Ordinary.lean
+Only in lean/br/OAI/NumberTheory/Beal/Cone: Price.lean
+Only in lean/br/OAI/NumberTheory/Beal/Cone: PriceModel.lean
+Only in lean/br/OAI/NumberTheory/Beal/Cone: Projection.lean
+Only in lean/br/OAI/NumberTheory/Beal/Cone: Rear.lean
+Only in lean/br/OAI/NumberTheory/Beal/Cone: Sector.lean
+Only in lean/br/OAI/NumberTheory/Beal/Cone: Separation.lean
+Only in lean/br/OAI/NumberTheory/Beal/Cone: Shear.lean
+Only in lean/br/OAI/NumberTheory/Beal/Cone: Slide.lean
+Only in lean/br/OAI/NumberTheory/Beal/Cone: Tap.lean
+Only in lean/br/OAI/NumberTheory/Beal/Cone: Wire.lean
+Only in lean/br/OAI/NumberTheory/Beal: Cone.lean
+Only in lean/br/OAI/NumberTheory/Beal: Cut.lean
+Only in lean/br/OAI/NumberTheory/Beal: Cyclic
+Only in lean/br/OAI/NumberTheory/Beal/Degree: Action.lean
+Only in lean/br/OAI/NumberTheory/Beal/Degree: Block.lean
+Only in lean/br/OAI/NumberTheory/Beal/Degree: DegreeBound.lean
+Only in lean/br/OAI/NumberTheory/Beal/Degree: Determinant.lean
+Only in lean/br/OAI/NumberTheory/Beal/Degree: Exposed.lean
+Only in lean/br/OAI/NumberTheory/Beal/Degree: ExposedDeterminant.lean
+Only in lean/br/OAI/NumberTheory/Beal/Degree: Gain.lean
+diff -r -u up43/OAI/NumberTheory/Beal/Degree/Interpolation.lean lean/br/OAI/NumberTheory/Beal/Degree/Interpolation.lean
+--- up43/OAI/NumberTheory/Beal/Degree/Interpolation.lean	2026-12-17 09:12:15.940940209 +0000
++++ lean/br/OAI/NumberTheory/Beal/Degree/Interpolation.lean	2026-12-17 09:04:07.547766712 +0000
+@@ -1,3 +1,7 @@
++-- Changed for this repository in 2026 from openai/math commit
++-- d8a83e95f2784780115951f4e26343f0de305676 (lean/ directory, Apache-2.0):
++-- proof and import updates for Lean v4.36.0 and Mathlib v4.36.0 only.
++-- Full diff against the upstream file: provenance/oai-port-v4.36.0.patch.
+ module
+ 
+ public import Mathlib.Algebra.Order.AbsoluteValue.Basic
+@@ -69,7 +73,7 @@
+     {ϖ : K} (hϖ : ϖ ∈ S) (hp : 0 < v ϖ) (hl : v ϖ < 1) (d : ℕ) :
+     ∃ s : Finset K, #s = d+1 ∧ (∀ x ∈ s, x ∈ S) ∧ Spread v (v ϖ ^ d) s := by
+   induction d using Nat.strong_induction_on with
+-  | h d ih =>
++  | ind d ih =>
+     obtain rfl | hd := d.eq_zero_or_pos
+     · exact ⟨{0}, by simp [Spread]⟩
+     obtain ⟨s₁, hc₁, hm₁, hp₁, hn₁⟩ :=
+Only in lean/br/OAI/NumberTheory/Beal/Degree: LegSum.lean
+diff -r -u up43/OAI/NumberTheory/Beal/Degree/Multinomial.lean lean/br/OAI/NumberTheory/Beal/Degree/Multinomial.lean
+--- up43/OAI/NumberTheory/Beal/Degree/Multinomial.lean	2026-12-17 09:12:16.016941079 +0000
++++ lean/br/OAI/NumberTheory/Beal/Degree/Multinomial.lean	2026-12-17 09:04:07.547766712 +0000
+@@ -1,3 +1,7 @@
++-- Changed for this repository in 2026 from openai/math commit
++-- d8a83e95f2784780115951f4e26343f0de305676 (lean/ directory, Apache-2.0):
++-- proof and import updates for Lean v4.36.0 and Mathlib v4.36.0 only.
++-- Full diff against the upstream file: provenance/oai-port-v4.36.0.patch.
+ module
+ 
+ public import Mathlib.Data.Nat.Choose.Multinomial
+@@ -33,8 +37,8 @@
+     {m : ℕ} (hm : m ≠ 0) : v m = v p ^ padicValNat p m := by
+   have : Fact p.Prime := ⟨hp⟩
+   obtain ⟨e,k,hk,rfl⟩ := Nat.exists_eq_pow_mul_and_not_dvd hm p hp.ne_one
+-  rw [padicValNat.mul (left_ne_zero_of_mul hm) (right_ne_zero_of_mul hm),
+-    padicValNat.pow, padicValNat.self hp.one_lt, padicValNat.eq_zero_of_not_dvd hk,
++  rw [Nat.padicValNat_def, Nat.multiplicity_mul (left_ne_zero_of_mul hm) (right_ne_zero_of_mul hm),
++    Nat.multiplicity_pow, Nat.multiplicity_self hp.one_lt, multiplicity_eq_zero_of_not_dvd hk,
+     mul_one, add_zero, Nat.cast_mul, Nat.cast_pow, map_mul, map_pow,
+     av_eq_one_of_coprime hv hl (hp.coprime_iff_not_dvd.mpr hk), mul_one]
+ 
+@@ -45,11 +49,11 @@
+ private theorem defect_nonneg (hp : p.Prime) (m : ℕ) : 0 ≤ defect p m := by
+   have : Fact p.Prime := ⟨hp⟩
+   have h : (1:ℝ) < p := by exact_mod_cast hp.one_lt
+-  rw [defect, sub_nonneg, le_div_iff₀' (sub_pos.mpr h)]
++  rw [defect, Nat.padicValNat_def, sub_nonneg, le_div_iff₀' (sub_pos.mpr h)]
+   obtain rfl | hm := m.eq_zero_or_pos
+   · simp
+   · rw [← Nat.cast_one (R := ℝ), ← Nat.cast_sub hp.one_lt.le]
+-    exact_mod_cast (sub_one_mul_padicValNat_factorial_lt_of_ne_zero p hm.ne').le
++    exact_mod_cast (sub_one_mul_multiplicity_factorial_lt_of_ne_zero p hm.ne').le
+ 
+ private theorem defect_step (hp : p.Prime) (m : ℕ) :
+     defect p m ≤ defect p (m/p) + 1 := by
+@@ -58,7 +62,8 @@
+   have hm : (m:ℝ) + 1 ≤ (p:ℝ) + p * ((m/p:ℕ):ℝ) := by
+     exact_mod_cast (show m + 1 ≤ p + p*(m/p) by
+       have := Nat.mod_lt m hp.pos; have := Nat.mod_add_div m p; omega)
+-  rw [defect, ← padicValNat_mul_div_factorial, padicValNat_factorial_mul, Nat.cast_add, defect]
++  rw [defect, Nat.padicValNat_def, ← multiplicity_mul_div_factorial, multiplicity_factorial_mul,
++    Nat.cast_add, defect, Nat.padicValNat_def]
+   have := sub_pos.mpr h
+   field_simp
+   linarith
+@@ -104,9 +109,9 @@
+   push_cast at e'
+   calc
+     _ ≤ ∑ i ∈ s, defect p (f i) := by
+-      simp only [defect, sum_sub_distrib, ← sum_div]
++      simp only [defect, sum_sub_distrib, ← sum_div, Nat.padicValNat_def]
+       have := defect_nonneg hp (∑ i ∈ s, f i)
+-      rw [defect, Nat.cast_sum] at this
++      rw [defect, Nat.cast_sum, Nat.padicValNat_def] at this
+       linarith only [this, e']
+     _ ≤ _ := by
+       simpa [sum_add_distrib, ← sum_div] using sum_le_sum (s := s) (fun i _ => defect_le hp (f i) ht)
+Only in lean/br/OAI/NumberTheory/Beal/Degree: OrdinaryDeterminant.lean
+Only in lean/br/OAI/NumberTheory/Beal/Degree: Penalty.lean
+Only in lean/br/OAI/NumberTheory/Beal/Degree: Power.lean
+Only in lean/br/OAI/NumberTheory/Beal/Degree: PowerBody.lean
+Only in lean/br/OAI/NumberTheory/Beal/Degree: Rear.lean
+Only in lean/br/OAI/NumberTheory/Beal/Degree: Segre.lean
+Only in lean/br/OAI/NumberTheory/Beal/Degree: SingularValues.lean
+Only in lean/br/OAI/NumberTheory/Beal/Degree: Span.lean
+Only in lean/br/OAI/NumberTheory/Beal/Degree: Tensor.lean
+Only in lean/br/OAI/NumberTheory/Beal/Degree: Transfer.lean
+diff -r -u up43/OAI/NumberTheory/Beal/Frobenius.lean lean/br/OAI/NumberTheory/Beal/Frobenius.lean
+--- up43/OAI/NumberTheory/Beal/Frobenius.lean	2026-12-17 09:12:16.019941113 +0000
++++ lean/br/OAI/NumberTheory/Beal/Frobenius.lean	2026-12-17 09:04:07.547766712 +0000
+@@ -1,3 +1,7 @@
++-- Changed for this repository in 2026 from openai/math commit
++-- d8a83e95f2784780115951f4e26343f0de305676 (lean/ directory, Apache-2.0):
++-- proof and import updates for Lean v4.36.0 and Mathlib v4.36.0 only.
++-- Full diff against the upstream file: provenance/oai-port-v4.36.0.patch.
+ module
+ import Mathlib.RingTheory.Invariant.Galois
+ 
+@@ -23,8 +27,7 @@
+   -- Similarly to the relative version in Transcendence/Arith/Place/Unramified.lean.
+   have : Finite (𝓞 K ⧸ v.asIdeal) := by
+     apply Nat.finite_of_card_ne_zero
+-    change Ideal.absNorm _ ≠ 0
+-    rw [v.absNorm_eq]
++    rw [← Ideal.absNorm_eq_natCard, v.absNorm_eq]
+     exact pow_ne_zero _ v.resPrime.property.ne_zero
+   let invariant := Algebra.isInvariant_of_isGalois ℤ ℚ K (𝓞 K)
+   have : Algebra.IsInvariant ℤ (𝓞 K) Gal(K/ℚ) := ⟨fun b hb =>
+@@ -36,6 +39,10 @@
+   suffices ∃ σ : Gal(K/ℚ), ∀ x : 𝓞 K, v.abv (σ x - (x : K) ^ v.resPrime.val) < 1 from
+     Classical.epsilon_spec this
+   refine ⟨σ, fun x => ?_⟩
+-  exact (v.abv_lt_one_iff (σ • x - x ^ v.resPrime.val)).mpr (hσ x)
++  have hq : Nat.card (ℤ ⧸ v.asIdeal.under ℤ) = v.resPrime.val :=
++    (Ideal.absNorm_eq_natCard _).symm
++  have h := hσ x
++  rw [hq] at h
++  exact (v.abv_lt_one_iff (σ • x - x ^ v.resPrime.val)).mpr h
+ 
+ end OAI.NumberTheory.Beal
+Only in lean/br/OAI/NumberTheory/Beal: Gauss
+Only in lean/br/OAI/NumberTheory/Beal: JetBounds
+Only in lean/br/OAI/NumberTheory/Beal/Jets: Algebra.lean
+Only in lean/br/OAI/NumberTheory/Beal/Jets: Base.lean
+Only in lean/br/OAI/NumberTheory/Beal/Jets: BuildProfile.lean
+diff -r -u up43/OAI/NumberTheory/Beal/Jets/Cast.lean lean/br/OAI/NumberTheory/Beal/Jets/Cast.lean
+--- up43/OAI/NumberTheory/Beal/Jets/Cast.lean	2026-12-17 09:12:16.025941183 +0000
++++ lean/br/OAI/NumberTheory/Beal/Jets/Cast.lean	2026-12-17 09:04:07.551248376 +0000
+@@ -1,3 +1,7 @@
++-- Changed for this repository in 2026 from openai/math commit
++-- d8a83e95f2784780115951f4e26343f0de305676 (lean/ directory, Apache-2.0):
++-- proof and import updates for Lean v4.36.0 and Mathlib v4.36.0 only.
++-- Full diff against the upstream file: provenance/oai-port-v4.36.0.patch.
+ module
+ 
+ public import OAI.NumberTheory.Beal.Jets.Algebra
+@@ -30,7 +34,8 @@
+     JExact (n : PadicAlgCl p) (padicValNat p n) (padicValNat p n - 1 : ℝ) := by
+   refine ⟨VExact.natCast hn, ?_⟩
+   generalize hm : padicValNat p n = m
+-  obtain ⟨k,hk⟩ : p^m ∣ n := hm ▸ pow_padicValNat_dvd
++  obtain ⟨k,hk⟩ : p^m ∣ n := by
++    rw [← hm, Nat.padicValNat_def]; exact pow_multiplicity_dvd p n
+   rw [hk, Nat.cast_mul, Nat.cast_pow]
+   have h := (self (p:=p)).pow_loss m
+   have h' := h.bound.mul_loss ((JBound.natCast k).mono le_rfl (by norm_num))
+@@ -41,13 +46,15 @@
+     JExact (n : PadicAlgCl p) (padicValInt p n) (padicValInt p n - 1 : ℝ) := by
+   cases n with
+   | ofNat n =>
+-    simpa [padicValInt] using (natCast (p:=p) (n:=n) (by simpa using hn))
++    simpa [padicValInt, Nat.padicValNat_def] using (natCast (p:=p) (n:=n) (by simpa using hn))
+   | negSucc n =>
+-    simpa [padicValInt] using (natCast (p:=p) (n:=n+1) (by omega)).neg
++    simpa [padicValInt, Nat.padicValNat_def] using (natCast (p:=p) (n:=n+1) (by omega)).neg
+ 
+ theorem JExact.ratCast {n : ℚ} (hn : n ≠ 0) :
+     JExact (n : PadicAlgCl p) (padicValRat p n) (padicValRat p n - 1 : ℝ) := by
+   rw [Rat.cast_def, padicValRat, Int.cast_sub, Int.cast_natCast, Int.cast_natCast]
+-  exact (intCast (by simpa using hn)).div_loss (natCast n.den_ne_zero)
++  have hd := natCast (p:=p) n.den_ne_zero
++  rw [Nat.padicValNat_def] at hd
++  exact (intCast (by simpa using hn)).div_loss hd
+ 
+ end OAI.NumberTheory.Beal
+Only in lean/br/OAI/NumberTheory/Beal/Jets: FontaineBase.lean
+Only in lean/br/OAI/NumberTheory/Beal/Jets: FontaineDual.lean
+diff -r -u up43/OAI/NumberTheory/Beal/Jets/FontaineWitt.lean lean/br/OAI/NumberTheory/Beal/Jets/FontaineWitt.lean
+--- up43/OAI/NumberTheory/Beal/Jets/FontaineWitt.lean	2026-12-17 09:12:16.028941218 +0000
++++ lean/br/OAI/NumberTheory/Beal/Jets/FontaineWitt.lean	2026-12-17 09:04:07.551248376 +0000
+@@ -1,12 +1,17 @@
+ /-
+ This construction uses Jiedong Jiang's implementation of Fontaine's theta map in Mathlib.
+ -/
++-- Changed for this repository in 2026 from openai/math commit
++-- d8a83e95f2784780115951f4e26343f0de305676 (lean/ directory, Apache-2.0):
++-- proof and import updates for Lean v4.36.0 and Mathlib v4.36.0 only.
++-- Full diff against the upstream file: provenance/oai-port-v4.36.0.patch.
+ module
+ 
+ public import OAI.NumberTheory.Beal.Jets.FontaineBase
+ import Mathlib.RingTheory.Perfectoid.FontaineTheta
+ import Mathlib.RingTheory.WittVector.DiscreteValuationRing
+ import OAI.NumberTheory.Transcendence.Arith.Local.Adic
++import Mathlib.RingTheory.AdicCompletion.Functoriality
+ 
+ noncomputable section
+ set_option autoImplicit false
+Only in lean/br/OAI/NumberTheory/Beal/Jets: LateGhost.lean
+Only in lean/br/OAI/NumberTheory/Beal/Jets: Lower.lean
+Only in lean/br/OAI/NumberTheory/Beal/Jets: Main.lean
+Only in lean/br/OAI/NumberTheory/Beal/Jets: Over.lean
+Only in lean/br/OAI/NumberTheory/Beal/Jets: Peel.lean
+Only in lean/br/OAI/NumberTheory/Beal/Jets: Place.lean
+Only in lean/br/OAI/NumberTheory/Beal/Jets: Prism.lean
+Only in lean/br/OAI/NumberTheory/Beal/Jets: PrismConstruction.lean
+Only in lean/br/OAI/NumberTheory/Beal/Jets: PrismLift.lean
+Only in lean/br/OAI/NumberTheory/Beal/Jets: PrismSeparation.lean
+Only in lean/br/OAI/NumberTheory/Beal/Jets: PrismTensor.lean
+Only in lean/br/OAI/NumberTheory/Beal/Jets: Project.lean
+Only in lean/br/OAI/NumberTheory/Beal/Jets: StageRings.lean
+Only in lean/br/OAI/NumberTheory/Beal/Jets: Tap.lean
+diff -r -u up43/OAI/NumberTheory/Beal/Jets/Valuation.lean lean/br/OAI/NumberTheory/Beal/Jets/Valuation.lean
+--- up43/OAI/NumberTheory/Beal/Jets/Valuation.lean	2026-12-17 09:12:16.117942241 +0000
++++ lean/br/OAI/NumberTheory/Beal/Jets/Valuation.lean	2026-12-17 09:04:07.551248376 +0000
+@@ -1,3 +1,7 @@
++-- Changed for this repository in 2026 from openai/math commit
++-- d8a83e95f2784780115951f4e26343f0de305676 (lean/ directory, Apache-2.0):
++-- proof and import updates for Lean v4.36.0 and Mathlib v4.36.0 only.
++-- Full diff against the upstream file: provenance/oai-port-v4.36.0.patch.
+ module
+ 
+ public import OAI.NumberTheory.Beal.Jets
+@@ -174,7 +178,7 @@
+ 
+ theorem VExact.natCast {n : ℕ} (hn : n ≠ 0) :
+     VExact p (n : PadicAlgCl p) (padicValNat p n) := by
+-  simpa only [map_natCast, Padic.valuation_natCast, Int.cast_natCast] using
++  simpa only [map_natCast, Padic.valuation_natCast, Int.cast_natCast, Nat.padicValNat_def] using
+     VExact.padic (x := (n : ℚ_[p])) (by exact_mod_cast hn)
+ 
+ theorem VExact.intCast {n : ℤ} (hn : n ≠ 0) :
+@@ -188,7 +192,7 @@
+     VExact.padic (x := (n : ℚ_[p])) (by exact_mod_cast hn)
+ 
+ theorem VExact.self : VExact p (p : PadicAlgCl p) 1 := by
+-  simpa only [padicValNat.self hp.out.one_lt, Nat.cast_one] using
++  simpa only [Nat.padicValNat_def, Nat.multiplicity_self hp.out.one_lt, Nat.cast_one] using
+     VExact.natCast (p:=p) hp.out.ne_zero
+ 
+ theorem VExact.prime {q : ℕ} (hq : Nat.Prime q) :
+@@ -196,7 +200,7 @@
+   split
+   next h => subst q; exact VExact.self
+   next h =>
+-    have hv : padicValNat p q = 0 := padicValNat.eq_zero_of_not_dvd
++    have hv : padicValNat p q = 0 := Nat.padicValNat_def ▸ multiplicity_eq_zero_of_not_dvd
+       ((Nat.prime_dvd_prime_iff_eq hp.out hq).not.mpr h)
+     simpa only [hv, Nat.cast_zero] using VExact.natCast (p:=p) hq.ne_zero
+ 
+Only in lean/br/OAI/NumberTheory/Beal/Jets: WittGerm.lean
+Only in lean/br/OAI/NumberTheory/Beal/Jets: WittScale.lean
+Only in lean/br/OAI/NumberTheory/Beal/Jets: WittView.lean
+Only in lean/br/OAI/NumberTheory/Beal: Jets.lean
+Only in lean/br/OAI/NumberTheory/Beal: LocalModel
+Only in lean/br/OAI/NumberTheory/Beal: LocalModel.lean
+Only in lean/br/OAI/NumberTheory/Beal: Mean
+Only in lean/br/OAI/NumberTheory/Beal: NeutralSubstitution
+Only in lean/br/OAI/NumberTheory/Beal: NeutralSubstitution.lean
+Only in lean/br/OAI/NumberTheory/Beal: Numerics
+Only in lean/br/OAI/NumberTheory/Beal: Numerics.lean
+Only in lean/br/OAI/NumberTheory/Beal: Packet
+Only in lean/br/OAI/NumberTheory/Beal: Packet.lean
+Only in lean/br/OAI/NumberTheory/Beal: PowerPrice
+Only in lean/br/OAI/NumberTheory/Beal/PrimeEstimate: Contour.lean
+Only in lean/br/OAI/NumberTheory/Beal/PrimeEstimate: Desmooth.lean
+diff -r -u up43/OAI/NumberTheory/Beal/PrimeEstimate/Disk.lean lean/br/OAI/NumberTheory/Beal/PrimeEstimate/Disk.lean
+--- up43/OAI/NumberTheory/Beal/PrimeEstimate/Disk.lean	2026-12-17 09:12:16.121942287 +0000
++++ lean/br/OAI/NumberTheory/Beal/PrimeEstimate/Disk.lean	2026-12-17 09:04:07.553760187 +0000
+@@ -6,11 +6,16 @@
+ Released under Apache 2.0 license as described in the file LICENSE.
+ Authors: Stefan Kebekus
+ -/
++-- Changed for this repository in 2026 from openai/math commit
++-- d8a83e95f2784780115951f4e26343f0de305676 (lean/ directory, Apache-2.0):
++-- proof and import updates for Lean v4.36.0 and Mathlib v4.36.0 only.
++-- Full diff against the upstream file: provenance/oai-port-v4.36.0.patch.
+ module
+ 
+ public import Mathlib.Analysis.Calculus.LogDeriv
+ public import Mathlib.Analysis.Complex.BorelCaratheodory
+ import Mathlib.Analysis.Complex.HasPrimitives
++import Mathlib.Analysis.Complex.RemovableSingularity
+ 
+ /-! # Local logarithmic derivative bounds
+ 
+Only in lean/br/OAI/NumberTheory/Beal/PrimeEstimate: ErrorTerm.lean
+Only in lean/br/OAI/NumberTheory/Beal/PrimeEstimate: Inversion.lean
+diff -r -u up43/OAI/NumberTheory/Beal/PrimeEstimate/Laplace.lean lean/br/OAI/NumberTheory/Beal/PrimeEstimate/Laplace.lean
+--- up43/OAI/NumberTheory/Beal/PrimeEstimate/Laplace.lean	2026-12-17 09:12:16.126942345 +0000
++++ lean/br/OAI/NumberTheory/Beal/PrimeEstimate/Laplace.lean	2026-12-17 09:04:07.553760187 +0000
+@@ -1,7 +1,12 @@
++-- Changed for this repository in 2026 from openai/math commit
++-- d8a83e95f2784780115951f4e26343f0de305676 (lean/ directory, Apache-2.0):
++-- proof and import updates for Lean v4.36.0 and Mathlib v4.36.0 only.
++-- Full diff against the upstream file: provenance/oai-port-v4.36.0.patch.
+ module
+ 
+ public import Mathlib.NumberTheory.LSeries.SumCoeff
+ import Mathlib.Analysis.Calculus.ParametricIntegral
++import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
+ 
+ /-! # Laplace transforms used for PNT
+ 
+Only in lean/br/OAI/NumberTheory/Beal/PrimeEstimate: Main.lean
+diff -r -u up43/OAI/NumberTheory/Beal/PrimeEstimate/Right.lean lean/br/OAI/NumberTheory/Beal/PrimeEstimate/Right.lean
+--- up43/OAI/NumberTheory/Beal/PrimeEstimate/Right.lean	2026-12-17 09:12:16.131942404 +0000
++++ lean/br/OAI/NumberTheory/Beal/PrimeEstimate/Right.lean	2026-12-17 09:04:07.553760187 +0000
+@@ -1,9 +1,14 @@
++-- Changed for this repository in 2026 from openai/math commit
++-- d8a83e95f2784780115951f4e26343f0de305676 (lean/ directory, Apache-2.0):
++-- proof and import updates for Lean v4.36.0 and Mathlib v4.36.0 only.
++-- Full diff against the upstream file: provenance/oai-port-v4.36.0.patch.
+ module
+ 
+ public import OAI.NumberTheory.Beal.PrimeEstimate.Laplace
+ public import Mathlib.Analysis.Calculus.LogDeriv
+ public import Mathlib.NumberTheory.LSeries.Dirichlet
+ public import Mathlib.NumberTheory.Chebyshev
++import Mathlib.MeasureTheory.Function.Floor
+ 
+ /-! # Right half-plane ingredients for the zero-free strip -/
+ 
+Only in lean/br/OAI/NumberTheory/Beal/PrimeEstimate: Strip.lean
+Only in lean/br/OAI/NumberTheory/Beal: PrimitiveSum.lean
+Only in lean/br/OAI/NumberTheory/Beal: ProbeCalculus
+Only in lean/br/OAI/NumberTheory/Beal/Profile: Band.lean
+Only in lean/br/OAI/NumberTheory/Beal/Profile: Covers.lean
+Only in lean/br/OAI/NumberTheory/Beal/Profile: Definitions.lean
+Only in lean/br/OAI/NumberTheory/Beal/Profile: Energy.lean
+Only in lean/br/OAI/NumberTheory/Beal/Profile: Existence.lean
+Only in lean/br/OAI/NumberTheory/Beal/Profile: Hinge.lean
+Only in lean/br/OAI/NumberTheory/Beal/Profile: Laws.lean
+Only in lean/br/OAI/NumberTheory/Beal/Profile: LogHaar.lean
+Only in lean/br/OAI/NumberTheory/Beal/Profile: ProductBinary.lean
+Only in lean/br/OAI/NumberTheory/Beal/Profile: ProductFrobenius.lean
+Only in lean/br/OAI/NumberTheory/Beal/Profile: ProductLocalize.lean
+Only in lean/br/OAI/NumberTheory/Beal/Profile: ProductSeparation.lean
+Only in lean/br/OAI/NumberTheory/Beal/Profile: ProductTransfer.lean
+Only in lean/br/OAI/NumberTheory/Beal/Profile: ProductUnary.lean
+Only in lean/br/OAI/NumberTheory/Beal/Profile: Radial.lean
+Only in lean/br/OAI/NumberTheory/Beal/Profile: Raster.lean
+Only in lean/br/OAI/NumberTheory/Beal/Profile: RasterBasic.lean
+Only in lean/br/OAI/NumberTheory/Beal/Profile: RasterComplete.lean
+Only in lean/br/OAI/NumberTheory/Beal/Profile: RasterDensity.lean
+Only in lean/br/OAI/NumberTheory/Beal/Profile: RasterExpression.lean
+diff -r -u up43/OAI/NumberTheory/Beal/Profile/RasterInterpolation.lean lean/br/OAI/NumberTheory/Beal/Profile/RasterInterpolation.lean
+--- up43/OAI/NumberTheory/Beal/Profile/RasterInterpolation.lean	2026-12-17 09:12:16.148942601 +0000
++++ lean/br/OAI/NumberTheory/Beal/Profile/RasterInterpolation.lean	2026-12-17 09:04:07.556713464 +0000
+@@ -1,3 +1,7 @@
++-- Changed for this repository in 2026 from openai/math commit
++-- d8a83e95f2784780115951f4e26343f0de305676 (lean/ directory, Apache-2.0):
++-- proof and import updates for Lean v4.36.0 and Mathlib v4.36.0 only.
++-- Full diff against the upstream file: provenance/oai-port-v4.36.0.patch.
+ module
+ public import OAI.NumberTheory.Beal.Profile.RasterLaws
+ 
+@@ -34,8 +38,9 @@
+       (h₀ : ∀ r, 0 < r → j r ≤ f r + t * d)
+       (h₁ : ∀ r, 0 < r → j r ≤ g r + (t - 1) * d) :
+       p (L.layer D S n j) := by
+-    have e : (0 : Plane) = (1 - t) • up (-(t * d)) + t • up (-((t - 1) * d)) := by
+-      rw [← up_mul, ← up_mul, ← up_add, show (1 - t) * (-(t * d)) + t * (-((t - 1) * d)) = 0 by ring, up_zero]
++    have e : (0 : Plane) = (1 - t) • Cone.up (-(t * d)) + t • Cone.up (-((t - 1) * d)) := by
++      rw [← Cone.up_mul, ← Cone.up_mul, ← Cone.up_add,
++        show (1 - t) * (-(t * d)) + t * (-((t - 1) * d)) = 0 by ring, Cone.up_zero]
+     have h := Read.interp_read_shift hx (L.layer D S n j) e
+     rw [Probe.shift_zero, layer_shift hj, layer_shift hj] at h
+     exact h.mono
+Only in lean/br/OAI/NumberTheory/Beal/Profile: RasterInverse.lean
+Only in lean/br/OAI/NumberTheory/Beal/Profile: RasterLaws.lean
+Only in lean/br/OAI/NumberTheory/Beal/Profile: Rules.lean
+Only in lean/br/OAI/NumberTheory/Beal/Profile: Saturation.lean
+Only in lean/br/OAI/NumberTheory/Beal/Profile: Shape.lean
+Only in lean/br/OAI/NumberTheory/Beal/Profile: ZoomApply.lean
+Only in lean/br/OAI/NumberTheory/Beal/Profile: ZoomBasic.lean
+Only in lean/br/OAI/NumberTheory/Beal/Profile: ZoomSaturation.lean
+Only in lean/br/OAI/NumberTheory/Beal/Profile: ZoomScale.lean
+Only in lean/br/OAI/NumberTheory/Beal: Rate
+Only in lean/br/OAI/NumberTheory/Beal: Rate.lean
+Only in lean/br/OAI/NumberTheory/Beal: Residue
+Only in lean/br/OAI/NumberTheory/Beal: Residue.lean
+Only in lean/br/OAI/NumberTheory/Beal: ScaledModel
+Only in lean/br/OAI/NumberTheory/Beal: ScaledModel.lean
+Only in lean/br/OAI/NumberTheory/Beal: SectorTap
+Only in lean/br/OAI/NumberTheory/Beal: SectorTap.lean
+Only in lean/br/OAI/NumberTheory/Beal/Segre: Bonus.lean
+Only in lean/br/OAI/NumberTheory/Beal/Segre: Coefficients.lean
+Only in lean/br/OAI/NumberTheory/Beal/Segre: Comparison.lean
+Only in lean/br/OAI/NumberTheory/Beal/Segre: Content.lean
+diff -r -u up43/OAI/NumberTheory/Beal/Segre/Grid.lean lean/br/OAI/NumberTheory/Beal/Segre/Grid.lean
+--- up43/OAI/NumberTheory/Beal/Segre/Grid.lean	2026-12-17 09:12:16.152942648 +0000
++++ lean/br/OAI/NumberTheory/Beal/Segre/Grid.lean	2026-12-17 09:04:07.559215215 +0000
+@@ -1,3 +1,7 @@
++-- Changed for this repository in 2026 from openai/math commit
++-- d8a83e95f2784780115951f4e26343f0de305676 (lean/ directory, Apache-2.0):
++-- proof and import updates for Lean v4.36.0 and Mathlib v4.36.0 only.
++-- Full diff against the upstream file: provenance/oai-port-v4.36.0.patch.
+ module
+ 
+ public import OAI.NumberTheory.Beal.Segre.Mesh
+@@ -231,7 +235,7 @@
+     have := D.pos
+     have := D.hi_pos
+     unfold f
+-    fun_prop (disch := simp; positivity)
++    fun_prop (disch := simp only [mul_zero, sub_zero, add_zero]; positivity)
+   have h0 : f 0 = D.len * t := by simp [f, Band.len, div_div_div_cancel_right₀ (show (2:ℝ) ≠ 0 by norm_num)]
+   obtain ⟨d,hd,h⟩ := ((eventually_small g D).and
+     (hf.continuousWithinAt.eventually (lt_mem_nhds (hb.trans_eq h0.symm)))).exists
+Only in lean/br/OAI/NumberTheory/Beal/Segre: Labels.lean
+Only in lean/br/OAI/NumberTheory/Beal/Segre: Laws.lean
+Only in lean/br/OAI/NumberTheory/Beal/Segre: Mesh.lean
+Only in lean/br/OAI/NumberTheory/Beal/Segre: Period.lean
+Only in lean/br/OAI/NumberTheory/Beal/Segre: Read.lean
+Only in lean/br/OAI/NumberTheory/Beal/Segre: Roof.lean
+Only in lean/br/OAI/NumberTheory/Beal/Segre: Thermal.lean
+Only in lean/br/OAI/NumberTheory/Beal/Segre: Trial.lean
+Only in lean/br/OAI/NumberTheory/Beal/Segre: Twin.lean
+Only in lean/br/OAI/NumberTheory/Beal: Segre.lean
+Only in lean/br/OAI/NumberTheory/Beal: Sensor
+Only in lean/br/OAI/NumberTheory/Beal: Spectral
+Only in lean/br/OAI/NumberTheory/Beal: Spectral.lean
+Only in lean/br/OAI/NumberTheory/Beal: SpectralBound
+Only in lean/br/OAI/NumberTheory/Beal: Weighted.lean
+Only in lean/br/OAI/NumberTheory/Beal: WeightedSum.lean
+Only in lean/br/OAI/NumberTheory/Beal/Width: Algebra.lean
+Only in lean/br/OAI/NumberTheory/Beal/Width: Core.lean
+Only in lean/br/OAI/NumberTheory/Beal/Width: Cross.lean
+Only in lean/br/OAI/NumberTheory/Beal/Width: Gradient.lean
+Only in lean/br/OAI/NumberTheory/Beal/Width: Laws.lean
+Only in lean/br/OAI/NumberTheory/Beal/Width: Low.lean
+Only in lean/br/OAI/NumberTheory/Beal/Width: Prefixes.lean
+Only in lean/br/OAI/NumberTheory/Beal/Width: Pure.lean
+Only in lean/br/OAI/NumberTheory/Beal/Width: Reduction.lean
+Only in lean/br/OAI/NumberTheory/Beal/Width: Result.lean
+Only in lean/br/OAI/NumberTheory/Beal/Width: Setup.lean
+diff -r -u up43/OAI/NumberTheory/Beal/Width/Shape.lean lean/br/OAI/NumberTheory/Beal/Width/Shape.lean
+--- up43/OAI/NumberTheory/Beal/Width/Shape.lean	2026-12-17 09:12:16.219943414 +0000
++++ lean/br/OAI/NumberTheory/Beal/Width/Shape.lean	2026-12-17 09:04:07.561741617 +0000
+@@ -1,3 +1,7 @@
++-- Changed for this repository in 2026 from openai/math commit
++-- d8a83e95f2784780115951f4e26343f0de305676 (lean/ directory, Apache-2.0):
++-- proof and import updates for Lean v4.36.0 and Mathlib v4.36.0 only.
++-- Full diff against the upstream file: provenance/oai-port-v4.36.0.patch.
+ module
+ public import Mathlib.LinearAlgebra.FreeModule.IdealQuotient
+ public import OAI.NumberTheory.Beal.Width.Sphere
+@@ -145,7 +149,7 @@
+   @Fintype.ofFinite _ (Ideal.finiteQuotientOfFreeOfNeBot _ v.ne_bot)
+ 
+ theorem card : Fintype.card (Res v) = Ideal.absNorm v.asIdeal :=
+-  (Nat.card_eq_fintype_card (α := Res v)).symm
++  (Nat.card_eq_fintype_card (α := Res v)).symm.trans (Ideal.absNorm_eq_natCard _).symm
+ 
+ def red : 𝓞 K →+* Res v := Ideal.Quotient.mk v.asIdeal
+ 
+diff -r -u up43/OAI/NumberTheory/Beal/Width/Sphere.lean lean/br/OAI/NumberTheory/Beal/Width/Sphere.lean
+--- up43/OAI/NumberTheory/Beal/Width/Sphere.lean	2026-12-17 09:12:16.228943519 +0000
++++ lean/br/OAI/NumberTheory/Beal/Width/Sphere.lean	2026-12-17 09:04:07.561741617 +0000
+@@ -1,6 +1,10 @@
+ /-
+ The lattice point estimate uses Mathlib's tendsto_card_div_pow_atTop_volume'.
+ -/
++-- Changed for this repository in 2026 from openai/math commit
++-- d8a83e95f2784780115951f4e26343f0de305676 (lean/ directory, Apache-2.0):
++-- proof and import updates for Lean v4.36.0 and Mathlib v4.36.0 only.
++-- Full diff against the upstream file: provenance/oai-port-v4.36.0.patch.
+ module
+ public import Mathlib.NumberTheory.NumberField.InfinitePlace.Embeddings
+ public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
+@@ -151,7 +155,7 @@
+     Complex.ofRealHom.mapMatrix ((Rmat K)ᵀ * Rmat K) =
+       (basisMatrix K)ᵀᴴ * (basisMatrix K)ᵀ := by
+   ext1 i j
+-  simp only [RingHom.mapMatrix_apply, map_apply, Complex.ofRealHom_eq_coe, mul_apply,
++  simp only [RingHom.mapMatrix_apply, map_apply, Complex.ofRealHom_eq_coe, Matrix.mul_apply,
+     conjTranspose_apply, transpose_apply, basis_apply]
+   exact sum_fold K (base K i) (base K j)
+ 
+Only in lean/br/OAI/NumberTheory/Beal/Width: Step.lean
+Only in lean/br/OAI/NumberTheory/Beal: WindowPrice
+Only in lean/br/OAI/NumberTheory/Beal: WindowProtocol
+Only in lean/br/OAI/NumberTheory/ExtendedRiemannHypothesis/Price: Arch.lean
+Only in lean/br/OAI/NumberTheory/ExtendedRiemannHypothesis/Price: Basic.lean
+Only in lean/br/OAI/NumberTheory/ExtendedRiemannHypothesis/Price: BlockRestrictions.lean
+Only in lean/br/OAI/NumberTheory/ExtendedRiemannHypothesis/Price: Defs.lean
+Only in lean/br/OAI/NumberTheory/ExtendedRiemannHypothesis/Price: Descent.lean
+Only in lean/br/OAI/NumberTheory/ExtendedRiemannHypothesis/Price: Direct.lean
+diff -r -u up43/OAI/NumberTheory/ExtendedRiemannHypothesis/Price/Envelope/Admissible.lean lean/br/OAI/NumberTheory/ExtendedRiemannHypothesis/Price/Envelope/Admissible.lean
+--- up43/OAI/NumberTheory/ExtendedRiemannHypothesis/Price/Envelope/Admissible.lean	2026-12-17 09:12:16.234943588 +0000
++++ lean/br/OAI/NumberTheory/ExtendedRiemannHypothesis/Price/Envelope/Admissible.lean	2026-12-17 09:04:07.563413388 +0000
+@@ -1,3 +1,7 @@
++-- Changed for this repository in 2026 from openai/math commit
++-- d8a83e95f2784780115951f4e26343f0de305676 (lean/ directory, Apache-2.0):
++-- proof and import updates for Lean v4.36.0 and Mathlib v4.36.0 only.
++-- Full diff against the upstream file: provenance/oai-port-v4.36.0.patch.
+ module
+ 
+ public import OAI.NumberTheory.ExtendedRiemannHypothesis.Price.Direct
+@@ -43,8 +47,9 @@
+ abbrev Points (v : AbsoluteValue K ℝ) := {p : FlexPrice Plane v // Admissible H p}
+ 
+ instance : CompactSpace (Points H v) := by
+-  refine isCompact_iff_compactSpace.mp <| FlexPrice.isCompact_of_bddAbove ?_
+-    (fun L T => ⟨_, fun p hp => hp.1 L T⟩)
++  refine isCompact_iff_compactSpace.mp <|
++    FlexPrice.isCompact_of_bddAbove (C := {p | Admissible H p}) ?_
++    (fun L T => ⟨_, fun p (hp : Admissible H p) => hp.1 L T⟩)
+   change IsClosed {p : FlexPrice Plane v | Admissible H p}
+   simp only [Admissible, BelowCost, FlexPrice.Fold, Set.ofPred_and, Set.ofPred_forall]
+   refine IsClosed.inter ?_ (isClosed_iInter fun s => isClosed_iInter fun hs => ?_)
+Only in lean/br/OAI/NumberTheory/ExtendedRiemannHypothesis/Price/Envelope: Close.lean
+Only in lean/br/OAI/NumberTheory/ExtendedRiemannHypothesis/Price/Envelope: Cost.lean
+Only in lean/br/OAI/NumberTheory/ExtendedRiemannHypothesis/Price/Envelope: Extract.lean
+Only in lean/br/OAI/NumberTheory/ExtendedRiemannHypothesis/Price/Envelope: Hull.lean
+Only in lean/br/OAI/NumberTheory/ExtendedRiemannHypothesis/Price/Envelope: Minorant.lean
+Only in lean/br/OAI/NumberTheory/ExtendedRiemannHypothesis/Price/Envelope: Relay.lean
+Only in lean/br/OAI/NumberTheory/ExtendedRiemannHypothesis/Price/Envelope: Score.lean
+Only in lean/br/OAI/NumberTheory/ExtendedRiemannHypothesis/Price/Envelope: Wire.lean
+Only in lean/br/OAI/NumberTheory/ExtendedRiemannHypothesis/Price: FlexTopology.lean
+Only in lean/br/OAI/NumberTheory/ExtendedRiemannHypothesis/Price: Global.lean
+Only in lean/br/OAI/NumberTheory/ExtendedRiemannHypothesis/Price: Height
+Only in lean/br/OAI/NumberTheory/ExtendedRiemannHypothesis/Price: HeightProfile.lean
+Only in lean/br/OAI/NumberTheory/ExtendedRiemannHypothesis/Price: IRes.lean
+Only in lean/br/OAI/NumberTheory/ExtendedRiemannHypothesis/Price: IResAPI.lean
+Only in lean/br/OAI/NumberTheory/ExtendedRiemannHypothesis/Price: Joint
+Only in lean/br/OAI/NumberTheory/ExtendedRiemannHypothesis/Price: Limit.lean
+Only in lean/br/OAI/NumberTheory/ExtendedRiemannHypothesis/Price: Movement.lean
+Only in lean/br/OAI/NumberTheory/ExtendedRiemannHypothesis/Price: ProductFormula.lean
+Only in lean/br/OAI/NumberTheory/ExtendedRiemannHypothesis/Price: Restrict.lean
+Only in lean/br/OAI/NumberTheory/ExtendedRiemannHypothesis/Price: Sampling.lean
+Only in lean/br/OAI/NumberTheory/ExtendedRiemannHypothesis/Price: Soft.lean
+Only in lean/br/OAI/NumberTheory/ExtendedRiemannHypothesis/Price: Sum.lean
+Only in lean/br/OAI/NumberTheory/ExtendedRiemannHypothesis/Price: TensorHeight.lean
+Only in lean/br/OAI/NumberTheory/ExtendedRiemannHypothesis/Price: View
+Only in lean/br/OAI/NumberTheory/Transcendence: AffineSol.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Arith: Adelic
+Only in lean/br/OAI/NumberTheory/Transcendence/Arith: Galois.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Arith/Gauge: Basic.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Arith/Gauge: Defs.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Arith/Gauge: Det.lean
+diff -r -u up43/OAI/NumberTheory/Transcendence/Arith/Gauge/Exact.lean lean/br/OAI/NumberTheory/Transcendence/Arith/Gauge/Exact.lean
+--- up43/OAI/NumberTheory/Transcendence/Arith/Gauge/Exact.lean	2026-12-17 09:12:16.239943646 +0000
++++ lean/br/OAI/NumberTheory/Transcendence/Arith/Gauge/Exact.lean	2026-12-17 09:04:07.565579765 +0000
+@@ -1,3 +1,7 @@
++-- Changed for this repository in 2026 from openai/math commit
++-- d8a83e95f2784780115951f4e26343f0de305676 (lean/ directory, Apache-2.0):
++-- proof and import updates for Lean v4.36.0 and Mathlib v4.36.0 only.
++-- Full diff against the upstream file: provenance/oai-port-v4.36.0.patch.
+ module
+ 
+ public import OAI.NumberTheory.Transcendence.Arith.Gauge.Det
+@@ -344,7 +348,7 @@
+     (N : ℕ) (hN : finrank K V ≤ N) :
+     -(finrank K V * (mean E + log N)) ≤ cost g := by
+   induction n : finrank K V using Nat.strong_induction_on generalizing V with
+-  | h n' ih =>
++  | ind n' ih =>
+     cases subsingleton_or_nontrivial V
+     · simp [cost_subsingleton, ← n, Module.finrank_zero_of_subsingleton]
+     obtain ⟨S,hS,hd⟩ := d.exists_line
+diff -r -u up43/OAI/NumberTheory/Transcendence/Arith/Gauge/Minkowski.lean lean/br/OAI/NumberTheory/Transcendence/Arith/Gauge/Minkowski.lean
+--- up43/OAI/NumberTheory/Transcendence/Arith/Gauge/Minkowski.lean	2026-12-17 09:12:16.245943716 +0000
++++ lean/br/OAI/NumberTheory/Transcendence/Arith/Gauge/Minkowski.lean	2026-12-17 09:04:07.565579765 +0000
+@@ -1,3 +1,7 @@
++-- Changed for this repository in 2026 from openai/math commit
++-- d8a83e95f2784780115951f4e26343f0de305676 (lean/ directory, Apache-2.0):
++-- proof and import updates for Lean v4.36.0 and Mathlib v4.36.0 only.
++-- Full diff against the upstream file: provenance/oai-port-v4.36.0.patch.
+ module
+ 
+ public import OAI.NumberTheory.Transcendence.Arith.Gauge.NFLaws
+@@ -522,7 +526,7 @@
+       finrank K V * (t - baseLoss E - log N) - cost g ≤
+         logCount g (t + log (finrank K V + 1)) := by
+   induction hr : finrank K V using Nat.strong_induction_on generalizing V with
+-  | h n ih =>
++  | ind n ih =>
+     cases subsingleton_or_nontrivial V
+     · refine Eventually.of_forall fun t => ?_
+       rw [cost_subsingleton, ← hr, Module.finrank_zero_of_subsingleton,
+Only in lean/br/OAI/NumberTheory/Transcendence/Arith/Gauge: NF.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Arith/Gauge: NFLaws.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Arith/Gauge: Operations.lean
+diff -r -u up43/OAI/NumberTheory/Transcendence/Arith/Geometry/Count.lean lean/br/OAI/NumberTheory/Transcendence/Arith/Geometry/Count.lean
+--- up43/OAI/NumberTheory/Transcendence/Arith/Geometry/Count.lean	2026-12-17 09:12:16.251943786 +0000
++++ lean/br/OAI/NumberTheory/Transcendence/Arith/Geometry/Count.lean	2026-12-17 09:04:07.565579765 +0000
+@@ -1,3 +1,7 @@
++-- Changed for this repository in 2026 from openai/math commit
++-- d8a83e95f2784780115951f4e26343f0de305676 (lean/ directory, Apache-2.0):
++-- proof and import updates for Lean v4.36.0 and Mathlib v4.36.0 only.
++-- Full diff against the upstream file: provenance/oai-port-v4.36.0.patch.
+ module
+ 
+ public import OAI.NumberTheory.Transcendence.Arith.Geometry.Lattice
+@@ -698,7 +702,7 @@
+   have hu := b.isUnit_det c
+   rw [Basis.det_apply, ← isUnit_iff_isUnit_det] at hu
+   refine ⟨hu.unit, fun i j => ?_⟩
+-  rw [Units.val_mul, mul_apply]
++  rw [Units.val_mul, Matrix.mul_apply]
+   simp only [GeneralLinearGroup.map_apply, IsUnit.unit_spec, Basis.toMatrix_apply]
+   exact (mul_repr b g hb (c j) i).symm
+ 
+diff -r -u up43/OAI/NumberTheory/Transcendence/Arith/Geometry/Lattice.lean lean/br/OAI/NumberTheory/Transcendence/Arith/Geometry/Lattice.lean
+--- up43/OAI/NumberTheory/Transcendence/Arith/Geometry/Lattice.lean	2026-12-17 09:12:16.319944575 +0000
++++ lean/br/OAI/NumberTheory/Transcendence/Arith/Geometry/Lattice.lean	2026-12-17 09:04:07.566206152 +0000
+@@ -1,3 +1,7 @@
++-- Changed for this repository in 2026 from openai/math commit
++-- d8a83e95f2784780115951f4e26343f0de305676 (lean/ directory, Apache-2.0):
++-- proof and import updates for Lean v4.36.0 and Mathlib v4.36.0 only.
++-- Full diff against the upstream file: provenance/oai-port-v4.36.0.patch.
+ module
+ 
+ public import OAI.NumberTheory.Transcendence.Arith.Geometry.MinimaBasic
+@@ -41,7 +45,7 @@
+   span := IsZLattice.span_top
+   finite t := ((finite_inter_discrete L
+     (Metric.isBounded_closedBall (x := (0 : E)) (r := t))).subset
+-      (fun x h => ⟨by simpa using h.2, h.1⟩)).image _
++      (fun x (h : x ∈ {x ∈ (L : Set E) | ‖x‖ ≤ t}) => ⟨by simpa using h.2, h.1⟩)).image _
+ 
+ lemma latticeMin_pos {i : ℕ} (hi : i < finrank ℝ E) : 0 < latticeMin L i := by
+   obtain ⟨x, _, hx, he⟩ := (discreteCost_lattice L).exists_eq hi
+Only in lean/br/OAI/NumberTheory/Transcendence/Arith/Geometry: Mahler.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Arith/Geometry: Minima.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Arith/Geometry: MinimaBasic.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Arith/Geometry: Transfer.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Arith/Geometry: Transference.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Arith/Local: Action.lean
+diff -r -u up43/OAI/NumberTheory/Transcendence/Arith/Local/Adic.lean lean/br/OAI/NumberTheory/Transcendence/Arith/Local/Adic.lean
+--- up43/OAI/NumberTheory/Transcendence/Arith/Local/Adic.lean	2026-12-17 09:12:16.325944643 +0000
++++ lean/br/OAI/NumberTheory/Transcendence/Arith/Local/Adic.lean	2026-12-17 09:04:07.566549517 +0000
+@@ -1,3 +1,7 @@
++-- Changed for this repository in 2026 from openai/math commit
++-- d8a83e95f2784780115951f4e26343f0de305676 (lean/ directory, Apache-2.0):
++-- proof and import updates for Lean v4.36.0 and Mathlib v4.36.0 only.
++-- Full diff against the upstream file: provenance/oai-port-v4.36.0.patch.
+ module
+ 
+ public import OAI.NumberTheory.Transcendence.Arith.Local.Basic
+@@ -91,11 +95,12 @@
+ 
+ theorem henselianRing (hI : I ≠ ⊤) : HenselianRing (integers K) I := by
+   have him := le_maximalIdeal hI
+-  have hj : I ≤ Ideal.jacobson ⊥ := him.trans (jacobson_eq_maximalIdeal _ bot_ne_top).ge
++  have hj : I ≤ Ring.jacobson (integers K) :=
++    him.trans ((jacobson_eq_maximalIdeal _ bot_ne_top).ge.trans Ideal.jacobson_bot.le)
+   refine ⟨hj, fun f hf a ha hu => ?_⟩
+   have : IsAdicComplete (Ideal.span {f.eval a}) (integers K) :=
+     isAdicComplete_span (mem_maximalIdeal_iff_norm.mp (him ha))
+-  have hl := isLocalHom_of_le_jacobson_bot I hj
++  have hl := isLocalHom_of_le_jacobson hj
+   obtain ⟨x, hx, hx'⟩ := HenselianRing.is_henselian f hf a
+     (Ideal.mem_span_singleton_self _) ((IsUnit.of_map (Ideal.Quotient.mk I) _ hu).map _)
+   exact ⟨x, hx, ((Ideal.span_singleton_le_iff_mem ..).mpr ha) hx'⟩
+diff -r -u up43/OAI/NumberTheory/Transcendence/Arith/Local/Basic.lean lean/br/OAI/NumberTheory/Transcendence/Arith/Local/Basic.lean
+--- up43/OAI/NumberTheory/Transcendence/Arith/Local/Basic.lean	2026-12-17 09:12:16.330944700 +0000
++++ lean/br/OAI/NumberTheory/Transcendence/Arith/Local/Basic.lean	2026-12-17 09:04:07.566549517 +0000
+@@ -1,3 +1,7 @@
++-- Changed for this repository in 2026 from openai/math commit
++-- d8a83e95f2784780115951f4e26343f0de305676 (lean/ directory, Apache-2.0):
++-- proof and import updates for Lean v4.36.0 and Mathlib v4.36.0 only.
++-- Full diff against the upstream file: provenance/oai-port-v4.36.0.patch.
+ module
+ 
+ public import Mathlib.NumberTheory.Padics.Complex
+@@ -412,7 +416,8 @@
+ 
+ /-- For comparison with Mathlib's valuation normalization. -/
+ theorem cp_norm_eq_valuation (x : ℂ_[p]) : ‖x‖ = ((Valued.v x : NNReal) : ℝ) := by
+-  rw [PadicComplex.norm_eq_norm, Valuation.norm_def, PadicComplex.RankOne.hom_eq_embedding,
++  rw [PadicComplex.norm_eq_norm]
++  simp only [Valuation.norm_def, PadicComplex.RankOne.hom_eq_embedding,
+     Valuation.embedding_restrict]
+ 
+ /-- Comparison with Mathlib's ring of integers (`𝓞_ℂ_[p]`). -/
+Only in lean/br/OAI/NumberTheory/Transcendence/Arith/Place: Approx.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Arith/Place: Below.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Arith/Place: Budget.lean
+diff -r -u up43/OAI/NumberTheory/Transcendence/Arith/Place/Defs.lean lean/br/OAI/NumberTheory/Transcendence/Arith/Place/Defs.lean
+--- up43/OAI/NumberTheory/Transcendence/Arith/Place/Defs.lean	2026-12-17 09:12:16.335944757 +0000
++++ lean/br/OAI/NumberTheory/Transcendence/Arith/Place/Defs.lean	2026-12-17 09:04:07.566816770 +0000
+@@ -1,3 +1,7 @@
++-- Changed for this repository in 2026 from openai/math commit
++-- d8a83e95f2784780115951f4e26343f0de305676 (lean/ directory, Apache-2.0):
++-- proof and import updates for Lean v4.36.0 and Mathlib v4.36.0 only.
++-- Full diff against the upstream file: provenance/oai-port-v4.36.0.patch.
+ module
+ 
+ public import Mathlib.Topology.Algebra.Group.Units
+@@ -83,11 +87,11 @@
+ def deg : ℕ := v.e * v.f
+ 
+ lemma e_pos : 0 < v.e := by
+-  let : AddMonoid.FG (𝓞 K) := AddMonoid.fg_of_addGroup_fg
++  let : AddMonoid.FG (𝓞 K) := AddGroup.fg_iff_addMonoid_fg.mp inferInstance
+   exact Ideal.ramificationIdx_pos ..
+ 
+ lemma f_pos : 0 < v.f := by
+-  let : AddMonoid.FG (𝓞 K) := AddMonoid.fg_of_addGroup_fg
++  let : AddMonoid.FG (𝓞 K) := AddGroup.fg_iff_addMonoid_fg.mp inferInstance
+   exact Ideal.inertiaDeg_pos ..
+ 
+ lemma deg_pos : 0 < v.deg := Nat.mul_pos v.e_pos v.f_pos
+@@ -312,17 +316,22 @@
+     v.completionEquiv.surjective).mpr inferInstance
+ 
+ @[simp] lemma norm_algebraMap (x : K) :
+-    ‖algebraMap K v.Completion x‖ = v.abv x :=
+-  UniformSpace.Completion.norm_coe (WithAbs.toAbs v.abv x)
++    ‖algebraMap K v.Completion x‖ = v.abv x := by
++  change ‖algebraMap K v.abv.Completion x‖ = v.abv x
++  rw [AbsoluteValue.Completion.algebraMap_def, AbsoluteValue.Completion.norm_coe]
++  rfl
+ 
+ lemma denseRange_algebraMap : DenseRange (algebraMap K v.Completion) := by
+   let e : v.abv.Completion ≃ᵢ v.Completion :=
+     ⟨v.completionEquiv.symm.toEquiv, Isometry.of_dist_eq fun _ _ => rfl⟩
+-  have h := e.surjective.denseRange.comp UniformSpace.Completion.denseRange_coe e.continuous
++  have h := e.surjective.denseRange.comp (AbsoluteValue.Completion.denseRange_coe v.abv) e.continuous
+   intro x
+   apply closure_mono _ (h x)
+   rintro _ ⟨y, rfl⟩
+-  exact ⟨y.ofAbs, rfl⟩
++  refine ⟨y.ofAbs, ?_⟩
++  change e (algebraMap K v.abv.Completion y.ofAbs) = e y
++  rw [AbsoluteValue.Completion.algebraMap_def]
++  rfl
+ 
+ instance : NontriviallyNormedField v.Completion :=
+   ⟨by
+@@ -356,16 +365,21 @@
+ 
+ /-- Extend a norm-preserving embedding to completion. -/
+ def extend : v.Completion →+* F :=
+-  (UniformSpace.Completion.extensionHom (f.comp (WithAbs.equiv v.abv).toRingHom)
+-    (v.isometry_comp_withAbs f hf).continuous).comp v.completionEquiv.toRingHom
++  ((UniformSpace.Completion.extensionHom (f.comp (WithAbs.equiv v.abv).toRingHom)
++    (v.isometry_comp_withAbs f hf).continuous).comp AbsoluteValue.Completion.toCompletion).comp
++    v.completionEquiv.toRingHom
+ 
+ lemma extend_isometry : Isometry (v.extend f hf) :=
+-  (v.isometry_comp_withAbs f hf).completion_extension.comp v.completionEquiv_isometry
++  ((v.isometry_comp_withAbs f hf).completion_extension.comp
++    (AbsoluteValue.Completion.isometry_toCompletion v.abv)).comp v.completionEquiv_isometry
+ 
+ @[simp] lemma extend_apply (x : K) :
+-    v.extend f hf (algebraMap K v.Completion x) = f x :=
+-  UniformSpace.Completion.extensionHom_coe (f.comp (WithAbs.equiv v.abv).toRingHom)
+-    (v.isometry_comp_withAbs f hf).continuous (WithAbs.toAbs v.abv x)
++    v.extend f hf (algebraMap K v.Completion x) = f x := by
++  change UniformSpace.Completion.extensionHom _ (v.isometry_comp_withAbs f hf).continuous
++    (AbsoluteValue.Completion.toCompletion (algebraMap K v.abv.Completion x)) = f x
++  rw [AbsoluteValue.Completion.algebraMap_def, AbsoluteValue.Completion.toCompletion_coe]
++  exact UniformSpace.Completion.extensionHom_coe (f.comp (WithAbs.equiv v.abv).toRingHom)
++    (v.isometry_comp_withAbs f hf).continuous _
+ 
+ @[simp] lemma norm_extend (x : v.Completion) :
+     ‖v.extend f hf x‖ = ‖x‖ := by
+Only in lean/br/OAI/NumberTheory/Transcendence/Arith/Place: FixedEmbedding.lean
+diff -r -u up43/OAI/NumberTheory/Transcendence/Arith/Place/Infinity.lean lean/br/OAI/NumberTheory/Transcendence/Arith/Place/Infinity.lean
+--- up43/OAI/NumberTheory/Transcendence/Arith/Place/Infinity.lean	2026-12-17 09:12:16.341944826 +0000
++++ lean/br/OAI/NumberTheory/Transcendence/Arith/Place/Infinity.lean	2026-12-17 09:04:07.566816770 +0000
+@@ -1,3 +1,7 @@
++-- Changed for this repository in 2026 from openai/math commit
++-- d8a83e95f2784780115951f4e26343f0de305676 (lean/ directory, Apache-2.0):
++-- proof and import updates for Lean v4.36.0 and Mathlib v4.36.0 only.
++-- Full diff against the upstream file: provenance/oai-port-v4.36.0.patch.
+ module
+ 
+ public import OAI.NumberTheory.Transcendence.Arith.Place.Defs
+@@ -43,8 +47,10 @@
+   (InfinitePlace.Completion.isometry_extensionEmbedding v).comp (isometry_equivMathlib v)
+ 
+ @[simp] lemma embedding_algebraMap (x : K) :
+-    embedding v (algebraMap K (Place.inf v).Completion x) = v.embedding x :=
+-  InfinitePlace.Completion.extensionEmbedding_coe v (WithAbs.toAbs v.val x)
++    embedding v (algebraMap K (Place.inf v).Completion x) = v.embedding x := by
++  change InfinitePlace.Completion.extensionEmbedding v (algebraMap K v.1.Completion x) = _
++  rw [AbsoluteValue.Completion.algebraMap_def]
++  exact InfinitePlace.Completion.extensionEmbedding_coe v (WithAbs.toAbs v.val x)
+ 
+ @[simp] lemma norm_embedding (x) : ‖embedding v x‖ = ‖x‖ :=
+   (isometry_embedding v).norm_map_of_map_zero (map_zero _) x
+Only in lean/br/OAI/NumberTheory/Transcendence/Arith/Place: Padic.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Arith/Place: Product.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Arith/Place: Relative.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Arith/Place: RelativeLemmas.lean
+diff -r -u up43/OAI/NumberTheory/Transcendence/Arith/Place/Value.lean lean/br/OAI/NumberTheory/Transcendence/Arith/Place/Value.lean
+--- up43/OAI/NumberTheory/Transcendence/Arith/Place/Value.lean	2026-12-17 09:12:16.413945648 +0000
++++ lean/br/OAI/NumberTheory/Transcendence/Arith/Place/Value.lean	2026-12-17 09:04:07.566816770 +0000
+@@ -1,3 +1,7 @@
++-- Changed for this repository in 2026 from openai/math commit
++-- d8a83e95f2784780115951f4e26343f0de305676 (lean/ directory, Apache-2.0):
++-- proof and import updates for Lean v4.36.0 and Mathlib v4.36.0 only.
++-- Full diff against the upstream file: provenance/oai-port-v4.36.0.patch.
+ module
+ 
+ public import OAI.NumberTheory.Transcendence.Arith.Place.Defs
+@@ -59,7 +63,7 @@
+ private lemma toNNReal_exp {b : ℝ≥0} (hb : b ≠ 0) (n : ℤ) :
+     (WithZeroMulInt.toNNReal hb (exp n) : ℝ) = (b : ℝ) ^ n := by
+   rw [WithZeroMulInt.toNNReal_neg_apply _ (by simp), NNReal.coe_zpow]
+-  simp [WithZero.exp]
++  simp
+ 
+ @[simp] lemma valToReal_zero : v.valToReal 0 = 0 := rfl
+ 
+Only in lean/br/OAI/NumberTheory/Transcendence: Basic.lean
+Only in lean/br/OAI/NumberTheory/Transcendence: Curves
+Only in lean/br/OAI/NumberTheory/Transcendence: Drive
+Only in lean/br/OAI/NumberTheory/Transcendence/MatrixApprox: Defs.lean
+diff -r -u up43/OAI/NumberTheory/Transcendence/MatrixApprox/PiKronecker.lean lean/br/OAI/NumberTheory/Transcendence/MatrixApprox/PiKronecker.lean
+--- up43/OAI/NumberTheory/Transcendence/MatrixApprox/PiKronecker.lean	2026-12-17 09:12:16.420945730 +0000
++++ lean/br/OAI/NumberTheory/Transcendence/MatrixApprox/PiKronecker.lean	2026-12-17 09:04:07.567709131 +0000
+@@ -1,3 +1,7 @@
++-- Changed for this repository in 2026 from openai/math commit
++-- d8a83e95f2784780115951f4e26343f0de305676 (lean/ directory, Apache-2.0):
++-- proof and import updates for Lean v4.36.0 and Mathlib v4.36.0 only.
++-- Full diff against the upstream file: provenance/oai-port-v4.36.0.patch.
+ module
+ 
+ public import OAI.NumberTheory.Transcendence.MatrixApprox.Defs
+@@ -226,19 +230,19 @@
+ variable [CommSemiring R]
+ 
+ /-- Multilinear tensoring. -/
+-def piKVecMulti : MultilinearMap R (fun i => μ i → R) ((∀ i, μ i) → R) where
++def piKVecMulti : MultilinearMap (RingHom.id R) (fun i => μ i → R) ((∀ i, μ i) → R) where
+   toFun := piKVec
+   map_update_add' _ _ _ _ := by
+     funext
+     simp only [Pi.add_apply, piKVec_update, add_mul]
+   map_update_smul' _ _ _ _ := by
+     funext
+-    simp only [Pi.smul_apply, piKVec_update, smul_mul_assoc]
++    simp only [Pi.smul_apply, piKVec_update, smul_mul_assoc, RingHom.id_apply]
+ 
+ theorem piKVecMulti_apply (v : ∀ i, μ i → R) : piKVecMulti v = piKVec v := rfl
+ 
+ /-- Kronecker product as a multilinear map of its factors. -/
+-def piKroneckerMulti : MultilinearMap R (fun i => Matrix (μ i) (ν i) R)
++def piKroneckerMulti : MultilinearMap (RingHom.id R) (fun i => Matrix (μ i) (ν i) R)
+     (Matrix (∀ i, μ i) (∀ i, ν i) R) where
+   toFun := piKronecker
+   map_update_add' _ _ _ _ := by
+@@ -246,7 +250,7 @@
+     ext
+     exact add_mul _ _ _
+   map_update_smul' _ _ _ _ := by
+-    simp only [piKronecker_update]
++    simp only [piKronecker_update, RingHom.id_apply]
+     ext
+     exact mul_assoc _ _ _
+ 
+@@ -356,10 +360,10 @@
+ variable {E : Type*} [AddCommMonoid E] [Module R E]
+ 
+ /-- Linearization. -/
+-def piKVecLift : MultilinearMap R (fun i => μ i → R) E ≃ₗ[R] (((∀ i, μ i) → R) →ₗ[R] E) :=
++def piKVecLift : MultilinearMap (RingHom.id R) (fun i => μ i → R) E ≃ₗ[R] (((∀ i, μ i) → R) →ₗ[R] E) :=
+   PiTensorProduct.lift.trans (piKVecEquiv.arrowCongr (LinearEquiv.refl _ _))
+ 
+-theorem piKVecLift_piKVec (f : MultilinearMap R (fun i => μ i → R) E) (v : ∀ i, μ i → R) :
++theorem piKVecLift_piKVec (f : MultilinearMap (RingHom.id R) (fun i => μ i → R) E) (v : ∀ i, μ i → R) :
+     piKVecLift f (piKVec v) = f v := by
+   change PiTensorProduct.lift f (piKVecEquiv.symm _) = _
+   rw [piKVecEquiv_symm_piKVec, PiTensorProduct.lift.tprod]
+Only in lean/br/OAI/NumberTheory/Transcendence: PeriodRelations
+Only in lean/br/OAI/NumberTheory/Transcendence/Schanuel: CAT
+Only in lean/br/OAI/NumberTheory/Transcendence/Schanuel/Cube: Amplification.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Schanuel/Cube: Basic.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Schanuel/Cube: Displacement.lean
+diff -r -u up43/OAI/NumberTheory/Transcendence/Schanuel/Cube/Geodesic.lean lean/br/OAI/NumberTheory/Transcendence/Schanuel/Cube/Geodesic.lean
+--- up43/OAI/NumberTheory/Transcendence/Schanuel/Cube/Geodesic.lean	2026-12-17 09:12:16.425945788 +0000
++++ lean/br/OAI/NumberTheory/Transcendence/Schanuel/Cube/Geodesic.lean	2026-12-17 09:04:07.568101366 +0000
+@@ -1,3 +1,7 @@
++-- Changed for this repository in 2026 from openai/math commit
++-- d8a83e95f2784780115951f4e26343f0de305676 (lean/ directory, Apache-2.0):
++-- proof and import updates for Lean v4.36.0 and Mathlib v4.36.0 only.
++-- Full diff against the upstream file: provenance/oai-port-v4.36.0.patch.
+ module
+ 
+ public import OAI.NumberTheory.Transcendence.Schanuel.TensorPrice.Basic
+@@ -70,8 +74,9 @@
+       |>.ultrafilter_le_nhds (F.map P) (le_principal_iff.mpr bound)
+     exact ⟨_, ((Price.continuous_eval y).tendsto q).comp (show Tendsto P F (𝓝 q) from h)⟩
+   choose p hp using lim
++  have hi : IsInducing (fun q : Price K S => (q : Obj K S → ℝ)) := ⟨rfl⟩
+   exact ⟨⟨p, Price.closed.mem_of_tendsto (tendsto_pi_nhds.mpr hp) (Eventually.of_forall Price.spec)⟩,
+-    tendsto_id'.mp (IsInducing.subtypeVal.tendsto_nhds_iff.mpr (tendsto_pi_nhds.mpr hp))⟩
++    tendsto_id'.mp (hi.tendsto_nhds_iff.mpr (tendsto_pi_nhds.mpr hp))⟩
+ 
+ /-- Stretch, with incidence conclusion. -/
+ theorem stretch [Finite S] [Nonempty S] [Finite T] [Nonempty T]
+Only in lean/br/OAI/NumberTheory/Transcendence/Schanuel/Cube: Grid.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Schanuel/Cube: Plane.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Schanuel/Cube: Scaffold.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Schanuel/TensorHeight: Amplification.lean
+diff -r -u up43/OAI/NumberTheory/Transcendence/Schanuel/TensorHeight/Boundary.lean lean/br/OAI/NumberTheory/Transcendence/Schanuel/TensorHeight/Boundary.lean
+--- up43/OAI/NumberTheory/Transcendence/Schanuel/TensorHeight/Boundary.lean	2026-12-17 09:12:16.430945846 +0000
++++ lean/br/OAI/NumberTheory/Transcendence/Schanuel/TensorHeight/Boundary.lean	2026-12-17 09:04:07.568532552 +0000
+@@ -1,3 +1,7 @@
++-- Changed for this repository in 2026 from openai/math commit
++-- d8a83e95f2784780115951f4e26343f0de305676 (lean/ directory, Apache-2.0):
++-- proof and import updates for Lean v4.36.0 and Mathlib v4.36.0 only.
++-- Full diff against the upstream file: provenance/oai-port-v4.36.0.patch.
+ module
+ 
+ public import OAI.NumberTheory.Transcendence.Schanuel.TensorPrice.Menu
+@@ -170,7 +174,9 @@
+   obtain ⟨d,c,y, gap, hd, hy⟩ := seed_coupon p hg one
+   let near := U ∩ {q | q.pay d < q.pay c + (γ - 1) ∧ q.pay c + (γ - 10) < q.pay y}
+   have near_mem : near ∈ 𝓝 p := by
+-    refine inter_mem mem (inter_mem ?_ ?_)
++    refine inter_mem mem ?_
++    rw [Set.ofPred_and]
++    refine inter_mem ?_ ?_
+     · exact (isOpen_lt (Price.pay_continuous d)
+         ((Price.pay_continuous c).add continuous_const)).mem_nhds hd
+     · exact (isOpen_lt ((Price.pay_continuous c).add continuous_const)
+Only in lean/br/OAI/NumberTheory/Transcendence/Schanuel/TensorHeight: Comparison.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Schanuel/TensorHeight: Defect.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Schanuel/TensorHeight: Existence.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Schanuel/TensorHeight: Expansion.lean
+diff -r -u up43/OAI/NumberTheory/Transcendence/Schanuel/TensorHeight/FiniteGeneration.lean lean/br/OAI/NumberTheory/Transcendence/Schanuel/TensorHeight/FiniteGeneration.lean
+--- up43/OAI/NumberTheory/Transcendence/Schanuel/TensorHeight/FiniteGeneration.lean	2026-12-17 09:12:16.434945892 +0000
++++ lean/br/OAI/NumberTheory/Transcendence/Schanuel/TensorHeight/FiniteGeneration.lean	2026-12-17 09:04:07.568532552 +0000
+@@ -1,3 +1,7 @@
++-- Changed for this repository in 2026 from openai/math commit
++-- d8a83e95f2784780115951f4e26343f0de305676 (lean/ directory, Apache-2.0):
++-- proof and import updates for Lean v4.36.0 and Mathlib v4.36.0 only.
++-- Full diff against the upstream file: provenance/oai-port-v4.36.0.patch.
+ module
+ 
+ public import Mathlib.GroupTheory.Finiteness
+@@ -28,7 +32,9 @@
+ /-- Gordan's lemma, here with a single inequality. -/
+ theorem fg_cut (w : M →* Multiplicative ℤ) {P : Submonoid M} (hP : P.FG) :
+     (cut w P).FG := by
+-  obtain ⟨s, rfl⟩ := hP
++  obtain ⟨s, rfl⟩ : ∃ s : Finset M, Submonoid.closure (s : Set M) = P := by
++    obtain ⟨S, hS, hfin⟩ := (Submonoid.fg_iff P).mp hP
++    exact ⟨hfin.toFinset, by rwa [Set.Finite.coe_toFinset]⟩
+   -- Use multiplicity vectors on s plus a slot for leftover weight.
+   let G := Multiplicative (Option s → ℕ)
+   have : WellQuasiOrderedLE G := inferInstanceAs (WellQuasiOrderedLE (Option s → ℕ))
+Only in lean/br/OAI/NumberTheory/Transcendence/Schanuel/TensorHeight: Local.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Schanuel/TensorHeight: Obstruction.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Schanuel/TensorHeight: Plane.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Schanuel/TensorHeight: Powers.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Schanuel/TensorHeight: Signs.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Schanuel/TensorHeight: Span.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Schanuel/TensorHeight: UniformBounds.lean
+diff -r -u up43/OAI/NumberTheory/Transcendence/Schanuel/TensorHeight/Weights.lean lean/br/OAI/NumberTheory/Transcendence/Schanuel/TensorHeight/Weights.lean
+--- up43/OAI/NumberTheory/Transcendence/Schanuel/TensorHeight/Weights.lean	2026-12-17 09:12:16.439945950 +0000
++++ lean/br/OAI/NumberTheory/Transcendence/Schanuel/TensorHeight/Weights.lean	2026-12-17 09:04:07.568532552 +0000
+@@ -1,3 +1,7 @@
++-- Changed for this repository in 2026 from openai/math commit
++-- d8a83e95f2784780115951f4e26343f0de305676 (lean/ directory, Apache-2.0):
++-- proof and import updates for Lean v4.36.0 and Mathlib v4.36.0 only.
++-- Full diff against the upstream file: provenance/oai-port-v4.36.0.patch.
+ module
+ 
+ public import OAI.NumberTheory.Transcendence.Schanuel.TensorHeight.Powers
+@@ -107,7 +111,7 @@
+       Submonoid.closure_le.mpr Set.inter_subset_right,
+       c, fun n x hx => g (ofAdd n, x) (words_iff.mp hx)⟩
+     have f := fs.inter_of_left (P.bank b)
+-    exact ⟨f.toFinset, by rw [f.coe_toFinset]; rfl⟩
++    exact (Submonoid.fg_iff _).mpr ⟨_, rfl, f⟩
+   · rintro _ ⟨⟨n,x⟩, ⟨hx, hn⟩, rfl⟩
+     obtain ⟨c, h⟩ := (hb n x hx).liquid
+     obtain ⟨s, fs, g⟩ := cash (δ:=δ) (c:=c) hn h
+@@ -135,7 +139,10 @@
+       (∀ n x, (n,x) ∈ B → ∀ i, P.price i x ≤ n * b i) ∧
+       ∀ n x j, issues M n x j → 0 ≤ j → x ∈ Words B n := by
+   let w : GradedTensor K S →* _ := MonoidHom.snd _ _
+-  obtain ⟨s, hs⟩ := fg_cut w fg
++  obtain ⟨s, hs⟩ : ∃ s : Finset (GradedTensor K S),
++      Submonoid.closure (s : Set (GradedTensor K S)) = cut w M := by
++    obtain ⟨S', hS', hfin⟩ := (Submonoid.fg_iff _).mp (fg_cut w fg)
++    exact ⟨hfin.toFinset, by rwa [Set.Finite.coe_toFinset]⟩
+   let B : Alpha K S := (fun t => (toAdd t.1.1, t.1.2)) '' (s : Set (GradedTensor K S))
+   have good (t) (ht : t ∈ (s : Set (GradedTensor K S))) :
+       t ∈ P.bank b ∧ 0 ≤ toAdd t.2 := by
+diff -r -u up43/OAI/NumberTheory/Transcendence/Schanuel/TensorPrice/Basic.lean lean/br/OAI/NumberTheory/Transcendence/Schanuel/TensorPrice/Basic.lean
+--- up43/OAI/NumberTheory/Transcendence/Schanuel/TensorPrice/Basic.lean	2026-12-17 09:12:16.514946820 +0000
++++ lean/br/OAI/NumberTheory/Transcendence/Schanuel/TensorPrice/Basic.lean	2026-12-17 09:04:07.568532552 +0000
+@@ -1,3 +1,7 @@
++-- Changed for this repository in 2026 from openai/math commit
++-- d8a83e95f2784780115951f4e26343f0de305676 (lean/ directory, Apache-2.0):
++-- proof and import updates for Lean v4.36.0 and Mathlib v4.36.0 only.
++-- Full diff against the upstream file: provenance/oai-port-v4.36.0.patch.
+ module
+ 
+ public import OAI.NumberTheory.Transcendence.Schanuel.TensorPrice.Tensor
+@@ -270,7 +274,7 @@
+ 
+ lemma continuous_of {A : Type*} [TopologicalSpace A] {f : A → Price K S}
+     (h : ∀ x, Continuous (fun a => f a x)) : Continuous f :=
+-  IsInducing.subtypeVal.continuous_iff.mpr (continuous_pi h)
++  continuous_induced_rng.2 (continuous_pi h)
+ 
+ lemma continuous_pull (f : S → S') : Continuous (fun p : Price K S' => p.pull f) :=
+   continuous_of (fun _ => continuous_eval _)
+Only in lean/br/OAI/NumberTheory/Transcendence/Schanuel/TensorPrice: Composition.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Schanuel/TensorPrice: Duality.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Schanuel/TensorPrice: Extension.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Schanuel/TensorPrice: Labels.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Schanuel/TensorPrice: Mask.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Schanuel/TensorPrice: Menu.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Schanuel/TensorPrice: Square.lean
+diff -r -u up43/OAI/NumberTheory/Transcendence/Schanuel/TensorPrice/Tensor.lean lean/br/OAI/NumberTheory/Transcendence/Schanuel/TensorPrice/Tensor.lean
+--- up43/OAI/NumberTheory/Transcendence/Schanuel/TensorPrice/Tensor.lean	2026-12-17 09:12:16.519946878 +0000
++++ lean/br/OAI/NumberTheory/Transcendence/Schanuel/TensorPrice/Tensor.lean	2026-12-17 09:04:07.569230030 +0000
+@@ -1,3 +1,7 @@
++-- Changed for this repository in 2026 from openai/math commit
++-- d8a83e95f2784780115951f4e26343f0de305676 (lean/ directory, Apache-2.0):
++-- proof and import updates for Lean v4.36.0 and Mathlib v4.36.0 only.
++-- Full diff against the upstream file: provenance/oai-port-v4.36.0.patch.
+ module
+ 
+ public import OAI.NumberTheory.Transcendence.Tensor.Layout.Restrictions
+@@ -149,7 +153,7 @@
+     (pi R).obj = ∏ i, (R i).obj := by
+   classical
+   induction hn : Fintype.card I using Nat.strong_induction_on generalizing I with
+-  | h n ih =>
++  | ind n ih =>
+     rcases isEmpty_or_nonempty I with he | ⟨⟨i⟩⟩
+     · rw [Fintype.prod_empty, ← one_obj, obj_eq]
+       exact .inl ⟨Equiv.ofUnique _ _, fun _ _ _ _ => trivial,
+Only in lean/br/OAI/NumberTheory/Transcendence/Schanuel/ThermalPrice: CompactSelection.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Schanuel/ThermalPrice: Defs.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Schanuel/ThermalPrice: Eigenvector.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Schanuel/ThermalPrice: Height.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Schanuel/ThermalPrice: Move.lean
+diff -r -u up43/OAI/NumberTheory/Transcendence/Schanuel/ThermalPrice/Operator.lean lean/br/OAI/NumberTheory/Transcendence/Schanuel/ThermalPrice/Operator.lean
+--- up43/OAI/NumberTheory/Transcendence/Schanuel/ThermalPrice/Operator.lean	2026-12-17 09:12:16.525946946 +0000
++++ lean/br/OAI/NumberTheory/Transcendence/Schanuel/ThermalPrice/Operator.lean	2026-12-17 09:04:07.569238591 +0000
+@@ -1,3 +1,7 @@
++-- Changed for this repository in 2026 from openai/math commit
++-- d8a83e95f2784780115951f4e26343f0de305676 (lean/ directory, Apache-2.0):
++-- proof and import updates for Lean v4.36.0 and Mathlib v4.36.0 only.
++-- Full diff against the upstream file: provenance/oai-port-v4.36.0.patch.
+ module
+ 
+ public import OAI.NumberTheory.Transcendence.Schanuel.ThermalPrice.Defs
+@@ -175,7 +179,7 @@
+     {M : ∀ i, Matrix (A i) (B i) ℂ} {a : I → ℝ} (h : ∀ i, Op (M i) (a i)) :
+     Op (Matrix.of (fun (x : ∀ i, A i) (y : ∀ i, B i) => ∏ i, M i (x i) (y i))) (∏ i, a i) := by
+   induction hn : Fintype.card I using Nat.strong_induction_on generalizing I with
+-  | h n IH =>
++  | ind n IH =>
+     rcases isEmpty_or_nonempty I with e|hne
+     · simp only [Finset.univ_eq_empty, Finset.prod_empty]
+       refine Op.of_sq zero_le_one fun v => ?_
+diff -r -u up43/OAI/NumberTheory/Transcendence/Shared/Batcher.lean lean/br/OAI/NumberTheory/Transcendence/Shared/Batcher.lean
+--- up43/OAI/NumberTheory/Transcendence/Shared/Batcher.lean	2026-12-17 09:12:16.529946992 +0000
++++ lean/br/OAI/NumberTheory/Transcendence/Shared/Batcher.lean	2026-12-17 09:04:07.569238591 +0000
+@@ -1,3 +1,7 @@
++-- Changed for this repository in 2026 from openai/math commit
++-- d8a83e95f2784780115951f4e26343f0de305676 (lean/ directory, Apache-2.0):
++-- proof and import updates for Lean v4.36.0 and Mathlib v4.36.0 only.
++-- Full diff against the upstream file: provenance/oai-port-v4.36.0.patch.
+ module
+ 
+ public import Mathlib.Data.Fin.Tuple.Basic
+@@ -409,13 +413,13 @@
+ /-- The comparator partner of an array index in a layer with stride `2^j`. -/
+ def partner (j x : ℕ) : ℕ := x ^^^ 2 ^ j
+ 
+-@[simp] theorem partner_partner (j x : ℕ) : partner j (partner j x) = x :=
+-  Nat.xor_xor_cancel_right x (2 ^ j)
++@[simp] theorem partner_partner (j x : ℕ) : partner j (partner j x) = x := by
++  rw [partner, partner, Nat.xor_assoc, Nat.xor_self, Nat.xor_zero]
+ 
+ theorem partner_ne (j x : ℕ) : partner j x ≠ x := by
+   intro heq
+   have h := congrArg (fun y ↦ x ^^^ y) heq
+-  simp [partner] at h
++  simp [partner, ← Nat.xor_assoc] at h
+ 
+ /-- A comparator partner is a valid position in the same power-of-two array. -/
+ theorem partner_lt {b j x : ℕ} (hx : x < 2 ^ b) (hj : j < b) : partner j x < 2 ^ b :=
+diff -r -u up43/OAI/NumberTheory/Transcendence/Shared/Compound.lean lean/br/OAI/NumberTheory/Transcendence/Shared/Compound.lean
+--- up43/OAI/NumberTheory/Transcendence/Shared/Compound.lean	2026-12-17 09:12:16.536947072 +0000
++++ lean/br/OAI/NumberTheory/Transcendence/Shared/Compound.lean	2026-12-17 09:04:07.570151862 +0000
+@@ -1,3 +1,7 @@
++-- Changed for this repository in 2026 from openai/math commit
++-- d8a83e95f2784780115951f4e26343f0de305676 (lean/ directory, Apache-2.0):
++-- proof and import updates for Lean v4.36.0 and Mathlib v4.36.0 only.
++-- Full diff against the upstream file: provenance/oai-port-v4.36.0.patch.
+ module
+ 
+ public import Mathlib.Data.Set.PowersetCard
+@@ -233,7 +237,7 @@
+ theorem det_mul_expand_cols [Fintype n] [DecidableEq m] [Fintype m]
+     (A : Matrix m n R) (B : Matrix n m R) :
+     (A * B).det = ∑ x : m → n, (A.submatrix id x).det * ∏ i, B (x i) i := by
+-  simp only [det_apply', mul_apply, Fintype.prod_sum, Finset.prod_mul_distrib, Finset.mul_sum,
++  simp only [det_apply', Matrix.mul_apply, Fintype.prod_sum, Finset.prod_mul_distrib, Finset.mul_sum,
+     Finset.sum_mul, submatrix_apply, id_eq, mul_assoc]
+   rw [Finset.sum_comm]
+ 
+Only in lean/br/OAI/NumberTheory/Transcendence/Shared: GaussianAbsolute.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Shared: MvPolynomial
+Only in lean/br/OAI/NumberTheory/Transcendence/Shared: PolyAction
+Only in lean/br/OAI/NumberTheory/Transcendence/Shared: PowerSpan.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Shared: Smooth.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Shared/SpectralBooks: Energy.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Shared/SpectralBooks: Extraction.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Shared/SpectralBooks: Fermion.lean
+diff -r -u up43/OAI/NumberTheory/Transcendence/Shared/SpectralBooks/Kernel.lean lean/br/OAI/NumberTheory/Transcendence/Shared/SpectralBooks/Kernel.lean
+--- up43/OAI/NumberTheory/Transcendence/Shared/SpectralBooks/Kernel.lean	2026-12-17 09:12:16.541947129 +0000
++++ lean/br/OAI/NumberTheory/Transcendence/Shared/SpectralBooks/Kernel.lean	2026-12-17 09:04:07.570639628 +0000
+@@ -1,3 +1,7 @@
++-- Changed for this repository in 2026 from openai/math commit
++-- d8a83e95f2784780115951f4e26343f0de305676 (lean/ directory, Apache-2.0):
++-- proof and import updates for Lean v4.36.0 and Mathlib v4.36.0 only.
++-- Full diff against the upstream file: provenance/oai-port-v4.36.0.patch.
+ module
+ 
+ public import OAI.NumberTheory.Transcendence.Shared.SpectralBooks.Wick
+@@ -246,7 +250,7 @@
+   refine ⟨fun N ↦ approxPoly k c (N-d), fun N ↦ trimPole_eq_embed _ _ _ _, fun n ↦ ?_⟩
+   filter_upwards [eventually_ge_atTop (n+d+1)] with N hN
+   have hn : n < N-d := by omega
+-  simp [approxPoly, Polynomial.coeff_monomial, hn]
++  simp [approxPoly, Polynomial.coeff_monomial, Finsupp.single_apply, hn]
+ 
+ private theorem coeff_toLaurent_nat (P : Polynomial ℤ) (n : ℕ) :
+     P.toLaurent.coeff n = P.coeff n := by
+diff -r -u up43/OAI/NumberTheory/Transcendence/Shared/SpectralBooks/Rigidity.lean lean/br/OAI/NumberTheory/Transcendence/Shared/SpectralBooks/Rigidity.lean
+--- up43/OAI/NumberTheory/Transcendence/Shared/SpectralBooks/Rigidity.lean	2026-12-17 09:12:16.546947186 +0000
++++ lean/br/OAI/NumberTheory/Transcendence/Shared/SpectralBooks/Rigidity.lean	2026-12-17 09:04:07.570639628 +0000
+@@ -1,3 +1,7 @@
++-- Changed for this repository in 2026 from openai/math commit
++-- d8a83e95f2784780115951f4e26343f0de305676 (lean/ directory, Apache-2.0):
++-- proof and import updates for Lean v4.36.0 and Mathlib v4.36.0 only.
++-- Full diff against the upstream file: provenance/oai-port-v4.36.0.patch.
+ module
+ 
+ import Mathlib.Analysis.Calculus.Deriv.Slope
+@@ -241,7 +245,8 @@
+   have hp : (f, g) ∈ closure (convexHull ℝ (S ×ˢ S)) := by
+     rw [convexHull_prod, closure_prod_eq]
+     exact ⟨hf, hg⟩
+-  exact closure_minimal (convexHull_min (fun p hp ↦ h p.1 hp.1 p.2 hp.2) hc) hclosed hp
++  exact closure_minimal
++    (convexHull_min (fun p (hp : p ∈ S ×ˢ S) ↦ h p.1 hp.1 p.2 hp.2) hc) hclosed hp
+ 
+ variable [FiniteDimensional ℝ E] [Nontrivial E]
+ 
+Only in lean/br/OAI/NumberTheory/Transcendence/Shared/SpectralBooks: Sector.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Shared/SpectralBooks: Wick.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Shared: ZariskiCurve.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: Bound.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: BoundCore.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: Clip.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: DSL.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: DSLArithmetic.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: DSLGrid.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: DSLLift.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: DSLLogic.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: DSLRealize.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: Disk.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: DiskBasic.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: DiskCable.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: DiskEuler.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: DiskPanel.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: DiskRouting.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: DiskSpec.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: DiskWindow.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: Final.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: GrammarExpand.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: GrammarKnit.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: GrammarProject.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: GrammarReplace.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: GrammarReset.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: GrammarSocket.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: GrammarSpec.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: GrammarStep.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: GrammarZipper.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: Host.lean
+diff -r -u up43/OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostCargo.lean lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostCargo.lean
+--- up43/OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostCargo.lean	2026-12-17 09:12:16.615947974 +0000
++++ lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostCargo.lean	2026-12-17 09:04:07.572238627 +0000
+@@ -1,8 +1,13 @@
++-- Changed for this repository in 2026 from openai/math commit
++-- d8a83e95f2784780115951f4e26343f0de305676 (lean/ directory, Apache-2.0):
++-- proof and import updates for Lean v4.36.0 and Mathlib v4.36.0 only.
++-- Full diff against the upstream file: provenance/oai-port-v4.36.0.patch.
+ module
+ 
+ public import OAI.NumberTheory.Transcendence.Tensor.Diagonal.HostNetwork
+ public import OAI.NumberTheory.Transcendence.Tensor.Diagonal.DSLArithmetic
+ public import Mathlib.Data.Prod.Lex
++import Mathlib.Data.Finset.Max
+ import OAI.NumberTheory.Transcendence.Tensor.Diagonal.Bound
+ 
+ /-!
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: HostCodec.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: HostNetwork.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: HostPacket.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: HostSimulate.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: HostVerify.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: Jobs.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: Map.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: MesoSpec.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: Near.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: PatchCrossing.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: PatchCut.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: PatchDecoder.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: PatchFinish.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: PatchInitial.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: PatchLocal.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: PatchNetwork.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: PatchPolygon.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: PatchSpec.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: PatchStraighten.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: PatchUncross.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: PhaseA.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: PhaseABus.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: PhaseALoom.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: PhaseALoomHost.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: PhaseASpeed.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: PhaseAWeave.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: PhaseBOutput.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: PhaseBProfile.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: PhaseBRows.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: PhaseBSlabs.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: Scale.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: SeparatorBlock.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: SeparatorConstruction.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: SeparatorDecision.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: SeparatorFast.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: SeparatorGraded.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: SeparatorMeso.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: SeparatorNumeric.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: SeparatorProgress.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: SeparatorRound.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: SeparatorSpec.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: SeparatorTree.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: SocketCharge.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: Soup.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: SoupCalculus.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Diagonal: SoupFast.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor: Dual
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor: Flat
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor: Layout
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor: Layout.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor: Price
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor: Price.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor: Robust
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor: SensorTwo
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Tropical: Block.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Tropical: Crossing.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Tropical: Laws.lean
+diff -r -u up43/OAI/NumberTheory/Transcendence/Tensor/Tropical/Object.lean lean/br/OAI/NumberTheory/Transcendence/Tensor/Tropical/Object.lean
+--- up43/OAI/NumberTheory/Transcendence/Tensor/Tropical/Object.lean	2026-12-17 09:12:16.621948044 +0000
++++ lean/br/OAI/NumberTheory/Transcendence/Tensor/Tropical/Object.lean	2026-12-17 09:04:07.577282471 +0000
+@@ -1,3 +1,7 @@
++-- Changed for this repository in 2026 from openai/math commit
++-- d8a83e95f2784780115951f4e26343f0de305676 (lean/ directory, Apache-2.0):
++-- proof and import updates for Lean v4.36.0 and Mathlib v4.36.0 only.
++-- Full diff against the upstream file: provenance/oai-port-v4.36.0.patch.
+ module
+ 
+ public import OAI.NumberTheory.Transcendence.Tensor.Layout.Restrictions
+@@ -129,7 +133,7 @@
+     (pi R).obj = ∏ i, (R i).obj := by
+   classical
+   induction hn : Fintype.card I using Nat.strong_induction_on generalizing I with
+-  | h n ih =>
++  | ind n ih =>
+     rcases isEmpty_or_nonempty I with he | ⟨⟨i⟩⟩
+     · rw [Fintype.prod_empty, ← one_obj, obj_eq]
+       exact ⟨Equiv.ofUnique _ _, fun _ _ _ _ => trivial,
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Tropical: Separation.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Tropical: Simulation.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor/Tropical: Trajectory.lean
+Only in lean/br/OAI/NumberTheory/Transcendence/Tensor: WireGeometry
+Only in lean/br/OAI: SetTheory

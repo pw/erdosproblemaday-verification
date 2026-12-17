@@ -1,0 +1,4 @@
+LEANSLOT 3 acquired 09:22:52 pid=495691
+replaying Sharp with --fresh
+MEMGUARD done rc=0 min_avail_kb=59669796 wall=928s
+REPLAY rc=0 Thu Dec 17 09:38:20 UTC 2026
