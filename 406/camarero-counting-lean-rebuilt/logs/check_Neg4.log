@@ -1,0 +1,8 @@
+LEANSLOT 2 acquired 09:17:56 pid=484967
+Check/Neg4.lean:4:84: error: type mismatch
+  ordinaryCount_le_rounded X hX
+has type
+  ↑(ordinaryCount X) ≤ 200 * ↑X ^ (577165 / 1000000) : Prop
+but is expected to have type
+  ↑(ordinaryCount X) ≤ 200 * ↑X ^ (1 / 2) : Prop
+MEMGUARD done rc=1 min_avail_kb=60263288 wall=10s

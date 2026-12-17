@@ -1,0 +1,8 @@
+LEANSLOT 2 acquired 09:17:46 pid=484493
+Check/Neg2.lean:4:47: error: type mismatch
+  beta_bounds.left
+has type
+  57716455 / 100000000 < beta : Prop
+but is expected to have type
+  57716456 / 100000000 < beta : Prop
+MEMGUARD done rc=1 min_avail_kb=61177836 wall=4s

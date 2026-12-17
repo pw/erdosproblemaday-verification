@@ -1,0 +1,4 @@
+W=50002 (claim: 4 hits possible through width 62, none at 63): 21 depth-57 starts with >= 4 offsets <= 25000; deepest width with >= 4 hits = 62; #starts reaching it = 2
+W=250002 (claim: through 84, none at 85): 260 depth-57 starts with >= 4 offsets <= 125000; deepest width with >= 4 hits = 84; #starts reaching it = 1
+W=9565940 c=5 (claim: through 62, none at 63): 620 depth-57 starts with >= 5 offsets <= 4782969; deepest width with >= 5 hits = 62; #starts reaching it = 6
+control: witness start reaches width 62

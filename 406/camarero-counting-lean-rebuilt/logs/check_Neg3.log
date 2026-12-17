@@ -1,0 +1,6 @@
+LEANSLOT 2 acquired 09:17:50 pid=484724
+Check/Neg3.lean:5:23: error: unsolved goals
+a X : ℕ
+hX : 2 ≤ X
+⊢ False
+MEMGUARD done rc=1 min_avail_kb=61157668 wall=6s

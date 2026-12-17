@@ -1,0 +1,8 @@
+81 3 deepest >= 40 (no threshold within 40)
+243 3 deepest >= 40 (no threshold within 40)
+W=243 c=4: own DFS says max>=c up to width 31, fails at 32; frontier leaves at H=(d-1,d,d+1): [(30, 6), (31, 2), (32, 0)]
+729 4 deepest >= 40 (no threshold within 40)
+2187 4 deepest >= 40 (no threshold within 40)
+W=2187 c=5: own DFS says max>=c up to width 29, fails at 30; frontier leaves at H=(d-1,d,d+1): [(28, 5), (29, 1), (30, 0)]
+
+[exited with code 0]

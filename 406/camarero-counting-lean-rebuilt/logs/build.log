@@ -1,0 +1,154 @@
+== install 09:08:47
+LEANSLOT 2 acquired 09:08:47 pid=464613
+info: Version 4.5.0 of elan is available! Use `elan self update` to update.
+info: downloading https://releases.lean-lang.org/lean4/v4.12.0/lean-4.12.0-linux.tar.zst
+info: installing /home/exedev/.elan/toolchains/leanprover--lean4---v4.12.0
+
+leanprover/lean4:v4.12.0 installed - Lean (version 4.12.0, x86_64-unknown-linux-gnu, commit dc2533473114, Release)
+
+MEMGUARD done rc=0 min_avail_kb=62908744 wall=6s
+== cache 09:08:53
+LEANSLOT 2 acquired 09:08:53 pid=464877
+info: mathlib: cloning https://github.com/leanprover-community/mathlib4 to '././.lake/packages/mathlib'
+info: batteries: cloning https://github.com/leanprover-community/batteries to '././.lake/packages/batteries'
+info: Qq: cloning https://github.com/leanprover-community/quote4 to '././.lake/packages/Qq'
+info: aesop: cloning https://github.com/leanprover-community/aesop to '././.lake/packages/aesop'
+info: proofwidgets: cloning https://github.com/leanprover-community/ProofWidgets4 to '././.lake/packages/proofwidgets'
+info: importGraph: cloning https://github.com/leanprover-community/import-graph to '././.lake/packages/importGraph'
+info: LeanSearchClient: cloning https://github.com/leanprover-community/LeanSearchClient to '././.lake/packages/LeanSearchClient'
+info: Cli: cloning https://github.com/leanprover/lean4-cli to '././.lake/packages/Cli'
+✔ [7/18] (Optional) Fetched proofwidgets:optRelease
+✔ [10/18] Built Cache.IO
+✔ [11/18] Built Cache.Hashing
+✔ [12/18] Built Cache.Hashing:c.o
+✔ [13/18] Built Cache.Requests
+✔ [14/18] Built Cache.IO:c.o
+✔ [15/18] Built Cache.Main
+✔ [16/18] Built Cache.Requests:c.o
+✔ [17/18] Built Cache.Main:c.o
+✔ [18/18] Built cache
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+100 1054k  100 1054k    0     0  1746k      0 --:--:-- --:--:-- --:--:-- 1746k
+
+installing leantar 0.1.13
+Attempting to download 5134 file(s)
+Downloaded: 1 file(s) [attempted 1/5134 = 0%]Downloaded: 34 file(s) [attempted 34/5134 = 0%]Downloaded: 78 file(s) [attempted 78/5134 = 1%]Downloaded: 114 file(s) [attempted 114/5134 = 2%]Downloaded: 147 file(s) [attempted 147/5134 = 2%]Downloaded: 180 file(s) [attempted 180/5134 = 3%]Downloaded: 233 file(s) [attempted 233/5134 = 4%]Downloaded: 279 file(s) [attempted 279/5134 = 5%]Downloaded: 326 file(s) [attempted 326/5134 = 6%]Downloaded: 371 file(s) [attempted 371/5134 = 7%]Downloaded: 404 file(s) [attempted 404/5134 = 7%]Downloaded: 468 file(s) [attempted 468/5134 = 9%]Downloaded: 551 file(s) [attempted 551/5134 = 10%]Downloaded: 649 file(s) [attempted 649/5134 = 12%]Downloaded: 694 file(s) [attempted 694/5134 = 13%]Downloaded: 760 file(s) [attempted 760/5134 = 14%]Downloaded: 805 file(s) [attempted 805/5134 = 15%]Downloaded: 843 file(s) [attempted 843/5134 = 16%]Downloaded: 914 file(s) [attempted 914/5134 = 17%]Downloaded: 950 file(s) [attempted 950/5134 = 18%]Downloaded: 993 file(s) [attempted 993/5134 = 19%]Downloaded: 1068 file(s) [attempted 1068/5134 = 20%]Downloaded: 1121 file(s) [attempted 1121/5134 = 21%]Downloaded: 1173 file(s) [attempted 1173/5134 = 22%]Downloaded: 1227 file(s) [attempted 1227/5134 = 23%]Downloaded: 1270 file(s) [attempted 1270/5134 = 24%]Downloaded: 1317 file(s) [attempted 1317/5134 = 25%]Downloaded: 1372 file(s) [attempted 1372/5134 = 26%]Downloaded: 1426 file(s) [attempted 1426/5134 = 27%]Downloaded: 1478 file(s) [attempted 1478/5134 = 28%]Downloaded: 1523 file(s) [attempted 1523/5134 = 29%]Downloaded: 1580 file(s) [attempted 1580/5134 = 30%]Downloaded: 1625 file(s) [attempted 1625/5134 = 31%]Downloaded: 1666 file(s) [attempted 1666/5134 = 32%]Downloaded: 1708 file(s) [attempted 1708/5134 = 33%]Downloaded: 1744 file(s) [attempted 1744/5134 = 33%]Downloaded: 1793 file(s) [attempted 1793/5134 = 34%]Downloaded: 1848 file(s) [attempted 1848/5134 = 35%]Downloaded: 1900 file(s) [attempted 1900/5134 = 37%]Downloaded: 1943 file(s) [attempted 1943/5134 = 37%]Downloaded: 1997 file(s) [attempted 1997/5134 = 38%]Downloaded: 2028 file(s) [attempted 2028/5134 = 39%]Downloaded: 2068 file(s) [attempted 2068/5134 = 40%]Downloaded: 2163 file(s) [attempted 2163/5134 = 42%]Downloaded: 2225 file(s) [attempted 2225/5134 = 43%]Downloaded: 2272 file(s) [attempted 2272/5134 = 44%]Downloaded: 2291 file(s) [attempted 2291/5134 = 44%]Downloaded: 2338 file(s) [attempted 2338/5134 = 45%]Downloaded: 2410 file(s) [attempted 2410/5134 = 46%]Downloaded: 2471 file(s) [attempted 2471/5134 = 48%]Downloaded: 2521 file(s) [attempted 2521/5134 = 49%]Downloaded: 2575 file(s) [attempted 2575/5134 = 50%]Downloaded: 2616 file(s) [attempted 2616/5134 = 50%]Downloaded: 2675 file(s) [attempted 2675/5134 = 52%]Downloaded: 2713 file(s) [attempted 2713/5134 = 52%]Downloaded: 2760 file(s) [attempted 2760/5134 = 53%]Downloaded: 2824 file(s) [attempted 2824/5134 = 55%]Downloaded: 2857 file(s) [attempted 2857/5134 = 55%]Downloaded: 2905 file(s) [attempted 2905/5134 = 56%]Downloaded: 2968 file(s) [attempted 2968/5134 = 57%]Downloaded: 3004 file(s) [attempted 3004/5134 = 58%]Downloaded: 3067 file(s) [attempted 3067/5134 = 59%]Downloaded: 3116 file(s) [attempted 3116/5134 = 60%]Downloaded: 3165 file(s) [attempted 3165/5134 = 61%]Downloaded: 3227 file(s) [attempted 3227/5134 = 62%]Downloaded: 3263 file(s) [attempted 3263/5134 = 63%]Downloaded: 3312 file(s) [attempted 3312/5134 = 64%]Downloaded: 3376 file(s) [attempted 3376/5134 = 65%]Downloaded: 3452 file(s) [attempted 3452/5134 = 67%]Downloaded: 3478 file(s) [attempted 3478/5134 = 67%]Downloaded: 3533 file(s) [attempted 3533/5134 = 68%]Downloaded: 3601 file(s) [attempted 3601/5134 = 70%]Downloaded: 3651 file(s) [attempted 3651/5134 = 71%]Downloaded: 3703 file(s) [attempted 3703/5134 = 72%]Downloaded: 3755 file(s) [attempted 3755/5134 = 73%]Downloaded: 3808 file(s) [attempted 3808/5134 = 74%]Downloaded: 3857 file(s) [attempted 3857/5134 = 75%]Downloaded: 3905 file(s) [attempted 3905/5134 = 76%]Downloaded: 3954 file(s) [attempted 3954/5134 = 77%]Downloaded: 4027 file(s) [attempted 4027/5134 = 78%]Downloaded: 4052 file(s) [attempted 4052/5134 = 78%]Downloaded: 4101 file(s) [attempted 4101/5134 = 79%]Downloaded: 4180 file(s) [attempted 4180/5134 = 81%]Downloaded: 4210 file(s) [attempted 4210/5134 = 82%]Downloaded: 4297 file(s) [attempted 4297/5134 = 83%]Downloaded: 4317 file(s) [attempted 4317/5134 = 84%]Downloaded: 4388 file(s) [attempted 4388/5134 = 85%]Downloaded: 4447 file(s) [attempted 4447/5134 = 86%]Downloaded: 4457 file(s) [attempted 4457/5134 = 86%]Downloaded: 4502 file(s) [attempted 4502/5134 = 87%]Downloaded: 4504 file(s) [attempted 4504/5134 = 87%]Downloaded: 4554 file(s) [attempted 4554/5134 = 88%]Downloaded: 4608 file(s) [attempted 4608/5134 = 89%]Downloaded: 4653 file(s) [attempted 4653/5134 = 90%]Downloaded: 4736 file(s) [attempted 4736/5134 = 92%]Downloaded: 4793 file(s) [attempted 4793/5134 = 93%]Downloaded: 4864 file(s) [attempted 4864/5134 = 94%]Downloaded: 4900 file(s) [attempted 4900/5134 = 95%]Downloaded: 4950 file(s) [attempted 4950/5134 = 96%]Downloaded: 5004 file(s) [attempted 5004/5134 = 97%]Downloaded: 5035 file(s) [attempted 5035/5134 = 98%]Downloaded: 5125 file(s) [attempted 5125/5134 = 99%]Downloaded: 5132 file(s) [attempted 5132/5134 = 99%]Downloaded: 5134 file(s) [attempted 5134/5134 = 100%] (100% success)
+Decompressing 5134 file(s)
+Unpacked in 27503 ms
+Completed successfully!
+MEMGUARD done rc=0 min_avail_kb=61668488 wall=108s
+== build 09:10:41
+LEANSLOT 2 acquired 09:10:41 pid=469666
+ℹ [2334/2354] Built Counting.ConductorRows
+info: ././././Counting/ConductorRows.lean:49:0: 'Erdos406.CountAudit.ternary_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Counting/ConductorRows.lean:50:0: 'Erdos406.CountAudit.bound_after_conductor_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2335/2354] Built Counting.Fejer
+ℹ [2336/2354] Built Counting.Sharp
+info: ././././Counting/Sharp.lean:26:0: 'E406Sharp.weightBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Counting/Sharp.lean:33:0: 'E406Sharp.topBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Counting/Sharp.lean:40:0: 'E406Sharp.botBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2337/2354] Built Counting.Exponent
+ℹ [2338/2354] Built Counting.Limit
+info: ././././Counting/Limit.lean:57:0: 'Erdos406.TransferLimit.lower_left_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Counting/Limit.lean:89:0: 'Erdos406.TransferLimit.upper_left_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Counting/Limit.lean:121:0: 'Erdos406.TransferLimit.upper_left_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Counting/Limit.lean:153:0: 'Erdos406.TransferLimit.upper_middle_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [2339/2354] Built Counting.Prefix
+✔ [2340/2354] Built Counting.Scale
+✔ [2341/2354] Built Counting.BlockArc
+✔ [2342/2354] Built Counting.Assembly
+✔ [2343/2354] Built Counting.Transfer
+✔ [2344/2354] Built Counting.TransferTree
+✔ [2345/2354] Built Counting.TransferRows
+✔ [2346/2354] Built Counting.Conductor
+✔ [2347/2354] Built Counting.PairRows
+✔ [2348/2354] Built Counting.Fourier
+✔ [2349/2354] Built Counting.SlopeRows
+✔ [2350/2354] Built Counting.Spectrum
+✔ [2351/2354] Built Counting.Final
+✔ [2352/2354] Built Counting.Corollaries
+ℹ [2353/2354] Built Counting
+info: ././././Counting.lean:4:0: Erdos406.Counting.cleanCount_le_exact {u : ℤ_[3]} (hu : u ≠ 0) (a X : ℕ) (hX : 2 ≤ X) :
+  ↑(Erdos406.Counting.cleanCount u a X) ≤ 200 * ↑X ^ Erdos406.Counting.beta
+info: ././././Counting.lean:5:0: Erdos406.Counting.beta_bounds :
+  57716455 / 100000000 < Erdos406.Counting.beta ∧ Erdos406.Counting.beta < 57716456 / 100000000
+info: ././././Counting.lean:6:0: Erdos406.Counting.cleanCount_le_rational {u : ℤ_[3]} (hu : u ≠ 0) (a X : ℕ) (hX : 2 ≤ X) :
+  ↑(Erdos406.Counting.cleanCount u a X) ≤ 200 * ↑X ^ (57716456 / 100000000)
+info: ././././Counting.lean:7:0: Erdos406.Counting.cleanCount_le_rounded {u : ℤ_[3]} (hu : u ≠ 0) (a X : ℕ) (hX : 2 ≤ X) :
+  ↑(Erdos406.Counting.cleanCount u a X) ≤ 200 * ↑X ^ (577165 / 1000000)
+info: ././././Counting.lean:8:0: Erdos406.Counting.ordinaryCount_le_exact (X : ℕ) (hX : 2 ≤ X) :
+  ↑(Erdos406.Counting.ordinaryCount X) ≤ 200 * ↑X ^ Erdos406.Counting.beta
+info: ././././Counting.lean:9:0: Erdos406.Counting.ordinaryCount_le_rounded (X : ℕ) (hX : 2 ≤ X) :
+  ↑(Erdos406.Counting.ordinaryCount X) ≤ 200 * ↑X ^ (577165 / 1000000)
+Build completed successfully.
+MEMGUARD done rc=0 min_avail_kb=59803236 wall=120s
+BUILD_RC=0
+== audit 09:12:41
+LEANSLOT 2 acquired 09:12:41 pid=473775
+'Erdos406.TransferLimit.lower_left_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.TransferLimit.upper_left_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.TransferLimit.upper_left_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.TransferLimit.upper_middle_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E406Sharp.weightBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E406Sharp.topBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E406Sharp.botBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.CountAudit.ternary_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.CountAudit.bound_after_conductor_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.Counting.Transfer.cos_le_pair_majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.Counting.Transfer.cos_le_full_majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.Counting.Transfer.pair_weight_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.Counting.Transfer.full_weight_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.Counting.Transfer.pair_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.Counting.Transfer.full_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.Counting.Transfer.fold_child' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.Counting.Transfer.pair_tree_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.Counting.Transfer.full_tree_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.Counting.Transfer.R_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.Counting.Transfer.full_row_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.Counting.Transfer.pair_sum_iterate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.Counting.Transfer.slope_congruence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.Counting.Transfer.conditional_slope_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.Counting.Transfer.primitive_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.Counting.cleanCount_unitCoeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.Counting.cleanCount_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.Counting.four_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.Counting.prefixCode_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.Counting.prefix_inverse_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.Counting.clean_two_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.Counting.surviving_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.Counting.cleanCount_le_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.Counting.clean_word_character' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.Counting.affine_word_character' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.Counting.block_character_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.Counting.geom_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.Counting.geom_energy_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.Counting.arc_count_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.Counting.delta_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.Counting.gamma_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.Counting.D_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.Counting.four_gamma_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.Counting.beta_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.Counting.nine_rpow_delta_lt_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.Counting.L_mul_gamma_rpow_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.Counting.D_rpow_beta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.Counting.scale_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.Counting.cutoff_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.Counting.wrapped_block_arc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.Counting.arc_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.Counting.count_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.Counting.conductor_from_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.Counting.block_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.Counting.count_of_block_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.Counting.cleanCount_le_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.Counting.cleanCount_le_rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.Counting.cleanCount_le_rounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.Counting.trit_natCast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.Counting.clean_natCast_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.Counting.ordinaryCount_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.Counting.ordinaryCount_le_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.Counting.ordinaryCount_le_rounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+MEMGUARD done rc=0 min_avail_kb=59179648 wall=44s
+AUDIT_RC=0
+== done 09:13:25

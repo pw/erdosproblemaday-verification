@@ -1,0 +1,8 @@
+LEANSLOT 2 acquired 09:17:41 pid=484271
+Check/Neg1.lean:4:77: error: type mismatch
+  ordinaryCount_le_exact X hX
+has type
+  ↑(ordinaryCount X) ≤ 200 * ↑X ^ beta : Prop
+but is expected to have type
+  ↑(ordinaryCount X) ≤ 1 * ↑X ^ beta : Prop
+MEMGUARD done rc=1 min_avail_kb=60963376 wall=5s

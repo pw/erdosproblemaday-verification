@@ -1,0 +1,9 @@
+LEANSLOT 3 acquired 09:20:29 pid=490052
+'seatC_natClean_iff_digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'seatC_fc_count_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'seatC_fc_set_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.Counting.cleanCount_le_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.Counting.beta_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.Counting.cleanCount_le_rounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos406.Counting.ordinaryCount_le_rounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+MEMGUARD done rc=0 min_avail_kb=60264288 wall=15s

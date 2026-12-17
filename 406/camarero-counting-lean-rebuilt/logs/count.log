@@ -1,0 +1,17 @@
+u=1 exponents n<1e5 with 2^n digit-{0,1}: [0, 2, 8]  prefix survivors: 3 (0.2s)
+naive full check n<3000: [0, 2, 8]  agrees: True
+negative controls (must be False): [False, False, False]  2^15 base3 has 2: True
+X=     2  N(X)=1  200X^beta=298.4  1*X^beta=1.49  N<=1*X^beta? True
+X=     3  N(X)=2  200X^beta=377.1  1*X^beta=1.89  N<=1*X^beta? False
+X=     9  N(X)=3  200X^beta=710.9  1*X^beta=3.55  N<=1*X^beta? True
+X=   100  N(X)=3  200X^beta=2853.4  1*X^beta=14.27  N<=1*X^beta? True
+X=  1000  N(X)=3  200X^beta=10777.6  1*X^beta=53.89  N<=1*X^beta? True
+X= 10000  N(X)=3  200X^beta=40708.8  1*X^beta=203.54  N<=1*X^beta? True
+X=100000  N(X)=3  200X^beta=153763.3  1*X^beta=768.82  N<=1*X^beta? True
+control DFS vs brute force 9 6 3 3
+control DFS vs brute force 12 7 3 3
+control DFS vs brute force 27 7 6 6
+X=9: max_u count upper bounds K=10:3(35 nodes,0s) K=16:3(53 nodes,0s) K=22:3(71 nodes,0s) K=28:3(89 nodes,0s)  X^beta=3.55 2X^a0=8.00
+X=27: max_u count upper bounds K=10:5(68 nodes,0s) K=16:4(293 nodes,0s) K=22:3(734 nodes,0s) K=28:3(752 nodes,0s)  X^beta=6.70 2X^a0=16.00
+X=81: max_u count upper bounds K=10:6(692 nodes,0s) K=16:4(2921 nodes,0s) K=22:4(2957 nodes,0s) K=28:3(10961 nodes,0s)  X^beta=12.63 2X^a0=32.00
+X=243: max_u count upper bounds K=10:10(2798 nodes,0s) K=16:5(25679 nodes,0s) K=22:4(64814 nodes,0s) K=28:4(64850 nodes,0s)  X^beta=23.82 2X^a0=64.00

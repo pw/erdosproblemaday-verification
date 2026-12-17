@@ -1,0 +1,6 @@
+W=50002 L=62 k=4 all-62-digits-in-01=True fits-in-W-1=True next-digits=2011 (claimed 2011)
+W=250002 L=84 k=4 all-84-digits-in-01=True fits-in-W-1=True next-digits=0120 (claimed 0120)
+W=250002 L=85 k=3 all-85-digits-in-01=True fits-in-W-1=True next-digits=000 (claimed 000)
+W=9565940 L=62 k=5 all-62-digits-in-01=True fits-in-W-1=True next-digits=10212 (claimed 10212)
+W=9565940 L=101 k=4 all-101-digits-in-01=True fits-in-W-1=True next-digits=1200 (claimed 1200)
+negative control (offset tampered): False
