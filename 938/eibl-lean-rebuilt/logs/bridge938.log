@@ -1,0 +1,40 @@
+LEANSLOT 3 acquired 09:19:01 pid=485143
+Bridge/FCBridge938.lean:57:20: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+Bridge/FCBridge938.lean:65:20: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+Bridge/FCBridge938.lean:156:45: warning: This simp argument is unused:
+  smul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Bridge/FCBridge938.lean:159:35: warning: This simp argument is unused:
+  smul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Bridge/FCBridge938.lean:197:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+'FCB.consec_iff' depends on axioms: [propext, choice, Quot.sound]
+'FCB.fc938_iff_A_bdd' depends on axioms: [propext, choice, Quot.sound]
+'FCB.fc938_iff_R_bdd' depends on axioms: [propext, choice, Quot.sound]
+MEMGUARD done rc=0 min_avail_kb=60059120 wall=11s

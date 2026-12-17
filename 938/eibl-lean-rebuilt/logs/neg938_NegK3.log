@@ -1,0 +1,52 @@
+LEANSLOT 3 acquired 09:20:02 pid=490417
+Bridge/NegK3.lean:57:20: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+Bridge/NegK3.lean:65:20: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+Bridge/NegK3.lean:156:45: warning: This simp argument is unused:
+  smul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Bridge/NegK3.lean:159:35: warning: This simp argument is unused:
+  smul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Bridge/NegK3.lean:188:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  {P | IsAPOfLength (↑P) 3 ∧ ∃ k, P = {Nat.nth FPowerful k, Nat.nth FPowerful (k + 1), Nat.nth FPowerful (k + 2)}}
+in the target expression
+  {P |
+        IsAPOfLength (↑P) 3 ∧
+          ∃ k, P = {Nat.nth FPowerful k, Nat.nth FPowerful (k + 1), Nat.nth FPowerful (k + 3)}}.Finite ↔
+    ∃ N, ∀ (X : ℕ), A X ≤ N
+
+⊢ {P |
+        IsAPOfLength (↑P) 3 ∧
+          ∃ k, P = {Nat.nth FPowerful k, Nat.nth FPowerful (k + 1), Nat.nth FPowerful (k + 3)}}.Finite ↔
+    ∃ N, ∀ (X : ℕ), A X ≤ N
+Bridge/NegK3.lean:197:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+'FCB.consec_iff' depends on axioms: [propext, choice, Quot.sound]
+'FCB.fc938_iff_A_bdd' depends on axioms: [propext, sorryAx, choice, Quot.sound]
+'FCB.fc938_iff_R_bdd' depends on axioms: [propext, sorryAx, choice, Quot.sound]
+MEMGUARD done rc=1 min_avail_kb=60215028 wall=9s

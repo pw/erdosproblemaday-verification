@@ -1,0 +1,20 @@
+LEANSLOT 3 acquired 11:28:38 pid=4180412
+'seat_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'seat_pred_is_fc' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos592.todos_los_ordinales : ∀ (α : Ordinal.{u_1}),
+  α.card ≤ ℵ₀ → (OrdinalCardinalRamsey α α 3 ↔ α = 0 ∨ ∃ β, α = ω ^ β ∧ Erdos592.erdos_592.answer β)
+'Erdos592.todos_los_ordinales' depends on axioms: [propext, Classical.choice, Quot.sound]
+SeatBridge592.lean:26:8: error(lean.unknownIdentifier): Unknown identifier `Erdos592.tres_unidades`
+SeatBridge592.lean:27:8: error(lean.unknownIdentifier): Unknown identifier `Erdos592.omega_mas_dos`
+SeatBridge592.lean:28:8: error(lean.unknownIdentifier): Unknown identifier `Erdos592.epsilon_mas_dos`
+SeatBridge592.lean:29:14: error(lean.unknownIdentifier): Unknown constant `Erdos592.omega_mas_dos`
+SeatBridge592.lean:30:14: error(lean.unknownIdentifier): Unknown constant `Erdos592.epsilon_mas_dos`
+BRIDGE_RC=1
+SeatNeg592.lean:17:2: error: Type mismatch
+  Erdos592.erdos_592 β
+has type
+  β.card ≤ ℵ₀ → (OrdinalCardinalRamsey (ω ^ β) (ω ^ β) 3 ↔ Erdos592.erdos_592.answer β)
+but is expected to have type
+  β.card ≤ ℵ₀ → (OrdinalCardinalRamsey (ω ^ β) (ω ^ β) 3 ↔ seatBad β)
+NEG_RC=1
+MEMGUARD done rc=0 min_avail_kb=60046584 wall=7s

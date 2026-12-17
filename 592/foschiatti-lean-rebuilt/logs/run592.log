@@ -1,0 +1,275 @@
+LEANSLOT 1 acquired 09:38:46 pid=4081593
++ export PATH=/home/exedev/.elan/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
++ PATH=/home/exedev/.elan/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
++ cd /home/exedev/MathDyad/subs-1216/E/lean/repo/lean
++ date -u
+Wed Dec 16 09:38:46 UTC 2026
++ tail -1
++ df -h /
+/dev/vda       1008G  488G  480G  51% /
++ MATHLIB_NO_CACHE_ON_UPDATE=1
++ lake exe cache get Mathlib.Combinatorics.SimpleGraph.Clique Mathlib.SetTheory.Ordinal.Principal Mathlib.SetTheory.Cardinal.Ordinal Mathlib.Data.Nat.Pairing Mathlib.Data.Fintype.Powerset Mathlib.Data.Fintype.Pi Mathlib.Data.Fintype.Prod Mathlib.Data.Fintype.Sigma Mathlib.Data.Fintype.Option Mathlib.Data.Fintype.Sum Mathlib.Order.Filter.Ultrafilter.Basic Mathlib.Data.List.Sort
+info: mathlib: cloning https://github.com/leanprover-community/mathlib4.git
+info: mathlib: checking out revision 'd13f23b723b8a846827a245b89c10fc7d3f11612'
+info: plausible: cloning https://github.com/leanprover-community/plausible
+info: plausible: checking out revision '118aa17ee84656b8bd727fef7c458ee8c833385c'
+info: LeanSearchClient: cloning https://github.com/leanprover-community/LeanSearchClient
+info: LeanSearchClient: checking out revision 'ddf04cf3949fa556442341e87d47f9f6e6074707'
+info: importGraph: cloning https://github.com/leanprover-community/import-graph
+info: importGraph: checking out revision 'e928b72544873815af278d38681b31c0293588e3'
+info: proofwidgets: cloning https://github.com/leanprover-community/ProofWidgets4
+info: proofwidgets: checking out revision '106ff4fafc74ef4ac99d81dbf3ab399118f497a5'
+info: aesop: cloning https://github.com/leanprover-community/aesop
+info: aesop: checking out revision '355695d523e41d0554926416cba2a2b3544fbbc9'
+info: Qq: cloning https://github.com/leanprover-community/quote4
+info: Qq: checking out revision '6a489d9af5d0c47e5b259e2e8bcdfc1811b5a259'
+info: batteries: cloning https://github.com/leanprover-community/batteries
+info: batteries: checking out revision 'f2effa3d803fda822b1f97b806c47cf2adfbcbc2'
+info: Cli: cloning https://github.com/leanprover/lean4-cli
+info: Cli: checking out revision 'e92c9f15fdfacc8536f31cfb3b7ad26c3c8cd204'
+✔ [4/42] Built Cache.Cli (573ms)
+✔ [5/42] Built Cache.Lean (709ms)
+✔ [6/42] Built Cache.Cli:c.o (289ms)
+✔ [7/42] Built Cache.Env (623ms)
+✔ [8/42] Built Cache.Lean:c.o (224ms)
+✔ [9/42] Built Cache.Env:c.o (211ms)
+✔ [10/42] Built Batteries.Tactic.OpenPrivate (1.3s)
+✔ [11/42] Built Cache.Infra (633ms)
+✔ [12/42] Built Cache.Infra:c.o (293ms)
+✔ [13/42] Built Batteries.Tactic.OpenPrivate:c.o (1.3s)
+✔ [14/42] Built Cache.IO (1.7s)
+✔ [15/42] Built Cache.Hashing (1.1s)
+✔ [16/42] Built Cache.Hashing:c.o (483ms)
+✔ [17/42] Built Cache.IO:c.o (1.7s)
+✔ [18/42] Built Cache.Requests (2.4s)
+✔ [19/42] Built Cache.Marker (971ms)
+✔ [20/42] Built Cache.Marker:c.o (202ms)
+✔ [21/42] Built Cache.Upload.Dest (1.0s)
+✔ [22/42] Built Cache.Query (1.1s)
+✔ [23/42] Built Cache.Upload.Dest:c.o (210ms)
+✔ [24/42] Built Cache.Query:c.o (432ms)
+✔ [25/42] Built Cache.Upload.Curl (1.3s)
+✔ [26/42] Built Cache.Upload.Rclone (1.4s)
+✔ [27/42] Built Cache.Requests:c.o (3.7s)
+✔ [28/42] Built Cache.Upload.Curl:c.o (399ms)
+✔ [29/42] Built Cache.Upload.Rclone:c.o (399ms)
+✔ [30/42] Built Cache.Warning (1.5s)
+✔ [31/42] Built Cache.Warning:c.o (291ms)
+✔ [32/42] Built Cache.Upload.Azure (1.4s)
+✔ [33/42] Built Cache.Upload.Azure:c.o (406ms)
+✔ [34/42] Built Cache.Upload.S3 (1.8s)
+✔ [35/42] Built Cache.Upload.S3:c.o (708ms)
+✔ [36/42] Built Cache.Upload.Defs (1.4s)
+✔ [37/42] Built Cache.Upload.Defs:c.o (194ms)
+✔ [38/42] Built Cache.Upload (1.1s)
+✔ [39/42] Built Cache.Upload:c.o (115ms)
+✔ [40/42] Built Cache.Main (1.1s)
+✔ [41/42] Built Cache.Main:c.o (739ms)
+✔ [42/42] Built cache:exe (2.3s)
+Current branch: HEAD
+Using cache from origin: (some leanprover-community/mathlib4)
+Decompressing 1033 already-cached file(s) (1 already decompressed)
+No files to download
+Decompressed 1033 already-cached file(s)
+Completed successfully in 6715 ms!
++ date -u
+Wed Dec 16 09:40:33 UTC 2026
++ du -sh .lake
+1.8G	.lake
++ python3 -B nucleo/verificar.py --conservar /home/exedev/MathDyad/subs-1216/E/lean/work --replay --trabajos 2
+Directorio de cálculo /home/exedev/MathDyad/subs-1216/E/lean/work
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Generando los datos de deducir
+Generando los datos de prelocales
+Generando los datos de prepro
+Generando los datos de preespejo
+Generando los datos de universal
+Generando los datos de cabeceras
+Generando los datos de calcular
+Preparados 1821 archivos de datos y el potencial del ejemplo.
+Comprobando la configuración y las huellas de los datos locales.
+Comprobando 537 módulos de Lean con hasta 2 procesos.
+Comprobados 10/537. Último módulo KMinMascaras
+Comprobados 20/537. Último módulo Modelos
+Comprobados 30/537. Último módulo KMinInicio
+Comprobados 40/537. Último módulo Avance
+Comprobados 50/537. Último módulo LeerBrutoK
+Comprobados 60/537. Último módulo Crecimiento
+Comprobados 70/537. Último módulo KMinExacto
+Comprobados 80/537. Último módulo EmitirK
+Comprobados 90/537. Último módulo LocCaso1
+Comprobados 100/537. Último módulo LocCaso18
+Comprobados 110/537. Último módulo ResCaso14
+Comprobados 120/537. Último módulo ResCaso9
+Comprobados 130/537. Último módulo LigaCaso10
+Comprobados 140/537. Último módulo LigaCaso8
+Comprobados 150/537. Último módulo Espacios
+Comprobados 160/537. Último módulo Clausulas
+Comprobados 170/537. Último módulo Mesa
+Comprobados 180/537. Último módulo PlanoK
+Comprobados 190/537. Último módulo Umbral
+Comprobados 200/537. Último módulo Metas
+Comprobados 210/537. Último módulo LotesUnidosK
+Comprobados 218/537. Último módulo ConCaso0
+Comprobados 220/537. Último módulo ProCaso10N16
+Comprobados 225/537. Último módulo ConCaso10
+Comprobados 227/537. Último módulo ConCaso11
+Comprobados 230/537. Último módulo ConCaso12
+Comprobados 232/537. Último módulo ConCaso13
+Comprobados 235/537. Último módulo ConCaso14
+Comprobados 238/537. Último módulo ConCaso15
+Comprobados 240/537. Último módulo ProCaso16N4
+Comprobados 241/537. Último módulo ConCaso16
+Comprobados 246/537. Último módulo ConCaso17
+Comprobados 250/537. Último módulo ProCaso18N24
+Comprobados 251/537. Último módulo ConCaso18
+Comprobados 258/537. Último módulo ConCaso1
+Comprobados 260/537. Último módulo ConCaso19
+Comprobados 262/537. Último módulo ConCaso2
+Comprobados 270/537. Último módulo ProCaso3N19
+Comprobados 271/537. Último módulo ConCaso3
+Comprobados 280/537. Último módulo ProCaso4N8
+Comprobados 281/537. Último módulo ConCaso4
+Comprobados 290/537. Último módulo ProCaso5N26
+Comprobados 300/537. Último módulo ProCaso5N36
+Comprobados 310/537. Último módulo ProCaso6N10
+Comprobados 314/537. Último módulo ConCaso5
+Comprobados 318/537. Último módulo ConCaso6
+Comprobados 320/537. Último módulo ProCaso7N11
+Comprobados 330/537. Último módulo ProCaso7N7
+Comprobados 333/537. Último módulo ConCaso7
+Comprobados 340/537. Último módulo ProCaso8N24
+Comprobados 347/537. Último módulo ConCaso8
+Comprobados 350/537. Último módulo ConCaso9
+Comprobados 360/537. Último módulo USec11
+Comprobados 370/537. Último módulo USec20
+Comprobados 380/537. Último módulo USec3
+Comprobados 390/537. Último módulo USec4
+Comprobados 400/537. Último módulo USec49
+Comprobados 410/537. Último módulo USec57
+Comprobados 420/537. Último módulo USec8
+Comprobados 430/537. Último módulo Unitarias
+Comprobados 440/537. Último módulo Decoraciones
+Comprobados 450/537. Último módulo UDom1
+Comprobados 460/537. Último módulo UDom15
+Comprobados 470/537. Último módulo Marcadores
+Comprobados 480/537. Último módulo Centro
+Comprobados 490/537. Último módulo Escalon
+Comprobados 500/537. Último módulo EscalaDisjunta
+Comprobados 510/537. Último módulo Senalizar
+Comprobados 520/537. Último módulo CortesDos
+Comprobados 530/537. Último módulo Comprobado
+Comprobados 537/537. Último módulo Auditoria592
+def Particion592.Verificador.Exhaustivo : Nat → Prop :=
+fun D =>
+  ∀ (w : Particion592.Verificador.Palabra),
+    Particion592.Verificador.Valida w → List.length w % 2 = 1 → Particion592.Verificador.Cubre D w
+Particion592.Nucleo.Superior.cubre_todas : Particion592.Verificador.Exhaustivo 15
+'Particion592.Nucleo.Superior.cubre_todas' depends on axioms: [propext, Classical.choice, Quot.sound]
+Particion592.Nucleo.optimo (D : Nat) :
+  (∀ (w : List Nat), Particion592.Nucleo.ternaria w → w.length % 2 = 1 → Particion592.Reflejo.realizable w D) ↔ 15 ≤ D
+'Particion592.Nucleo.optimo' depends on axioms: [propext, Classical.choice, Quot.sound]
+def OrdinalCardinalRamsey.{u} : Ordinal.{u} → Ordinal.{u} → Cardinal.{u} → Prop :=
+fun α β c =>
+  ∀ (red blue : SimpleGraph α.ToType),
+    IsCompl red blue → (∃ s, red.IsClique s ∧ typeLT ↑s = β) ∨ ∃ s, blue.IsClique s ∧ #↑s = c
+def Erdos592.erdos_592.answer.{u} : Ordinal.{u} → Prop :=
+fun β =>
+  β = 0 ∨
+    β = 2 ∨
+      ∃ γ,
+        β = ω ^ γ ∧
+          (γ = 0 ∨
+            (∃ ξ, γ = ω ^ ξ) ∨
+              (∃ ξ, ∃ η ≤ ξ, γ = ω ^ ξ + ω ^ η) ∨
+                ∃ ξ η ζ,
+                  η ≤ ξ ∧
+                    ζ ≤ η ∧ γ = ω ^ ξ + ω ^ η + ω ^ ζ ∧ (ξ = 0 ∨ ω ^ ξ = ξ) ∧ (η = 0 ∨ ω ^ η = η) ∧ (ζ = 0 ∨ ω ^ ζ = ζ))
+erdos592_cobertura : Perfiles 15
+'erdos592_cobertura' depends on axioms: [propext, Classical.choice, Quot.sound]
+erdos592_cubo : OrdinalCardinalRamsey (ω ^ ω ^ 3) (ω ^ ω ^ 3) 3
+'erdos592_cubo' depends on axioms: [propext, Classical.choice, Quot.sound]
+erdos592_tres_terminos {ξ η ζ : Ordinal.{0}} (le : η ≤ ξ) (lt : ζ ≤ η) (num : (ω ^ (ω ^ ξ + ω ^ η + ω ^ ζ)).card ≤ ℵ₀) :
+  OrdinalCardinalRamsey (ω ^ ω ^ (ω ^ ξ + ω ^ η + ω ^ ζ)) (ω ^ ω ^ (ω ^ ξ + ω ^ η + ω ^ ζ)) 3 ↔
+    (ξ = 0 ∨ ω ^ ξ = ξ) ∧ (η = 0 ∨ ω ^ η = η) ∧ (ζ = 0 ∨ ω ^ ζ = ζ)
+'erdos592_tres_terminos' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos592.todos_los_ordinales.{u} (α : Ordinal.{u}) (num : α.card ≤ ℵ₀) :
+  OrdinalCardinalRamsey α α 3 ↔ α = 0 ∨ ∃ β, α = ω ^ β ∧ Erdos592.erdos_592.answer β
+'Erdos592.todos_los_ordinales' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos592.erdos_592.{u} (β : Ordinal.{u}) :
+  β.card ≤ ℵ₀ → (OrdinalCardinalRamsey (ω ^ β) (ω ^ β) 3 ↔ Erdos592.erdos_592.answer β)
+'Erdos592.erdos_592' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Erdos592.por_colores.{u} : Ordinal.{u} → Prop :=
+fun α =>
+  ∀ (c : α.ToType → α.ToType → Bool),
+    (∃ f, StrictMono f ∧ ∀ (i j : α.ToType), i < j → c (f i) (f j) = false) ∨
+      ∃ i j k, i < j ∧ j < k ∧ c i j = true ∧ c i k = true ∧ c j k = true
+Erdos592.enunciado_con_colores.{u} (β : Ordinal.{u}) (h : β.card ≤ ℵ₀) :
+  Erdos592.por_colores (ω ^ β) ↔ Erdos592.erdos_592.answer β
+'Erdos592.enunciado_con_colores' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Erdos592.por_terminos.{u} : Ordinal.{u} → Prop :=
+fun β =>
+  β = 0 ∨
+    β = 1 ∨
+      β = 2 ∨
+        ∃ γ,
+          β = ω ^ γ ∧
+            (Erdos592.potencia γ ∨
+              (∃ a, ∃ b ≤ a, γ = a + b ∧ Erdos592.potencia a ∧ Erdos592.potencia b) ∨
+                ∃ a b c,
+                  b ≤ a ∧
+                    c ≤ b ∧
+                      γ = a + b + c ∧
+                        Erdos592.unidad_o_epsilon a ∧ Erdos592.unidad_o_epsilon b ∧ Erdos592.unidad_o_epsilon c)
+Erdos592.clasificacion.{u} (β : Ordinal.{u}) (h : β.card ≤ ℵ₀) : Erdos592.por_colores (ω ^ β) ↔ Erdos592.por_terminos β
+'Erdos592.clasificacion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos592.tres_unidades' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos592.omega_mas_dos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos592.epsilon_mas_dos' depends on axioms: [propext, Classical.choice, Quot.sound]
+Comprobadas las dependencias de 12 teoremas.
+Erdos592.erdos_592.{u} (β : Ordinal.{u}) :
+  β.card ≤ Cardinal.aleph0 →
+    (OrdinalCardinalRamsey (Ordinal.omega0 ^ β) (Ordinal.omega0 ^ β) 3 ↔ Erdos592.erdos_592.answer β)
+'Erdos592.erdos_592' depends on axioms: [propext, Classical.choice, Quot.sound]
+Comprobación adicional desde un entorno vacío para Auditoria592.
+replaying Auditoria592 with --fresh
+Terminó la comprobación adicional del núcleo.
+Verificación completa en 7688.0 segundos.
++ echo DRIVER_RC=0
+DRIVER_RC=0
++ date -u
+Wed Dec 16 11:48:41 UTC 2026
++ du -sh /home/exedev/MathDyad/subs-1216/E/lean/work
+15G	/home/exedev/MathDyad/subs-1216/E/lean/work
++ W=/home/exedev/MathDyad/subs-1216/E/lean/work
+++ lake env printenv LEAN_PATH
++ LP=/home/exedev/MathDyad/subs-1216/E/lean/work:/home/exedev/MathDyad/subs-1216/E/lean/repo/lean/.lake/packages/Cli/.lake/build/lib/lean:/home/exedev/MathDyad/subs-1216/E/lean/repo/lean/.lake/packages/batteries/.lake/build/lib/lean:/home/exedev/MathDyad/subs-1216/E/lean/repo/lean/.lake/packages/Qq/.lake/build/lib/lean:/home/exedev/MathDyad/subs-1216/E/lean/repo/lean/.lake/packages/aesop/.lake/build/lib/lean:/home/exedev/MathDyad/subs-1216/E/lean/repo/lean/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/exedev/MathDyad/subs-1216/E/lean/repo/lean/.lake/packages/importGraph/.lake/build/lib/lean:/home/exedev/MathDyad/subs-1216/E/lean/repo/lean/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/exedev/MathDyad/subs-1216/E/lean/repo/lean/.lake/packages/plausible/.lake/build/lib/lean:/home/exedev/MathDyad/subs-1216/E/lean/repo/lean/.lake/packages/mathlib/.lake/build/lib/lean:/home/exedev/MathDyad/subs-1216/E/lean/repo/lean/.lake/build/lib/lean:/home/exedev/.elan/toolchains/leanprover--lean4---v4.34.1/lib/lean
++ cp ../../Bridge592.lean ../../Neg592.lean /home/exedev/MathDyad/subs-1216/E/lean/work/
++ cd /home/exedev/MathDyad/subs-1216/E/lean/work
++ LEAN_PATH=/home/exedev/MathDyad/subs-1216/E/lean/work:/home/exedev/MathDyad/subs-1216/E/lean/repo/lean/.lake/packages/Cli/.lake/build/lib/lean:/home/exedev/MathDyad/subs-1216/E/lean/repo/lean/.lake/packages/batteries/.lake/build/lib/lean:/home/exedev/MathDyad/subs-1216/E/lean/repo/lean/.lake/packages/Qq/.lake/build/lib/lean:/home/exedev/MathDyad/subs-1216/E/lean/repo/lean/.lake/packages/aesop/.lake/build/lib/lean:/home/exedev/MathDyad/subs-1216/E/lean/repo/lean/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/exedev/MathDyad/subs-1216/E/lean/repo/lean/.lake/packages/importGraph/.lake/build/lib/lean:/home/exedev/MathDyad/subs-1216/E/lean/repo/lean/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/exedev/MathDyad/subs-1216/E/lean/repo/lean/.lake/packages/plausible/.lake/build/lib/lean:/home/exedev/MathDyad/subs-1216/E/lean/repo/lean/.lake/packages/mathlib/.lake/build/lib/lean:/home/exedev/MathDyad/subs-1216/E/lean/repo/lean/.lake/build/lib/lean:/home/exedev/.elan/toolchains/leanprover--lean4---v4.34.1/lib/lean
++ lean -DwarningAsError=true Bridge592.lean
+'seat_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'seat_pred_is_fc' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos592.todos_los_ordinales : ∀ (α : Ordinal.{u_1}),
+  α.card ≤ ℵ₀ → (OrdinalCardinalRamsey α α 3 ↔ α = 0 ∨ ∃ β, α = ω ^ β ∧ Erdos592.erdos_592.answer β)
+'Erdos592.todos_los_ordinales' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bridge592.lean:26:8: error(lean.unknownIdentifier): Unknown identifier `Erdos592.tres_unidades`
+Bridge592.lean:27:8: error(lean.unknownIdentifier): Unknown identifier `Erdos592.omega_mas_dos`
+Bridge592.lean:28:8: error(lean.unknownIdentifier): Unknown identifier `Erdos592.epsilon_mas_dos`
+Bridge592.lean:29:14: error(lean.unknownIdentifier): Unknown constant `Erdos592.omega_mas_dos`
+Bridge592.lean:30:14: error(lean.unknownIdentifier): Unknown constant `Erdos592.epsilon_mas_dos`
++ echo BRIDGE_RC=1
+BRIDGE_RC=1
++ LEAN_PATH=/home/exedev/MathDyad/subs-1216/E/lean/work:/home/exedev/MathDyad/subs-1216/E/lean/repo/lean/.lake/packages/Cli/.lake/build/lib/lean:/home/exedev/MathDyad/subs-1216/E/lean/repo/lean/.lake/packages/batteries/.lake/build/lib/lean:/home/exedev/MathDyad/subs-1216/E/lean/repo/lean/.lake/packages/Qq/.lake/build/lib/lean:/home/exedev/MathDyad/subs-1216/E/lean/repo/lean/.lake/packages/aesop/.lake/build/lib/lean:/home/exedev/MathDyad/subs-1216/E/lean/repo/lean/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/exedev/MathDyad/subs-1216/E/lean/repo/lean/.lake/packages/importGraph/.lake/build/lib/lean:/home/exedev/MathDyad/subs-1216/E/lean/repo/lean/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/exedev/MathDyad/subs-1216/E/lean/repo/lean/.lake/packages/plausible/.lake/build/lib/lean:/home/exedev/MathDyad/subs-1216/E/lean/repo/lean/.lake/packages/mathlib/.lake/build/lib/lean:/home/exedev/MathDyad/subs-1216/E/lean/repo/lean/.lake/build/lib/lean:/home/exedev/.elan/toolchains/leanprover--lean4---v4.34.1/lib/lean
++ lean Neg592.lean
+Neg592.lean:17:2: error: Type mismatch
+  Erdos592.erdos_592 β
+has type
+  β.card ≤ ℵ₀ → (OrdinalCardinalRamsey (ω ^ β) (ω ^ β) 3 ↔ Erdos592.erdos_592.answer β)
+but is expected to have type
+  β.card ≤ ℵ₀ → (OrdinalCardinalRamsey (ω ^ β) (ω ^ β) 3 ↔ seatBad β)
++ echo NEG_RC=1
+NEG_RC=1
++ date -u
+Wed Dec 16 11:48:45 UTC 2026
+MEMGUARD done rc=0 min_avail_kb=33315308 wall=7799s

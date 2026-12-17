@@ -1,0 +1,171 @@
+LEANSLOT 3 acquired 09:19:52 pid=488623
+Bridge/NegFull3.lean:21:76: error: Type mismatch
+  Iff.rfl
+has type
+  ?m.5 ↔ ?m.5
+but is expected to have type
+  Powerful n ↔ 0 < n ∧ FPowerful n
+Bridge/NegFull3.lean:26:2: error: Type mismatch
+  pow_dvd_pow_of_dvd (Nat.dvd_of_mem_primeFactors hp) 2
+has type
+  p ^ 2 ∣ n ^ 2
+but is expected to have type
+  p ^ 3 ∣ n ^ 2
+Bridge/NegFull3.lean:54:68: error: Application type mismatch: The argument
+  hx
+has type
+  ∀ p ∈ x.primeFactors, p ^ 2 ∣ x
+but is expected to have type
+  FPowerful ?m.96
+in the application
+  Nat.exists_lt_card_nth_eq hx
+Bridge/NegFull3.lean:55:49: error: invalid `▸` notation, expected result type of cast is 
+  x < Nat.nth FPowerful (k + 1)
+however, the equality 
+  hk
+of type 
+  Nat.nth FPowerful k = ?m.96
+does not contain the expected result type on either the left or the right hand side
+Bridge/NegFull3.lean:57:20: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+Bridge/NegFull3.lean:58:43: error: Application type mismatch: The argument
+  hy
+has type
+  ∀ p ∈ (x + d).primeFactors, p ^ 2 ∣ x + d
+but is expected to have type
+  FPowerful (x + d)
+in the application
+  Nat.le_nth_of_lt_nth_succ hc hy
+Bridge/NegFull3.lean:59:6: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  e ≥ 0
+  c ≥ 0
+  b ≥ 1
+  b - e ≤ -1
+  a ≥ 1
+  a + b ≥ 1
+  a + b - c ≤ 0
+  a + b - e ≤ -1
+  2*a + b ≥ 1
+where
+ a := ↑d
+ b := ↑x
+ c := ↑?m.96
+ e := ↑(Nat.nth FPowerful (k + 1))
+Bridge/NegFull3.lean:62:48: error: Application type mismatch: The argument
+  mem (k + 1)
+has type
+  FPowerful (Nat.nth FPowerful (k + 1))
+but is expected to have type
+  ∀ p ∈ (Nat.nth FPowerful (k + 1)).primeFactors, p ^ 2 ∣ Nat.nth FPowerful (k + 1)
+in the application
+  ⟨?m.179, mem (k + 1)⟩
+Bridge/NegFull3.lean:65:20: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+Bridge/NegFull3.lean:67:44: error: Application type mismatch: The argument
+  hz
+has type
+  ∀ p ∈ (x + 2 * d).primeFactors, p ^ 2 ∣ x + 2 * d
+but is expected to have type
+  FPowerful (x + 2 * d)
+in the application
+  Nat.le_nth_of_lt_nth_succ hc' hz
+Bridge/NegFull3.lean:71:62: error: Application type mismatch: The argument
+  mem (k + 2)
+has type
+  FPowerful (Nat.nth FPowerful (k + 2))
+but is expected to have type
+  ∀ p ∈ Nat.primeFactors ?m.309, p ^ 2 ∣ ?m.309
+in the application
+  ⟨?m.315, mem (k + 2)⟩
+Bridge/NegFull3.lean:71:44: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  e ≥ 0
+  c ≥ 1
+  c - e ≤ -1
+  b ≥ 0
+  a ≥ 1
+  a - 2*c ≤ -1
+  a - 2*c + e ≤ -1
+  a - c ≤ -1
+where
+ a := ↑x
+ b := ↑?m.96
+ c := ↑(Nat.nth FPowerful (k + 1))
+ e := ↑(Nat.nth FPowerful (k + 2))
+Bridge/NegFull3.lean:85:27: error: Type mismatch
+  mem k
+has type
+  FPowerful (Nat.nth FPowerful k)
+but is expected to have type
+  ∀ p ∈ (Nat.nth FPowerful k).primeFactors, p ^ 2 ∣ Nat.nth FPowerful k
+Bridge/NegFull3.lean:85:51: error: Type mismatch
+  mem (k + 1)
+has type
+  FPowerful (Nat.nth FPowerful (k + 1))
+but is expected to have type
+  ∀ p ∈ (Nat.nth FPowerful (k + 1)).primeFactors, p ^ 2 ∣ Nat.nth FPowerful (k + 1)
+Bridge/NegFull3.lean:85:81: error: Type mismatch
+  mem (k + 2)
+has type
+  FPowerful (Nat.nth FPowerful (k + 2))
+but is expected to have type
+  ∀ p ∈ (Nat.nth FPowerful (k + 2)).primeFactors, p ^ 2 ∣ Nat.nth FPowerful (k + 2)
+Bridge/NegFull3.lean:87:29: error: Application type mismatch: The argument
+  hP.right
+has type
+  ∀ p ∈ n.primeFactors, p ^ 2 ∣ n
+but is expected to have type
+  FPowerful ?m.550
+in the application
+  between hP.right
+Bridge/NegFull3.lean:88:4: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  c ≥ 0
+  b ≥ 0
+  b - c ≥ 1
+  a ≥ 1
+  a - b ≤ 0
+  a - b + c ≤ -1
+  a ≥ 1
+  2*a - b ≤ -1
+  2*a - b + c ≥ 1
+where
+ a := ↑d
+ b := ↑(Nat.nth FPowerful (k + 2))
+ c := ↑n
+Bridge/NegFull3.lean:156:45: warning: This simp argument is unused:
+  smul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Bridge/NegFull3.lean:159:35: warning: This simp argument is unused:
+  smul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Bridge/NegFull3.lean:197:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+'FCB.consec_iff' depends on axioms: [propext, sorryAx, choice, Quot.sound]
+'FCB.fc938_iff_A_bdd' depends on axioms: [propext, sorryAx, choice, Quot.sound]
+'FCB.fc938_iff_R_bdd' depends on axioms: [propext, sorryAx, choice, Quot.sound]
+MEMGUARD done rc=1 min_avail_kb=60793960 wall=10s

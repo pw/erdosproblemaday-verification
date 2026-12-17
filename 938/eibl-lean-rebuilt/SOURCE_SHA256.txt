@@ -1,0 +1,2 @@
+ce0f2c6faf60a9336729e4b300880422506f4804f20f8f9d2f1b70fab8d83c35  erdos-938/lean/Erdos938/Statement.lean
+ca021e1dbf7a62703e561c4cd25bbe75873346bb2f896a04ab1792f81827389f  erdos-938/lean/Erdos938/Main.lean
