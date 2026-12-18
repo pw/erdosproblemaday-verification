@@ -1,0 +1,10 @@
+== start 10:00:22
+9097e2f90e66d2f6244209cb1c07f7120d17ec53
+cache get rc=0 10:02:33
+fc build rc=0 10:02:37
+sums rc=0
+restore rc=0 10:15:31
+check_full rc=0 11:00:32
+bridge rc=0 11:00:34
+== end 11:00:34
+MEMGUARD done rc=0 min_avail_kb=36763904 wall=3613s

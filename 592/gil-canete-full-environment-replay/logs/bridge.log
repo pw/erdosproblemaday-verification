@@ -1,0 +1,10 @@
+'answer_iff_seatAnswer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'bridge_from_enrique_seatAnswer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'seat_pred_is_fc' depends on axioms: [propext, Classical.choice, Quot.sound]
+bridge_from_enrique_seatAnswer : (∀ (β : Ordinal.{u_1}),
+    β.card ≤ ℵ₀ → (OrdinalCardinalRamsey (ω ^ β) (ω ^ β) 3 ↔ Erdos592.erdos_592.answer β)) →
+  ∀ (β : Ordinal.{u_1}), β.card ≤ ℵ₀ → (OrdinalCardinalRamsey (ω ^ β) (ω ^ β) 3 ↔ seatAnswer β)
+'Erdos592.erdos_592' depends on axioms: [propext, Classical.choice, Quot.sound]
+'checked_from_imported_proof' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos592.erdos_592 : ∀ (β : Ordinal.{u_1}),
+  β.card ≤ ℵ₀ → (OrdinalCardinalRamsey (ω ^ β) (ω ^ β) 3 ↔ Erdos592.erdos_592.answer β)

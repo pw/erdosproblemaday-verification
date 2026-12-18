@@ -1,0 +1,52 @@
+All 256 .olean digests match.
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
++ leanchecker --fresh --verbose Erdos592Final
+replaying Erdos592Final with --fresh
+exit 0 seconds 2683.35
++ lean -j1 -DwarningAsError=true AuditFull.lean
+Erdos592.erdos_592 : ∀ (β : Ordinal.{u_1}),
+  β.card ≤ ℵ₀ → (OrdinalCardinalRamsey (ω ^ β) (ω ^ β) 3 ↔ Erdos592.erdos_592.answer β)
+'Erdos592.erdos_592' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Review592.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Review592.colors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Review592.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem Review592.colors.{u} : ∀ (β : Ordinal.{u}),
+  β.card ≤ ℵ₀ →
+    ((have α := ω ^ β;
+      ∀ (red blue : SimpleGraph α.ToType),
+        IsCompl red blue → (∃ s, red.IsClique s ∧ typeLT ↑s = α) ∨ ∃ s, blue.IsClique s ∧ #↑s = 3) ↔
+      expected β) :=
+Erdos592.erdos_592
+theorem Review592.three.{u} : have α := ω ^ ω ^ 3;
+∀ (red blue : SimpleGraph α.ToType),
+  IsCompl red blue → (∃ s, red.IsClique s ∧ typeLT ↑s = α) ∨ ∃ s, blue.IsClique s ∧ #↑s = 3 :=
+Erdos592.explicit_three
+exit 0 seconds 3.5
++ python3 -B controls.py
+Three versus four in ordinal exponent
+Lean exit 0
+Lean exit 1
+<stdin>:9:2: error: Type mismatch
+  Erdos592.explicit_three
+has type
+  have α := ω ^ ω ^ 3;
+  ∀ (red blue : SimpleGraph α.ToType),
+    IsCompl red blue → (∃ s, red.IsClique s ∧ typeLT ↑s = α) ∨ ∃ s, blue.IsClique s ∧ #↑s = 3
+but is expected to have type
+  let α := ω ^ ω ^ 4;
+  ∀ (red blue : SimpleGraph α.ToType),
+    IsCompl red blue → (∃ s, red.IsClique s ∧ typeLT ↑s = α) ∨ ∃ s, blue.IsClique s ∧ #↑s = 3
+
+Drop the condition on the smallest summand
+Lean exit 0
+Lean exit 1
+<stdin>:16:2: error: Type mismatch
+  Erdos592.erdos_592
+has type
+  ∀ (β : Ordinal.{u}), β.card ≤ ℵ₀ → (OrdinalCardinalRamsey (ω ^ β) (ω ^ β) 3 ↔ Erdos592.erdos_592.answer β)
+but is expected to have type
+  ∀ (β : Ordinal.{u}), β.card ≤ ℵ₀ → (OrdinalCardinalRamsey (ω ^ β) (ω ^ β) 3 ↔ expected β)
+
+PASS. Each original type accepted, each altered type rejected.
+exit 0 seconds 8.91
+PASS. Fresh kernel replay, imported full statement, explicit ordinal case and controls.

@@ -1,0 +1,50 @@
+Literal gaps checked. Regenerating numeric data.
+DFA groups regenerated 8 / 141
+DFA groups regenerated 16 / 141
+DFA groups regenerated 24 / 141
+DFA groups regenerated 32 / 141
+DFA groups regenerated 40 / 141
+DFA groups regenerated 48 / 141
+DFA groups regenerated 56 / 141
+DFA groups regenerated 64 / 141
+DFA groups regenerated 72 / 141
+DFA groups regenerated 80 / 141
+DFA groups regenerated 88 / 141
+DFA groups regenerated 96 / 141
+DFA groups regenerated 104 / 141
+DFA groups regenerated 112 / 141
+DFA groups regenerated 120 / 141
+DFA groups regenerated 128 / 141
+DFA groups regenerated 136 / 141
+DFA groups regenerated 141 / 141
+dfa 271434 blocks 4173514782 bytes
+All 15 generated auxiliary source hashes match.
+auxiliary 6322 blocks 725426944 bytes
+LastMask 10378 chars; at 73538815 bytes
+Ordinary 1519879 chars; at 242878158 bytes
+scan before 1042645 39804
+Prefixes 13630 chars; at 348895568 bytes
+Ignore on 753335 rows
+scan after 530969 40164
+Suffixes 20861 chars; at 485146414 bytes
+targets 15164
+arcs 104302 373919
+Insertion 18232 chars; at 591975619 bytes
+Annotated 170400 chars; at 654225360 bytes
+Symmetric 873875 chars; at 673224390 bytes
+Preparing inside A A 9722 8
+Boards prepared
+Contained 7650 chars; at 692654270 bytes
+Preparing outside A A 17466 8
+Boards prepared
+Disjoint 7722 chars; at 720892295 bytes
+Supply 911 chars; at 721449382 bytes
+Agency 150030 chars; at 737255452 bytes
+Complete 2090 chars; at 740167960 bytes
+Vouchers 186428 chars; at 740326886 bytes
+Conclusion 801927 chars; at 741108532 bytes
+Verified the exact assembled body and the complete 19,728-record stream.
+final_tables 120440 blocks 733316574 bytes
+PASS. Verified all 256 original objects, 5703711128 bytes.
+Restored /home/exedev/MathDyad/subs-1218/H592/restored/modules in 773 seconds.
+Use your pinned Formal Conjectures checkout for the separate Lean checks.
