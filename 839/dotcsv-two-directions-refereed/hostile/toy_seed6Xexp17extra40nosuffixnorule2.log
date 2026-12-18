@@ -1,0 +1,7 @@
+Sec3 colouring l=1: colours=6561 max_class=1 mono (6)-solutions=6561 violations=0
+Sec3 colouring l=1459: colours=6561 max_class=1 mono (6)-solutions=6561 violations=0
+old prefix: 307 terms, sum 130330 < X=131072
+layer 1: forbidden(before initial)=0 core-forbidden=40 core entries=3645 of 65536
+layer 2: forbidden(before initial)=0 core-forbidden=0 core entries=518319 of 524288
+rule counts: {}
+terms=522273 blocks checked=75233 VIOLATIONS=0 first=[] (stage reciprocal sum x Dp = 0.299)

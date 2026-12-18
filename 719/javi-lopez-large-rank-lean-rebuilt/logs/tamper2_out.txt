@@ -1,0 +1,9 @@
+Tamper2.lean:8:2: error: Type mismatch
+  SuperSauer.LogGain.erdos_719_explicit r hr
+has type
+  ∀ (n : ℕ) (H : Finset (Finset (Fin n))),
+    H.IsUniform r → ∃ D, H.IsCompleteHypergraphDecomposition r D ∧ D.card ≤ Hypergraph.cliqueExtremalNumber n r (r + 1)
+but is expected to have type
+  ∀ (n : ℕ) (H : Finset (Finset (Fin n))),
+    H.IsUniform r →
+      ∃ D, H.IsCompleteHypergraphDecomposition r D ∧ D.card + 1 ≤ Hypergraph.cliqueExtremalNumber n r (r + 1)

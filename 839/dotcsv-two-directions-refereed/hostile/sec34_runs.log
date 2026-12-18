@@ -1,0 +1,29 @@
+(A) p=3 d=8 l=1: equivalence failures (a<=min(h,d-h)) = 0; control a>=h+2 mismatches = 381
+(A) p=3 d=8 l=1459: equivalence failures (a<=min(h,d-h)) = 0; control a>=h+2 mismatches = 362
+(A) p=3 d=8 l=2: equivalence failures (a<=min(h,d-h)) = 0; control a>=h+2 mismatches = 340
+(A) p=3 d=8 l=5: equivalence failures (a<=min(h,d-h)) = 0; control a>=h+2 mismatches = 352
+(A) p=3 d=12 l=1: equivalence failures (a<=min(h,d-h)) = 0; control a>=h+2 mismatches = 770
+(A) p=3 d=12 l=39367: equivalence failures (a<=min(h,d-h)) = 0; control a>=h+2 mismatches = 705
+(A) p=3 d=12 l=2: equivalence failures (a<=min(h,d-h)) = 0; control a>=h+2 mismatches = 729
+(A) p=3 d=12 l=5: equivalence failures (a<=min(h,d-h)) = 0; control a>=h+2 mismatches = 700
+(A) p=9 d=8 l=1: equivalence failures (a<=min(h,d-h)) = 0; control a>=h+2 mismatches = 594
+(A) p=9 d=8 l=1062883: equivalence failures (a<=min(h,d-h)) = 0; control a>=h+2 mismatches = 590
+(A) p=9 d=8 l=2: equivalence failures (a<=min(h,d-h)) = 0; control a>=h+2 mismatches = 570
+(A) p=9 d=8 l=5: equivalence failures (a<=min(h,d-h)) = 0; control a>=h+2 mismatches = 579
+(A) p=3 d=16 l=1: equivalence failures (a<=min(h,d-h)) = 0; control a>=h+2 mismatches = 1007
+(A) p=3 d=16 l=1062883: equivalence failures (a<=min(h,d-h)) = 0; control a>=h+2 mismatches = 1103
+(A) p=3 d=16 l=2: equivalence failures (a<=min(h,d-h)) = 0; control a>=h+2 mismatches = 1069
+(A) p=3 d=16 l=5: equivalence failures (a<=min(h,d-h)) = 0; control a>=h+2 mismatches = 1106
+(A) p=27 d=8 l=1: equivalence failures (a<=min(h,d-h)) = 0; control a>=h+2 mismatches = 741
+(A) p=27 d=8 l=774840979: equivalence failures (a<=min(h,d-h)) = 0; control a>=h+2 mismatches = 736
+(A) p=27 d=8 l=2: equivalence failures (a<=min(h,d-h)) = 0; control a>=h+2 mismatches = 733
+(A) p=27 d=8 l=5: equivalence failures (a<=min(h,d-h)) = 0; control a>=h+2 mismatches = 727
+(C) p=3 d=8: span-formula / (6)-equivalence failures = 0
+(C) p=9 d=8: span-formula / (6)-equivalence failures = 0
+(B) p=3 d=8 |J|=393660 |B|=20: {'P': 6561, 'L': 1459, 'V': 3, 'M': 487, 'c': 486, 'a0': 1, 'class_ok': True, 'blocks': 59, 'discarded_blocks': 9, 'reps': 316386, 'forbidden_retained': 0, 'bad_packets': 0, 'bad_gaps': 0, 'lost': 77274, 'C_est': 2.2}
+(B) p=3 d=8 |J|=393660 |B|=20: {'P': 6561, 'L': 1459, 'V': 3, 'M': 487, 'c': 486, 'a0': 1, 'class_ok': True, 'blocks': 59, 'discarded_blocks': 8, 'reps': 322947, 'forbidden_retained': 0, 'bad_packets': 0, 'bad_gaps': 0, 'lost': 70713, 'C_est': 1.97}
+(B) p=3 d=8 |J|=393660 |B|=200: {'P': 6561, 'L': 1459, 'V': 3, 'M': 487, 'c': 486, 'a0': 1, 'class_ok': True, 'blocks': 59, 'discarded_blocks': 44, 'reps': 64881, 'forbidden_retained': 0, 'bad_packets': 0, 'bad_gaps': 0, 'lost': 328779, 'C_est': 1.08}
+(B) p=3 d=8 |J|=393660 |B|=200: {'P': 6561, 'L': 1459, 'V': 3, 'M': 487, 'c': 486, 'a0': 1, 'class_ok': True, 'blocks': 59, 'discarded_blocks': 43, 'reps': 69984, 'forbidden_retained': 0, 'bad_packets': 0, 'bad_gaps': 0, 'lost': 323676, 'C_est': 1.06}
+(B) p=3 d=12 |J|=4251528 |B|=8: {'P': 531441, 'L': 39367, 'V': 9, 'M': 4375, 'c': 13122, 'a0': 4, 'class_ok': True, 'blocks': 7, 'discarded_blocks': 0, 'reps': 3483891, 'forbidden_retained': 0, 'bad_packets': 0, 'bad_gaps': 0, 'lost': 767637, 'C_est': -0.94}
+(B) p=3 d=12 |J|=4251528 |B|=8: {'P': 531441, 'L': 39367, 'V': 9, 'M': 4375, 'c': 13122, 'a0': 4, 'class_ok': True, 'blocks': 7, 'discarded_blocks': 1, 'reps': 2991816, 'forbidden_retained': 0, 'bad_packets': 0, 'bad_gaps': 0, 'lost': 1259712, 'C_est': 0.62}
+TOTAL FAILS 0

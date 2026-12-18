@@ -1,0 +1,2 @@
+'RefFC.fc719_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RefFC.fc719_large' depends on axioms: [propext, Classical.choice, Quot.sound]

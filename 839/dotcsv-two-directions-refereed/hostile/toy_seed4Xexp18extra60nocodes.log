@@ -1,0 +1,7 @@
+Sec3 colouring l=1: colours=6561 max_class=1 mono (6)-solutions=6561 violations=0
+Sec3 colouring l=1459: colours=6561 max_class=1 mono (6)-solutions=6561 violations=0
+old prefix: 430 terms, sum 261574 < X=262144
+layer 1: forbidden(before initial)=0 core-forbidden=60 core entries=30618 of 131072
+layer 2: forbidden(before initial)=2 core-forbidden=2 core entries=1040283 of 1048576
+rule counts: {'suffix': 445, 'rule2old': 6880, 'rule2bd': 15}
+terms=1071333 blocks checked=345100 VIOLATIONS=18951 first=[(431, 440, 832545), (432, 441, 832555), (433, 442, 832565), (434, 443, 832575), (435, 444, 832585)] (stage reciprocal sum x Dp = 0.355)

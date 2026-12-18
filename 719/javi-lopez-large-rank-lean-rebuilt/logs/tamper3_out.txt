@@ -1,0 +1,2 @@
+Tamper3.lean:8:43: error: unsolved goals
+⊢ 2 ^ 1024 ≤ 4

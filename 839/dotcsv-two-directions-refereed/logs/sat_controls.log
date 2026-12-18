@@ -1,0 +1,6 @@
+cadical rc 20
+cake_lpr: s VERIFIED UNSAT 
+tampered LRAT rejected: ('missing conflict', 102187)
+bound14 rc 10 (10=SAT,20=UNSAT)
+only_len2 rc 10 (10=SAT,20=UNSAT)
+EXIT 0

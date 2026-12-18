@@ -1,0 +1,50 @@
+LEANSLOT 2 acquired 09:57:23 pid=1124472 cmd=./build_large.sh
+START 09:57:23 rev 126dbd6f2eb681180f7837d8fc80ca2bd547385a
+info: Audit.lean:70:0: 'SuperSauer.LogGain.survives' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:71:0: 'SuperSauer.LogGain.fixed_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:72:0: 'SuperSauer.LogGain.freely' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:73:0: 'SuperSauer.LogGain.few_states' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:74:0: 'SuperSauer.LogGain.at_vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:75:0: 'SuperSauer.LogGain.total_states' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:76:0: 'SuperSauer.LogGain.large_indep' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:77:0: 'SuperSauer.LogGain.triangle_extraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:78:0: 'SuperSauer.LogGain.mean_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:79:0: 'SuperSauer.LogGain.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:80:0: 'SuperSauer.LogGain.deletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:81:0: 'SuperSauer.LogGain.mean_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:82:0: 'SuperSauer.LogGain.triangle_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:83:0: 'SuperSauer.LogGain.survive_col' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:84:0: 'SuperSauer.LogGain.improve' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:85:0: 'SuperSauer.LogGain.graph_extraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:86:0: 'SuperSauer.LogGain.quartic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:87:0: 'SuperSauer.LogGain.Range.reserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:88:0: 'SuperSauer.LogGain.Range.ticket_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:89:0: 'SuperSauer.LogGain.Range.tri_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:90:0: 'SuperSauer.LogGain.triangle_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:91:0: 'SuperSauer.LogGain.shared_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:92:0: 'SuperSauer.LogGain.degree_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:93:0: 'SuperSauer.LogGain.pair_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:94:0: 'SuperSauer.LogGain.all_triangles' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:95:0: 'SuperSauer.LogGain.heavy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:96:0: 'SuperSauer.LogGain.dyadic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:97:0: 'SuperSauer.LogGain.truncate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:98:0: 'SuperSauer.LogGain.reduce_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:99:0: 'SuperSauer.LogGain.joint_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:100:0: 'SuperSauer.LogGain.deletion_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:101:0: 'SuperSauer.LogGain.finite_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:102:0: 'SuperSauer.LogGain.factor_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:103:0: 'SuperSauer.LogGain.choose_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:104:0: 'SuperSauer.LogGain.enough_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:105:0: 'SuperSauer.LogGain.logarithmic_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:106:0: 'SuperSauer.LogGain.decomposition_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:107:0: 'SuperSauer.LogGain.erdos_719_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:108:0: 'SuperSauer.LogGain.logarithmic_saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2468 jobs).
+BUILD_RC=0 09:59:06
+AUDIT_RC=0 09:59:10
+REPLAY_RC=0 10:06:28
+BRIDGE_RC=1 10:06:31
+TAMPER_RC=1 (must be nonzero)
+TAMPER2_RC=1 (must be nonzero)
+MEMGUARD done rc=0 min_avail_kb=54559372 wall=556s
+LEANSLOT 2 released 10:06:39 rc=0

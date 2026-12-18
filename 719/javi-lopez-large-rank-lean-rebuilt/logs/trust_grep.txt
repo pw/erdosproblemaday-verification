@@ -1,0 +1,6 @@
+# trust grep over every tracked .lean file at 126dbd6, run 2026-12-18
+# files: 94 (all under formal/)
+# pattern: sorry | axiom (line start) | native_decide | decide +native | ofReduceBool | implemented_by | @[extern | unsafe | opaque (line start)
+# grep exit status: 1 (1 = no match; 0 would mean a match was printed above)
+# positive control: the same pattern on a file containing 'sorry'
+1

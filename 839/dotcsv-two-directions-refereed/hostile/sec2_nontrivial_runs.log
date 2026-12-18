@@ -1,0 +1,21 @@
+q=11 m=1 p=11 a=4 b0=1 full=False prec=p^1 residues=14641 interval_classes=4096 max_class=16 mono_solutions(intervals only)=36793 violators(intervals only)=5256 rho_identity_failures=0 poly(3)_failures=0 moment_equal_solutions_at_thmD0=14641 I_bound_failures=0 violators_NOT_separated_at_thmD0=0 D0thm=48378511622144 smallest_pow2_D0_separating_all=1
+exit=0
+q=13 m=1 p=13 a=4 b0=2 full=False prec=p^1 residues=28561 interval_classes=17576 max_class=2 mono_solutions(intervals only)=50531 violators(intervals only)=0 rho_identity_failures=0 poly(3)_failures=0 moment_equal_solutions_at_thmD0=28561 I_bound_failures=0 violators_NOT_separated_at_thmD0=0 D0thm=57174604644352 smallest_pow2_D0_separating_all=None
+exit=0
+q=12 m=1 p=12 a=4 b0=5 full=False prec=p^1 residues=20736 interval_classes=13824 max_class=2 mono_solutions(intervals only)=34560 violators(intervals only)=0 rho_identity_failures=0 poly(3)_failures=0 moment_equal_solutions_at_thmD0=20736 I_bound_failures=0 violators_NOT_separated_at_thmD0=0 D0thm=52776558133248 smallest_pow2_D0_separating_all=None
+exit=0
+q=10 m=1 p=10 a=5 b0=3 full=False prec=p^1 residues=100000 interval_classes=80000 max_class=2 mono_solutions(intervals only)=140000 violators(intervals only)=0 rho_identity_failures=0 poly(3)_failures=0 moment_equal_solutions_at_thmD0=100000 I_bound_failures=0 violators_NOT_separated_at_thmD0=0 D0thm=21030413875436 smallest_pow2_D0_separating_all=None
+exit=0
+q=11 m=1 p=11 a=5 b0=1 full=False prec=p^1 residues=161051 interval_classes=32768 max_class=32 mono_solutions(intervals only)=472097 violators(intervals only)=67374 rho_identity_failures=0 poly(3)_failures=0 moment_equal_solutions_at_thmD0=161051 I_bound_failures=0 violators_NOT_separated_at_thmD0=0 D0thm=22696660828566 smallest_pow2_D0_separating_all=1
+exit=0
+q=16 m=1 p=16 a=4 b0=3 full=False prec=p^1 residues=65536 interval_classes=32768 max_class=2 mono_solutions(intervals only)=131072 violators(intervals only)=0 rho_identity_failures=0 poly(3)_failures=0 moment_equal_solutions_at_thmD0=65536 I_bound_failures=0 violators_NOT_separated_at_thmD0=0 D0thm=70368744177664 smallest_pow2_D0_separating_all=None
+exit=0
+== full ==
+q=11 m=1 p=11 a=3 b0=1 full=True prec=p^3 residues=1331 interval_classes=704 max_class=4 mono_solutions(intervals only)=1529 violators(intervals only)=198 rho_identity_failures=0 poly(3)_failures=0 moment_equal_solutions_at_thmD0=1331 I_bound_failures=0 violators_NOT_separated_at_thmD0=0 D0thm=1 smallest_pow2_D0_separating_all=1
+exit=0
+q=12 m=1 p=12 a=4 b0=5 full=True prec=p^4 residues=20736 interval_classes=20736 max_class=1 mono_solutions(intervals only)=20736 violators(intervals only)=0 rho_identity_failures=0 poly(3)_failures=0 moment_equal_solutions_at_thmD0=20736 I_bound_failures=0 violators_NOT_separated_at_thmD0=0 D0thm=1 smallest_pow2_D0_separating_all=None
+exit=0
+q=13 m=1 p=13 a=4 b0=2 full=True prec=p^4 residues=28561 interval_classes=28561 max_class=1 mono_solutions(intervals only)=28561 violators(intervals only)=0 rho_identity_failures=0 poly(3)_failures=0 moment_equal_solutions_at_thmD0=28561 I_bound_failures=0 violators_NOT_separated_at_thmD0=0 D0thm=1 smallest_pow2_D0_separating_all=None
+exit=0
+
+[exited with code 0]

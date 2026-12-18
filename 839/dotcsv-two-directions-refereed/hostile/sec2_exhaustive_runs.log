@@ -1,0 +1,6 @@
+q=3 m=1 p=3 a=4 b0=1 full=False nomoments=False D0=13194139533312 prec=p^1 residues=81 colours_used=81 biggest_class=1 mono_solutions=81 violations=0 examples=[]
+q=3 m=1 p=3 a=6 b0=1 full=False nomoments=False D0=5763071272654 prec=p^1 residues=729 colours_used=729 biggest_class=1 mono_solutions=729 violations=0 examples=[]
+q=3 m=1 p=3 a=8 b0=1 full=False nomoments=False D0=3808820005642 prec=p^2 residues=6561 colours_used=6561 biggest_class=1 mono_solutions=6561 violations=0 examples=[]
+q=3 m=1 p=3 a=10 b0=1 full=False nomoments=False D0=2970792542029 prec=p^2 residues=59049 colours_used=59049 biggest_class=1 mono_solutions=59049 violations=0 examples=[]
+q=6 m=1 p=6 a=4 b0=5 full=False nomoments=False D0=26388279066624 prec=p^1 residues=1296 colours_used=1296 biggest_class=1 mono_solutions=1296 violations=0 examples=[]
+q=6 m=1 p=6 a=6 b0=5 full=False nomoments=False D0=9148305400778 prec=p^1 residues=46656 colours_used=46656 biggest_class=1 mono_solutions=46656 violations=0 examples=[]
