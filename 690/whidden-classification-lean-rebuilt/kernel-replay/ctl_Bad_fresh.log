@@ -1,0 +1,9 @@
+uncaught exception: while replaying declaration 'NegCtl.bad':
+(kernel) declaration type mismatch, 'NegCtl.bad' has type
+  True
+but it is expected to have type
+  False
+
+real	5m55.003s
+user	5m46.374s
+sys	0m4.076s

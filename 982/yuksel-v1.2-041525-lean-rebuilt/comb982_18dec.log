@@ -1,0 +1,300 @@
+LEANSLOT 1 acquired 12:27:28 pid=1142739 cmd=./comb982.sh
+=== BUILD
+✔ [5013/5073] Built PinnedProof.Rank59 (3.6s)
+✔ [5014/5073] Built PinnedProof.Bisector59 (6.9s)
+✔ [5019/5083] Built PinnedProof.TwoLevels (9.1s)
+✔ [5022/5083] Built PinnedProof.Joint59 (3.9s)
+✔ [5030/5093] Built PinnedProof.OutsideRows (6.3s)
+✔ [5033/5093] Built PinnedProof.Trial59 (10s)
+✔ [5035/5093] Built PinnedProof.Exposed59 (2.1s)
+✔ [5037/5093] Built PinnedProof.Real59 (2.1s)
+✔ [5038/5101] Built PinnedProof.Arm59 (3.6s)
+✔ [5041/5125] Built PinnedProof.BlockGains (4.5s)
+✔ [5043/5139] Built PinnedProof.Join59 (2.3s)
+✔ [5045/5139] Built PinnedProof.Bridge59 (2.1s)
+✔ [5046/5139] Built PinnedProof.Integer59 (619ms)
+✔ [5049/5143] Built PinnedProof.Cells61 (714ms)
+✔ [5051/5149] Built PinnedProof.Scale59 (1.9s)
+✔ [5053/5149] Built PinnedProof.Dual61 (2.8s)
+✔ [5054/5149] Built PinnedProof.Forward59 (3.2s)
+✔ [5057/5153] Built PinnedProof.Joint61 (4.2s)
+✔ [5058/5153] Built PinnedProof.CastTrial59 (5.2s)
+✔ [5060/5155] Built PinnedProof.Outside61 (5.3s)
+✔ [5063/5159] Built PinnedProof.RadiusMetric (4.1s)
+✔ [5065/5159] Built PinnedProof.Radius59 (3.6s)
+✔ [5067/5159] Built PinnedProof.Weights59 (3.5s)
+✔ [5069/5161] Built PinnedProof.SideCast59 (7.1s)
+✔ [5070/5163] Built PinnedProof.Saved61 (8.5s)
+✔ [5073/5163] Built PinnedProof.Sides59 (6.9s)
+✔ [5074/5163] Built PinnedProof.RadiusBounds (4.0s)
+✔ [5075/5163] Built PinnedProof.Back59 (3.8s)
+✔ [5077/5165] Built PinnedProof.Block59 (6.1s)
+✔ [5081/5165] Built PinnedProof.Limit59 (5.3s)
+✔ [5083/5167] Built PinnedProof.Cast61 (4.4s)
+✔ [5085/5169] Built PinnedProof.Node61x0 (86s)
+✔ [5086/5169] Built PinnedProof.LinkGains (2.0s)
+✔ [5087/5169] Built PinnedProof.Box59 (2.7s)
+✔ [5091/5171] Built PinnedProof.Node61x2 (83s)
+✔ [5092/5171] Built PinnedProof.Cut59 (2.5s)
+✔ [5095/5173] Built PinnedProof.Node61x1 (97s)
+✔ [5097/5173] Built PinnedProof.AssignMetric (3.0s)
+✔ [5098/5173] Built PinnedProof.Node61x4 (59s)
+✔ [5099/5175] Built PinnedProof.Node61x3 (62s)
+✔ [5100/5175] Built PinnedProof.Formula61 (1.4s)
+✔ [5102/5175] Built PinnedProof.WeightCast59 (2.5s)
+✔ [5105/5177] Built PinnedProof.Model59 (1.9s)
+✔ [5108/5177] Built PinnedProof.Rotate59 (2.3s)
+✔ [5111/5179] Built PinnedProof.Node61x5 (64s)
+✔ [5112/5179] Built PinnedProof.AssignRows (2.6s)
+✔ [5114/5179] Built PinnedProof.Weight61 (2.5s)
+✔ [5115/5181] Built PinnedProof.Bound46 (202s)
+✔ [5117/5181] Built PinnedProof.Box61 (2.0s)
+✔ [5119/5181] Built PinnedProof.Cover61 (1.9s)
+✔ [5121/5181] Built PinnedProof.Any59 (1.0s)
+✔ [5125/5183] Built PinnedProof.Node61x7 (48s)
+✔ [5127/5183] Built PinnedProof.AssignExtra (2.2s)
+✔ [5129/5185] Built PinnedProof.Node61x6 (59s)
+✔ [5131/5185] Built PinnedProof.Extract61 (3.9s)
+✔ [5132/5185] Built PinnedProof.Node61x8 (53s)
+✔ [5133/5187] Built PinnedProof.Select59 (2.9s)
+✔ [5135/5187] Built PinnedProof.ArcDisk59 (4.2s)
+✔ [5139/5189] Built PinnedProof.Node61x9 (52s)
+✔ [5140/5189] Built PinnedProof.AssignCross (3.7s)
+✔ [5143/5191] Built PinnedProof.Node61x10 (58s)
+✔ [5144/5191] Built PinnedProof.Closed61 (1.8s)
+✔ [5145/5191] Built PinnedProof.Center59 (2.6s)
+✔ [5147/5191] Built PinnedProof.LongGeometry (2.1s)
+✔ [5148/5191] Built PinnedProof.ArcTwin59 (2.0s)
+✔ [5153/5193] Built PinnedProof.Node61x11 (59s)
+✔ [5155/5195] Built PinnedProof.Node61x12 (56s)
+✔ [5157/5195] Built PinnedProof.Orbit59 (2.2s)
+✔ [5158/5195] Built PinnedProof.LongContact (2.3s)
+✔ [5159/5195] Built PinnedProof.Node61x13 (56s)
+✔ [5160/5195] Built PinnedProof.XChart59 (2.9s)
+✔ [5163/5197] Built PinnedProof.ArcBudget59 (2.0s)
+✔ [5167/5199] Built PinnedProof.Node61x14 (53s)
+✔ [5169/5199] Built PinnedProof.ArcContact59 (3.0s)
+✔ [5170/5199] Built PinnedProof.Node61x15 (57s)
+✔ [5171/5199] Built PinnedProof.Guard59 (1.9s)
+✔ [5172/5199] Built PinnedProof.Finite59 (4.5s)
+✔ [5175/5201] Built PinnedProof.ArcLevel59 (6.3s)
+✔ [5179/5203] Built PinnedProof.Node61x16 (53s)
+✔ [5181/5203] Built PinnedProof.Node61x17 (61s)
+✔ [5182/5205] Built PinnedProof.Standard59 (2.8s)
+✔ [5184/5205] Built PinnedProof.ArcAttach59 (2.5s)
+✔ [5187/5207] Built PinnedProof.Node61x18 (55s)
+✔ [5189/5209] Built PinnedProof.Node61x19 (49s)
+✔ [5191/5209] Built PinnedProof.ArcCommon59 (3.0s)
+✔ [5193/5211] Built PinnedProof.Node61x20 (55s)
+✔ [5195/5213] Built PinnedProof.Node61x21 (59s)
+✔ [5197/5213] Built PinnedProof.Choice59 (3.9s)
+✔ [5199/5215] Built PinnedProof.Node61x23 (53s)
+✔ [5201/5217] Built PinnedProof.Node61x22 (58s)
+✔ [5203/5217] Built PinnedProof.Depth59 (2.9s)
+✔ [5205/5219] Built PinnedProof.Node61x24 (58s)
+✔ [5207/5221] Built PinnedProof.Node61x25 (50s)
+✔ [5209/5221] Built PinnedProof.RealLong61 (3.6s)
+✔ [5211/5223] Built PinnedProof.Node61x26 (52s)
+✔ [5213/5225] Built PinnedProof.Node61x27 (54s)
+✔ [5215/5227] Built PinnedProof.Node61x28 (56s)
+✔ [5217/5229] Built PinnedProof.Node61x29 (55s)
+✔ [5219/5231] Built PinnedProof.Node61x30 (58s)
+✔ [5221/5233] Built PinnedProof.Node61x31 (63s)
+✔ [5223/5235] Built PinnedProof.Node61x32 (57s)
+✔ [5225/5237] Built PinnedProof.Node61x33 (54s)
+✔ [5227/5239] Built PinnedProof.Node61x34 (55s)
+✔ [5229/5241] Built PinnedProof.Node61x35 (56s)
+✔ [5231/5243] Built PinnedProof.Node61x36 (54s)
+✔ [5233/5245] Built PinnedProof.Node61x37 (63s)
+✔ [5235/5247] Built PinnedProof.Node61x38 (56s)
+✔ [5237/5249] Built PinnedProof.Node61x40 (52s)
+✔ [5239/5251] Built PinnedProof.Node61x39 (56s)
+✔ [5241/5253] Built PinnedProof.Node61x41 (53s)
+✔ [5243/5255] Built PinnedProof.Node61x42 (54s)
+✔ [5245/5257] Built PinnedProof.Node61x43 (57s)
+✔ [5247/5259] Built PinnedProof.Node61x44 (60s)
+✔ [5249/5261] Built PinnedProof.Node61x45 (55s)
+✔ [5251/5263] Built PinnedProof.Node61x46 (52s)
+✔ [5253/5265] Built PinnedProof.Node61x47 (54s)
+✔ [5255/5265] Built PinnedProof.Node61x48 (55s)
+✔ [5257/5267] Built PinnedProof.Node61x49 (57s)
+✔ [5259/5271] Built PinnedProof.Node61x50 (55s)
+✔ [5261/5273] Built PinnedProof.Node61x51 (52s)
+✔ [5263/5275] Built PinnedProof.Node61x52 (56s)
+✔ [5265/5277] Built PinnedProof.Node61x53 (54s)
+✔ [5267/5279] Built PinnedProof.Node61x54 (51s)
+✔ [5269/5281] Built PinnedProof.Node61x55 (51s)
+✔ [5271/5283] Built PinnedProof.Node61x56 (51s)
+✔ [5273/5285] Built PinnedProof.Node61x57 (56s)
+✔ [5275/5287] Built PinnedProof.Node61x58 (51s)
+✔ [5277/5289] Built PinnedProof.Node61x59 (48s)
+✔ [5279/5291] Built PinnedProof.Node61x60 (57s)
+✔ [5281/5295] Built PinnedProof.ShortGuard61 (2.1s)
+✔ [5283/5295] Built PinnedProof.ShortAngle61 (3.5s)
+✔ [5285/5299] Built PinnedProof.ShortFar61 (2.6s)
+✔ [5287/5303] Built PinnedProof.Short59 (3.5s)
+✔ [5289/5311] Built PinnedProof.ShortPairs59 (2.0s)
+✔ [5291/5311] Built PinnedProof.ShortBlock59 (3.2s)
+✔ [5293/5311] Built PinnedProof.ShortOutside59 (1.0s)
+✔ [5294/5325] Built PinnedProof.ShortSide59 (1.4s)
+✔ [5297/5325] Built PinnedProof.ShortCert61 (5.1s)
+✔ [5298/5325] Built PinnedProof.Node61x61 (62s)
+✔ [5301/5333] Built PinnedProof.ShortTwin59 (2.3s)
+✔ [5303/5335] Built PinnedProof.ShortGains59 (3.3s)
+✔ [5311/5349] Built PinnedProof.Node61x62 (56s)
+✔ [5318/5349] Built PinnedProof.ShortY61 (5.8s)
+⚠ [5324/5349] Built Challenge (2.4s)
+warning: Challenge.lean:36:8: declaration uses `sorry`
+warning: Challenge.lean:52:8: declaration uses `sorry`
+✔ [5327/5349] Built PinnedProof.ShortMirrored61 (2.0s)
+✔ [5329/5349] Built PinnedProof.ShortX61 (3.4s)
+✔ [5331/5349] Built PinnedProof.ShortJoin61 (3.8s)
+✔ [5333/5349] Built PinnedProof.Node61x63 (58s)
+✔ [5335/5349] Built PinnedProof.ShortEnd59 (4.1s)
+✔ [5337/5349] Built PinnedProof.All61 (6.5s)
+✔ [5339/5349] Built PinnedProof.Pinned41525 (1.1s)
+✔ [5341/5349] Built PinnedProof.ExposedBound61 (1.2s)
+✔ [5343/5349] Built PinnedProof.Hull61 (1.3s)
+✔ [5345/5349] Built PinnedProof (970ms)
+✔ [5347/5349] Built Solution (1.3s)
+Build completed successfully (5349 jobs).
+BUILD_RC=0 wall=1068s
+=== CheckG
+'Pinned41525.realBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Hull61.pinned' depends on axioms: [propext, Classical.choice, Quot.sound]
+CheckG.lean:11:16: error: Type mismatch
+  Hull61.pinned S hn h
+has type
+  ∃ a ∈ S, ⌈415250 / 1000000 * ↑S.card - 1 / 2⌉₊ ≤ (Finset.image (dist a) (S.erase a)).card
+but is expected to have type
+  ∃ a ∈ S, ⌈1661 / 4000 * ↑S.card - 1 / 2⌉₊ ≤ (Finset.image (dist a) (S.erase a)).card
+CheckG.lean:21:17: error: Application type mismatch: The argument
+  LE.le.trans h (le_of_eq ?m.120)
+has type
+  ⌈415250 / 1000000 * ↑S.card - 1 / 2⌉₊ ≤ ?m.119
+but is expected to have type
+  ⌈1661 / 4000 * ↑S.card - 1 / 2⌉₊ ≤ {d | ∃ b ∈ S, b ≠ a ∧ d = dist a b}.ncard
+in the application
+  ⟨ha, LE.le.trans h (le_of_eq ?m.120)⟩
+CheckG rc=1
+=== NegG (must FAIL)
+NegG.lean:7:16: error: Type mismatch
+  Hull61.pinned S hn h
+has type
+  ∃ a ∈ S, ⌈415250 / 1000000 * ↑S.card - 1 / 2⌉₊ ≤ (Finset.image (dist a) (S.erase a)).card
+but is expected to have type
+  ∃ a ∈ S, ⌈4153 / 10000 * ↑S.card - 1 / 2⌉₊ ≤ (Finset.image (dist a) (S.erase a)).card
+NegG rc=1
+=== NegG2 (must FAIL)
+NegG2.lean:6:14: error: Type mismatch
+  Hull61.pinned S hn fun a ha => ?m.56
+has type
+  ∃ a ∈ S, ⌈415250 / 1000000 * ↑S.card - 1 / 2⌉₊ ≤ (Finset.image (dist a) (S.erase a)).card
+but is expected to have type
+  ∃ a ∈ S, ⌈1661 / 4000 * ↑S.card - 1 / 2⌉₊ ≤ (Finset.image (dist a) (S.erase a)).card
+NegG2.lean:6:46: error: unsolved goals
+S : Finset (EuclideanSpace ℝ (Fin 2))
+hn : 3 ≤ S.card
+a : EuclideanSpace ℝ (Fin 2)
+ha : a ∈ S
+⊢ a ∉ (convexHull ℝ) (↑S \ {a})
+NegG2 rc=1
+=== CellOkG (must PASS)
+CellOkG rc=0
+=== CellTamperG (must FAIL)
+CellTamperG.lean:58:88: error: Tactic `decide` proved that the proposition
+  check { e := 0, E := 524288000000, l := 0, L := 1048576000000, z := 0, Z := 1048576000000, axis := 1 }
+      ((((((Proof.leaf 999999999999 3310701538843 2148193038902 1637142288411 5537053997703 671088640000 0 0).node
+                        (Proof.leaf 621200000000 2675381895118 1490809751453 1437142644686 3231095779079 671088640000
+                          262144000000 0)).node
+                    ((Proof.leaf 821982400000 3324640933175 2142316627566 1684836882743 5674261369363 671088640000 0
+                          0).node
+                      (Proof.leaf 583569600000 2706461253823 1477707668861 1543482803391 3537014172602 671088640000
+                        524288000000 0))).node
+                (((Proof.leaf 621473600000 2675155925887 1490905012991 1436369475455 3228871532925 671088640000 0
+                          0).node
+                      ((Proof.leaf 524549600000 2347662808479 1166358778173 1302724358047 1979101945881 671088640000 0
+                            0).node
+                        (Proof.leaf 443741600000 2006859310503 847423782222 1123536860071 598316456002 671088640000 0
+                          0))).node
+                  ((Proof.leaf 584392800000 2705781363944 1477994289104 1541156513512 3530321923209 671088640000 0
+                        0).node
+                    (((Proof.leaf 505204000000 2363640550989 1159623063193 1357393300557 2136373058431 671088640000
+                              393216000000 0).node
+                          (Proof.leaf 485929600000 2379559488641 1152912138497 1411861038209 2293065346691 671088640000
+                            524288000000 0)).node
+                      ((Proof.leaf 423490400000 2023584997952 840372757121 1180764947520 762949693249 671088640000 0
+                            0).node
+                        ((Proof.leaf 485929600000 2379559488641 1152912138497 1411861038209 2293065346691 671088640000 0
+                              0).node
+                          (Proof.leaf 403320800000 2040243291070 833350143355 1237762440638 926919558836 671088640000
+                            524288000000 0))))))).node
+            ((Proof.leaf 272612000000 1318543267877 177108496970 777480017445 0 647495434304 524288000000 0).node
+              (Proof.leaf 247712800000 408200315611 0 0 0 671088640000 524288000000 0))).node
+        (((((Proof.leaf 787601600000 3353036411717 2130345984651 1781993961285 5953761962075 671088640000 786432000000
+                          0).node
+                      (Proof.leaf 546084000000 2737421020624 1464656002465 1649413770192 3841755406610 650327434304
+                        786432000000 0)).node
+                  ((Proof.leaf 754970400000 3379986876495 2118984514206 1874206826063 6219039085962 598040641536
+                        1048576000000 0).node
+                    (Proof.leaf 512043200000 2765535689450 1452803740116 1745610039018 4118491950739 576281234304
+                      1048576000000 0))).node
+              ((((Proof.leaf 661370400000 3049748431151 1795595623517 1731168380719 4942246859241 671088640000 0 0).node
+                        (Proof.leaf 547560800000 2736201315361 1465170191938 1645240464929 3829749680294 671088640000 0
+                          0)).node
+                    (((Proof.leaf 466725600000 2395420282163 1146225725542 1466129831731 2449185314302 671088640000
+                              655360000000 0).node
+                          (Proof.leaf 447590400000 2411224253013 1139563267242 1520204202581 2604745968553 671088640000
+                            786432000000 0)).node
+                      (((Proof.leaf 466725600000 2395420282163 1146225725542 1466129831731 2449185314302 671088640000 0
+                                0).node
+                            (Proof.leaf 383231200000 2056835511313 826355383841 1294533860881 1090239060051 671088640000
+                              655360000000 0)).node
+                        ((Proof.leaf 447590400000 2411224253013 1139563267242 1520204202581 2604745968553 671088640000
+                              786432000000 0).node
+                          (Proof.leaf 363221600000 2073361658681 819388478578 1351079208249 1252908196893 671088640000
+                            786432000000 0))))).node
+                (((Proof.leaf 627665600000 3077585593904 1783860349023 1826415143472 5216251873006 598040641536
+                          1048576000000 0).node
+                      ((Proof.leaf 529505600000 2751113302406 1458883766027 1696262851974 3976530415517 641731308202 0
+                            0).node
+                        ((Proof.leaf 627665600000 3077585593904 1783860349023 1826415143472 5216251873006 598040641536 0
+                              0).node
+                          (Proof.leaf 512632800000 2765048732365 1453009025946 1743943881933 4113698765314 598040641536
+                            1048576000000 0)))).node
+                  ((Proof.leaf 411252000000 2441236534794 1126911030805 1622893284362 2900160977460 598040641536
+                        1048576000000 0).node
+                    (((Proof.leaf 428804000000 2426740146130 1133022253477 1573292895698 2757471034140 641731308202
+                              917504000000 0).node
+                          (Proof.leaf 343582400000 2089581888641 812550538497 1406577838209 1412566146691 641731308202
+                            917504000000 0)).node
+                      ((Proof.leaf 411252000000 2441236534794 1126911030805 1622893284362 2900160977460 598040641536
+                            1048576000000 0).node
+                        (Proof.leaf 325240000000 2104731077304 806164115825 1458411826872 1561681690010 598040641536
+                          1048576000000 0))))))).node
+          ((((Proof.leaf 353883200000 2081074345321 816137051857 1377468694889 1328825230091 602277234304 786432000000
+                        0).node
+                    (Proof.leaf 229192000000 1356869301397 166920564009 902646050965 0 571104434304 786432000000
+                      0)).node
+                ((Proof.leaf 318596000000 2110218429531 803850820278 1477187179099 1615694451144 527919434304
+                      1048576000000 0).node
+                  (Proof.leaf 191732000000 1389934552793 158131066803 1010631302361 0 496203434304 1048576000000
+                    0))).node
+            ((((Proof.leaf 295243200000 1720340711453 501677784121 1134015061021 0 653153234304 786432000000 0).node
+                      ((Proof.leaf 270301600000 1320582615363 176566391942 784140164931 0 671088640000 655360000000
+                            0).node
+                        (Proof.leaf 248389600000 1339923933799 171425028814 847305483367 0 671088640000 786432000000
+                          0))).node
+                  (Proof.leaf 197975200000 453135114650 0 61345464218 0 628836234304 786432000000 0)).node
+              (((Proof.leaf 256191200000 1754215527507 491323416230 1245993877075 85299141023 577854234304 1048576000000
+                        0).node
+                    ((Proof.leaf 227030400000 1358777305866 166413372948 908877255434 0 636100034304 917504000000
+                          0).node
+                      (Proof.leaf 207041600000 1376421051117 161723263451 966498600685 0 598040641536 1048576000000
+                        0))).node
+                (Proof.leaf 153931200000 490118626101 0 186416975669 0 552289234304 1048576000000 0)))))) =
+    true
+is false
+CellTamperG rc=1
+MEMGUARD done rc=0 min_avail_kb=41869764 wall=1084s
+LEANSLOT 1 released 12:45:32 rc=0

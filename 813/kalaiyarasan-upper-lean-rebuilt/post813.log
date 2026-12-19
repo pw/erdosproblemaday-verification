@@ -1,0 +1,34 @@
+== Bridge813
+/home/exedev/MathDyad/subs-1218/F_new/bridge813/Bridge813.lean:3:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+'bridge_813_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'bridge_813_upper'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'bridge_813_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+rc=0
+== Tamper813
+/home/exedev/MathDyad/subs-1218/F_new/bridge813/Tamper813.lean:3:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+/home/exedev/MathDyad/subs-1218/F_new/bridge813/Tamper813.lean:7:2: error: Type mismatch
+  Lean813.Budget.complete_eventual_explicit
+has type
+  ∀ᶠ (n : ℕ) in atTop, ↑(Erdos813.h n) ≤ ↑n ^ (1 / 2 - 1 / 10 ^ 14)
+but is expected to have type
+  ∀ᶠ (n : ℕ) in atTop, ↑(Erdos813.h n) ≤ ↑n ^ (1 / 2 - 1 / 10 ^ 13)
+/home/exedev/MathDyad/subs-1218/F_new/bridge813/Tamper813.lean:11:2: error: Type mismatch
+  Lean813.Budget.complete_upper
+has type
+  ∃ c₂ > 0, (fun n => ↑(Erdos813.h n)) =O[atTop] fun n => ↑n ^ (1 / 2 - c₂)
+but is expected to have type
+  ∃ c₂ > 0, (fun n => ↑(Erdos813.h n)) =O[atTop] fun n => ↑n ^ (1 / 3 - c₂)
+rc=1
+== repo checks/Axioms.lean
+'Lean813.Graph.overlay_good' does not depend on any axioms
+rc=0
+== AllLocal
+Audited 1857 local Lean813 declarations and their transitive axioms.
+== leanchecker (non-fresh) on 84 Lean813 modules + Lean813
+leanchecker rc=0
+0
+POST813_DONE

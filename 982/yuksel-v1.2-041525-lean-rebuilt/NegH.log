@@ -1,0 +1,33 @@
+'Hull61.pinned' depends on axioms: [propext, Classical.choice, Quot.sound]
+NegH.lean:7:53: warning: Variable name `hn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+NegH.lean:8:5: warning: Variable name `convex` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _convex
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+NegH.lean:15:6: error: unsolved goals
+S : Finset (EuclideanSpace ℝ (Fin 2))
+hn : 3 ≤ S.card
+convex : ∀ a ∈ S, a ∉ (convexHull ℝ) ↑(S.erase a)
+⊢ False
+NegH.lean:29:64: warning: `Set.mem_diff` has been deprecated: Use `Set.mem_sdiff` instead
+
+Hint: Replace the deprecated name:
+  Set.mem_s̲diff
+NegH.lean:30:20: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+'check_1661' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'check_fc_form' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+
+real	0m7.412s
+user	0m3.904s
+sys	0m3.468s
+NegH rc=1

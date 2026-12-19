@@ -1,0 +1,8 @@
+info: negctl: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+✔ [2/4] Built NegCtl.Mk (23s)
+ℹ [3/4] Built NegCtl.Bad (1.7s)
+info: NegCtl/Bad.lean:4:0: 'NegCtl.bad' does not depend on any axioms
+ℹ [4/4] Built NegCtl.Good (1.8s)
+info: NegCtl/Good.lean:3:0: 'NegCtl.good' does not depend on any axioms
+Build completed successfully (4 jobs).

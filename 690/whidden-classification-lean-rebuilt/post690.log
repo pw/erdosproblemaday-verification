@@ -1,0 +1,31 @@
+Build completed successfully (5036 jobs).
+Build completed successfully (5043 jobs).
+== Bridge690
+/home/exedev/MathDyad/subs-1218/F_new/bridge690/Bridge690.lean:42:36: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+/home/exedev/MathDyad/subs-1218/F_new/bridge690/Bridge690.lean:62:60: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+/home/exedev/MathDyad/subs-1218/F_new/bridge690/Bridge690.lean:151:33: warning: Variable name `hk` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hk
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'FCCopy.fc_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FCCopy.fc_hasDensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FCCopy.fc_cambie_unimodal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FCCopy.fc_cambie_not_unimodal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FCCopy.fc_large_k' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FCCopy.fc_erdos_690' depends on axioms: [propext, Classical.choice, Quot.sound]
+rc=0
+== Tamper690
+/home/exedev/MathDyad/subs-1218/F_new/bridge690/Tamper690.lean:5:59: error: unsolved goals
+⊢ False
+/home/exedev/MathDyad/subs-1218/F_new/bridge690/Tamper690.lean:7:2: error: Type mismatch
+  completeClassification_elementary
+has type
+  CompleteClassification
+but is expected to have type
+  ∀ (k : ℕ), 1 ≤ k → (IsUnimodal (primeFactorDensity k) ↔ k ≤ 4)
+rc=1
+== repo test
+== trust grep
+POST690_DONE
