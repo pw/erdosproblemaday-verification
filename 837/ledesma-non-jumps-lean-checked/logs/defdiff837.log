@@ -1,0 +1,30 @@
+# Formal Conjectures checkout: main ecc6eb8 (20 December 2026)
+IsUniform IDENTICAL 28 tokens
+hypergraphInduce IDENTICAL 31 tokens
+edgeDensity IDENTICAL 37 tokens
+HasDensityJump IDENTICAL 170 tokens
+rc=0
+== control: bridge copy with the growth condition on S replaced by True
+IsUniform IDENTICAL 28 tokens
+hypergraphInduce IDENTICAL 31 tokens
+edgeDensity IDENTICAL 37 tokens
+HasDensityJump DIFFER 170 tokens
+  ∀ (v : ℕ → ℕ), Tendsto v atTop atTop →
+    ∀ G : (n : ℕ) → Finset (Finset (Fin (v n))),
+      (∀ n, (G n).IsUniform r) →
+      (if strict then α < atTop.liminf (fun n ↦ edgeDensity r (G n))
+        else α ≤ atTop.liminf (fun n ↦ edgeDensity r (G n))) →
+      ∃ S : (n : ℕ) → Finset (Fin (v n)),
+        Tendsto (fun n ↦ (S n).card) atTop atTop ∧
+        β < atTop.liminf (fun n ↦ ((G n).hypergraphInduce (S n)).card /
+          ((S n).card.choose r : ℝ)) 
+  ∀ (v : ℕ → ℕ), Tendsto v atTop atTop →
+    ∀ G : (n : ℕ) → _root_.Finset (_root_.Finset (Fin (v n))),
+      (∀ n, FCB.Finset.IsUniform (G n) r) →
+      (if strict then α < atTop.liminf (fun n ↦ FCB.Hypergraph.edgeDensity r (G n))
+        else α ≤ atTop.liminf (fun n ↦ FCB.Hypergraph.edgeDensity r (G n))) →
+      ∃ S : (n : ℕ) → _root_.Finset (Fin (v n)),
+        True ∧
+        β < atTop.liminf (fun n ↦ (FCB.Finset.hypergraphInduce (G n) (S n)).card /
+          ((S n).card.choose r : ℝ))
+rc=1

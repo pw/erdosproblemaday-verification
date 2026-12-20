@@ -1,0 +1,5 @@
+'fc_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'fc_twin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'fc_infinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos837.main_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos837.boundary_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]

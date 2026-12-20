@@ -1,0 +1,8 @@
+<scratch>/bridges/Control837.lean:41:12: error: Application type mismatch: The argument
+  h1
+has type
+  0.24041767916534952185943923 < α
+but is expected to have type
+  0.2405 < α
+in the application
+  And.intro h1
