@@ -1,0 +1,17 @@
+== bridge 09:47:50
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)
+'FCBridge1170.erdos_1170' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FCBridge1170.not_simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+BRIDGE_RC=0
+== negative control 09:47:55
+NegControl1170.lean:10:2: error: Type mismatch
+  Erdos1170.graph_negative_expanded1170
+has type
+  ¬∀ α < ω_ 2,
+      ∀ (G H : SimpleGraph (ω_ 2).ToType),
+        IsCompl G H → (∃ X, G.IsClique X ∧ typeLT ↑X = α) ∨ ∃ X, H.IsClique X ∧ typeLT ↑X = α
+but is expected to have type
+  ¬∀ α < ω_ 2, OrdinalRamsey (ω_ 2) α 0
+NEG_RC=1
+MEMGUARD done rc=0 min_avail_kb=54878808 wall=10s
+RC=0
