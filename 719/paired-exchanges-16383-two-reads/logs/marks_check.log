@@ -1,0 +1,7 @@
+orbit of 66 size 120
+orbit of 200 size 24
+|A|= 144 prob 0.140625
+5-label: max passing deletions on 6 points = 2  density 0.140625
+6-label: reference-dependent tournaments 0  density 0.140625
+6-label: max passing deletions on 7 points = 2
+control (accept if min->max): max passing deletions 6 (must exceed 2)

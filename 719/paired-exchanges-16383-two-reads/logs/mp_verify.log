@@ -1,0 +1,55 @@
+LICENSE: OK
+LICENSE-DATA: OK
+README.md: OK
+checks/Counting.lean: OK
+checks/budget.out: OK
+checks/budget.py: OK
+checks/independent.out: OK
+checks/independent.py: OK
+checks/lean.txt: OK
+checks/local.out: OK
+checks/local.py: OK
+checks/marks.out: OK
+checks/marks.py: OK
+checks/tables.out: OK
+checks/tables.py: OK
+paper.pdf: OK
+paper.tex: OK
+verify.sh: OK
+five-set orbits 120 24
+sixth point, passing once or twice 8 56
+root changes 12
+four-colour supports 15
+four-set test on 4 points 48 16 0
+four-set test on 5 points 384 0 640
+alternating signs on 7 points checked
+alternating signs on 8 points checked
+two mutations rejected
+graph order, cases, failures without red cost, without triangle cost 1 1 0 0
+graph order, cases, failures without red cost, without triangle cost 2 3 0 0
+graph order, cases, failures without red cost, without triangle cost 3 27 7 1
+graph order, cases, failures without red cost, without triangle cost 4 729 63 1
+graph order, cases, failures without red cost, without triangle cost 5 59049 1153 21
+distance checks 15
+two-increment coefficients 5184 216 27
+mark k times lower bound exceeds 1.251800000
+mark k^4 times upper bound 3.657258573
+intervals 4864
+red 0.156649600
+ordinary 0.012416788
+single 0.012249895
+truncation 0.002502587
+repairs and purchases 0.246318869
+net saving exceeds 1.005022708
+floor scaled marginal 1.251895385037007
+ceil scaled moments 3.755629225416591 7.512175464439680 3.657258572220415
+intervals 960 832 3072 first charge 0.062705108115
+charges rounded up 0.156645982490 0.012416511856 0.012249623652
+cutoff inequality gap 0.026324025921
+upward total 0.246314704372
+net guaranteed over 1.005026872776
+parameter and cost tables matched, changed entries rejected 31
+
+real	0m5.913s
+user	0m5.745s
+sys	0m0.148s

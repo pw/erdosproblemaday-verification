@@ -1,0 +1,20 @@
+scaled marginal 1.247380968 scaled four-face bound 3.467611752
+interval 0.58 0.65 cost 0.03290240548 cumulative 0.09853808228
+interval 0.65 0.8 cost 0.04233077536 cumulative 0.1408688576
+interval 0.8 1 cost 0.02902610296 cumulative 0.1698949606
+interval 1 1.4 cost 0.02544441779 cumulative 0.1953393784
+interval 1.4 2 cost 0.0139381714 cumulative 0.2092775498
+interval 2 4 cost 0.01125604041 cumulative 0.2205335902
+interval 4 1000 cost 0.01866250641 cumulative 0.2391960966
+descent 0.2391960966 initial 0.005451390862 protected 0.0002283325195
+total 0.24487582 budget 0.245
+10 blocks, checked two colour levels
+All 1024 five-point sign assignments and alternating tests passed
+1599 private comparisons
+1089 owner comparisons
+common triples 137 squares 4 auxiliary comparisons 240
+sources 765 ordered tests 82836 mutual centres 12096 three or more 432
+ordinary exponents 0, 1, 2 37998 17712 84
+direct decimal cross-checks 1.247380968 3.467611752 0.239193085
+mutations rejected for the intended reasons 18
+PASS. Matched the archived results.
