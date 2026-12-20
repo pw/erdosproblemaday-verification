@@ -1,0 +1,61 @@
+LEANSLOT 2 acquired 09:13:31 pid=2916581
+== bridge
+lean/Bridge635.lean:17:30: error: unexpected token ')'; expected term
+lean/Bridge635.lean:23:6: error(lean.unknownIdentifier): Unknown identifier `fc_closed_form`
+lean/Bridge635.lean:22:34: error: unsolved goals
+⊢ maxCard 90 512 = 363
+'Erdos635.maxCard_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean/Bridge635.lean:26:14: error(lean.unknownIdentifier): Unknown constant `fc_closed_form`
+rc=1
+== neg
+lean/Neg635.lean:5:44: error: Tactic `decide` proved that the proposition
+  closedForm 90 512 = 364
+is false
+lean/Neg635.lean:8:34: error: Tactic `decide` proved that the proposition
+  20 < 6 * 1
+is false
+lean/Neg635.lean:7:31: error: unsolved goals
+⊢ closedForm 1 20 = 12
+rc=1
+== check.py
+def Thresholds.Admissible : ℕ → Finset ℕ → Prop :=
+fun t A => ∀ a ∈ A, ∀ b ∈ A, t ≤ b - a → ¬b - a ∣ b
+def Thresholds.maxCard : ℕ → ℕ → ℕ :=
+fun t N => (Finset.filter (Thresholds.Admissible t) (Finset.Icc 1 N).powerset).sup Finset.card
+def Thresholds.Free : ℕ → ℕ → Prop :=
+fun t x => x % 2 = 0 ∧ ∀ (d : ℕ), d % 2 = 1 → d ∣ x → d < t
+def Thresholds.C : ℕ → ℕ → ℕ → ℕ → ℕ :=
+fun t N a b => N / b + 1 - (t + (a - 1)) / a
+def Thresholds.Q : ℕ → ℕ → ℕ → ℕ → ℕ :=
+fun t N a b =>
+  Thresholds.C t N a b + Thresholds.C t N (20 * a) (20 * b) -
+    (Thresholds.C t N (4 * a) (4 * b) + Thresholds.C t N (5 * a) (5 * b))
+def Thresholds.closedForm : ℕ → ℕ → ℕ :=
+fun t N =>
+  (N + 1) / 2 +
+    (min (N / 2) (t - 1) +
+      (Thresholds.C t N 2 8 - (Thresholds.C t N 8 40 + (Thresholds.Q t N 6 32 + Thresholds.Q t N 90 512))))
+Thresholds.closed_form {t N : ℕ} (ht : 1 ≤ t) (hb : N < 6 * t) : Thresholds.maxCard t N = Thresholds.closedForm t N
+Thresholds.threshold_identity {t N : ℕ} (ht : 1 ≤ t) (hb : 7 * N < 104 * t) :
+  Thresholds.maxCard t N = (N + 1) / 2 + Thresholds.best t (Thresholds.freeSet t N)
+Thresholds.split_free {t : ℕ} (ht : 1 ≤ t) (N : ℕ) :
+  Thresholds.best t (Thresholds.freeSet t N) = min (N / 2) (t - 1) + Thresholds.best t (Thresholds.high t N)
+Thresholds.outside_bound {t N : ℕ} {S : Finset ℕ} (hb : 7 * N < 104 * t) (hs : S ⊆ Finset.Icc 1 N)
+  (ha : Thresholds.Admissible t S) (hf : ∀ x ∈ S, ¬Thresholds.Free t x) : S.card ≤ (N + 1) / 2
+Thresholds.sharp_example :
+  ∃ S ⊆ Finset.Icc 1 728, Thresholds.Admissible 49 S ∧ (∀ x ∈ S, ¬Thresholds.Free 49 x) ∧ S.card = (728 + 1) / 2 + 1
+'Thresholds.closed_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thresholds.threshold_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thresholds.split_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thresholds.outside_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thresholds.sharp_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+Correct boundary values accepted in Lean
+Incorrect maximum 364 rejected as false by Lean
+Incorrect maximum 29 rejected as false by Lean
+rc=0
+== leanchecker
+rc=0
+replaying Audit with --fresh
+0
+MEMGUARD done rc=1 min_avail_kb=50343840 wall=579s
+LEANSLOT 2 released 09:23:10 rc=1
