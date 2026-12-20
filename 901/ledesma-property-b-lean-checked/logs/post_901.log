@@ -1,0 +1,13 @@
+LEANSLOT 1 acquired 09:35:17 pid=2974024
+== CheckAxioms 09:35:17
+axioms rc=0
+== Bridge 09:35:27
+bridge rc=0
+== Control 09:35:35
+control rc=1 (must be nonzero)
+== leanchecker 09:35:45
+leanchecker rc=0
+== done 10:00:16
+RC=0
+MEMGUARD done rc=0 min_avail_kb=53380416 wall=1499s
+LEANSLOT 1 released 10:00:16 rc=0

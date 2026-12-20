@@ -1,0 +1,5 @@
+'fc_lower5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'fc_upper5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'fc_lower12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'fc_fixed11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'fc_fixed12' depends on axioms: [propext, Classical.choice, Quot.sound]

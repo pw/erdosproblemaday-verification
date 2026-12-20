@@ -1,0 +1,20 @@
+== FC main ecc6eb8 vs bridges/Bridge901.lean
+IsUniform IDENTICAL 28 tokens
+IsProperHypergraphColoring IDENTICAL 48 tokens
+HypergraphColorable IDENTICAL 31 tokens
+HasHypergraphChromaticNumber IDENTICAL 33 tokens
+minChromaticEdges IDENTICAL 53 tokens
+rc=0
+== control: minChromaticEdges asks only for k-colourability
+IsUniform IDENTICAL 28 tokens
+IsProperHypergraphColoring IDENTICAL 48 tokens
+HypergraphColorable IDENTICAL 31 tokens
+HasHypergraphChromaticNumber IDENTICAL 33 tokens
+minChromaticEdges DIFFER 53 tokens
+ FC: noncomputable def minChromaticEdges (r k : ℕ) : ℕ∞ :=
+  ⨅ (n : ℕ) (H : Finset (Finset (Fin n))) (_ : H.IsUniform r)
+    (_ : H.HasHypergraphChromaticNumber k), (H.card : ℕ∞) 
+ BR: noncomputable def minChromaticEdges (r k : ℕ) : ℕ∞ :=
+  ⨅ (n : ℕ) (H : Finset (Finset (Fin n))) (_ : FCB.Finset.IsUniform H r)
+    (_ : FCB.Finset.HypergraphColorable H k), (H.card : ℕ∞)
+rc=1
