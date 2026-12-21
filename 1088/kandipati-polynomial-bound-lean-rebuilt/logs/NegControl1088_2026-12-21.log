@@ -1,0 +1,8 @@
+NegControl1088.lean:12:28: error: Application type mismatch: The argument
+  hX
+has type
+  2 + (n.choose 2).choose 2 * (d + (n * (n - 1).choose 2 - 1)).choose (n * (n - 1).choose 2 - 1) < X.card
+but is expected to have type
+  3 + (n.choose 2).choose 2 * (d + (n * (n - 1).choose 2 - 1)).choose (n * (n - 1).choose 2 - 1) < X.card
+in the application
+  erdos1088_polynomial hn X hX

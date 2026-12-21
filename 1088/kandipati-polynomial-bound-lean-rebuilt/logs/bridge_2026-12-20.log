@@ -1,0 +1,4 @@
+'FCBridge1088.erdos_1088' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FCBridge1088.f_le_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'erdos1088_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+RC=0

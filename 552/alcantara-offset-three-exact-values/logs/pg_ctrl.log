@@ -1,0 +1,2 @@
+q=16 seed=1: vertices=243 (q^2-q+3=243) mindeg=15 C4-violations=0 complement maxdeg=227 vs n-1=227 -> R(C4,K1,228) > 243: True
+negative control (one edge added): C4-violations = 28 -> must be >0: True

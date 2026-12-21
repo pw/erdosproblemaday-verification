@@ -1,0 +1,4 @@
+q 32 order 995 expected 995
+min deg 31 need >= 31
+C4-free (all pairs <=1 common nbr): True
+n= 964 => R(C4,K_{1,n}) > 995 i.e. f(n)>= 996 target 996

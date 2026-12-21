@@ -1,0 +1,4 @@
+q 16 order 243 expected 243
+min deg 15 need >= 15
+C4-free (all pairs <=1 common nbr): True
+n= 228 => R(C4,K_{1,n}) > 243 i.e. f(n)>= 244 target 244

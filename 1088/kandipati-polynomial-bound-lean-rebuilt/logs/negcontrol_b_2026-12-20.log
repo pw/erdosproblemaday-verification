@@ -1,0 +1,9 @@
+../../B/NegControl1088b.lean:43:8: error: Tactic `introN` failed: There are no additional binders or `let` bindings in the goal to introduce
+
+d : ℕ
+A : Finset (EuclideanSpace ℝ (Fin d))
+h : ∀ x ∈ A, ∀ y ∈ A, ∀ u ∈ A, ∀ v ∈ A, x ≠ y → u ≠ v → dist x y = dist u v → x = u ∧ y = v ∨ x = v ∧ y = u
+L : Sym2 (EuclideanSpace ℝ (Fin d)) → ℝ := Sym2.lift ⟨fun x y => dist x y, ⋯⟩
+hds : distanceSet A = Finset.image L (Finset.image (Function.uncurry Sym2.mk) A.offDiag)
+⊢ A.card.choose 2 = A.card.choose 2 + 1
+RC=1
