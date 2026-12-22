@@ -1,0 +1,31 @@
+# controls run 2026-12-22T09:49:45Z on goss_check.c sha256 eea9b2c7eadb88d9
+## matrix self-test (pair-count formula vs brute enumeration of every AP)
+self-test k=3: 0 mismatches of 81
+self-test k=5: 0 mismatches of 625
+self-test k=7: 0 mismatches of 2401
+self-test k=9: 0 mismatches of 6561
+self-test k=11: 0 mismatches of 14641
+self-test k=13: 0 mismatches of 28561
+## tamper: D scaled by 17/16 (mode 2) must be rejected
+k=9 REJECTED (plus block, code 1)
+k=11 REJECTED (minus block, code 1)
+k=21 REJECTED (plus block, code 1)
+## tamper: centre D += k^2 (mode 1)
+k=3 ACCEPTED (both blocks)
+k=9 ACCEPTED (both blocks)
+k=11 REJECTED (plus block, code 3)
+k=21 REJECTED (plus block, code 3)
+## sharpness: q(uR+wW) - pD; float threshold t* from numpy eigvalsh (tstar.py)
+11 t* = 1.013536987345725
+13 t* = 1.0064560191919343
+[p/q=1010 1000] k=11 ACCEPTED (both blocks)
+[p/q=1013 1000] k=11 ACCEPTED (both blocks)
+[p/q=1014 1000] k=11 REJECTED (minus block, code 1)
+[p/q=102 100] k=11 REJECTED (minus block, code 3)
+[p/q=1006 1000] k=13 ACCEPTED (both blocks)
+[p/q=1007 1000] k=13 REJECTED (plus block, code 3)
+== goss_check 3 2 (diagonal raised by floor(D/16))
+k=3 n=9 u=80 w=80 totalSteps=15 mass u*T+w=1280  sumD=1280  (slack 0)
+  plus: m=5 s=6265877742428516 accepted, min pivot share 1.017e-01
+  minus: m=4 s=23529010298098917 accepted, min pivot share 2.382e-01
+k=3 ACCEPTED (both blocks)

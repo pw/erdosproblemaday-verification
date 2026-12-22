@@ -1,0 +1,26 @@
+LEANSLOT 1 acquired 11:47:31 pid=3841461
+✔ [1466/1483] Built Erdos176.Kernel (5.9s)
+✔ [1467/1483] Built Erdos176.Pairs (5.6s)
+✔ [1468/1483] Built Erdos176.Mass (5.9s)
+✔ [1469/1483] Built Erdos176.Cert.Matrix (5.9s)
+✔ [1470/1483] Built Erdos176.Cert.Check (6.4s)
+✔ [1471/1483] Built Erdos176.Moment (6.5s)
+✔ [1472/1483] Built Erdos176.Bound (6.4s)
+✔ [1473/1483] Built Erdos176.Cert.Forms (6.7s)
+✔ [1474/1483] Built Erdos176.Cert.Read (3.7s)
+✔ [1475/1483] Built Erdos176.Cert.Exact (5.2s)
+ℹ [1476/1483] Built Erdos176.Mersenne (4.6s)
+info: Erdos176/Mersenne.lean:115:0: 'Erdos176.mersenne_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos176/Mersenne.lean:116:0: 'Erdos176.prime_formula_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [1477/1483] Built Erdos176.Period.Energy (5.1s)
+✔ [1478/1483] Built Erdos176.Period.Lines (4.9s)
+✔ [1479/1483] Built Erdos176.Period.Double (4.9s)
+✔ [1480/1483] Built Erdos176.Period.Size (6.2s)
+✔ [1481/1483] Built Erdos176.Period.Balance (5.8s)
+ℹ [1482/1483] Built Erdos176.Goss.Reduction (6.2s)
+info: Erdos176/Goss/Reduction.lean:156:0: 'Erdos176.Goss.even_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos176/Goss/Reduction.lean:157:0: 'Erdos176.Goss.of_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [1483/1483] Built Erdos176.Exponential (8.2s)
+Build completed successfully (1483 jobs).
+MEMGUARD done rc=0 min_avail_kb=61500548 wall=82s
+LEANSLOT 1 released 11:48:53 rc=0

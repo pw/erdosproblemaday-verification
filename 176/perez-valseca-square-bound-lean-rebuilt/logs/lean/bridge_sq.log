@@ -1,0 +1,12 @@
+LEANSLOT 1 acquired 12:05:36 pid=3859375
+/home/exedev/MathDyad/subs-1221/K/e176/Bridge2.lean:39:46: warning: 'try norm_num at hv' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/home/exedev/MathDyad/subs-1221/K/e176/Bridge2.lean:39:46: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+FCBridge2.square_bound uses [propext, Quot.sound, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler]
+FCBridge2.square_bound_ge uses [propext, Quot.sound, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler]
+FCBridge2.tampered uses [propext, Quot.sound, Classical.choice]
+MEMGUARD done rc=0 min_avail_kb=62317740 wall=5s
+LEANSLOT 1 released 12:05:41 rc=0

@@ -1,0 +1,6 @@
+k=2 max avoiding length L=2 (cap 200) => N(k,2)=3  k^2=4 nodes=3
+k=3 max avoiding length L=8 (cap 200) => N(k,2)=9  k^2=9 nodes=40
+k=4 max avoiding length L=12 (cap 200) => N(k,2)=13  k^2=16 nodes=29
+k=5 max avoiding length L=21 (cap 200) => N(k,2)=22  k^2=25 nodes=2433
+k=6 max avoiding length L=10 (cap 200) => N(k,2)=11  k^2=36 nodes=82
+k=7 max avoiding length L=48 (cap 200) => N(k,2)=49  k^2=49 nodes=111660

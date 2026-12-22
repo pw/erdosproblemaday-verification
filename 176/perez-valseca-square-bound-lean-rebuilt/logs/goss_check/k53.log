@@ -1,0 +1,5 @@
+k=53 n=2809 u=2 w=50 totalSteps=74465 mass u*T+w=148980  sumD=148981  (slack 1)
+  plus: m=1405 s=599387317185779 accepted, min pivot share 2.768e-02
+  minus: m=1404 s=1200959900632132 accepted, min pivot share 2.679e-02
+k=53 ACCEPTED (both blocks)
+time 1.69 s elapsed 0.80 s user 21948 KB

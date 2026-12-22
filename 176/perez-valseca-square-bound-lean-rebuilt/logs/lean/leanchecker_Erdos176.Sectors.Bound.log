@@ -1,0 +1,4 @@
+LEANSLOT 1 acquired 12:09:58 pid=3862238
+uncaught exception: (kernel) (interpreter) unknown declaration 'Erdos176.Goss.through31._nativeDecide_1_3'
+MEMGUARD done rc=1 min_avail_kb=61911656 wall=39s
+LEANSLOT 1 released 12:10:37 rc=1

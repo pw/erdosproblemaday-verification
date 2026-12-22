@@ -1,0 +1,13 @@
+LEANSLOT 1 acquired 11:48:57 pid=3843152
+ℹ [964/1061] Replayed Erdos176.Mersenne
+info: Erdos176/Mersenne.lean:115:0: 'Erdos176.mersenne_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos176/Mersenne.lean:116:0: 'Erdos176.prime_formula_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [970/1061] Replayed Erdos176.Goss.Reduction
+info: Erdos176/Goss/Reduction.lean:156:0: 'Erdos176.Goss.even_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos176/Goss/Reduction.lean:157:0: 'Erdos176.Goss.of_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos176.erdos_176_l_equals_2 uses [propext, Quot.sound, Classical.choice]
+Erdos176.erdos_176_l_equals_sqrtk uses [propext, Quot.sound, Classical.choice]
+Erdos176.Exponential.least_two uses [propext, Quot.sound, Classical.choice]
+Erdos176.Exponential.least_root uses [propext, Quot.sound, Classical.choice]
+MEMGUARD done rc=0 min_avail_kb=61437568 wall=11s
+LEANSLOT 1 released 11:49:08 rc=0

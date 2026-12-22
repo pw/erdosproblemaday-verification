@@ -1,0 +1,4 @@
+k=3 length=8 sums=[-1, 1] ok=True | control length 9: max|sum|=3
+k=7 length=48 sums=[-1, 1] ok=True | control length 49: max|sum|=7
+k=15 length=224 sums=[-1, 1] ok=True | control length 225: max|sum|=15
+k=31 length=960 sums=[-1, 1] ok=True | control length 961: max|sum|=31

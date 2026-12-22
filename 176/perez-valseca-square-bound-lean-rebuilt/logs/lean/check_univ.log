@@ -1,0 +1,316 @@
+LEANSLOT 1 acquired 12:05:03 pid=3858902
+ℹ [959/1378] Replayed Erdos176.Mersenne
+info: Erdos176/Mersenne.lean:115:0: 'Erdos176.mersenne_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos176/Mersenne.lean:116:0: 'Erdos176.prime_formula_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1295/1378] Replayed Erdos176.Interior.Cutoff
+info: Erdos176/Interior/Cutoff.lean:74:0: 'Erdos176.Interior.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos176/Interior/Cutoff.lean:75:0: 'Erdos176.Interior.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1307/1378] Replayed Erdos176.Four.Large
+info: Erdos176/Four/Large.lean:88:0: 'Erdos176.Four.large_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1320/1378] Replayed Erdos176.Goss.Pivots
+info: Erdos176/Goss/Pivots.lean:188:0: 'Erdos176.Goss.Pivots.scaled_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos176/Goss/Pivots.lean:189:0: 'Erdos176.Goss.Pivots.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1321/1378] Replayed Erdos176.Goss.Reflection
+info: Erdos176/Goss/Reflection.lean:122:0: 'Erdos176.Goss.Pivots.of_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos176/Goss/Reflection.lean:123:0: 'Erdos176.Goss.Pivots.strict_of_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1323/1378] Replayed Erdos176.Goss.Reduction
+info: Erdos176/Goss/Reduction.lean:156:0: 'Erdos176.Goss.even_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos176/Goss/Reduction.lean:157:0: 'Erdos176.Goss.of_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1324/1378] Replayed Erdos176.Goss.Criterion
+info: Erdos176/Goss/Criterion.lean:59:0: 'Erdos176.Goss.Pivots.of_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1325/1378] Replayed Erdos176.Goss.Diagonal
+info: Erdos176/Goss/Diagonal.lean:178:0: 'Erdos176.Goss.Pivots.of_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1326/1378] Replayed Erdos176.Goss.Slots
+info: Erdos176/Goss/Slots.lean:141:0: 'Erdos176.Goss.Pivots.regular_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1327/1378] Replayed Erdos176.Goss.Replay
+info: Erdos176/Goss/Replay.lean:154:0: 'Erdos176.Goss.Pivots.replay_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1328/1378] Replayed Erdos176.Goss.Bounded
+info: Erdos176/Goss/Bounded.lean:78:0: 'Erdos176.Goss.Pivots.signed_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos176/Goss/Bounded.lean:79:0: 'Erdos176.Goss.Pivots.signed_update' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1331/1378] Replayed Erdos176.Goss.Packed
+info: Erdos176/Goss/Packed.lean:84:0: 'Erdos176.Goss.Pivots.Packed.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1333/1378] Replayed Erdos176.Goss.Certification
+info: Erdos176/Goss/Certification.lean:82:0: 'Erdos176.Goss.Pivots.Packed.certify_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1334/1378] Replayed Erdos176.Goss.Initial
+info: Erdos176/Goss/Initial.lean:24:0: 'Erdos176.Goss.through31' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1335/1378] Replayed Erdos176.Four.Bound
+info: Erdos176/Four/Bound.lean:43:0: 'Erdos176.Four.finite_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos176/Four/Bound.lean:44:0: 'Erdos176.Four.all_lengths' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1336/1378] Replayed Erdos176.Stability.Bound
+info: Erdos176/Stability/Bound.lean:69:0: 'Erdos176.Stability.odd_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos176/Stability/Bound.lean:70:0: 'Erdos176.Stability.square_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos176/Stability/Bound.lean:71:0: 'Erdos176.Stability.square_all' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1338/1378] Replayed Erdos176.Interior.Threshold
+info: Erdos176/Interior/Threshold.lean:57:0: 'Erdos176.Interior.one_improved' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1347/1378] Replayed Erdos176.Residual.Compare
+info: Erdos176/Residual/Compare.lean:56:0: 'Erdos176.Residual.even_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos176/Residual/Compare.lean:57:0: 'Erdos176.Residual.light_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos176/Residual/Compare.lean:58:0: 'Erdos176.Residual.heavy_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1351/1378] Replayed Erdos176.Trim.Compare
+info: Erdos176/Trim/Compare.lean:49:0: 'Erdos176.Trim.even_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos176/Trim/Compare.lean:50:0: 'Erdos176.Trim.light_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1352/1378] Replayed Erdos176.Trim.Heavy
+info: Erdos176/Trim/Heavy.lean:77:0: 'Erdos176.Trim.heavy_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1353/1378] Replayed Erdos176.Residual.Divisor
+info: Erdos176/Residual/Divisor.lean:71:0: 'Erdos176.Residual.divisor3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos176/Residual/Divisor.lean:72:0: 'Erdos176.Residual.divisor5' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos176/Residual/Divisor.lean:73:0: 'Erdos176.Residual.divisor7' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos176/Residual/Divisor.lean:74:0: 'Erdos176.Residual.divisor11' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1354/1378] Replayed Erdos176.Residual.Cutoff
+info: Erdos176/Residual/Cutoff.lean:42:0: 'Erdos176.Residual.by_short_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos176/Residual/Cutoff.lean:43:0: 'Erdos176.Residual.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos176/Residual/Cutoff.lean:44:0: 'Erdos176.Residual.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1355/1378] Replayed Erdos176.Trim.Cutoff
+info: Erdos176/Trim/Cutoff.lean:31:0: 'Erdos176.Trim.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos176/Trim/Cutoff.lean:32:0: 'Erdos176.Trim.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1398/1704] Replayed Erdos176.Smooth.Expansion
+info: Erdos176/Smooth/Expansion.lean:73:0: 'Erdos176.Smooth.norm_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1401/1704] Replayed Erdos176.Smooth.Compare
+info: Erdos176/Smooth/Compare.lean:82:0: 'Erdos176.Smooth.Choice.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1402/1704] Replayed Erdos176.Mirror.Scale
+info: Erdos176/Mirror/Scale.lean:70:0: 'Erdos176.Mirror.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1405/1704] Replayed Erdos176.Restore.Parameters
+info: Erdos176/Restore/Parameters.lean:56:0: 'Erdos176.Restore.apply_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1408/1704] Replayed Erdos176.Coupling.Shift
+info: Erdos176/Coupling/Shift.lean:57:0: 'Erdos176.Coupling.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1413/1704] Replayed Erdos176.Coupling.Bound
+info: Erdos176/Coupling/Bound.lean:45:0: 'Erdos176.Coupling.coupled' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1414/1704] Replayed Erdos176.Coupling.Shrink
+info: Erdos176/Coupling/Shrink.lean:34:0: 'Erdos176.Coupling.trim_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1416/1704] Replayed Erdos176.Coupling.Test
+info: Erdos176/Coupling/Test.lean:70:0: 'Erdos176.Coupling.apply_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1446/1704] Replayed Erdos176.Diagonal.Band
+info: Erdos176/Diagonal/Band.lean:27:0: 'Erdos176.Diagonal.heavy' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1447/1704] Replayed Erdos176.Smooth.Bands
+info: Erdos176/Smooth/Bands.lean:44:0: 'Erdos176.Smooth.even_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos176/Smooth/Bands.lean:45:0: 'Erdos176.Smooth.light_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos176/Smooth/Bands.lean:46:0: 'Erdos176.Smooth.heavy_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1449/1704] Replayed Erdos176.Smooth.Divisors
+info: Erdos176/Smooth/Divisors.lean:61:0: 'Erdos176.Smooth.by_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1450/1704] Replayed Erdos176.Mirror.Cutoff
+info: Erdos176/Mirror/Cutoff.lean:49:0: 'Erdos176.Mirror.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos176/Mirror/Cutoff.lean:50:0: 'Erdos176.Mirror.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos176/Mirror/Cutoff.lean:52:0: 'Erdos176.Mirror.by_short_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1451/1704] Replayed Erdos176.Smooth.Cutoff
+info: Erdos176/Smooth/Cutoff.lean:38:0: 'Erdos176.Smooth.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos176/Smooth/Cutoff.lean:39:0: 'Erdos176.Smooth.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1452/1704] Replayed Erdos176.Interlace.Odd
+info: Erdos176/Interlace/Odd.lean:52:0: 'Erdos176.Interlace.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1453/1704] Replayed Erdos176.Quartets.Cutoff
+info: Erdos176/Quartets/Cutoff.lean:30:0: 'Erdos176.Quartets.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1454/1704] Replayed Erdos176.Restore.Band
+info: Erdos176/Restore/Band.lean:85:0: 'Erdos176.Restore.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos176/Restore/Band.lean:86:0: 'Erdos176.Restore.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1458/1704] Replayed Erdos176.Truncation.Cutoff
+info: Erdos176/Truncation/Cutoff.lean:53:0: 'Erdos176.Truncation.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos176/Truncation/Cutoff.lean:54:0: 'Erdos176.Truncation.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1460/1704] Replayed Erdos176.Distinguished.Light
+info: Erdos176/Distinguished/Light.lean:70:0: 'Erdos176.Distinguished.light' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1461/1704] Replayed Erdos176.Bias.Weights
+info: Erdos176/Bias/Weights.lean:55:0: 'Erdos176.Bias.use_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1463/1704] Replayed Erdos176.Coupling.Cutoff
+info: Erdos176/Coupling/Cutoff.lean:60:0: 'Erdos176.Coupling.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos176/Coupling/Cutoff.lean:61:0: 'Erdos176.Coupling.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos176/Coupling/Cutoff.lean:62:0: 'Erdos176.Coupling.at159' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos176/Coupling/Cutoff.lean:63:0: 'Erdos176.Coupling.at181' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1464/1704] Replayed Erdos176.Bias.Even
+info: Erdos176/Bias/Even.lean:89:0: 'Erdos176.Bias.biased' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1465/1704] Replayed Erdos176.Bias.Loss
+info: Erdos176/Bias/Loss.lean:61:0: 'Erdos176.Bias.loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1466/1704] Replayed Erdos176.Bias.Height
+info: Erdos176/Bias/Height.lean:124:0: 'Erdos176.Bias.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1467/1704] Replayed Erdos176.Distinguished.Cubic
+info: Erdos176/Distinguished/Cubic.lean:48:0: 'Erdos176.Distinguished.two_costs' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1468/1704] Replayed Erdos176.Distinguished.Heavy
+info: Erdos176/Distinguished/Heavy.lean:82:0: 'Erdos176.Distinguished.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos176/Distinguished/Heavy.lean:83:0: 'Erdos176.Distinguished.moved' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1469/1704] Replayed Erdos176.Distinguished.Cutoff
+info: Erdos176/Distinguished/Cutoff.lean:53:0: 'Erdos176.Distinguished.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos176/Distinguished/Cutoff.lean:54:0: 'Erdos176.Distinguished.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1470/1704] Replayed Erdos176.Bias.Cutoff
+info: Erdos176/Bias/Cutoff.lean:42:0: 'Erdos176.Bias.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos176/Bias/Cutoff.lean:43:0: 'Erdos176.Bias.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1472/1704] Replayed Erdos176.Cycle.Bound
+info: Erdos176/Cycle/Bound.lean:52:0: 'Erdos176.goss_one_mod_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos176/Cycle/Bound.lean:53:0: 'Erdos176.goss_three_mod_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos176/Cycle/Bound.lean:54:0: 'Erdos176.goss_short_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos176/Cycle/Bound.lean:55:0: 'Erdos176.goss_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos176/Cycle/Bound.lean:56:0: 'Erdos176.exact_mersenne_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos176/Cycle/Bound.lean:57:0: 'Erdos176.exact255' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos176/Cycle/Bound.lean:58:0: 'Erdos176.exact511' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos176/Cycle/Bound.lean:59:0: 'Erdos176.exact1023' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1473/1704] Replayed Erdos176.Coupling.Reduction
+info: Erdos176/Coupling/Reduction.lean:31:0: 'Erdos176.goss_outside_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1474/1704] Replayed Erdos176.Bias.Reduction
+info: Erdos176/Bias/Reduction.lean:19:0: 'Erdos176.goss_outside_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1478/1704] Replayed Erdos176.Layers.Reading
+info: Erdos176/Layers/Reading.lean:77:0: 'Erdos176.Layers.reserve_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1480/1704] Replayed Erdos176.Layers.Forward
+info: Erdos176/Layers/Forward.lean:55:0: 'Erdos176.Layers.forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1484/1704] Replayed Erdos176.Layers.Cancel
+info: Erdos176/Layers/Cancel.lean:99:0: 'Erdos176.Layers.affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1487/1704] Replayed Erdos176.Orbit.Variance
+info: Erdos176/Orbit/Variance.lean:83:0: 'Erdos176.Orbit.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1489/1704] Replayed Erdos176.Layers.Total
+info: Erdos176/Layers/Total.lean:73:0: 'Erdos176.Layers.row_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1490/1704] Replayed Erdos176.Layers.Floors
+info: Erdos176/Layers/Floors.lean:67:0: 'Erdos176.Layers.odd_floors' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1491/1704] Replayed Erdos176.Layers.Upper
+info: Erdos176/Layers/Upper.lean:69:0: 'Erdos176.Layers.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1497/1704] Replayed Erdos176.Layers.Reflected
+info: Erdos176/Layers/Reflected.lean:72:0: 'Erdos176.Layers.reflected' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1498/1704] Replayed Erdos176.Layers.Alignment
+info: Erdos176/Layers/Alignment.lean:53:0: 'Erdos176.Layers.align_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1499/1704] Replayed Erdos176.Layers.Norm
+info: Erdos176/Layers/Norm.lean:71:0: 'Erdos176.Layers.norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1501/1704] Replayed Erdos176.Layers.Cutoff
+info: Erdos176/Layers/Cutoff.lean:41:0: 'Erdos176.Layers.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos176/Layers/Cutoff.lean:42:0: 'Erdos176.Layers.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1502/1704] Replayed Erdos176.Layers.Bound
+info: Erdos176/Layers/Bound.lean:27:0: 'Erdos176.goss_from_158' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1503/1704] Replayed Erdos176.Charges.Ends
+info: Erdos176/Charges/Ends.lean:124:0: 'Erdos176.Charges.sharpen' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1504/1704] Replayed Erdos176.Charges.Chain
+info: Erdos176/Charges/Chain.lean:112:0: 'Erdos176.Charges.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1505/1704] Replayed Erdos176.Charges.Project
+info: Erdos176/Charges/Project.lean:74:0: 'Erdos176.Charges.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1506/1704] Replayed Erdos176.Charges.Light
+info: Erdos176/Charges/Light.lean:74:0: 'Erdos176.Charges.light_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1507/1704] Replayed Erdos176.Charges.Sector
+info: Erdos176/Charges/Sector.lean:77:0: 'Erdos176.Charges.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1508/1704] Replayed Erdos176.Charges.Diagonals
+info: Erdos176/Charges/Diagonals.lean:63:0: 'Erdos176.Charges.both_accounts' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1509/1704] Replayed Erdos176.Charges.Cubic
+info: Erdos176/Charges/Cubic.lean:62:0: 'Erdos176.Charges.large_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1510/1704] Replayed Erdos176.Charges.Settings
+info: Erdos176/Charges/Settings.lean:65:0: 'Erdos176.Charges.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1511/1704] Replayed Erdos176.Charges.Divisors
+info: Erdos176/Charges/Divisors.lean:71:0: 'Erdos176.Charges.div153' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1512/1704] Replayed Erdos176.Charges.Shorter
+info: Erdos176/Charges/Shorter.lean:63:0: 'Erdos176.Charges.div95' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos176/Charges/Shorter.lean:64:0: 'Erdos176.Charges.div101' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1513/1704] Replayed Erdos176.Charges.Branches
+info: Erdos176/Charges/Branches.lean:45:0: 'Erdos176.Charges.alternatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1514/1704] Replayed Erdos176.Charges.OneFiftySeven
+info: Erdos176/Charges/OneFiftySeven.lean:28:0: 'Erdos176.Charges.light157' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos176/Charges/OneFiftySeven.lean:29:0: 'Erdos176.Charges.tilted157' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1515/1704] Replayed Erdos176.Charges.Bound
+info: Erdos176/Charges/Bound.lean:72:0: 'Erdos176.goss_from_152' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos176/Charges/Bound.lean:73:0: 'Erdos176.goss_by_divisibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos176/Charges/Bound.lean:74:0: 'Erdos176.goss_outside_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1518/1704] Replayed Erdos176.Sectors.Odd
+info: Erdos176/Sectors/Odd.lean:57:0: 'Erdos176.Sectors.odd_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1519/1704] Replayed Erdos176.Sectors.Doubles
+info: Erdos176/Sectors/Doubles.lean:66:0: 'Erdos176.Sectors.account' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1520/1704] Replayed Erdos176.Sectors.Floor
+info: Erdos176/Sectors/Floor.lean:58:0: 'Erdos176.Sectors.covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1521/1704] Replayed Erdos176.Sectors.OneFiftyOne
+info: Erdos176/Sectors/OneFiftyOne.lean:44:0: 'Erdos176.Sectors.gap151' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos176/Sectors/OneFiftyOne.lean:45:0: 'Erdos176.Sectors.square151' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1522/1704] Replayed Erdos176.Sectors.Bound
+info: Erdos176/Sectors/Bound.lean:23:0: 'Erdos176.goss_from_148' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos176/Sectors/Bound.lean:24:0: 'Erdos176.goss_outside_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1523/1704] Replayed Erdos176.Goss.Extended
+info: Erdos176/Goss/Extended.lean:29:0: 'Erdos176.Goss.through39' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1524/1704] Replayed Erdos176.Goss.Range
+info: Erdos176/Goss/Range.lean:29:0: 'Erdos176.Goss.through63' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1525/1704] Replayed Erdos176.Goss.Through79
+info: Erdos176/Goss/Through79.lean:17:0: 'Erdos176.Goss.through79' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1534/1704] Replayed Erdos176.Goss.BatchProof
+info: Erdos176/Goss/BatchProof.lean:92:0: 'Erdos176.Goss.Pivots.Packed.Batch.certify_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1535/1704] Replayed Erdos176.Goss.InputProof
+info: Erdos176/Goss/InputProof.lean:22:0: 'Erdos176.Goss.Input.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1536/1704] Replayed Erdos176.Goss.OneTwentySeven
+info: Erdos176/Goss/OneTwentySeven.lean:23:0: 'Erdos176.exact127' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [1537/1704] Replayed Erdos176.Goss.Cases.K121
+info: Erdos176/Goss/Cases/K121.lean:11:0: 'Erdos176.Goss.upper121' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1538/1704] Replayed Erdos176.Goss.Cases.K123
+info: Erdos176/Goss/Cases/K123.lean:11:0: 'Erdos176.Goss.upper123' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1544/1704] Replayed Erdos176.Goss.FiniteSquare
+info: Erdos176/Goss/FiniteSquare.lean:48:0: 'Erdos176.Goss.finite_square' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1546/1704] Replayed Erdos176.PrimeLower
+info: Erdos176/PrimeLower.lean:130:0: 'Erdos176.prime_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1547/1704] Replayed Erdos176.Goss.Universal
+info: Erdos176/Goss/Universal.lean:36:0: 'Erdos176.goss' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: Erdos176/Goss/Universal.lean:37:0: 'Erdos176.threshold_two_square' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: Erdos176/Goss/Universal.lean:38:0: 'Erdos176.N₂_square' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+info: Erdos176/Goss/Universal.lean:39:0: 'Erdos176.N₂_prime_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+ℹ [1548/1704] Replayed Erdos176.Goss.Mersenne
+info: Erdos176/Goss/Mersenne.lean:34:0: 'Erdos176.exact_mersenne' depends on axioms: [propext,
+ Classical.choice,
+ Lean.ofReduceBool,
+ Lean.trustCompiler,
+ Quot.sound]
+info: Erdos176/Goss/Mersenne.lean:35:0: 'Erdos176.N₂_mersenne' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Lean.trustCompiler, Quot.sound]
+ℹ [1703/1704] Replayed Erdos176.Goss.Asymptotics
+info: Erdos176/Goss/Asymptotics.lean:84:0: 'Erdos176.limsup_ratioTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos176/Goss/Asymptotics.lean:85:0: 'Erdos176.prime_filter_neBot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos176/Goss/Asymptotics.lean:86:0: 'Erdos176.tendsto_ratioTwo_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+No prime certificate modules imported
+No superseded matrix modules imported
+Erdos176.goss_large uses [propext, Classical.choice, Quot.sound]
+Erdos176.goss_from_158 uses [propext, Classical.choice, Quot.sound]
+Erdos176.goss_from_152 uses [propext, Classical.choice, Quot.sound]
+Erdos176.goss_from_148 uses [propext, Classical.choice, Quot.sound]
+Erdos176.Sectors.square151 uses [propext, Classical.choice, Quot.sound]
+Erdos176.goss_outside_five uses [propext, Classical.choice, Quot.sound]
+Erdos176.goss_by_divisibility uses [propext, Classical.choice, Quot.sound]
+Erdos176.goss_outside_six uses [propext, Classical.choice, Quot.sound]
+Erdos176.limsup_ratioTwo uses [propext, Quot.sound, Classical.choice]
+Erdos176.prime_filter_neBot uses [Quot.sound, propext, Classical.choice]
+Erdos176.tendsto_ratioTwo_primes uses [Quot.sound, propext, Classical.choice]
+Erdos176.Goss.Input.sound uses [propext, Quot.sound, Classical.choice]
+Erdos176.exact_mersenne_large uses [propext, Classical.choice, Quot.sound]
+Erdos176.goss uses [propext, Classical.choice, Quot.sound, Lean.ofReduceBool, Lean.trustCompiler]
+Erdos176.threshold_two_square uses [propext, Classical.choice, Quot.sound, Lean.ofReduceBool, Lean.trustCompiler]
+Erdos176.exact_mersenne uses [propext, Classical.choice, Quot.sound, Lean.ofReduceBool, Lean.trustCompiler]
+Erdos176.N₂_square uses [Classical.choice, propext, Quot.sound, Lean.ofReduceBool, Lean.trustCompiler]
+Erdos176.N₂_mersenne uses [Classical.choice, propext, Quot.sound, Lean.ofReduceBool, Lean.trustCompiler]
+Erdos176.forcesTwo_iff uses [propext, Classical.choice, Quot.sound, Lean.ofReduceBool, Lean.trustCompiler]
+Erdos176.N₂_prime_bounds uses [propext, Classical.choice, Quot.sound, Lean.ofReduceBool, Lean.trustCompiler]
+MEMGUARD done rc=0 min_avail_kb=62303596 wall=12s
+LEANSLOT 1 released 12:05:15 rc=0

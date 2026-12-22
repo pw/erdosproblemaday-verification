@@ -1,0 +1,20 @@
+LEANSLOT 1 acquired 11:50:05 pid=3844521
+/home/exedev/MathDyad/subs-1221/K/e176/Bridge.lean:34:46: warning: 'try norm_num at hv' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/home/exedev/MathDyad/subs-1221/K/e176/Bridge.lean:34:46: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/home/exedev/MathDyad/subs-1221/K/e176/Bridge.lean:49:46: warning: 'try norm_num at hv' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/home/exedev/MathDyad/subs-1221/K/e176/Bridge.lean:49:46: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/home/exedev/MathDyad/subs-1221/K/e176/Bridge.lean:52:8: warning: declaration uses `sorry`
+FCBridge.erdos_176_l_equals_2 uses [propext, Quot.sound, Classical.choice]
+FCBridge.erdos_176_l_equals_sqrtk uses [propext, Quot.sound, Classical.choice]
+FCBridge.base_two_fails uses [propext, Quot.sound, Classical.choice]
+FCBridge.tampered_square_fails uses [propext, Classical.choice, Quot.sound]
+MEMGUARD done rc=0 min_avail_kb=61149204 wall=13s
+LEANSLOT 1 released 11:50:18 rc=0
