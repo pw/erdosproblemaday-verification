@@ -2,7 +2,7 @@
 
 Reviewed by one Claude Opus 5.5 referee seat. erdosproblems.com not read (site excludes AI agents since 2026-11-19).
 This reading reports a decorrelated check of the one premise the Lean proof leaves to
-execution, `Dyad.verify w = true`, for the review. Report generated 14:02Z from the logs.
+execution, `Dyad.verify w = true`, for the review. Report generated 16:07Z from the logs.
 
 ## What each entry asserts
 
@@ -65,9 +65,9 @@ Tables dumped for 30 of 30 groups at this write.
 | group | entries | checked by us | pass | fail | smallest margin among entries our run had reached (key) | compiled group-minimum key in run |
 |---|---|---|---|---|---|---|
 | corner-far | 98 | 98 | 98 | 0 | 2.347e-07 (c-1-64-13-768-7-192-5-128) | min-key AGREES |
-| corner-large | 120 | 12 | 12 | 0 | 7.654e-07 (c-0-1-1-3072-5-192-1-32) |  |
-| corner-low | 105 | 96 | 96 | 0 | 6.708e-07 (c-1-128-7-768-7-192-1-24) | min-key AGREES |
-| corner-medium | 430 | 108 | 108 | 0 | 1.033e-09 (c-5-288-7-384-7-192-11-288) | min-key AGREES |
+| corner-large | 120 | 120 | 120 | 0 | 1.9e-07 (c-1-192-5-768-5-192-11-384) | min-key AGREES |
+| corner-low | 105 | 105 | 105 | 0 | 6.708e-07 (c-1-128-7-768-7-192-1-24) | min-key AGREES |
+| corner-medium | 430 | 430 | 430 | 0 | 1.033e-09 (c-5-288-7-384-7-192-11-288) | min-key AGREES |
 | corner-middle | 82 | 82 | 82 | 0 | 5.935e-07 (c-1-128-1-96-1-48-1-32) | min-key AGREES |
 | corner-small | 105 | 105 | 105 | 0 | 6.943e-08 (c-1-48-5-192-11-384-1-32) | min-key AGREES |
 | four-far | 167 | 167 | 167 | 0 | 9.566e-05 (p-3-4) | min-key AGREES |
@@ -95,14 +95,14 @@ Tables dumped for 30 of 30 groups at this write.
 | y-middle | 98 | 98 | 98 | 0 | 8.775e-09 (y-12-16915-37511136-17749-37511136) | min-key AGREES |
 | y-small | 44 | 44 | 44 | 0 | 1.953e-05 (y-6-0-1-1-49) | min-key AGREES |
 
-TOTAL entries 6061; checked 5622; pass 5622; fail 0
+TOTAL entries 6061; checked 6061; pass 6061; fail 0
 compiled per-entry VAL lines: 60; compared with ours: 60 agree to the digit, 0 disagree []
 
 (margin = −S/(den·2^304), the same normalisation the compiled run prints as "lower". The smallest margin in the
 whole certificate is 1.03·10⁻⁹, box cell c-5-288-7-384-7-192-11-288 in the medium region, which we reproduced exactly; see
 the cross-check below.)
 
-Totals at this write: 5622 of 6061 entries checked by our code, 5622 pass, 0 fail.
+Totals at this write: 6061 of 6061 entries checked by our code, 6061 pass, 0 fail.
 
 ## Cross-check against the compiled run (to the digit)
 
@@ -202,8 +202,8 @@ None found: no entry failed in our arithmetic, and every compiled value we compa
   symbolic tables (layouts, rational coefficient lists, cell lists) were taken from Lean's own definitions, not re-derived.
 - It reproduced the compiled run's smallest margin in 30 groups exactly, to the last digit, and its per-entry values
   in 60 further entries.
-- When this was written it had checked 5622 of the 6,061 entries, all strictly negative, none failing: every entry
-  in 27 of the 30 groups and part of each of the others (one in ten first, then the rest).
+- It checked all 6,061 entries (one in ten first, then the rest; the run finished at about 15:10 UTC on
+  23 December): all strictly negative, none failing.
 - Controls rejected as they should: a truncated byte string, a changed scale byte, a flipped sign bit, one weight
   changed by 1%, a deleted Gram block, and cells moved or widened by 10% of their width.
 - Independently of the bytes, the finite cell lists cover every m ≥ 2, r ≥ 3 in all six regions (strips without
@@ -211,4 +211,8 @@ None found: no entry failed in our arithmetic, and every compiled value we compa
 
 ## Status
 
-The full run had not finished when this reading was written; logs/ in checks/independent-checker holds the count reached.
+The full run finished at about 15:10 UTC on 23 December: 6,061 of 6,061 entries checked by our code, 6,061 pass, 0 fail.
+Per-entry logs: logs/run3_*.log (last pass), logs/run_*.log and logs/old/run_*.log (earlier passes). Nine corner-low
+entries (indices 1–6, 8, 9 and 11) were checked only in the first pass, whose logs are in logs/old/; until 16:10 UTC
+summarize.py did not read that folder and so printed 6,052. Any FAIL line in these logs, or "disagree" in the summary,
+would be the finding; there is none.

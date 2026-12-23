@@ -5,7 +5,7 @@ for f in glob.glob(os.path.expanduser('~/MathDyad/subs-1222/S39/vlog/*.out')):
     m = re.search(r'PASS (\S+) (\d+) minimum (\d+)/(\d+) lower (\S+) (\S+) ', open(f).read())
     if m: tot[m.group(1)] = (int(m.group(2)), int(m.group(3)), int(m.group(4)), m.group(6))
 ent = {}
-for f in glob.glob('logs/run*.log'):
+for f in glob.glob('logs/run*.log') + glob.glob('logs/old/run*.log'):
     for l in open(f):
         if l.startswith('ENTRY'):
             p = l.split(); tag, idx, key, res = p[1], int(p[2]), p[3], p[4]

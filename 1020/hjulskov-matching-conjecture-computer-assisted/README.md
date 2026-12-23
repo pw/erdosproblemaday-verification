@@ -50,8 +50,8 @@ bundle, and lines about our own scheduling are removed; the mathematics is uncha
 - `logs/` — `controls.log` (truncated bytes, changed scale byte, flipped sign bit, a 1% weight change, a deleted Gram
   block, moved or widened cells: all rejected; one expected non-rejection explained in the reading), `coverage.log`
   (four of six regions covered, checked from the cell lists), `fastcheck.log` (fast vs reference agree),
-  `minkeys*.log` (group minima reproduced to the digit), `run*.log` (per-entry results), `summary_now.md`.
-  Entries checked by 14:00 UTC on 23 December: 5,622 of 6,061 (every entry in 27 of the 30 groups, part of each of the other three), all strictly negative as required, none disagreeing with the compiled run; group minima match the compiled run in all 30 groups. The run continues; logs/ holds the count reached.
+  `minkeys*.log` (group minima reproduced to the digit), `run*.log` and `old/run_*.log` (per-entry results), `summary_now.md`.
+  All 6,061 entries checked (the run finished at about 15:10 UTC on 23 December; nine entries checked only in the first pass have their lines in `logs/old/`): all strictly negative as required, none disagreeing with the compiled run; group minima match the compiled run in all 30 groups. (Updated 23 December, 16:15 UTC; earlier versions of this bundle reported 3,441, 4,333 and 5,622 entries as the run progressed.)
 
 `SHA256SUMS` — over every file in this bundle.
 
