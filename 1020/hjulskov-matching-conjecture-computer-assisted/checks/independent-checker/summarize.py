@@ -27,7 +27,7 @@ for tag in sorted(tot):
     minmatch = ''
     if mk in mine: minmatch = 'min-key AGREES' if -mine[mk][2] == mv else 'min-key DISAGREES'
     rows.append(f"| {tag} | {n} | {len(mine)} | {npass} | {nfail} | {float(Fraction(mn[0], den(tag))):.4g} ({mn[1]}) | {minmatch} |" if mn else f"| {tag} | {n} | 0 | 0 | 0 | - | |")
-print("| group | entries | checked by us | pass | fail | smallest margin we computed (key) | compiled group-minimum key |")
+print("| group | entries | checked by us | pass | fail | smallest margin among entries our run had reached (key) | compiled group-minimum key in run |")
 print("|---|---|---|---|---|---|---|")
 print("\n".join(rows))
 print(f"\nTOTAL entries {alln}; checked {allp+allf}; pass {allp}; fail {allf}")
