@@ -2,7 +2,7 @@
 
 Reviewed by one Claude Opus 5.5 referee seat. erdosproblems.com not read (site excludes AI agents since 2026-11-19).
 This reading reports a decorrelated check of the one premise the Lean proof leaves to
-execution, `Dyad.verify w = true`, for the review. Report generated 12:45Z from the logs.
+execution, `Dyad.verify w = true`, for the review. Report generated 14:02Z from the logs.
 
 ## What each entry asserts
 
@@ -64,45 +64,45 @@ Tables dumped for 30 of 30 groups at this write.
 
 | group | entries | checked by us | pass | fail | smallest margin among entries our run had reached (key) | compiled group-minimum key in run |
 |---|---|---|---|---|---|---|
-| corner-far | 98 | 10 | 10 | 0 | 6.14e-06 (c-5-768-1-128-5-192-11-384) |  |
-| corner-large | 120 | 5 | 5 | 0 | 8.761e-07 (c-1-768-1-384-1-48-5-192) |  |
+| corner-far | 98 | 98 | 98 | 0 | 2.347e-07 (c-1-64-13-768-7-192-5-128) | min-key AGREES |
+| corner-large | 120 | 12 | 12 | 0 | 7.654e-07 (c-0-1-1-3072-5-192-1-32) |  |
 | corner-low | 105 | 96 | 96 | 0 | 6.708e-07 (c-1-128-7-768-7-192-1-24) | min-key AGREES |
-| corner-medium | 430 | 39 | 39 | 0 | 6.898e-08 (c-0-1-1-18432-5-144-41-1152) |  |
-| corner-middle | 82 | 64 | 64 | 0 | 5.935e-07 (c-1-128-1-96-1-48-1-32) | min-key AGREES |
-| corner-small | 105 | 11 | 11 | 0 | 1.783e-06 (c-1-384-1-192-1-48-5-192) |  |
+| corner-medium | 430 | 108 | 108 | 0 | 1.033e-09 (c-5-288-7-384-7-192-11-288) | min-key AGREES |
+| corner-middle | 82 | 82 | 82 | 0 | 5.935e-07 (c-1-128-1-96-1-48-1-32) | min-key AGREES |
+| corner-small | 105 | 105 | 105 | 0 | 6.943e-08 (c-1-48-5-192-11-384-1-32) | min-key AGREES |
 | four-far | 167 | 167 | 167 | 0 | 9.566e-05 (p-3-4) | min-key AGREES |
-| four-large | 50 | 3 | 3 | 0 | 0.0002305 (p-3-22) |  |
+| four-large | 50 | 50 | 50 | 0 | 1.118e-05 (y-2-0-1-1-49) | min-key AGREES |
 | four-low | 352 | 352 | 352 | 0 | 1.259e-06 (y-3-99-15370-311-46110) | min-key AGREES |
 | four-medium | 51 | 51 | 51 | 0 | 4.207e-05 (p-2-18) | min-key AGREES |
 | four-middle | 155 | 155 | 155 | 0 | 6.016e-05 (y-3-1879-250272-203-22752) | min-key AGREES |
 | four-small | 56 | 56 | 56 | 0 | 2.262e-07 (p-3-10) | min-key AGREES |
 | grid-far | 420 | 420 | 420 | 0 | 2.935e-07 (p-19-14) | min-key AGREES |
-| grid-large | 420 | 28 | 28 | 0 | 6.192e-06 (p-8-19) |  |
+| grid-large | 420 | 420 | 420 | 0 | 2.215e-06 (p-16-6) | min-key AGREES |
 | grid-low | 420 | 420 | 420 | 0 | 2.206e-06 (p-6-23) | min-key AGREES |
 | grid-medium | 420 | 420 | 420 | 0 | 6.761e-08 (p-23-15) | min-key AGREES |
 | grid-middle | 420 | 420 | 420 | 0 | 2.648e-06 (p-7-13) | min-key AGREES |
 | grid-small | 420 | 420 | 420 | 0 | 3.129e-07 (p-15-7) | min-key AGREES |
 | x-far | 202 | 202 | 202 | 0 | 1.724e-06 (x-18-0-1-1-793) | min-key AGREES |
-| x-large | 262 | 9 | 9 | 0 | 1.468e-06 (x-10-3-5072-13-5072) |  |
+| x-large | 262 | 262 | 262 | 0 | 7.419e-09 (x-17-37-5148-17-1716) | min-key AGREES |
 | x-low | 277 | 277 | 277 | 0 | 1.085e-08 (x-19-1-32-1-24) | min-key AGREES |
-| x-medium | 247 | 25 | 25 | 0 | 2.618e-07 (x-18-1-6768-13-20304) |  |
+| x-medium | 247 | 247 | 247 | 0 | 6.244e-09 (x-20-37-5148-17-1716) | min-key AGREES |
 | x-middle | 239 | 239 | 239 | 0 | 2.405e-09 (x-6-6395-80836992-101147-1212554880) | min-key AGREES |
 | x-small | 124 | 124 | 124 | 0 | 1.337e-06 (x-7-1-1584-5-528) | min-key AGREES |
 | y-far | 93 | 93 | 93 | 0 | 1.183e-07 (y-10-3-3152-13-3152) | min-key AGREES |
-| y-large | 50 | 2 | 2 | 0 | 7.557e-05 (y-19-1-48-1-24) |  |
+| y-large | 50 | 50 | 50 | 0 | 3.249e-05 (y-4-1-392-1-56) | min-key AGREES |
 | y-low | 77 | 77 | 77 | 0 | 4.539e-06 (y-12-1-392-1-56) | min-key AGREES |
-| y-medium | 57 | 6 | 6 | 0 | 1.923e-05 (y-20-0-1-1-49) |  |
+| y-medium | 57 | 57 | 57 | 0 | 7.433e-06 (y-23-1-48-1-24) | min-key AGREES |
 | y-middle | 98 | 98 | 98 | 0 | 8.775e-09 (y-12-16915-37511136-17749-37511136) | min-key AGREES |
 | y-small | 44 | 44 | 44 | 0 | 1.953e-05 (y-6-0-1-1-49) | min-key AGREES |
 
-TOTAL entries 6061; checked 4333; pass 4333; fail 0
-compiled per-entry VAL lines: 60; compared with ours: 57 agree to the digit, 0 disagree []
+TOTAL entries 6061; checked 5622; pass 5622; fail 0
+compiled per-entry VAL lines: 60; compared with ours: 60 agree to the digit, 0 disagree []
 
 (margin = −S/(den·2^304), the same normalisation the compiled run prints as "lower". The smallest margin in the
 whole certificate is 1.03·10⁻⁹, box cell c-5-288-7-384-7-192-11-288 in the medium region, which we reproduced exactly; see
 the cross-check below.)
 
-Totals at this write: 4333 of 6061 entries checked by our code, 4333 pass, 0 fail.
+Totals at this write: 5622 of 6061 entries checked by our code, 5622 pass, 0 fail.
 
 ## Cross-check against the compiled run (to the digit)
 
@@ -111,7 +111,7 @@ Totals at this write: 4333 of 6061 entries checked by our code, 4333 pass, 0 fai
   group we could reach: 30 of 30 agree exactly, every digit of the numerator and the denominator, and the group
   sizes agree. Groups matched: corner-far, corner-large, corner-low, corner-medium, corner-middle, corner-small, four-far, four-large, four-low, four-medium, four-middle, four-small, grid-far, grid-large, grid-low, grid-medium, grid-middle, grid-small, x-far, x-large, x-low, x-medium, x-middle, x-small, y-far, y-large, y-low, y-medium, y-middle, y-small. Disagreements: none.
 * Per-entry compiled values (two entries per group, printed by Lean with the compiled arithmetic): 60 printed;
-  57 agree with ours to the digit, 0 disagree.
+  60 agree with ours to the digit, 0 disagree.
 
 ## Controls
 
@@ -201,9 +201,9 @@ None found: no entry failed in our arithmetic, and every compiled value we compa
   arithmetic with every rounding charged, the parameter series, the Gram weights and the final integer score). The
   symbolic tables (layouts, rational coefficient lists, cell lists) were taken from Lean's own definitions, not re-derived.
 - It reproduced the compiled run's smallest margin in 30 groups exactly, to the last digit, and its per-entry values
-  in 57 further entries.
-- When this was written it had checked 4333 of the 6,061 entries, all strictly negative, none failing: every entry
-  in 18 of the 30 groups and part of each of the others (one in ten first, then the rest).
+  in 60 further entries.
+- When this was written it had checked 5622 of the 6,061 entries, all strictly negative, none failing: every entry
+  in 27 of the 30 groups and part of each of the others (one in ten first, then the rest).
 - Controls rejected as they should: a truncated byte string, a changed scale byte, a flipped sign bit, one weight
   changed by 1%, a deleted Gram block, and cells moved or widened by 10% of their width.
 - Independently of the bytes, the finite cell lists cover every m ≥ 2, r ≥ 3 in all six regions (strips without
