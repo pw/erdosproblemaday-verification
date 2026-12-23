@@ -1,0 +1,13 @@
+collision q=10 sep=1.0: 0.05527 vs 1/q=0.10000  OK
+collision q=10 sep=3.0: 0.02489 vs 1/q=0.10000  OK
+collision q=25 sep=1.0: 0.02275 vs 1/q=0.04000  OK
+collision q=10 sep=0.2: 0.10354 vs 1/q=0.10000  EXCEEDS (expected only for sep<1)
+periodic k=3 N=5 n=3000: pairs=25 pred=90000.0 maxdev=300.0 (O(n): dev/n=0.100) total 2248500==2248500
+periodic k=4 N=7 n=4000: pairs=49 pred=54421.8 maxdev=366.8 (O(n): dev/n=0.092) total 2664667==2664667
+periodic k=5 N=6 n=5000: pairs=36 pred=86805.6 maxdev=485.6 (O(n): dev/n=0.097) total 3122500==3122500
+L, eps, (1/2-2eps), D*L/(eps^2 H)=L^-1/2, D^2 L^3/(eps^2 k)=L^-5/2, (DL+logq)/(pk)~L^-2, exponent (1/2-2eps)(1/2-6lnL/L)
+50 0.376 -0.252 0.1414 5.66e-05 4.00e-04 -0.0077
+256 0.25 0.0 0.0625 9.54e-07 1.53e-05 0.0
+1000 0.178 0.144 0.0316 3.16e-08 1.00e-06 0.0662
+4096 0.125 0.25 0.0156 9.31e-10 5.96e-08 0.122
+100000 0.056 0.388 0.0032 3.16e-13 1.00e-10 0.1935

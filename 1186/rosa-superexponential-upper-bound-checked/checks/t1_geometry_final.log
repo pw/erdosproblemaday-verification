@@ -1,0 +1,12 @@
+MESH refined SCALE 1000000007 ADV True
+stats {'s=1 repeat': 180, 'confined repeat, keys checked': 180, 'distinct': 706, 's>H repeat': 56}
+fails {}
+MESH refined SCALE 1000000007/40 ADV True
+stats {'s=1 repeat': 180, 'confined repeat, keys checked': 180, 'distinct': 706, 's>H repeat': 56}
+fails {'key occurs > 2 times on confined': 76}
+MESH refined SCALE 1000000007 ADV False
+stats {'s=1 repeat': 180, 'confined repeat, keys checked': 180, 'distinct': 706, 's>H repeat': 56}
+fails {}
+MESH uniform SCALE 1000000007 ADV False
+stats {'s=1 repeat': 477, 'confined repeat, keys checked': 291, 's=1 repeat, path near a coarse cut': 226, 'distinct': 393, 's>H repeat': 72}
+fails {'s=1 but not confined': 186}
