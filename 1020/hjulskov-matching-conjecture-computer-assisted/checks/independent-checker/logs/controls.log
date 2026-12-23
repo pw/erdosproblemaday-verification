@@ -1,0 +1,50 @@
+== x-low x-19-1-32-1-24 bytes=251777
+CONTROL c known-good entry: passes=True ok=True why=ok val=-3.534723e+86 expect=PASS GOOD
+CONTROL a1 one byte removed: passes=False ok=False why=size val=0 expect=REJECT GOOD
+CONTROL a2 ratio byte (byte 0) +1: passes=False ok=True why=ok val=1.132767e+92 expect=REJECT GOOD
+CONTROL a3 sign bit flipped in hint word 0: passes=False ok=True why=ok val=2.220336e+94 expect=REJECT GOOD
+CONTROL a4 largest free coefficient x 101/100: passes=False ok=True why=hook val=1.110174e+92 expect=REJECT GOOD
+CONTROL a5 largest Gram block zeroed: passes=False ok=True why=hook val=3.825830e+94 expect=REJECT GOOD
+CONTROL b span hi endpoint +10% of width: passes=False ok=True why=ok val=3.576836e+92 expect=REJECT GOOD
+CONTROL b span box shifted by its width: passes=False ok=True why=ok val=3.595086e+93 expect=REJECT GOOD
+CONTROL b span lo endpoint -10% of width: passes=False ok=True why=ok val=3.572529e+92 expect=REJECT GOOD
+== grid-low p-6-23 bytes=31473
+CONTROL c known-good entry: passes=True ok=True why=ok val=-7.190336e+88 expect=PASS GOOD
+CONTROL a1 one byte removed: passes=False ok=False why=size val=0 expect=REJECT GOOD
+CONTROL a2 ratio byte (byte 0) +1: passes=True ok=True why=ok val=-7.190336e+88 expect=REJECT *** CONTROL DID NOT BITE ***
+CONTROL a3 sign bit flipped in hint word 0: passes=False ok=True why=ok val=1.834299e+94 expect=REJECT GOOD
+CONTROL a4 largest free coefficient x 101/100: passes=False ok=True why=hook val=9.199824e+91 expect=REJECT GOOD
+CONTROL a5 largest Gram block zeroed: passes=False ok=True why=hook val=3.543709e+94 expect=REJECT GOOD
+CONTROL b moved to pair (6, 24): passes=False ok=True why=ok val=1.655268e+92 expect=REJECT GOOD
+CONTROL b moved to pair (6, 22): passes=False ok=True why=ok val=1.811255e+92 expect=REJECT GOOD
+CONTROL b moved to pair (7, 23): passes=False ok=True why=ok val=7.205854e+93 expect=REJECT GOOD
+== four-low y-3-99-15370-311-46110 bytes=243457
+CONTROL c known-good entry: passes=True ok=True why=ok val=-4.102754e+88 expect=PASS GOOD
+CONTROL a1 one byte removed: passes=False ok=False why=size val=0 expect=REJECT GOOD
+CONTROL a2 ratio byte (byte 0) +1: passes=False ok=True why=ok val=1.279739e+91 expect=REJECT GOOD
+CONTROL a3 sign bit flipped in hint word 32: passes=False ok=True why=ok val=1.242790e+94 expect=REJECT GOOD
+CONTROL a4 largest free coefficient x 101/100: passes=False ok=True why=hook val=6.209865e+91 expect=REJECT GOOD
+CONTROL a5 largest Gram block zeroed: passes=False ok=True why=hook val=3.748720e+95 expect=REJECT GOOD
+CONTROL b span hi endpoint +10% of width: passes=False ok=True why=ok val=1.011988e+91 expect=REJECT GOOD
+CONTROL b span box shifted by its width: passes=False ok=True why=ok val=1.016920e+92 expect=REJECT GOOD
+CONTROL b span lo endpoint -10% of width: passes=False ok=True why=ok val=1.013527e+91 expect=REJECT GOOD
+== y-middle y-12-16915-37511136-17749-37511136 bytes=251777
+CONTROL c known-good entry: passes=True ok=True why=ok val=-2.859962e+86 expect=PASS GOOD
+CONTROL a1 one byte removed: passes=False ok=False why=size val=0 expect=REJECT GOOD
+CONTROL a2 ratio byte (byte 0) +1: passes=False ok=True why=ok val=1.088133e+89 expect=REJECT GOOD
+CONTROL a3 sign bit flipped in hint word 0: passes=False ok=True why=ok val=2.375767e+94 expect=REJECT GOOD
+CONTROL a4 largest free coefficient x 101/100: passes=False ok=True why=hook val=1.187975e+92 expect=REJECT GOOD
+CONTROL a5 largest Gram block zeroed: passes=False ok=True why=hook val=8.489120e+94 expect=REJECT GOOD
+CONTROL b span hi endpoint +10% of width: passes=False ok=True why=ok val=2.589169e+89 expect=REJECT GOOD
+CONTROL b span box shifted by its width: passes=False ok=True why=ok val=2.591781e+90 expect=REJECT GOOD
+CONTROL b span lo endpoint -10% of width: passes=False ok=True why=ok val=2.599081e+89 expect=REJECT GOOD
+== corner-low c-1-128-7-768-7-192-1-24 bytes=472081
+CONTROL c known-good entry: passes=True ok=True why=ok val=-3.498083e+86 expect=PASS GOOD
+CONTROL a1 one byte removed: passes=False ok=False why=size val=0 expect=REJECT GOOD
+CONTROL a2 ratio byte (byte 0) +1: passes=False ok=True why=ok val=2.726642e+89 expect=REJECT GOOD
+CONTROL a3 sign bit flipped in hint word 0: passes=False ok=True why=ok val=5.909183e+92 expect=REJECT GOOD
+CONTROL a4 largest free coefficient x 101/100: passes=False ok=True why=hook val=2.955410e+90 expect=REJECT GOOD
+CONTROL a5 largest Gram block zeroed: passes=False ok=True why=hook val=6.187941e+92 expect=REJECT GOOD
+CONTROL b x-span hi endpoint +10% of width: passes=False ok=True why=ok val=8.708862e+89 expect=REJECT GOOD
+CONTROL b x-span box shifted by its width: passes=False ok=True why=ok val=8.716424e+90 expect=REJECT GOOD
+CONTROL b x-span lo endpoint -10% of width: passes=False ok=True why=ok val=8.714798e+89 expect=REJECT GOOD

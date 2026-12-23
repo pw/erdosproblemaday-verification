@@ -1,0 +1,7 @@
+bridge/Tamper.lean:6:38: error: Type mismatch
+  full ok r hr n k hk hrk
+has type
+  f n r k = max ((r * k - 1).choose r) (n.choose r - (n - k + 1).choose r)
+but is expected to have type
+  f n r k = (r * k - 1).choose r
+tamper rc=1

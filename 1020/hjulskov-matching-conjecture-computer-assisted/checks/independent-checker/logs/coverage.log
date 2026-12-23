@@ -1,0 +1,4 @@
+ZONE low: spots=1231 dup=0 missing_fixed=0 line_gaps=[] corner_rects=105 bbox=x[0,1/24] y[0,1/24] area_sum==bbox:True overlaps=0 degenerate=0 COVERED=True
+ZONE middle: spots=994 dup=0 missing_fixed=0 line_gaps=[] corner_rects=82 bbox=x[0,1/24] y[0,1/24] area_sum==bbox:True overlaps=0 degenerate=0 COVERED=True
+ZONE far: spots=980 dup=0 missing_fixed=0 line_gaps=[] corner_rects=98 bbox=x[0,1/24] y[0,1/24] area_sum==bbox:True overlaps=0 degenerate=0 COVERED=True
+ZONE small: spots=749 dup=0 missing_fixed=0 line_gaps=[] corner_rects=105 bbox=x[0,1/24] y[0,1/24] area_sum==bbox:True overlaps=0 degenerate=0 COVERED=True

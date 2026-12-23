@@ -1,0 +1,3 @@
+'raw_claim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'raw_fc' depends on axioms: [propext, Classical.choice, Quot.sound]
+bridge rc=0

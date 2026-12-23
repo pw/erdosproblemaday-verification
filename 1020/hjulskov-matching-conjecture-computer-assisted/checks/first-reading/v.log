@@ -1,0 +1,86 @@
+'Erdos1020.Symbolic.Sequence.merge_perm' depends on axioms: [propext]
+'Erdos1020.Symbolic.Sequence.sort_perm' depends on axioms: [propext]
+'Erdos1020.Symbolic.Sequence.repeated' does not depend on any axioms
+'Erdos1020.Symbolic.AddRules.sum' does not depend on any axioms
+'Erdos1020.Symbolic.Rules.product' does not depend on any axioms
+'Erdos1020.Symbolic.P.quotient' does not depend on any axioms
+'Erdos1020.Symbolic.Frac.add' depends on axioms: [propext, Quot.sound]
+'Erdos1020.Symbolic.Frac.inverse' depends on axioms: [propext]
+'Erdos1020.Symbolic.Form.prod' depends on axioms: [propext, Quot.sound]
+'Erdos1020.Symbolic.Degree.align' does not depend on any axioms
+'Erdos1020.Symbolic.regular' does not depend on any axioms
+'Erdos1020.Symbolic.Lookup.insert' depends on axioms: [propext]
+'Erdos1020.Symbolic.Lookup.getD' does not depend on any axioms
+'Erdos1020.Symbolic.Lookup.collision' depends on axioms: [propext]
+'Erdos1020.Symbolic.Lookup.words' depends on axioms: [propext]
+'Erdos1020.Symbolic.pack' depends on axioms: [propext]
+'Erdos1020.Symbolic.lines' depends on axioms: [propext, Quot.sound]
+'Erdos1020.Dyad.digits' does not depend on any axioms
+'Erdos1020.Dyad.chunks' does not depend on any axioms
+'Erdos1020.Dyad.Packed.read' does not depend on any axioms
+'Erdos1020.Dyad.Ball.times' does not depend on any axioms
+'Erdos1020.Dyad.cut' does not depend on any axioms
+'Erdos1020.Dyad.Ball.product' does not depend on any axioms
+'Erdos1020.Dyad.Ball.guess' does not depend on any axioms
+'Erdos1020.Dyad.Ball.acceptInverse' does not depend on any axioms
+'Erdos1020.Dyad.Ball.inverse' does not depend on any axioms
+'Erdos1020.Dyad.Chain.compile' depends on axioms: [propext, Quot.sound]
+'Erdos1020.Dyad.Chain.evaluate' depends on axioms: [propext]
+'Erdos1020.Dyad.compile' depends on axioms: [propext, Quot.sound]
+'Erdos1020.Dyad.coefficients' depends on axioms: [propext]
+'Erdos1020.Dyad.Hints.weights' depends on axioms: [propext]
+'Erdos1020.Dyad.Mass.weigh' does not depend on any axioms
+'Erdos1020.Dyad.column' does not depend on any axioms
+'Erdos1020.Dyad.assemble' depends on axioms: [propext]
+'Erdos1020.Dyad.Score.main' does not depend on any axioms
+'Erdos1020.Dyad.Score.final' depends on axioms: [propext]
+'Erdos1020.Dyad.Test.run' depends on axioms: [propext]
+'Erdos1020.Dyad.Test.passes' depends on axioms: [propext]
+'Erdos1020.Dyad.Make.fixed' does not depend on any axioms
+'Erdos1020.Dyad.Make.horizontal' does not depend on any axioms
+'Erdos1020.Dyad.Make.vertical' does not depend on any axioms
+'Erdos1020.Dyad.Make.lineX' does not depend on any axioms
+'Erdos1020.Dyad.Make.lineY' does not depend on any axioms
+'Erdos1020.Dyad.Make.table' does not depend on any axioms
+'Erdos1020.Dyad.Make.logs' depends on axioms: [propext]
+'Erdos1020.Dyad.Make.nest' does not depend on any axioms
+'Erdos1020.Dyad.Make.exp' does not depend on any axioms
+'Erdos1020.Dyad.Make.pair' depends on axioms: [propext]
+'Erdos1020.Dyad.Make.corner' depends on axioms: [propext]
+'Erdos1020.Dyad.Span.axis' does not depend on any axioms
+'Erdos1020.Dyad.Spot.make' depends on axioms: [propext]
+'Erdos1020.Dyad.Spot.score' depends on axioms: [propext]
+'Erdos1020.Dyad.Binary.integer' does not depend on any axioms
+'Erdos1020.Dyad.Binary.positions' does not depend on any axioms
+'Erdos1020.Dyad.Binary.hints' depends on axioms: [propext]
+four-medium rc=0
+four-large rc=0
+four-small rc=0
+four-middle rc=0
+four-far rc=0
+four-low rc=0
+grid-low rc=0
+grid-middle rc=0
+grid-far rc=0
+grid-small rc=0
+grid-medium rc=0
+grid-large rc=0
+x-far rc=0
+x-middle rc=0
+x-low rc=0
+y-low rc=0
+y-far rc=0
+y-middle rc=0
+x-small rc=0
+y-small rc=0
+y-large rc=0
+y-medium rc=0
+x-medium rc=0
+x-large rc=0
+corner-middle rc=0
+corner-low rc=0
+corner-far rc=0
+corner-small rc=0
+corner-large rc=0
+corner-medium rc=0
+VERIFY-DONE

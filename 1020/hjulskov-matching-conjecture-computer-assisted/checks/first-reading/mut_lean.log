@@ -1,0 +1,5 @@
+mutating small/y-4-1-48-1-24
+zeroed 632960 of 632961 bytes
+BEGIN y-small 44
+uncaught exception: failed y-small y-4-1-48-1-24 { val := 0, ok := true }
+rc=1

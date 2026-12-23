@@ -1,0 +1,8 @@
+corner-low c-0-1-1-3072-0-1-1-192 rows_equal True 602 ref 65.5s fast 15.1s
+corner-low c-1-3072-1-1536-1-192-1-96 rows_equal True 602 ref 58.4s fast 17.0s
+corner-low c-1-256-1-192-1-32-13-384 rows_equal True 602 ref 46.8s fast 18.2s
+x-low p-24-3 rows_equal True 602 ref 2.1s fast 0.1s
+x-low p-24-11 rows_equal True 602 ref 0.3s fast 0.1s
+y-middle y-5-1-65-1-49 rows_equal True 602 ref 2.8s fast 2.0s
+four-far p-2-10 rows_equal True 602 ref 0.0s fast 0.4s
+grid-small p-4-14 rows_equal True 1891 ref 0.3s fast 0.4s
