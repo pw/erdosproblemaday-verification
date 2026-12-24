@@ -1,0 +1,11 @@
+n=6 n%12=6 N=4 F=3 F/n=0.5000 Gamma=5/16 nGamma=1.875 F>=nGamma-2:True
+n=12 n%12=0 N=9 F=5 F/n=0.4167 Gamma=3/10 nGamma=3.600 F>=nGamma-2:True
+n=18 n%12=6 N=13 F=7 F/n=0.3889 Gamma=5/16 nGamma=5.625 F>=nGamma-2:True
+n=24 n%12=0 N=18 F=9 F/n=0.3750 Gamma=3/10 nGamma=7.200 F>=nGamma-2:True
+n=30 n%12=6 N=22 F=11 F/n=0.3667 Gamma=5/16 nGamma=9.375 F>=nGamma-2:True
+n=36 n%12=0 N=27 F=13 F/n=0.3611 Gamma=3/10 nGamma=10.800 F>=nGamma-2:True
+n=42 n%12=6 N=31 F=15 F/n=0.3571 Gamma=5/16 nGamma=13.125 F>=nGamma-2:True
+n=48 n%12=0 N=36 F=17 F/n=0.3542 Gamma=3/10 nGamma=14.400 F>=nGamma-2:True
+n=54 n%12=6 N=40 F=18 F/n=0.3333 Gamma=5/16 nGamma=16.875 F>=nGamma-2:True
+n=60 n%12=0 N=45 F=20 F/n=0.3333 Gamma=3/10 nGamma=18.000 F>=nGamma-2:True
+n=66 n%12=6 N=49 F=22 F/n=0.3333 Gamma=5/16 nGamma=20.625 F>=nGamma-2:True

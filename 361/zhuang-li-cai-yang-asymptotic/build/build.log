@@ -1,0 +1,1335 @@
+✔ [1147/1199] Built Erdos361.Axioms.Check (8.5s)
+⚠ [7287/7411] Built Erdos361.W0.Contract (320s)
+warning: Erdos361/W0/Contract.lean: imports `Mathlib.MeasureTheory.Measure.Lebesgue.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/W0/Contract.lean: imports `Mathlib.MeasureTheory.Measure.Typeclasses.Finite` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/W0/Contract.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/W0/Contract.lean: imports `Mathlib.Topology.Algebra.InfiniteSum.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7288/7411] Ran Erdos361.W0.Contract:irArts
+warning: Erdos361/W0/Contract.lean: imports `Mathlib.MeasureTheory.Measure.Lebesgue.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/W0/Contract.lean: imports `Mathlib.MeasureTheory.Measure.Typeclasses.Finite` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/W0/Contract.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/W0/Contract.lean: imports `Mathlib.Topology.Algebra.InfiniteSum.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7295/7413] Built Erdos361.Layered.Interface.CircleCapacity (250s)
+warning: Erdos361/Layered/Interface/CircleCapacity.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Interface/CircleCapacity.lean: imports `Mathlib.MeasureTheory.Group.AddCircle` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Interface/CircleCapacity.lean: imports `Mathlib.MeasureTheory.Measure.Haar.Unique` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Interface/CircleCapacity.lean: imports `Mathlib.MeasureTheory.Measure.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Interface/CircleCapacity.lean: imports `Mathlib.Topology.Connected.Clopen` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Interface/CircleCapacity.lean: imports `Mathlib.Combinatorics.Additive.CauchyDavenport` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7296/7413] Ran Erdos361.Layered.Interface.CircleCapacity:irArts
+warning: Erdos361/Layered/Interface/CircleCapacity.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Interface/CircleCapacity.lean: imports `Mathlib.MeasureTheory.Group.AddCircle` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Interface/CircleCapacity.lean: imports `Mathlib.MeasureTheory.Measure.Haar.Unique` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Interface/CircleCapacity.lean: imports `Mathlib.MeasureTheory.Measure.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Interface/CircleCapacity.lean: imports `Mathlib.Topology.Connected.Clopen` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Interface/CircleCapacity.lean: imports `Mathlib.Combinatorics.Additive.CauchyDavenport` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7323/7443] Built Erdos361.W0.IntegralBarrier (282s)
+warning: Erdos361/W0/IntegralBarrier.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7324/7443] Ran Erdos361.W0.IntegralBarrier:irArts
+warning: Erdos361/W0/IntegralBarrier.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [7339/7457] Built Erdos361.W0.Vendor.MulStab (297s)
+⚠ [7647/7914] Built Erdos361.W0.QuadraticGrowth (153s)
+warning: Erdos361/W0/QuadraticGrowth.lean: imports `Mathlib.Analysis.Calculus.Deriv.MeanValue` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/W0/QuadraticGrowth.lean: imports `Mathlib.Analysis.Calculus.Deriv.Inv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/W0/QuadraticGrowth.lean: imports `Mathlib.Analysis.SpecialFunctions.Integrals.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7648/7914] Ran Erdos361.W0.QuadraticGrowth:irArts
+warning: Erdos361/W0/QuadraticGrowth.lean: imports `Mathlib.Analysis.Calculus.Deriv.MeanValue` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/W0/QuadraticGrowth.lean: imports `Mathlib.Analysis.Calculus.Deriv.Inv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/W0/QuadraticGrowth.lean: imports `Mathlib.Analysis.SpecialFunctions.Integrals.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7728/7993] Built Erdos361.W0.Vendor.Kneser (260s)
+warning: Erdos361/W0/Vendor/Kneser.lean:133:4: `push Not` made no progress on the goal
+warning: Erdos361/W0/Vendor/Kneser.lean:165:2: `push Not` made no progress on the goal
+warning: Erdos361/W0/Vendor/Kneser.lean:202:6: `push Not` made no progress on the goal
+warning: Erdos361/W0/Vendor/Kneser.lean:212:8: `push Not` made no progress on the goal
+warning: Erdos361/W0/Vendor/Kneser.lean:252:6: `push Not` made no progress on the goal
+⚠ [7730/7993] Built Erdos361.Paper.PhaseAverage (228s)
+warning: Erdos361/Paper/PhaseAverage.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Paper/PhaseAverage.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Paper/PhaseAverage.lean: imports `Mathlib.MeasureTheory.Function.Floor` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Paper/PhaseAverage.lean: imports `Mathlib.Analysis.SpecificLimits.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Paper/PhaseAverage.lean: imports `Mathlib.MeasureTheory.Measure.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Paper/PhaseAverage.lean: imports `Mathlib.MeasureTheory.PiSystem` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Paper/PhaseAverage.lean: imports `Mathlib.Analysis.Normed.Group.Tannery` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7731/7993] Ran Erdos361.Paper.PhaseAverage:irArts
+warning: Erdos361/Paper/PhaseAverage.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Paper/PhaseAverage.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.Periodic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Paper/PhaseAverage.lean: imports `Mathlib.MeasureTheory.Function.Floor` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Paper/PhaseAverage.lean: imports `Mathlib.Analysis.SpecificLimits.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Paper/PhaseAverage.lean: imports `Mathlib.MeasureTheory.Measure.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Paper/PhaseAverage.lean: imports `Mathlib.MeasureTheory.PiSystem` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Paper/PhaseAverage.lean: imports `Mathlib.Analysis.Normed.Group.Tannery` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7732/7993] Built Erdos361.W0.Foundations (331s)
+warning: Erdos361/W0/Foundations.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7733/7993] Ran Erdos361.W0.Foundations:irArts
+warning: Erdos361/W0/Foundations.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7734/7993] Built Erdos361.W0.FiniteKneser (144s)
+warning: Erdos361/W0/FiniteKneser.lean: imports `Mathlib.Data.ZMod.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/W0/FiniteKneser.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7735/7993] Ran Erdos361.W0.FiniteKneser:irArts
+warning: Erdos361/W0/FiniteKneser.lean: imports `Mathlib.Data.ZMod.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/W0/FiniteKneser.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [7736/7993] Built Erdos361.W0.EnvelopeLower (143s)
+⚠ [7738/7993] Built Erdos361.W0.Model (194s)
+warning: Erdos361/W0/Model.lean: imports `Mathlib.GroupTheory.OrderOfElement` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/W0/Model.lean: imports `Mathlib.Topology.Order.Monotone` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7739/7993] Ran Erdos361.W0.Model:irArts
+warning: Erdos361/W0/Model.lean: imports `Mathlib.GroupTheory.OrderOfElement` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/W0/Model.lean: imports `Mathlib.Topology.Order.Monotone` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7740/7993] Built Erdos361.Model.Final.Statement (207s)
+warning: Erdos361/Model/Final/Statement.lean: imports `Mathlib.Analysis.SpecificLimits.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Model/Final/Statement.lean: imports `Mathlib.Data.Nat.Prime.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7741/7993] Ran Erdos361.Model.Final.Statement:irArts
+warning: Erdos361/Model/Final/Statement.lean: imports `Mathlib.Analysis.SpecificLimits.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Model/Final/Statement.lean: imports `Mathlib.Data.Nat.Prime.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7742/7993] Built Erdos361.W0.CircleGrid (212s)
+warning: Erdos361/W0/CircleGrid.lean: imports `Mathlib.MeasureTheory.Group.AddCircle` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/W0/CircleGrid.lean: imports `Mathlib.Topology.Instances.AddCircle.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7743/7993] Ran Erdos361.W0.CircleGrid:irArts
+warning: Erdos361/W0/CircleGrid.lean: imports `Mathlib.MeasureTheory.Group.AddCircle` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/W0/CircleGrid.lean: imports `Mathlib.Topology.Instances.AddCircle.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7744/7993] Built Erdos361.Paper.SharpStatement (141s)
+warning: Erdos361/Paper/SharpStatement.lean: imports `Mathlib.Analysis.Asymptotics.Lemmas` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7745/7993] Ran Erdos361.Paper.SharpStatement:irArts
+warning: Erdos361/Paper/SharpStatement.lean: imports `Mathlib.Analysis.Asymptotics.Lemmas` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7746/7993] Built Erdos361.W0.QuotientModel (171s)
+warning: Erdos361/W0/QuotientModel.lean: imports `Mathlib.GroupTheory.QuotientGroup.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/W0/QuotientModel.lean: imports `Mathlib.GroupTheory.Coset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7747/7993] Ran Erdos361.W0.QuotientModel:irArts
+warning: Erdos361/W0/QuotientModel.lean: imports `Mathlib.GroupTheory.QuotientGroup.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/W0/QuotientModel.lean: imports `Mathlib.GroupTheory.Coset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7748/7993] Built Erdos361.W0.CompactKneser (318s)
+warning: Erdos361/W0/CompactKneser.lean: imports `Mathlib.MeasureTheory.Constructions.BorelSpace.Metric` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/W0/CompactKneser.lean:25:0: automatically included section variable(s) unused in theorem `Erdos361.W0CompactKneser.mass_mono`:
+  [AddCommGroup Q]
+  [DecidableEq Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [AddCommGroup Q] [DecidableEq Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/W0/CompactKneser.lean:28:8: automatically included section variable(s) unused in theorem `_private.Erdos361.W0.CompactKneser.0.Erdos361.W0CompactKneser.bucket_card`:
+  [AddCommGroup Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [AddCommGroup Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/W0/CompactKneser.lean:50:0: automatically included section variable(s) unused in theorem `Erdos361.W0CompactKneser.subset_enlarged_grid`:
+  [AddCommGroup Q]
+  [DecidableEq Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [AddCommGroup Q] [DecidableEq Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/W0/CompactKneser.lean:62:0: automatically included section variable(s) unused in theorem `Erdos361.W0CompactKneser.grid_zero`:
+  [DecidableEq Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/W0/CompactKneser.lean:137:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Erdos361/W0/CompactKneser.lean:186:0: automatically included section variable(s) unused in theorem `Erdos361.W0CompactKneser.sumset_mono`:
+  [Fintype Q]
+  [DecidableEq Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] [DecidableEq Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/W0/CompactKneser.lean:194:0: automatically included section variable(s) unused in theorem `Erdos361.W0CompactKneser.compact_approximation`:
+  [DecidableEq Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7749/7993] Ran Erdos361.W0.CompactKneser:irArts
+warning: Erdos361/W0/CompactKneser.lean: imports `Mathlib.MeasureTheory.Constructions.BorelSpace.Metric` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7750/7993] Built Erdos361.W0.Completion (254s)
+warning: Erdos361/W0/Completion.lean:17:0: automatically included section variable(s) unused in theorem `Erdos361.W0Completion.completed_nonnegative`:
+  [Fintype Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/W0/Completion.lean:23:0: automatically included section variable(s) unused in theorem `Erdos361.W0Completion.completed_origin`:
+  [Fintype Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/W0/Completion.lean:26:0: automatically included section variable(s) unused in theorem `Erdos361.W0Completion.completed_avoids`:
+  [Fintype Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/W0/Completion.lean:33:0: automatically included section variable(s) unused in theorem `Erdos361.W0Completion.completed_low`:
+  [Fintype Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/W0/Completion.lean:33:23: Variable name `hΩ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hΩ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos361/W0/Completion.lean:44:0: automatically included section variable(s) unused in theorem `Erdos361.W0Completion.completed_contains`:
+  [Fintype Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/W0/Completion.lean:72:6: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [hg]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos361/W0/Completion.lean:62:0: automatically included section variable(s) unused in theorem `Erdos361.W0Completion.completed_measurable`:
+  [Fintype Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/W0/Completion.lean:79:40: Variable name `hxl` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hxl
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [7752/7993] Built Erdos361.W0.CircleProjection (213s)
+⚠ [7754/7993] Built Erdos361.W0.PeriodKneser (274s)
+warning: Erdos361/W0/PeriodKneser.lean: imports `Mathlib.MeasureTheory.Measure.Haar.Unique` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/W0/PeriodKneser.lean:20:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Erdos361/W0/PeriodKneser.lean:30:11: `MeasureTheory.Measure.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+
+Hint: Replace the deprecated name:
+  M̵e̵a̵s̵u̵r̵e̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲
+⚠ [7755/7993] Ran Erdos361.W0.PeriodKneser:irArts
+warning: Erdos361/W0/PeriodKneser.lean: imports `Mathlib.MeasureTheory.Measure.Haar.Unique` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7756/7993] Built Erdos361.W0.ReflectionMass (284s)
+warning: Erdos361/W0/ReflectionMass.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/W0/ReflectionMass.lean: imports `Mathlib.MeasureTheory.Group.Integral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/W0/ReflectionMass.lean:19:8: automatically included section variable(s) unused in theorem `_private.Erdos361.W0.ReflectionMass.0.Erdos361.W0ReflectionMass.complement_low`:
+  [Fintype Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7757/7993] Ran Erdos361.W0.ReflectionMass:irArts
+warning: Erdos361/W0/ReflectionMass.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/W0/ReflectionMass.lean: imports `Mathlib.MeasureTheory.Group.Integral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7758/7993] Built Erdos361.W0.MeasuredFibers (294s)
+warning: Erdos361/W0/MeasuredFibers.lean:24:0: automatically included section variable(s) unused in theorem `Erdos361.W0MeasuredFibers.density_zero`:
+  [AddCommGroup Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [AddCommGroup Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/W0/MeasuredFibers.lean:27:0: automatically included section variable(s) unused in theorem `Erdos361.W0MeasuredFibers.density_integrable`:
+  [AddCommGroup Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [AddCommGroup Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/W0/MeasuredFibers.lean:71:0: automatically included section variable(s) unused in theorem `Erdos361.W0MeasuredFibers.integral_eq_prefix`:
+  [AddCommGroup Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [AddCommGroup Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7760/7993] Built Erdos361.Layered.Interface.HalfPeriod (313s)
+warning: Erdos361/Layered/Interface/HalfPeriod.lean: imports `Mathlib.MeasureTheory.Constructions.BorelSpace.Metric` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Interface/HalfPeriod.lean: imports `Mathlib.Analysis.SpecificLimits.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Interface/HalfPeriod.lean: imports `Mathlib.Data.Nat.Prime.Infinite` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Interface/HalfPeriod.lean:22:0: automatically included section variable(s) unused in theorem `CoreJia.HalfPeriod.anchored_missing`:
+  [DecidableEq Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/Layered/Interface/HalfPeriod.lean:72:0: automatically included section variable(s) unused in theorem `CoreJia.HalfPeriod.mem_support`:
+  [AddCommGroup Q]
+  [DecidableEq Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [AddCommGroup Q] [DecidableEq Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: Erdos361/Layered/Interface/HalfPeriod.lean:108:0: 'CoreJia.HalfPeriod.full_fibre_of_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7761/7993] Ran Erdos361.Layered.Interface.HalfPeriod:irArts
+warning: Erdos361/Layered/Interface/HalfPeriod.lean: imports `Mathlib.MeasureTheory.Constructions.BorelSpace.Metric` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Interface/HalfPeriod.lean: imports `Mathlib.Analysis.SpecificLimits.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Interface/HalfPeriod.lean: imports `Mathlib.Data.Nat.Prime.Infinite` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [7762/7993] Built Erdos361.Paper.ScalarWindow (320s)
+ℹ [7763/7993] Built Erdos361.Layered.Interface.RealFiniteGrowth (348s)
+info: Erdos361/Layered/Interface/RealFiniteGrowth.lean:157:0: 'CoreJia.RealFiniteGrowth.anchored_missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Interface/RealFiniteGrowth.lean:158:0: 'CoreJia.RealFiniteGrowth.bounded_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Interface/RealFiniteGrowth.lean:159:0: 'CoreJia.RealFiniteGrowth.compact_sumset_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7764/7993] Built Erdos361.W0.RootWindows (59s)
+warning: Erdos361/W0/RootWindows.lean:13:0: automatically included section variable(s) unused in theorem `Erdos361.W0RootWindows.occupancy_nonneg`:
+  [Fintype Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7768/7993] Built Erdos361.Layered.Interface.HalfStabilizerQuotient (64s)
+warning: Erdos361/Layered/Interface/HalfStabilizerQuotient.lean: imports `Mathlib.GroupTheory.SpecificGroups.Cyclic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7769/7993] Built Erdos361.W0.CentralFilling (72s)
+warning: Erdos361/W0/CentralFilling.lean:76:0: automatically included section variable(s) unused in theorem `Erdos361.W0CentralFilling.sums_add`:
+  [Fintype Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/W0/CentralFilling.lean:81:0: automatically included section variable(s) unused in theorem `Erdos361.W0CentralFilling.mem_sums_one`:
+  [Fintype Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7771/7993] Ran Erdos361.Layered.Interface.HalfStabilizerQuotient:irArts
+warning: Erdos361/Layered/Interface/HalfStabilizerQuotient.lean: imports `Mathlib.GroupTheory.SpecificGroups.Cyclic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [7772/7993] Built Erdos361.Layered.Interface.HalfCircleSaturation (63s)
+info: Erdos361/Layered/Interface/HalfCircleSaturation.lean:72:0: 'CoreJia.HalfCircleSaturation.support_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Interface/HalfCircleSaturation.lean:73:0: 'CoreJia.HalfCircleSaturation.sumset_eq_of_saturated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Interface/HalfCircleSaturation.lean:74:0: 'CoreJia.HalfCircleSaturation.support_period_of_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Interface/HalfCircleSaturation.lean:75:0: 'CoreJia.HalfCircleSaturation.twist_mem_support_stabilizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7773/7993] Built Erdos361.Layered.Interface.RealReflection (55s)
+info: Erdos361/Layered/Interface/RealReflection.lean:64:0: 'CoreJia.RealReflection.reflection_of_mass_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [7774/7993] Built Erdos361.W0.TimeDirection (76s)
+ℹ [7778/7993] Built Erdos361.Layered.Interface.MixedPeriod (79s)
+info: Erdos361/Layered/Interface/MixedPeriod.lean:70:0: 'CoreJia.MixedPeriod.exists_new_coset' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [7780/7993] Built Erdos361.Paper.ScalarModel (75s)
+ℹ [7782/7993] Built Erdos361.Layered.Interface.MultiKneser (97s)
+info: Erdos361/Layered/Interface/MultiKneser.lean:80:0: 'CoreJia.MultiKneser.sumSupports_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Interface/MultiKneser.lean:81:0: 'CoreJia.MultiKneser.aperiodic_sum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Interface/MultiKneser.lean:82:0: 'CoreJia.MultiKneser.quotientImage_sumSupports' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7784/7993] Built Erdos361.W0.AnchorProjection (80s)
+warning: Erdos361/W0/AnchorProjection.lean:29:0: automatically included section variable(s) unused in theorem `Erdos361.W0AnchorProjection.project_root`:
+  [Fintype Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7786/7993] Built Erdos361.W0.RootOrbit (66s)
+warning: Erdos361/W0/RootOrbit.lean:35:0: automatically included section variable(s) unused in theorem `Erdos361.W0RootOrbit.realOrbit_measurable`:
+  [Fintype Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/W0/RootOrbit.lean:39:0: automatically included section variable(s) unused in theorem `Erdos361.W0RootOrbit.realOrbit_subset`:
+  [Fintype Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/W0/RootOrbit.lean:52:8: automatically included section variable(s) unused in theorem `_private.Erdos361.W0.RootOrbit.0.Erdos361.W0RootOrbit.translates_disjoint`:
+  [Fintype Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7788/7993] Built Erdos361.W0.CarrierAlgebra (62s)
+warning: Erdos361/W0/CarrierAlgebra.lean:49:0: automatically included section variable(s) unused in theorem `Erdos361.W0CarrierAlgebra.project_eq_finite_shift`:
+  [Fintype Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [7790/7993] Built Erdos361.W0.SmallCutoff (62s)
+⚠ [7792/7993] Built Erdos361.Layered.Interface.HalfActualBridge (69s)
+info: Erdos361/Layered/Interface/HalfActualBridge.lean:124:36: Try this:
+  [apply] abel_nf
+warning: Erdos361/Layered/Interface/HalfActualBridge.lean:193:24: This simp argument is unused:
+  hzero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: Erdos361/Layered/Interface/HalfActualBridge.lean:253:0: 'CoreJia.HalfActualBridge.actualCarrier_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Interface/HalfActualBridge.lean:254:0: 'CoreJia.HalfActualBridge.actual_point_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Interface/HalfActualBridge.lean:255:0: 'CoreJia.HalfActualBridge.same_projection_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Interface/HalfActualBridge.lean:256:0: 'CoreJia.HalfActualBridge.actualCarrier_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Interface/HalfActualBridge.lean:257:0: 'CoreJia.HalfActualBridge.actualCarrier_sum_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Interface/HalfActualBridge.lean:258:0: 'CoreJia.HalfActualBridge.actualCarrier_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Interface/HalfActualBridge.lean:259:0: 'CoreJia.HalfActualBridge.actualCarrier_subset_halfopen_union' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Erdos361/Layered/Interface/HalfActualBridge.lean:260:0: 'CoreJia.HalfActualBridge.actualCarrier_volume_halfopen' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Interface/HalfActualBridge.lean:262:0: 'CoreJia.HalfActualBridge.physical_volume_halfopen' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Interface/HalfActualBridge.lean:263:0: 'CoreJia.HalfActualBridge.actualCarrier_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Interface/HalfActualBridge.lean:264:0: 'CoreJia.HalfActualBridge.actualCarrier_isCompact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Interface/HalfActualBridge.lean:266:0: 'CoreJia.HalfActualBridge.actualCarrier_root_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7794/7993] Built Erdos361.W0.ExtendedWindow (79s)
+warning: Erdos361/W0/ExtendedWindow.lean:57:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [7796/7993] Built Erdos361.Layered.Interface.HalfCosetReflection (66s)
+warning: Erdos361/Layered/Interface/HalfCosetReflection.lean: imports `Mathlib.GroupTheory.QuotientGroup.Finite` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Interface/HalfCosetReflection.lean: imports `Mathlib.GroupTheory.Coset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: Erdos361/Layered/Interface/HalfCosetReflection.lean:172:0: 'CoreJia.HalfCosetReflection.card_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Interface/HalfCosetReflection.lean:173:0: 'CoreJia.HalfCosetReflection.sum_cosetMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Interface/HalfCosetReflection.lean:174:0: 'CoreJia.HalfCosetReflection.cosetMass_zero_of_not_occupied' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Interface/HalfCosetReflection.lean:175:0: 'CoreJia.HalfCosetReflection.cosetMass_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Interface/HalfCosetReflection.lean:176:0: 'CoreJia.HalfCosetReflection.total_holes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Interface/HalfCosetReflection.lean:178:0: 'CoreJia.HalfCosetReflection.occupied_iff_carrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7797/7993] Ran Erdos361.Layered.Interface.HalfCosetReflection:irArts
+warning: Erdos361/Layered/Interface/HalfCosetReflection.lean: imports `Mathlib.GroupTheory.QuotientGroup.Finite` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Interface/HalfCosetReflection.lean: imports `Mathlib.GroupTheory.Coset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [7798/7993] Built Erdos361.Layered.Interface.HalfRescale (79s)
+info: Erdos361/Layered/Interface/HalfRescale.lean:119:0: 'CoreJia.HalfRescale.volume_rescale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Interface/HalfRescale.lean:120:0: 'CoreJia.HalfRescale.family_mass_rescale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Interface/HalfRescale.lean:121:0: 'CoreJia.HalfRescale.toUnit_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Interface/HalfRescale.lean:122:0: 'CoreJia.HalfRescale.mem_toUnit_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Interface/HalfRescale.lean:123:0: 'CoreJia.HalfRescale.toUnit_full_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Interface/HalfRescale.lean:124:0: 'CoreJia.HalfRescale.toUnit_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Interface/HalfRescale.lean:125:0: 'CoreJia.HalfRescale.carrier_toUnit_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Interface/HalfRescale.lean:126:0: 'CoreJia.HalfRescale.support_toUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7800/7993] Built Erdos361.W0.SingleBand (73s)
+warning: Erdos361/W0/SingleBand.lean:38:51: This simp argument is unused:
+  Prod.snd_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Prod.fst_add, Nat.cast_add, Nat.cast_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos361/W0/SingleBand.lean:38:23: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Erdos361/W0/SingleBand.lean:38:91: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Erdos361/W0/SingleBand.lean:38:23: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Erdos361/W0/SingleBand.lean:38:91: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [7802/7993] Built Erdos361.Layered.Interface.HalfEndpointLift (112s)
+warning: Erdos361/Layered/Interface/HalfEndpointLift.lean:167:24: This simp argument is unused:
+  hzero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: Erdos361/Layered/Interface/HalfEndpointLift.lean:175:0: 'CoreJia.HalfEndpointLift.tile_rawMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Interface/HalfEndpointLift.lean:176:0: 'CoreJia.HalfEndpointLift.cut_rawMass_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Interface/HalfEndpointLift.lean:177:0: 'CoreJia.HalfEndpointLift.rawMass_positive_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Interface/HalfEndpointLift.lean:178:0: 'CoreJia.HalfEndpointLift.common_core_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Interface/HalfEndpointLift.lean:179:0: 'CoreJia.HalfEndpointLift.projection_shift_back' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Interface/HalfEndpointLift.lean:180:0: 'CoreJia.HalfEndpointLift.carrier_mass_le_fold' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7804/7993] Built Erdos361.Entry.Defs (81s)
+warning: Erdos361/Entry/Defs.lean: imports `Mathlib.Algebra.Group.Submonoid.Membership` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Entry/Defs.lean: imports `Mathlib.Algebra.Order.Floor.Semiring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Entry/Defs.lean: imports `Mathlib.Data.ZMod.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Entry/Defs.lean: imports `Mathlib.Order.Filter.AtTopBot.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7805/7993] Ran Erdos361.Entry.Defs:irArts
+warning: Erdos361/Entry/Defs.lean: imports `Mathlib.Algebra.Group.Submonoid.Membership` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Entry/Defs.lean: imports `Mathlib.Algebra.Order.Floor.Semiring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Entry/Defs.lean: imports `Mathlib.Data.ZMod.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Entry/Defs.lean: imports `Mathlib.Order.Filter.AtTopBot.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [7806/7993] Built Erdos361.Model.Final.Models (84s)
+ℹ [7808/7993] Built Erdos361.Layered.Interface.HalfEndpointSums (75s)
+info: Erdos361/Layered/Interface/HalfEndpointSums.lean:49:0: 'CoreJia.HalfEndpointSums.quotientMass_of_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [7809/7993] Built Erdos361.Paper.Window.Basic (144s)
+✔ [7810/7993] Built Erdos361.Entry.Basic (66s)
+⚠ [7814/7993] Built Erdos361.Layered.Common.CoreJiaR7Bridge (102s)
+warning: Erdos361/Layered/Common/CoreJiaR7Bridge.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Common/CoreJiaR7Bridge.lean: imports `Mathlib.Data.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Common/CoreJiaR7Bridge.lean: imports `Mathlib.Data.Finset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Common/CoreJiaR7Bridge.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Common/CoreJiaR7Bridge.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Common/CoreJiaR7Bridge.lean: imports `Mathlib.Algebra.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Common/CoreJiaR7Bridge.lean: imports `Mathlib.Data.Fintype.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Common/CoreJiaR7Bridge.lean: imports `Mathlib.Data.Fin.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Common/CoreJiaR7Bridge.lean: imports `Mathlib.Data.ZMod.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Common/CoreJiaR7Bridge.lean: imports `Mathlib.Algebra.Field.ZMod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Common/CoreJiaR7Bridge.lean: imports `Mathlib.Algebra.Group.Subgroup.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Common/CoreJiaR7Bridge.lean: imports `Mathlib.Algebra.Group.Subgroup.Finite` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Common/CoreJiaR7Bridge.lean: imports `Mathlib.GroupTheory.Index` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Common/CoreJiaR7Bridge.lean: imports `Mathlib.GroupTheory.Coset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Common/CoreJiaR7Bridge.lean: imports `Mathlib.Data.Nat.Prime.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Common/CoreJiaR7Bridge.lean: imports `Mathlib.Tactic.NormNum.Prime` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Common/CoreJiaR7Bridge.lean: imports `Mathlib.Data.Nat.GCD.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Common/CoreJiaR7Bridge.lean: imports `Mathlib.Topology.Instances.Real.Lemmas` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Common/CoreJiaR7Bridge.lean: imports `Mathlib.Topology.Order.Monotone` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Common/CoreJiaR7Bridge.lean:2:0: 'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+✔ [7815/7993] Built Erdos361.Model.Final.Assembly (83s)
+⚠ [7816/7993] Built Erdos361.Layered.Interface.ScalarCandidates (80s)
+warning: Erdos361/Layered/Interface/ScalarCandidates.lean: imports `Mathlib.Topology.LocallyFinite` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Interface/ScalarCandidates.lean: imports `Mathlib.Analysis.SpecificLimits.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Interface/ScalarCandidates.lean: imports `Mathlib.MeasureTheory.Measure.Continuity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7817/7993] Built Erdos361.Layered.Interface.Mass (85s)
+warning: Erdos361/Layered/Interface/Mass.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Interface/Mass.lean: imports `Mathlib.MeasureTheory.Measure.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Interface/Mass.lean: imports `Mathlib.Topology.MetricSpace.Lipschitz` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [7818/7993] Built Erdos361.Layered.Interface.HalfCarrier (96s)
+info: Erdos361/Layered/Interface/HalfCarrier.lean:104:0: 'CoreJia.HalfCarrier.carrier_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Interface/HalfCarrier.lean:105:0: 'CoreJia.HalfCarrier.actual_point_mem_carrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Interface/HalfCarrier.lean:106:0: 'CoreJia.HalfCarrier.carrier_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Interface/HalfCarrier.lean:107:0: 'CoreJia.HalfCarrier.carrier_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Interface/HalfCarrier.lean:108:0: 'CoreJia.HalfCarrier.quotientMass_eq_unit_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Interface/HalfCarrier.lean:109:0: 'CoreJia.HalfCarrier.quotientMass_eq_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Interface/HalfCarrier.lean:110:0: 'CoreJia.HalfCarrier.source_mass_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Interface/HalfCarrier.lean:111:0: 'CoreJia.HalfCarrier.carrier_diagonal_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Interface/HalfCarrier.lean:112:0: 'CoreJia.HalfCarrier.twist_mem_carrier_support_stabilizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7819/7993] Built Erdos361.Paper.Window.Rows (112s)
+warning: Erdos361/Paper/Window/Rows.lean:43:8: Unused tactic linter: `change c * G (c * e / c) ≤ _` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [7820/7993] Ran Erdos361.Layered.Interface.ScalarCandidates:irArts
+warning: Erdos361/Layered/Interface/ScalarCandidates.lean: imports `Mathlib.Topology.LocallyFinite` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Interface/ScalarCandidates.lean: imports `Mathlib.Analysis.SpecificLimits.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Interface/ScalarCandidates.lean: imports `Mathlib.MeasureTheory.Measure.Continuity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7821/7993] Ran Erdos361.Layered.Interface.Mass:irArts
+warning: Erdos361/Layered/Interface/Mass.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Interface/Mass.lean: imports `Mathlib.MeasureTheory.Measure.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Interface/Mass.lean: imports `Mathlib.Topology.MetricSpace.Lipschitz` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7823/7993] Built Erdos361.Entry.Lower (169s)
+warning: Erdos361/Entry/Lower.lean: imports `Mathlib.MeasureTheory.Measure.Lebesgue.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7824/7993] Ran Erdos361.Entry.Lower:irArts
+warning: Erdos361/Entry/Lower.lean: imports `Mathlib.MeasureTheory.Measure.Lebesgue.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7826/7993] Ran Erdos361.Layered.Common.CoreJiaR7Bridge:irArts
+warning: Erdos361/Layered/Common/CoreJiaR7Bridge.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Common/CoreJiaR7Bridge.lean: imports `Mathlib.Data.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Common/CoreJiaR7Bridge.lean: imports `Mathlib.Data.Finset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Common/CoreJiaR7Bridge.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Common/CoreJiaR7Bridge.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Common/CoreJiaR7Bridge.lean: imports `Mathlib.Algebra.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Common/CoreJiaR7Bridge.lean: imports `Mathlib.Data.Fintype.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Common/CoreJiaR7Bridge.lean: imports `Mathlib.Data.Fin.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Common/CoreJiaR7Bridge.lean: imports `Mathlib.Data.ZMod.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Common/CoreJiaR7Bridge.lean: imports `Mathlib.Algebra.Field.ZMod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Common/CoreJiaR7Bridge.lean: imports `Mathlib.Algebra.Group.Subgroup.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Common/CoreJiaR7Bridge.lean: imports `Mathlib.Algebra.Group.Subgroup.Finite` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Common/CoreJiaR7Bridge.lean: imports `Mathlib.GroupTheory.Index` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Common/CoreJiaR7Bridge.lean: imports `Mathlib.GroupTheory.Coset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Common/CoreJiaR7Bridge.lean: imports `Mathlib.Data.Nat.Prime.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Common/CoreJiaR7Bridge.lean: imports `Mathlib.Tactic.NormNum.Prime` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Common/CoreJiaR7Bridge.lean: imports `Mathlib.Data.Nat.GCD.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Common/CoreJiaR7Bridge.lean: imports `Mathlib.Topology.Instances.Real.Lemmas` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Common/CoreJiaR7Bridge.lean: imports `Mathlib.Topology.Order.Monotone` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [7828/7993] Built Erdos361.Entry.Reflection (133s)
+ℹ [7829/7993] Built Erdos361.Paper.Rounding (251s)
+info: Erdos361/Paper/Rounding.lean:154:0: 'Erdos361.Paper.reverse_rounding' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7830/7993] Built Erdos361.Critical.V4OrdinaryCompatibility (105s)
+warning: Erdos361/Critical/V4OrdinaryCompatibility.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Critical/V4OrdinaryCompatibility.lean: imports `Mathlib.Algebra.Field.ZMod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Critical/V4OrdinaryCompatibility.lean: imports `Mathlib.Algebra.Group.Units.Equiv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [7831/7993] Built Erdos361.Layered.Interface.HalfDeficit (50s)
+info: Erdos361/Layered/Interface/HalfDeficit.lean:43:0: 'CoreJia.HalfDeficit.occupied_eq_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7832/7993] Built Erdos361.Entry.Ring0 (235s)
+warning: Erdos361/Entry/Ring0.lean: imports `Mathlib.Combinatorics.Additive.Corner.Roth` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [7833/7993] Built Erdos361.Layered.Interface.MixedCosetGrowth (106s)
+info: Erdos361/Layered/Interface/MixedCosetGrowth.lean:108:0: 'CoreJia.MixedCosetGrowth.cosetMass_eq_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Interface/MixedCosetGrowth.lean:109:0: 'CoreJia.MixedCosetGrowth.occupied_slice_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Interface/MixedCosetGrowth.lean:110:0: 'CoreJia.MixedCosetGrowth.circleOrbit_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Interface/MixedCosetGrowth.lean:111:0: 'CoreJia.MixedCosetGrowth.coset_sum_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Interface/MixedCosetGrowth.lean:112:0: 'CoreJia.MixedCosetGrowth.cosetMass_ge_total_holes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7834/7993] Built Erdos361.Layered.Interface.GeneralEndpointLift (116s)
+info: Erdos361/Layered/Interface/GeneralEndpointLift.lean:176:0: 'CoreJia.GeneralEndpointLift.sum_tile_rawMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Interface/GeneralEndpointLift.lean:177:0: 'CoreJia.GeneralEndpointLift.adjacent_core_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Interface/GeneralEndpointLift.lean:178:0: 'CoreJia.GeneralEndpointLift.receiver_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Interface/GeneralEndpointLift.lean:179:0: 'CoreJia.GeneralEndpointLift.receiver_gain_of_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [7835/7993] Built Erdos361.Paper.Window.SixThree (413s)
+✔ [7836/7993] Built Erdos361.Paper.Window.SixFour (774s)
+✔ [7837/7993] Built Erdos361.Paper.Window.BackTwo (469s)
+⚠ [7838/7993] Built Erdos361.Model.DiscreteBridge (1615s)
+warning: Erdos361/Model/DiscreteBridge.lean: imports `Mathlib.Combinatorics.SimpleGraph.Regularity.Lemma` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Model/DiscreteBridge.lean: imports `Mathlib.Analysis.SpecialFunctions.Complex.CircleAddChar` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Model/DiscreteBridge.lean:41:0: automatically included section variable(s) unused in theorem `Erdos361.Closure.lemma2A_few_low_degree`:
+  [Fintype α]
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/Model/DiscreteBridge.lean:86:0: automatically included section variable(s) unused in theorem `Erdos361.Closure.lemma2B_restrict`:
+  [Fintype α]
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/Model/DiscreteBridge.lean:137:0: automatically included section variable(s) unused in theorem `Erdos361.Closure.mem_pathSet`:
+  [Fintype α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/Model/DiscreteBridge.lean:148:8: automatically included section variable(s) unused in theorem `Erdos361.Closure.consF_zero`:
+  [Fintype α]
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/Model/DiscreteBridge.lean:149:8: automatically included section variable(s) unused in theorem `Erdos361.Closure.consF_succ`:
+  [Fintype α]
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/Model/DiscreteBridge.lean:152:0: automatically included section variable(s) unused in theorem `Erdos361.Closure.consF_injective`:
+  [Fintype α]
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/Model/DiscreteBridge.lean:168:0: automatically included section variable(s) unused in theorem `Erdos361.Closure.not_lowDeg`:
+  [Fintype α]
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/Model/DiscreteBridge.lean:175:0: automatically included section variable(s) unused in theorem `Erdos361.Closure.pathConst_nonneg`:
+  [Fintype α]
+  [DecidableEq α]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype α] [DecidableEq α] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/Model/DiscreteBridge.lean:338:22: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Erdos361/Model/DiscreteBridge.lean:814:6: This simp argument is unused:
+  Function.Embedding.coeFn_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [cpart, Finset.mem_filter, Finset.mem_univ, true_and, Finset.mem_map]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos361/Model/DiscreteBridge.lean:891:0: automatically included section variable(s) unused in theorem `Erdos361.Closure.cedge_inj`:
+  [NeZero N]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero N] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/Model/DiscreteBridge.lean:918:50: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Erdos361/Model/DiscreteBridge.lean:924:51: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Erdos361/Model/DiscreteBridge.lean:903:0: automatically included section variable(s) unused in theorem `Erdos361.Closure.exists_potential`:
+  [NeZero N]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero N] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/Model/DiscreteBridge.lean:1013:89: Unused tactic linter: `rfl` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+info: Erdos361/Model/DiscreteBridge.lean:1937:0: 'Erdos361.Closure.discreteModelBridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Model/DiscreteBridge.lean:1938:0: 'Erdos361.Closure.bridge_of_lemma9' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Model/DiscreteBridge.lean:1939:0: 'Erdos361.Closure.lemma9_shifted_deletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Model/DiscreteBridge.lean:1940:0: 'Erdos361.Closure.lemma2A_few_low_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Model/DiscreteBridge.lean:1941:0: 'Erdos361.Closure.lemma2B_restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Model/DiscreteBridge.lean:1942:0: 'Erdos361.Closure.lemma3_cycle_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Model/DiscreteBridge.lean:1943:0: 'Erdos361.Closure.lemma4_cycle_removal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Model/DiscreteBridge.lean:1944:0: 'Erdos361.Closure.lemma5_arith_removal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Model/DiscreteBridge.lean:1945:0: 'Erdos361.Closure.lemma6_fourier' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Model/DiscreteBridge.lean:1946:0: 'Erdos361.Closure.lemma7_almost_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Model/DiscreteBridge.lean:1947:0: 'Erdos361.Closure.lemma8_common_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Model/DiscreteBridge.lean:1948:0: 'Erdos361.Closure.model_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Model/DiscreteBridge.lean:1949:0: 'Erdos361.Closure.model_avoids' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Model/DiscreteBridge.lean:1950:0: 'Erdos361.Closure.model_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Model/DiscreteBridge.lean:1951:0: 'Erdos361.Closure.exists_optimizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Model/DiscreteBridge.lean:1952:0: 'Erdos361.Closure.lemma1_regularity' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [7839/7993] Built Erdos361.Paper.Window.FrontThree (754s)
+⚠ [7840/7993] Ran Erdos361.Critical.V4OrdinaryCompatibility:irArts
+warning: Erdos361/Critical/V4OrdinaryCompatibility.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Critical/V4OrdinaryCompatibility.lean: imports `Mathlib.Algebra.Field.ZMod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Critical/V4OrdinaryCompatibility.lean: imports `Mathlib.Algebra.Group.Units.Equiv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7841/7993] Ran Erdos361.Entry.Ring0:irArts
+warning: Erdos361/Entry/Ring0.lean: imports `Mathlib.Combinatorics.Additive.Corner.Roth` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7846/7993] Ran Erdos361.Model.DiscreteBridge:irArts
+warning: Erdos361/Model/DiscreteBridge.lean: imports `Mathlib.Combinatorics.SimpleGraph.Regularity.Lemma` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Model/DiscreteBridge.lean: imports `Mathlib.Analysis.SpecialFunctions.Complex.CircleAddChar` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [7847/7993] Built Erdos361.Paper.Window.Many (64s)
+✔ [7854/7993] Built Erdos361.Paper.Window.BackThree (1466s)
+✔ [7855/7993] Built Erdos361.Paper.Window.Average (55s)
+ℹ [7858/7993] Built Erdos361.Layered.Interface.MultiSourceAlgebra (46s)
+info: Erdos361/Layered/Interface/MultiSourceAlgebra.lean:287:0: 'CoreJia.MultiSourceAlgebra.sumFamilies_nonempty' depends on axioms: [propext, Quot.sound]
+info: Erdos361/Layered/Interface/MultiSourceAlgebra.lean:288:0: 'CoreJia.MultiSourceAlgebra.sumFamilies_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Interface/MultiSourceAlgebra.lean:289:0: 'CoreJia.MultiSourceAlgebra.sumFamilies_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Interface/MultiSourceAlgebra.lean:290:0: 'CoreJia.MultiSourceAlgebra.carrier_sumFamilies' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Interface/MultiSourceAlgebra.lean:291:0: 'CoreJia.MultiSourceAlgebra.carrier_list_mass_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Interface/MultiSourceAlgebra.lean:292:0: 'CoreJia.MultiSourceAlgebra.support_sumFamilies' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Interface/MultiSourceAlgebra.lean:293:0: 'CoreJia.MultiSourceAlgebra.circle_deficit_saturated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Interface/MultiSourceAlgebra.lean:294:0: 'CoreJia.MultiSourceAlgebra.occupied_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Interface/MultiSourceAlgebra.lean:295:0: 'CoreJia.MultiSourceAlgebra.coset_sum_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Interface/MultiSourceAlgebra.lean:296:0: 'CoreJia.MultiSourceAlgebra.holes_list_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [7860/7993] Built Erdos361.Paper.Window.FrontTwo (669s)
+⚠ [7862/7993] Built Erdos361.Entry.Unified.Bridges (125s)
+warning: Erdos361/Entry/Unified/Bridges.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Entry/Unified/Bridges.lean: imports `Mathlib.Analysis.Calculus.Deriv.Pow` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Entry/Unified/Bridges.lean: imports `Mathlib.Analysis.Calculus.Deriv.Mul` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Entry/Unified/Bridges.lean: imports `Mathlib.Analysis.Calculus.Deriv.Inv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Entry/Unified/Bridges.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Entry/Unified/Bridges.lean: imports `Mathlib.GroupTheory.SpecificGroups.Cyclic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Entry/Unified/Bridges.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Entry/Unified/Bridges.lean: imports `Mathlib.MeasureTheory.Group.Integral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Entry/Unified/Bridges.lean: imports `Mathlib.GroupTheory.QuotientGroup.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Entry/Unified/Bridges.lean: imports `Mathlib.GroupTheory.Coset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Entry/Unified/Bridges.lean: imports `Mathlib.Data.ZMod.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Entry/Unified/Bridges.lean: imports `Mathlib.Topology.Algebra.Group.Pointwise` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Entry/Unified/Bridges.lean: imports `Mathlib.Topology.LocallyFinite` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Entry/Unified/Bridges.lean: imports `Mathlib.MeasureTheory.Measure.Regular` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Entry/Unified/Bridges.lean: imports `Mathlib.GroupTheory.Index` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Entry/Unified/Bridges.lean: imports `Mathlib.Data.List.GetD` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Entry/Unified/Bridges.lean: imports `Mathlib.Algebra.Order.Floor.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Entry/Unified/Bridges.lean: imports `Mathlib.MeasureTheory.Group.Measure` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Entry/Unified/Bridges.lean: imports `Mathlib.Topology.Order.Compact` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Entry/Unified/Bridges.lean: imports `Mathlib.MeasureTheory.Integral.Lebesgue.Countable` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7863/7993] Ran Erdos361.Entry.Unified.Bridges:irArts
+warning: Erdos361/Entry/Unified/Bridges.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Entry/Unified/Bridges.lean: imports `Mathlib.Analysis.Calculus.Deriv.Pow` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Entry/Unified/Bridges.lean: imports `Mathlib.Analysis.Calculus.Deriv.Mul` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Entry/Unified/Bridges.lean: imports `Mathlib.Analysis.Calculus.Deriv.Inv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Entry/Unified/Bridges.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Entry/Unified/Bridges.lean: imports `Mathlib.GroupTheory.SpecificGroups.Cyclic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Entry/Unified/Bridges.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Entry/Unified/Bridges.lean: imports `Mathlib.MeasureTheory.Group.Integral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Entry/Unified/Bridges.lean: imports `Mathlib.GroupTheory.QuotientGroup.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Entry/Unified/Bridges.lean: imports `Mathlib.GroupTheory.Coset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Entry/Unified/Bridges.lean: imports `Mathlib.Data.ZMod.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Entry/Unified/Bridges.lean: imports `Mathlib.Topology.Algebra.Group.Pointwise` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Entry/Unified/Bridges.lean: imports `Mathlib.Topology.LocallyFinite` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Entry/Unified/Bridges.lean: imports `Mathlib.MeasureTheory.Measure.Regular` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Entry/Unified/Bridges.lean: imports `Mathlib.GroupTheory.Index` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Entry/Unified/Bridges.lean: imports `Mathlib.Data.List.GetD` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Entry/Unified/Bridges.lean: imports `Mathlib.Algebra.Order.Floor.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Entry/Unified/Bridges.lean: imports `Mathlib.MeasureTheory.Group.Measure` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Entry/Unified/Bridges.lean: imports `Mathlib.Topology.Order.Compact` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Entry/Unified/Bridges.lean: imports `Mathlib.MeasureTheory.Integral.Lebesgue.Countable` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [7864/7993] Built Erdos361.Layered.Interface.MultiSourceGrowth (76s)
+info: Erdos361/Layered/Interface/MultiSourceGrowth.lean:423:0: 'CoreJia.MultiSourceGrowth.coset_receiver_gain_of_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Interface/MultiSourceGrowth.lean:424:0: 'CoreJia.MultiSourceGrowth.occupied_list_kneser' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Interface/MultiSourceGrowth.lean:425:0: 'CoreJia.MultiSourceGrowth.multi_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Interface/MultiSourceGrowth.lean:426:0: 'CoreJia.MultiSourceGrowth.repeated_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Interface/MultiSourceGrowth.lean:427:0: 'CoreJia.MultiSourceGrowth.mixed_repeated_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7866/7993] Built Erdos361.Layered.Common.Deficit (42s)
+warning: Erdos361/Layered/Common/Deficit.lean: imports `Mathlib.GroupTheory.Coset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7867/7993] Ran Erdos361.Layered.Common.Deficit:irArts
+warning: Erdos361/Layered/Common/Deficit.lean: imports `Mathlib.GroupTheory.Coset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7868/7993] Built Erdos361.Entry.Unified.LowerBound (91s)
+warning: Erdos361/Entry/Unified/LowerBound.lean:30:27: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+✔ [7871/7993] Built Erdos361.Paper.Window.Low (198s)
+⚠ [7873/7993] Built Erdos361.Layered.Common.DenseConductor (69s)
+warning: Erdos361/Layered/Common/DenseConductor.lean:47:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+info: Erdos361/Layered/Common/DenseConductor.lean:130:0: 'CoreJia.DenseConductor.ray_of_strict_half_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7875/7993] Built Erdos361.Layered.Common.CoreJiaR7DenseRows (151s)
+warning: Erdos361/Layered/Common/CoreJiaR7DenseRows.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Common/CoreJiaR7DenseRows.lean: imports `Mathlib.Data.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Common/CoreJiaR7DenseRows.lean: imports `Mathlib.Data.Finset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Common/CoreJiaR7DenseRows.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Common/CoreJiaR7DenseRows.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Common/CoreJiaR7DenseRows.lean: imports `Mathlib.Algebra.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Common/CoreJiaR7DenseRows.lean: imports `Mathlib.Combinatorics.Additive.CauchyDavenport` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Common/CoreJiaR7DenseRows.lean:2:0: 'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+warning: Erdos361/Layered/Common/CoreJiaR7DenseRows.lean:75:0: automatically included section variable(s) unused in theorem `CoreJiaR7Counted.mem_layer_iff`:
+  [Fintype H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/Layered/Common/CoreJiaR7DenseRows.lean:112:0: automatically included section variable(s) unused in theorem `CoreJiaR7Counted.layer_succ_subset`:
+  [Fintype H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/Layered/Common/CoreJiaR7DenseRows.lean:117:0: automatically included section variable(s) unused in theorem `CoreJiaR7Counted.layer_mono_source`:
+  [Fintype H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/Layered/Common/CoreJiaR7DenseRows.lean:127:0: automatically included section variable(s) unused in theorem `CoreJiaR7Counted.le_minOrder_ker`:
+  [Fintype G]
+  [Fintype H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype G] [Fintype H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/Layered/Common/CoreJiaR7DenseRows.lean:218:0: automatically included section variable(s) unused in theorem `CoreJiaR7Counted.prefixMass_mono_set`:
+  [AddCommGroup H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [AddCommGroup H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/Layered/Common/CoreJiaR7DenseRows.lean:226:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Erdos361/Layered/Common/CoreJiaR7DenseRows.lean:237:0: automatically included section variable(s) unused in theorem `CoreJiaR7Counted.exists_point_of_pos`:
+  [AddCommGroup H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [AddCommGroup H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/Layered/Common/CoreJiaR7DenseRows.lean:259:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Erdos361/Layered/Common/CoreJiaR7DenseRows.lean:296:0: automatically included section variable(s) unused in theorem `CoreJiaR7Counted.safe_measurable`:
+  [Fintype G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/Layered/Common/CoreJiaR7DenseRows.lean:348:0: automatically included section variable(s) unused in theorem `CoreJiaR7Counted.card_fiberPts_le`:
+  [Fintype H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/Layered/Common/CoreJiaR7DenseRows.lean:459:0: automatically included section variable(s) unused in theorem `CoreJiaR7Counted.short_point`:
+  [Fintype H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/Layered/Common/CoreJiaR7DenseRows.lean:509:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Erdos361/Layered/Common/CoreJiaR7DenseRows.lean:531:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Erdos361/Layered/Common/CoreJiaR7DenseRows.lean:569:0: automatically included section variable(s) unused in theorem `CoreJiaR7Counted.layer_anti`:
+  [Fintype H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/Layered/Common/CoreJiaR7DenseRows.lean:582:0: automatically included section variable(s) unused in theorem `CoreJiaR7Counted.layer_nonneg`:
+  [Fintype H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/Layered/Common/CoreJiaR7DenseRows.lean:588:0: automatically included section variable(s) unused in theorem `CoreJiaR7Counted.prefixMass_empty_family`:
+  [AddCommGroup H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [AddCommGroup H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/Layered/Common/CoreJiaR7DenseRows.lean:593:0: automatically included section variable(s) unused in theorem `CoreJiaR7Counted.prefixMass_inter_Icc`:
+  [AddCommGroup H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [AddCommGroup H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/Layered/Common/CoreJiaR7DenseRows.lean:599:0: automatically included section variable(s) unused in theorem `CoreJiaR7Counted.prefixMass_split`:
+  [AddCommGroup H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [AddCommGroup H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/Layered/Common/CoreJiaR7DenseRows.lean:635:0: automatically included section variable(s) unused in theorem `CoreJiaR7Counted.card_fiber_le`:
+  [Fintype H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/Layered/Common/CoreJiaR7DenseRows.lean:697:0: automatically included section variable(s) unused in theorem `CoreJiaR7Counted.C0_origin`:
+  [Fintype H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/Layered/Common/CoreJiaR7DenseRows.lean:775:0: automatically included section variable(s) unused in theorem `CoreJiaR7Counted.hadd_MJ`:
+  [Fintype G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/Layered/Common/CoreJiaR7DenseRows.lean:788:80: Variable name `hd` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos361/Layered/Common/CoreJiaR7DenseRows.lean:917:2: Unused tactic linter: `unfold L at hsplit` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Erdos361/Layered/Common/CoreJiaR7DenseRows.lean:921:62: Variable name `hd` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos361/Layered/Common/CoreJiaR7DenseRows.lean:1011:0: automatically included section variable(s) unused in theorem `CoreJiaR7Counted.Moving.scaled`:
+  [Fintype H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/Layered/Common/CoreJiaR7DenseRows.lean:1022:0: automatically included section variable(s) unused in theorem `CoreJiaR7Counted.prefixMass_scaled`:
+  [AddCommGroup H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [AddCommGroup H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/Layered/Common/CoreJiaR7DenseRows.lean:1125:0: automatically included section variable(s) unused in theorem `CoreJiaR7Counted.mem_zeroPiece`:
+  [Fintype H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/Layered/Common/CoreJiaR7DenseRows.lean:1129:0: automatically included section variable(s) unused in theorem `CoreJiaR7Counted.zeroPiece_closed`:
+  [Fintype H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/Layered/Common/CoreJiaR7DenseRows.lean:1150:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Erdos361/Layered/Common/CoreJiaR7DenseRows.lean:1280:0: automatically included section variable(s) unused in theorem `CoreJiaR7Counted.tenth_admissible`:
+  [Fintype H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/Layered/Common/CoreJiaR7DenseRows.lean:1374:60: Variable name `hd2` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd2
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [7876/7993] Ran Erdos361.Layered.Common.CoreJiaR7DenseRows:irArts
+warning: Erdos361/Layered/Common/CoreJiaR7DenseRows.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Common/CoreJiaR7DenseRows.lean: imports `Mathlib.Data.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Common/CoreJiaR7DenseRows.lean: imports `Mathlib.Data.Finset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Common/CoreJiaR7DenseRows.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Common/CoreJiaR7DenseRows.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Common/CoreJiaR7DenseRows.lean: imports `Mathlib.Algebra.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Common/CoreJiaR7DenseRows.lean: imports `Mathlib.Combinatorics.Additive.CauchyDavenport` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7877/7993] Built Erdos361.Layered.Common.CoreJiaR7Sparse (68s)
+warning: Erdos361/Layered/Common/CoreJiaR7Sparse.lean:51:0: automatically included section variable(s) unused in theorem `CoreJiaR7Counted.mem_layer_zero_iff`:
+  [Fintype H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/Layered/Common/CoreJiaR7Sparse.lean:357:0: automatically included section variable(s) unused in theorem `CoreJiaR7Counted.exists_nonempty_of_mass_pos`:
+  [AddCommGroup H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [AddCommGroup H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7879/7993] Built Erdos361.Layered.Upper.Reflect (50s)
+warning: Erdos361/Layered/Upper/Reflect.lean: imports `Mathlib.Data.ZMod.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Upper/Reflect.lean: imports `Mathlib.Algebra.Group.Subgroup.Ker` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Upper/Reflect.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Upper/Reflect.lean:32:0: automatically included section variable(s) unused in theorem `Shortcut.W8UP.labels_mem`:
+  [Fintype Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/Layered/Upper/Reflect.lean:39:0: automatically included section variable(s) unused in theorem `Shortcut.W8UP.miss_measurable`:
+  [Fintype Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/Layered/Upper/Reflect.lean:151:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Erdos361/Layered/Upper/Reflect.lean:147:73: Variable name `hd1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: Erdos361/Layered/Upper/Reflect.lean:249:0: 'Shortcut.W8UP.vacancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Upper/Reflect.lean:250:0: 'Shortcut.W8UP.three_miss' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7880/7993] Ran Erdos361.Layered.Upper.Reflect:irArts
+warning: Erdos361/Layered/Upper/Reflect.lean: imports `Mathlib.Data.ZMod.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Upper/Reflect.lean: imports `Mathlib.Algebra.Group.Subgroup.Ker` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Layered/Upper/Reflect.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7881/7993] Built Erdos361.Layered.Upper.Pair (88s)
+warning: Erdos361/Layered/Upper/Pair.lean:56:0: automatically included section variable(s) unused in theorem `Shortcut.W8UP.restrict_rel`:
+  [Fintype Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/Layered/Upper/Pair.lean:58:7: Variable name `k` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _k
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos361/Layered/Upper/Pair.lean:58:39: Variable name `k` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _k
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: Erdos361/Layered/Upper/Pair.lean:200:0: 'Shortcut.W8UP.pair_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Upper/Pair.lean:201:0: 'Shortcut.W8UP.triple_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7883/7993] Built Erdos361.Layered.Upper.Tools (28s)
+warning: Erdos361/Layered/Upper/Tools.lean:24:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Erdos361/Layered/Upper/Tools.lean:53:0: automatically included section variable(s) unused in theorem `Shortcut.W8UP.rel_of_adm`:
+  [Fintype G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/Layered/Upper/Tools.lean:148:21: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Erdos361/Layered/Upper/Tools.lean:158:8: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [hΩ, hg]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos361/Layered/Upper/Tools.lean:172:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Erdos361/Layered/Upper/Tools.lean:177:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+info: Erdos361/Layered/Upper/Tools.lean:226:0: 'Shortcut.W8UP.index_le_ordinarySup' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Upper/Tools.lean:227:0: 'Shortcut.W8UP.label_of_relSup' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Upper/Tools.lean:228:0: 'Shortcut.W8UP.prefix_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7885/7993] Built Erdos361.Layered.Upper.Borel (39s)
+warning: Erdos361/Layered/Upper/Borel.lean:23:0: automatically included section variable(s) unused in theorem `Shortcut.W8UP.sumFamilies_lower`:
+  [Fintype Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/Layered/Upper/Borel.lean:23:75: Variable name `hδ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hδ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos361/Layered/Upper/Borel.lean:45:0: automatically included section variable(s) unused in theorem `Shortcut.W8UP.sumFamilies_mem_F`:
+  [Fintype Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/Layered/Upper/Borel.lean:85:33: Variable name `hX0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hX0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: Erdos361/Layered/Upper/Borel.lean:277:0: 'Shortcut.W8UP.sums_avoid_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7887/7993] Built Erdos361.Layered.Upper.Kneser3 (29s)
+warning: Erdos361/Layered/Upper/Kneser3.lean:18:31: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos361/Layered/Upper/Kneser3.lean:68:0: automatically included section variable(s) unused in theorem `Shortcut.W8UP.subset_add_addStab`:
+  [Fintype K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/Layered/Upper/Kneser3.lean:118:0: automatically included section variable(s) unused in theorem `Shortcut.W8UP.card_transl`:
+  [Fintype G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/Layered/Upper/Kneser3.lean:127:0: automatically included section variable(s) unused in theorem `Shortcut.W8UP.mem_transl`:
+  [Fintype G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: Erdos361/Layered/Upper/Kneser3.lean:210:0: 'Shortcut.W8UP.kneser_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Upper/Kneser3.lean:211:0: 'Shortcut.W8UP.fiber_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Upper/Kneser3.lean:212:0: 'Shortcut.W8UP.fiber_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7889/7993] Built Erdos361.Layered.Upper.Lifts (39s)
+warning: Erdos361/Layered/Upper/Lifts.lean:23:0: automatically included section variable(s) unused in theorem `Shortcut.W8UP.mem_fiberPts`:
+  [Fintype H]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype H] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/Layered/Upper/Lifts.lean:77:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Erdos361/Layered/Upper/Lifts.lean:103:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+info: Erdos361/Layered/Upper/Lifts.lean:122:0: 'Shortcut.W8UP.sigma_pigeon' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Layered/Upper/Lifts.lean:123:0: 'Shortcut.W8UP.sigma_kneser' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7891/7993] Built Erdos361.Layered.Upper.Basic (25s)
+warning: Erdos361/Layered/Upper/Basic.lean:40:0: automatically included section variable(s) unused in theorem `Shortcut.W8UP.prefixMass_zero`:
+  [AddCommGroup Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [AddCommGroup Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/Layered/Upper/Basic.lean:47:52: Variable name `hX` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hX
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos361/Layered/Upper/Basic.lean:66:0: automatically included section variable(s) unused in theorem `Shortcut.W8UP.prefixMass_window_mono`:
+  [AddCommGroup Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [AddCommGroup Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/Layered/Upper/Basic.lean:171:0: automatically included section variable(s) unused in theorem `Shortcut.W8UP.nsmul_three_eq`:
+  [Fintype H]
+  [Fintype Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype H] [Fintype Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos361/Layered/Upper/Basic.lean:289:4: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos361/Layered/Upper/Basic.lean:306:0: automatically included section variable(s) unused in theorem `Shortcut.W8UP.inMul_six`:
+  [Fintype G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [7893/7993] Built Erdos361.Paper.Defs (33s)
+⚠ [7895/7993] Built Erdos361.Paper.Budget (76s)
+warning: Erdos361/Paper/Budget.lean: imports `Mathlib.Analysis.Fourier.FiniteAbelian.PontryaginDuality` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Paper/Budget.lean: imports `Mathlib.RingTheory.RootsOfUnity.Complex` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: Erdos361/Paper/Budget.lean:94:0: 'Erdos361.Paper.inMul_of_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [7896/7993] Built Erdos361.Paper.Transfer (95s)
+✔ [7897/7993] Built Erdos361.Paper.Vacancy (101s)
+⚠ [7899/7993] Ran Erdos361.Paper.Budget:irArts
+warning: Erdos361/Paper/Budget.lean: imports `Mathlib.Analysis.Fourier.FiniteAbelian.PontryaginDuality` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Paper/Budget.lean: imports `Mathlib.RingTheory.RootsOfUnity.Complex` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [7901/7993] Built Erdos361.Paper.Word (104s)
+✔ [7903/7993] Built Erdos361.Paper.Statements (62s)
+⚠ [7905/7993] Built Erdos361.Paper.NumBasic (125s)
+warning: Erdos361/Paper/NumBasic.lean:71:45: Variable name `h1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [7907/7993] Built Erdos361.Paper.Window.Close (126s)
+warning: Erdos361/Paper/Window/Close.lean:103:8: Unused tactic linter: `change L * G (e / L) ≤ B` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [7908/7993] Built Erdos361.Paper.SafeDivisor (143s)
+✔ [7909/7993] Built Erdos361.Paper.LargeLongSparse (304s)
+✔ [7910/7993] Built Erdos361.Paper.SmallPrimeDense (509s)
+✔ [7911/7993] Built Erdos361.Paper.SmallPrimeSparse (511s)
+✔ [7912/7993] Built Erdos361.Paper.LowBasic (61s)
+✔ [7913/7993] Built Erdos361.Paper.LargeLongDense (159s)
+✔ [7916/7993] Built Erdos361.Paper.Prefix (99s)
+✔ [7923/7993] Built Erdos361.Paper.Window.Final (39s)
+ℹ [7924/7993] Built Erdos361.Paper.UpperThree (51s)
+info: Erdos361/Paper/UpperThree.lean:222:0: 'Erdos361.Paper.order_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [7927/7993] Built Erdos361.Paper.LargeMidDense (569s)
+✔ [7928/7993] Built Erdos361.Paper.UpperShort (129s)
+✔ [7929/7993] Built Erdos361.Paper.ScalarBound (53s)
+✔ [7930/7993] Built Erdos361.Paper.KernelTwoNum (70s)
+✔ [7935/7993] Built Erdos361.Paper.UpperLarge (150s)
+ℹ [7936/7993] Built Erdos361.Paper.UpperCoprime (63s)
+info: Erdos361/Paper/UpperCoprime.lean:213:0: 'Erdos361.Paper.low_claim' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Paper/UpperCoprime.lean:214:0: 'Erdos361.Paper.two_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Paper/UpperCoprime.lean:215:0: 'Erdos361.Paper.relSup_coprime_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [7937/7993] Built Erdos361.Paper.Center (193s)
+✔ [7940/7993] Built Erdos361.Paper.ScalarComplete (37s)
+ℹ [7943/7993] Built Erdos361.Paper.UpperSix (28s)
+info: Erdos361/Paper/UpperSix.lean:84:0: 'Erdos361.Paper.relSup_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [7944/7993] Built Erdos361.Paper.Selection (64s)
+✔ [7945/7993] Built Erdos361.Paper.RowsLow (34s)
+✔ [7947/7993] Built Erdos361.Paper.KernelTwo (74s)
+✔ [7951/7993] Built Erdos361.Paper.Phase (54s)
+ℹ [7952/7993] Built Erdos361.Paper.UpperMiddle (109s)
+info: Erdos361/Paper/UpperMiddle.lean:496:0: 'Erdos361.Paper.Nested.layer_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Paper/UpperMiddle.lean:497:0: 'Erdos361.Paper.Nested.triple_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Paper/UpperMiddle.lean:498:0: 'Erdos361.Paper.upper_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7955/7993] Built Erdos361.Paper.SharpBands (186s)
+warning: Erdos361/Paper/SharpBands.lean:339:25: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Erdos361/Paper/SharpBands.lean:339:44: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Erdos361/Paper/SharpBands.lean:359:33: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Erdos361/Paper/SharpBands.lean:359:45: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Erdos361/Paper/SharpBands.lean:387:69: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Erdos361/Paper/SharpBands.lean:307:28: Variable name `hc` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hc
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [7957/7993] Built Erdos361.Paper.ScalarLarge (249s)
+warning: Erdos361/Paper/ScalarLarge.lean: imports `Mathlib.Analysis.SpecialFunctions.Integrals.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7958/7993] Ran Erdos361.Paper.ScalarLarge:irArts
+warning: Erdos361/Paper/ScalarLarge.lean: imports `Mathlib.Analysis.SpecialFunctions.Integrals.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [7959/7993] Built Erdos361.Paper.RowsUpper (57s)
+ℹ [7961/7993] Built Erdos361.Paper.UpperWindow (52s)
+info: Erdos361/Paper/UpperWindow.lean:61:0: 'Erdos361.Paper.upperOrdinary_of_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Paper/UpperWindow.lean:62:0: 'Erdos361.Paper.upperRelative_of_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [7963/7993] Built Erdos361.Paper.ScalarRelative (41s)
+✔ [7965/7993] Built Erdos361.Paper.SharpPrime (196s)
+✔ [7967/7993] Built Erdos361.Paper.LargeMidSparse (485s)
+✔ [7969/7993] Built Erdos361.Paper.Counts (25s)
+ℹ [7971/7993] Built Erdos361.Paper.Assembly (66s)
+info: Erdos361/Paper/Assembly.lean:197:0: 'Erdos361.Paper.erdos361_of_paper' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [7973/7993] Built Erdos361.Paper.Main (31s)
+⚠ [7975/7993] Built Erdos361.Paper.Abelian (40s)
+warning: Erdos361/Paper/Abelian.lean: imports `Mathlib.LinearAlgebra.Dual.Lemmas` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Paper/Abelian.lean: imports `Mathlib.Algebra.Module.ZMod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Paper/Abelian.lean: imports `Mathlib.Algebra.Field.ZMod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: Erdos361/Paper/Abelian.lean:130:0: 'Erdos361.Paper.ordinarySup_eq_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7976/7993] Ran Erdos361.Paper.Abelian:irArts
+warning: Erdos361/Paper/Abelian.lean: imports `Mathlib.LinearAlgebra.Dual.Lemmas` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Paper/Abelian.lean: imports `Mathlib.Algebra.Module.ZMod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Paper/Abelian.lean: imports `Mathlib.Algebra.Field.ZMod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [7977/7993] Built Erdos361.Main (43s)
+info: Erdos361/Main.lean:14:0: 'Erdos361.Final.erdos361_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7979/7993] Built Erdos361.Paper.Sharp (42s)
+info: Erdos361/Paper/Sharp.lean:117:0: 'Erdos361.Paper.thm_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7981/7993] Built Erdos361.Paper.Period (53s)
+warning: Erdos361/Paper/Period.lean: imports `Mathlib.Algebra.IsPrimePow` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Paper/Period.lean: imports `Mathlib.Analysis.Asymptotics.Lemmas` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: Erdos361/Paper/Period.lean:297:0: 'Erdos361.Paper.three_quarters_not_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Paper/Period.lean:298:0: 'Erdos361.Paper.three_quarters_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Paper/Period.lean:299:0: 'Erdos361.Paper.period_i' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Paper/Period.lean:300:0: 'Erdos361.Paper.period_ii' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7982/7993] Ran Erdos361.Paper.Period:irArts
+warning: Erdos361/Paper/Period.lean: imports `Mathlib.Algebra.IsPrimePow` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Paper/Period.lean: imports `Mathlib.Analysis.Asymptotics.Lemmas` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7983/7993] Built Erdos361.Paper.PeriodLaw (46s)
+warning: Erdos361/Paper/PeriodLaw.lean: imports `Mathlib.Probability.UniformOn` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Paper/PeriodLaw.lean: imports `Mathlib.Probability.CDF` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Paper/PeriodLaw.lean: imports `Mathlib.MeasureTheory.Measure.ProbabilityMeasure` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Paper/PeriodLaw.lean: imports `Mathlib.Analysis.Asymptotics.SpecificAsymptotics` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: Erdos361/Paper/PeriodLaw.lean:194:0: 'Erdos361.Paper.period_iii' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [7984/7993] Ran Erdos361.Paper.PeriodLaw:irArts
+warning: Erdos361/Paper/PeriodLaw.lean: imports `Mathlib.Probability.UniformOn` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Paper/PeriodLaw.lean: imports `Mathlib.Probability.CDF` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Paper/PeriodLaw.lean: imports `Mathlib.MeasureTheory.Measure.ProbabilityMeasure` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Erdos361/Paper/PeriodLaw.lean: imports `Mathlib.Analysis.Asymptotics.SpecificAsymptotics` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [7985/7993] Built Erdos361.Paper.BasicLower (131s)
+✔ [7987/7993] Built Erdos361.Paper.SFormula (76s)
+ℹ [7989/7993] Built Erdos361.Paper.Index (59s)
+info: Erdos361/Paper/Index.lean:1051:0: 'Erdos361.Paper.Index.thm_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Erdos361/Paper/Index.lean:1052:0: 'Erdos361.Paper.Index.thm_abelian' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [7991/7993] Built Erdos361 (25s)
+Build completed successfully (7993 jobs).

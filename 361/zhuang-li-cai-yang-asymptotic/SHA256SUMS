@@ -1,0 +1,10 @@
+48d5e6db804cdbc71af83672eeb9eaa8c345121f801eeb9f79272b4565f6c3be  ./README.md
+75ee2dc8c37bd9cb220fdebfa74f13a17aa76d4fa9b482c132b08dd94125c3ff  ./bridge/Bridge.first-attempt.lean
+3efea3b58abc7d20f365ce70ecf394ecfea110e4e7ab5d396574ee4e2be5d6d4  ./bridge/Bridge.first-attempt.log
+e496aebe53d510fe88634ff8cb40913de510d484ec56c5b2dbef42a652af37b4  ./bridge/Bridge.lean
+fd899aff07f7d30343873b37367a5a10f02a99490dd122963591b87ba2811efa  ./bridge/Bridge.log
+9facb3d78cf2266508aea1a17af4f3e7656530d5351cba32fa18625eddbe6310  ./bridge/Tampered.lean
+0ca15b0d626b7a34e76ae6b3943147ff6520286ecf93754d51a02c33674235b2  ./bridge/Tampered.log
+f53ff2d15f99e2815c0c293d2bb9e35364b39f95e443c142925a3b03eb4b15aa  ./build/build.log
+754774f3ade8de2c16f425fe0b66e3ab6d3f56fe09ca48127a59cf8782832635  ./exact/ex.log
+ab7c40703d070ad75a321484666d85f204bdf876c1c5c300e8278c5aa34cbfe9  ./exact/f361.py

@@ -1,0 +1,7 @@
+TLBridge/Bridge.lean:33:2: error: No goals to be solved
+'fc_asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'fc_sharp_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'fc_little_o' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos361.Paper.thm_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos361.Final.erdos361_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+BRIDGE rc=1
