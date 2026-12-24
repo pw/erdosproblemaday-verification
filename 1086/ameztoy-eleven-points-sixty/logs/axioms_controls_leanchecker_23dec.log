@@ -1,0 +1,32 @@
+AXIOMS_MATCH
+'Erdos1086.Witness.sixty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1086.Growth.critical_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1086.Growth.square_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1086.Growth.cycle_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1086.Growth.seven_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1086.RowCase.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1086.no_critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1086.eleven_sixty_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1086.eleven_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1086.Review.equivalent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1086.Review.attainable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1086.Review.maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bridge1086.lean:3:0: error: failed to read file './out/ExactEleven1086.olean', incompatible header
+bridge_rc=1
+Tamper1086.lean:3:0: error: failed to read file './out/ExactEleven1086.olean', incompatible header
+tamper_rc=1
+Three positive interfaces passed.
+TooSmall.lean:5:72: error: Type mismatch
+Rejected TooSmall
+LargerSet.lean:5:93: error: Application type mismatch: The argument
+Rejected LargerSet
+ZeroArea.lean:5:97: error: Application type mismatch: The argument
+Rejected ZeroArea
+TooLarge.lean:7:2: error: Type mismatch
+Rejected TooLarge
+LowerMaximum.lean:8:60: error: Type mismatch
+Rejected LowerMaximum
+controls_rc=0
+leanchecker_rc=0
+0
+FINISH_DONE

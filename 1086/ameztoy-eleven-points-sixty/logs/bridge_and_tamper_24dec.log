@@ -1,0 +1,24 @@
+Bridge1086.lean:64:8: warning: 'change T.map pairEquiv.toEmbedding = _' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Erdos1086.g_eleven' depends on axioms: [propext, Classical.choice, Quot.sound]
+bridge_rc=0
+Tamper1086.lean:64:8: warning: 'change T.map pairEquiv.toEmbedding = _' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Tamper1086.lean:81:2: error: unsolved goals
+case left
+Q : Finset (ℝ × ℝ)
+hQ : #Q = 11
+ht : #(Witness.triangles 1 Q) = 60
+this : Finset.map pairEquiv.toEmbedding (Finset.map pairEquiv.symm.toEmbedding Q) = Q
+⊢ 60 = 59
+Tamper1086.lean:90:35: error: Tactic `assumption` failed
+
+P : Finset ℝ²
+a : ℝ
+hP : #P = 11
+ha : 0 < a
+⊢ #?m.258 = 11
+'Erdos1086.g_eleven' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+tamper_rc=1

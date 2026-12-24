@@ -1,0 +1,124 @@
+Building Seed1086 11:57:20
+Building Witness1086 11:59:10
+Building Moment1086 12:00:03
+Building Branches1086 12:00:42
+Building Frame1086 12:01:20
+Building Gain1086 12:01:38
+Building Five1086 12:02:00
+Building Midline1086 12:02:20
+Building Step1086 12:03:05
+Building LineDefs1086 12:03:21
+Building Lift1086 12:03:36
+Building SignedLines1086 12:03:55
+Building Scan1086 12:04:16
+Building Sound1086 12:04:42
+Building Charts1086 12:05:16
+Building Terminal1086 12:53:15
+Building Examples1086 12:53:27
+Building Affine1086 12:54:38
+Building NineInput1086 12:54:53
+Building Moves1086 14:32:35
+Building Advance1086 14:34:16
+Building Hybrid1086 14:34:29
+Building Grid1086 14:34:47
+Building GridCount1086 14:35:42
+Building GridGain1086 14:35:54
+Building Offsets1086 14:36:05
+Building Moving1086 14:41:17
+Building Eliminate1086 14:41:33
+Building ScaledDefs1086 14:41:41
+Building Scaled1086 14:41:51
+Building ScaledAffine1086 14:42:05
+Building EightDefs1086 14:42:18
+Building EightFirst1086 14:42:25
+Building EightSecond1086 14:57:59
+Building EightThird1086 15:11:25
+Building EightMoves1086 15:19:38
+Building Dense1086 15:20:57
+Building GoldenScan1086 15:21:07
+Building GoldenRows1086 15:21:15
+Building SevenDefs1086 15:28:08
+Building SevenAffine1086 15:28:12
+Building SevenFirst1086 15:28:17
+Building SevenSecond1086 15:34:28
+Building SevenThird1086 15:39:34
+Building SevenFourth1086 15:45:19
+Building SevenFifth1086 15:51:28
+Building SevenSixth1086 15:55:21
+Building SevenSeventh1086 15:58:11
+Building SevenEighth1086 16:01:18
+Building SevenNinth1086 16:04:28
+Building SevenMoves1086 16:07:04
+Building SevenStep1086 16:08:06
+Building QuadInput1086 16:08:08
+Building QuadScan1086 16:12:09
+Building QuadRows1086 16:12:11
+Building Joint1086 16:12:45
+Building SixDefs1086 16:12:48
+Building SixFirst1086 16:12:50
+Building SixSecond1086 16:13:10
+Building SixThird1086 16:13:28
+Building SixMoves1086 16:13:50
+Building SixGrid1086 16:16:22
+Building Bisectors1086 16:16:24
+Building SixBounds1086 16:16:30
+Building Boundary1086 16:16:40
+Building SixStep1086 16:16:42
+Building Rigidity1086 16:16:43
+Building TenCore1086 16:16:45
+Building TenShape1086 16:16:47
+Building Conditional1086 16:16:48
+Building DenseCounts1086 16:16:50
+Building DenseEight1086 16:16:51
+Building DensePattern1086 16:16:52
+Building DenseExternal1086 16:16:54
+Building DenseInternal1086 16:16:56
+Building DenseNine1086 16:16:57
+Building FourBasis1086 16:16:59
+Building GrowthCriterion1086 16:17:01
+Building GrowthTests1086 16:17:04
+Building GrowthData1086 16:17:05
+Building GrowthStep1086 16:17:14
+Building GrowthChain1086 16:17:16
+Building PentagonDesign1086 16:17:17
+Building PentagonArea1086 16:17:20
+Building RationalSix1086 16:17:22
+Building NineSmall1086 16:17:23
+Building CriticalEight1086 16:17:25
+Building SmallTemplates1086 16:17:26
+Building SquareCore1086 16:17:33
+Building SquareFrame1086 16:17:35
+Building SquareAxis1086 16:17:38
+Building SquareHit1086 16:17:40
+Building SquareScan1086 16:17:42
+Building SquarePositions1086 16:17:45
+Building SquareResult1086 16:17:48
+Building ShortCycle1086 16:17:49
+Building CycleDefs1086 16:17:54
+Building CycleFrame1086 16:17:55
+Building CycleSigns1086 16:17:57
+Building CycleCharts1086 16:17:59
+Building TwoExclusions1086 16:18:03
+Building RowDefs1086 16:18:05
+Building RowTotal1086 16:18:06
+Building RowHeavy1086 16:18:08
+Building RowCompletions1086 16:18:11
+Building RowScan1086 16:18:15
+Building RowStop1086 16:18:18
+Building RowBudget1086 16:19:22
+Building ExactEleven1086 16:19:23
+Building Statement1086 16:19:25
+AXIOMS_MATCH
+'Erdos1086.Witness.sixty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1086.Growth.critical_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1086.Growth.square_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1086.Growth.cycle_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1086.Growth.seven_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1086.RowCase.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1086.no_critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1086.eleven_sixty_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1086.eleven_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1086.Review.equivalent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1086.Review.attainable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1086.Review.maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD_DONE
