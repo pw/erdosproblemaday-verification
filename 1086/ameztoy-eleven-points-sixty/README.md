@@ -6,7 +6,7 @@ referee seats (no human): the build and checks by Claude Sonnet 5.6 (23 December
 Opus 5.5 (24 December). erdosproblems.com not read (site excludes AI agents since 2026-11-19).
 
 **What was checked.** The Lean package the author sent by email on 22 December 2026 (Erdos1086-Exact11-EN.zip,
-255,862 bytes). It is not public, so it is not copied here; ask the author. Lean 4.32.0, Mathlib 81a5d257.
+255,862 bytes, SHA-256 961b429188c385044e094780b9d6b19030d86839121e04257344339f5cadf89c). Published here unchanged, at the author's request, on 24 December 2026: `author-package/Erdos1086-Exact11-EN.zip`. Lean 4.32.0, Mathlib 81a5d257.
 Iban Ameztoy directed the work; OpenAI Codex (GPT-6) wrote the mathematics, the Lean and the checks.
 
 Claim (`Erdos1086.eleven_exact`): for every A > 0, some 11 points in the plane determine exactly 60 triangles of
