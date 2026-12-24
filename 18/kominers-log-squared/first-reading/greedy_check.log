@@ -1,0 +1,4 @@
+families checked: 1550 max consecutive-divisor ratio: 2.0
+control A=2^7*3^2*5 (no 7) max ratio 2.0
+control A=210 max ratio 2.0
+control A=10 max ratio 2.5

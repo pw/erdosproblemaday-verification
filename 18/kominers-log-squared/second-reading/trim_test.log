@@ -1,0 +1,9 @@
+count identity |B(A)|=|A|: 300 random sets OK; realizing subsets verified
+control (a): 'some prefix' variant violates the count in 120 of 200 sets (must be >0)
+B=21600 |S|=5400 delta=0.5: U=4 M=5400 |S'|=5400 kinds={2: 'R2', 3: 'R0', 5: 'R0'} disc_log=0.00<= 27.53
+B=25200 |S|=6300 delta=0.6: U=4 M=6300 |S'|=6300 kinds={2: 'R2', 3: 'R0', 5: 'R0', 7: 'R0'} disc_log=0.00<= 22.75
+B=4725 |S|=1575 delta=0.4: U=3 M=1575 |S'|=1575 kinds={3: 'R1', 5: 'R0', 7: 'R0'} disc_log=0.00<= 27.61
+B=5184 |S|=1296 delta=0.5: U=4 M=1296 |S'|=1296 kinds={2: 'R2', 3: 'R0'} disc_log=0.00<= 24.97
+B=1225 |S|=409 delta=0.5: U=1 M=1225 |S'|=350 kinds={5: 'R0', 7: 'R0'} disc_log=0.00<= 18.62
+Lemma trim engine: 30 runs; all structural checks and per-step bounds hold
+control (b): checker on S' minus one element says ok = False (must be False when |S'|>1) |S'|= 768

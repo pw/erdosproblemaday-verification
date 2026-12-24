@@ -1,0 +1,7 @@
+Lemma mix: 400 exact tests on prime-power/mixed moduli, violations = 0 (must be 0); nontrivial bounds: 129, min slack 0.3024197538923259
+control: 'top level j=k only' false strengthening violated in 1 tests (must be >0)
+  control p=5: exact 0.200, true bound -0.250, top-only bound 0.441
+  control p=7: exact 0.143, true bound -0.429, top-only bound 0.460
+  control p=11: exact 0.091, true bound -0.739, top-only bound 0.476
+Parseval step: 300 exact tests OK, max lhs/rhs = 0.667
+coset identity (7.1): 300 random (D,M,U,a) OK; control (shifted w) misses r in 1460 cases (must be >0)

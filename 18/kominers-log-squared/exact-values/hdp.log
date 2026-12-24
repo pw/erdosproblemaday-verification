@@ -1,0 +1,15 @@
+control h(2)=1 want 1 OK
+control h(6)=2 want 2 OK
+control h(12)=3 want 3 OK
+control h(56)=5 want 5 OK
+control h(7200)=6 want 6 OK
+neg control OK: 10 is not practical
+n=2 h(n!)=1
+n=3 h(n!)=2
+n=4 h(n!)=3
+n=5 h(n!)=4
+n=6 h(n!)=5
+n=7 h(n!)=5
+n=8 h(n!)=6
+n=9 h(n!)=7
+n=10 h(n!)=7
