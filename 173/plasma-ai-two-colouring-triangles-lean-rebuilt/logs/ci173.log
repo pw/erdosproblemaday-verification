@@ -1,0 +1,375 @@
+replay	Set up job	﻿2026-12-24T13:11:28.2497681Z Current runner version: '2.338.2'
+replay	Set up job	2026-12-24T13:11:28.2519844Z ##[group]Runner Image Provisioner
+replay	Set up job	2026-12-24T13:11:28.2520722Z Hosted Compute Agent
+replay	Set up job	2026-12-24T13:11:28.2521309Z Version: 20261111.635
+replay	Set up job	2026-12-24T13:11:28.2521878Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+replay	Set up job	2026-12-24T13:11:28.2522654Z Build Date: 2026-11-11T01:49:01Z
+replay	Set up job	2026-12-24T13:11:28.2523298Z Worker ID: {1936381a-fcc3-40b5-9f03-1abc74f1b767}
+replay	Set up job	2026-12-24T13:11:28.2523896Z Region: westus2
+replay	Set up job	2026-12-24T13:11:28.2524453Z Cloud: Azure
+replay	Set up job	2026-12-24T13:11:28.2524922Z ##[endgroup]
+replay	Set up job	2026-12-24T13:11:28.2526060Z ##[group]Operating System
+replay	Set up job	2026-12-24T13:11:28.2526650Z Ubuntu
+replay	Set up job	2026-12-24T13:11:28.2527103Z 24.04.5
+replay	Set up job	2026-12-24T13:11:28.2527586Z LTS
+replay	Set up job	2026-12-24T13:11:28.2528047Z ##[endgroup]
+replay	Set up job	2026-12-24T13:11:28.2528533Z ##[group]Runner Image
+replay	Set up job	2026-12-24T13:11:28.2529096Z Image: ubuntu-24.04
+replay	Set up job	2026-12-24T13:11:28.2529572Z Version: 20261129.29.1
+replay	Set up job	2026-12-24T13:11:28.2530646Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+replay	Set up job	2026-12-24T13:11:28.2532099Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+replay	Set up job	2026-12-24T13:11:28.2532959Z ##[endgroup]
+replay	Set up job	2026-12-24T13:11:28.2533891Z ##[group]GITHUB_TOKEN Permissions
+replay	Set up job	2026-12-24T13:11:28.2535746Z Contents: read
+replay	Set up job	2026-12-24T13:11:28.2536322Z Metadata: read
+replay	Set up job	2026-12-24T13:11:28.2537104Z ##[endgroup]
+replay	Set up job	2026-12-24T13:11:28.2538879Z Secret source: Actions
+replay	Set up job	2026-12-24T13:11:28.2539761Z Cache mode: write
+replay	Set up job	2026-12-24T13:11:28.2540361Z Prepare workflow directory
+replay	Set up job	2026-12-24T13:11:28.2802475Z Prepare all required actions
+replay	Set up job	2026-12-24T13:11:28.2857268Z Getting action download info
+replay	Set up job	2026-12-24T13:11:28.6845139Z Download action repository 'actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd' (SHA:de0fac2e4500dabe0009e67214ff5f5447ce83dd)
+replay	Set up job	2026-12-24T13:11:29.0392413Z Complete job name: replay
+replay	Check out verification files	﻿2026-12-24T13:11:29.1163807Z ##[group]Run actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+replay	Check out verification files	2026-12-24T13:11:29.1164624Z with:
+replay	Check out verification files	2026-12-24T13:11:29.1165009Z   persist-credentials: false
+replay	Check out verification files	2026-12-24T13:11:29.1165449Z   repository: Javilop/erdos-173-verification
+replay	Check out verification files	2026-12-24T13:11:29.1168745Z   token: ***
+replay	Check out verification files	2026-12-24T13:11:29.1169094Z   ssh-strict: true
+replay	Check out verification files	2026-12-24T13:11:29.1169451Z   ssh-user: git
+replay	Check out verification files	2026-12-24T13:11:29.1169793Z   clean: true
+replay	Check out verification files	2026-12-24T13:11:29.1170154Z   sparse-checkout-cone-mode: true
+replay	Check out verification files	2026-12-24T13:11:29.1170715Z   fetch-depth: 1
+replay	Check out verification files	2026-12-24T13:11:29.1171066Z   fetch-tags: false
+replay	Check out verification files	2026-12-24T13:11:29.1171423Z   show-progress: true
+replay	Check out verification files	2026-12-24T13:11:29.1171779Z   lfs: false
+replay	Check out verification files	2026-12-24T13:11:29.1172117Z   submodules: false
+replay	Check out verification files	2026-12-24T13:11:29.1172479Z   set-safe-directory: true
+replay	Check out verification files	2026-12-24T13:11:29.1173020Z ##[endgroup]
+replay	Check out verification files	2026-12-24T13:11:29.4378174Z Syncing repository: Javilop/erdos-173-verification
+replay	Check out verification files	2026-12-24T13:11:29.4379737Z ##[group]Getting Git version info
+replay	Check out verification files	2026-12-24T13:11:29.4380415Z Working directory is '/home/runner/work/erdos-173-verification/erdos-173-verification'
+replay	Check out verification files	2026-12-24T13:11:29.4381672Z [command]/usr/bin/git version
+replay	Check out verification files	2026-12-24T13:11:29.4459103Z git version 2.56.1
+replay	Check out verification files	2026-12-24T13:11:29.4481773Z ##[endgroup]
+replay	Check out verification files	2026-12-24T13:11:29.4495661Z Temporarily overriding HOME='/home/runner/work/_temp/9ba987b1-0c7f-4a58-abd6-c074fc8e263b' before making global git config changes
+replay	Check out verification files	2026-12-24T13:11:29.4496788Z Adding repository directory to the temporary git global config as a safe directory
+replay	Check out verification files	2026-12-24T13:11:29.4500868Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/erdos-173-verification/erdos-173-verification
+replay	Check out verification files	2026-12-24T13:11:29.4576673Z Deleting the contents of '/home/runner/work/erdos-173-verification/erdos-173-verification'
+replay	Check out verification files	2026-12-24T13:11:29.4580062Z ##[group]Initializing the repository
+replay	Check out verification files	2026-12-24T13:11:29.4586645Z [command]/usr/bin/git init /home/runner/work/erdos-173-verification/erdos-173-verification
+replay	Check out verification files	2026-12-24T13:11:29.4711722Z hint: Using 'master' as the name for the initial branch. This default branch name
+replay	Check out verification files	2026-12-24T13:11:29.4715857Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+replay	Check out verification files	2026-12-24T13:11:29.4717666Z hint: to use in all of your new repositories, which will suppress this warning,
+replay	Check out verification files	2026-12-24T13:11:29.4718924Z hint: call:
+replay	Check out verification files	2026-12-24T13:11:29.4719505Z hint:
+replay	Check out verification files	2026-12-24T13:11:29.4720159Z hint: 	git config --global init.defaultBranch <name>
+replay	Check out verification files	2026-12-24T13:11:29.4721066Z hint:
+replay	Check out verification files	2026-12-24T13:11:29.4721772Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+replay	Check out verification files	2026-12-24T13:11:29.4722938Z hint: 'development'. The just-created branch can be renamed via this command:
+replay	Check out verification files	2026-12-24T13:11:29.4723832Z hint:
+replay	Check out verification files	2026-12-24T13:11:29.4724325Z hint: 	git branch -m <name>
+replay	Check out verification files	2026-12-24T13:11:29.4724872Z hint:
+replay	Check out verification files	2026-12-24T13:11:29.4725586Z hint: Disable this message with "git config set advice.defaultBranchName false"
+replay	Check out verification files	2026-12-24T13:11:29.4727000Z Initialized empty Git repository in /home/runner/work/erdos-173-verification/erdos-173-verification/.git/
+replay	Check out verification files	2026-12-24T13:11:29.4732638Z [command]/usr/bin/git remote add origin https://github.com/Javilop/erdos-173-verification
+replay	Check out verification files	2026-12-24T13:11:29.4784716Z ##[endgroup]
+replay	Check out verification files	2026-12-24T13:11:29.4785376Z ##[group]Disabling automatic garbage collection
+replay	Check out verification files	2026-12-24T13:11:29.4788728Z [command]/usr/bin/git config --local gc.auto 0
+replay	Check out verification files	2026-12-24T13:11:29.4828828Z ##[endgroup]
+replay	Check out verification files	2026-12-24T13:11:29.4830335Z ##[group]Setting up auth
+replay	Check out verification files	2026-12-24T13:11:29.4831825Z Removing SSH command configuration
+replay	Check out verification files	2026-12-24T13:11:29.4837165Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+replay	Check out verification files	2026-12-24T13:11:29.4876390Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+replay	Check out verification files	2026-12-24T13:11:29.5215057Z Removing HTTP extra header
+replay	Check out verification files	2026-12-24T13:11:29.5221525Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+replay	Check out verification files	2026-12-24T13:11:29.5261970Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+replay	Check out verification files	2026-12-24T13:11:29.5475552Z Removing includeIf entries pointing to credentials config files
+replay	Check out verification files	2026-12-24T13:11:29.5482225Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+replay	Check out verification files	2026-12-24T13:11:29.5521776Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+replay	Check out verification files	2026-12-24T13:11:29.5736178Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-d7abb6b1-faaa-4e90-a793-2309e5aa9f1a.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+replay	Check out verification files	2026-12-24T13:11:29.5778806Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/erdos-173-verification/erdos-173-verification/.git.path /home/runner/work/_temp/git-credentials-d7abb6b1-faaa-4e90-a793-2309e5aa9f1a.config
+replay	Check out verification files	2026-12-24T13:11:29.5816579Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/erdos-173-verification/erdos-173-verification/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-d7abb6b1-faaa-4e90-a793-2309e5aa9f1a.config
+replay	Check out verification files	2026-12-24T13:11:29.5853723Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-d7abb6b1-faaa-4e90-a793-2309e5aa9f1a.config
+replay	Check out verification files	2026-12-24T13:11:29.5895643Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-d7abb6b1-faaa-4e90-a793-2309e5aa9f1a.config
+replay	Check out verification files	2026-12-24T13:11:29.5929168Z ##[endgroup]
+replay	Check out verification files	2026-12-24T13:11:29.5930061Z ##[group]Fetching the repository
+replay	Check out verification files	2026-12-24T13:11:29.5936325Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +550846083300c5836ab9d9566daced685c5a46d6:refs/remotes/origin/main
+replay	Check out verification files	2026-12-24T13:11:29.8927732Z From https://github.com/Javilop/erdos-173-verification
+replay	Check out verification files	2026-12-24T13:11:29.8928656Z  * [new ref]         550846083300c5836ab9d9566daced685c5a46d6 -> origin/main
+replay	Check out verification files	2026-12-24T13:11:29.9019761Z [command]/usr/bin/git branch --list --remote origin/main
+replay	Check out verification files	2026-12-24T13:11:29.9021017Z   origin/main
+replay	Check out verification files	2026-12-24T13:11:29.9022413Z [command]/usr/bin/git rev-parse refs/remotes/origin/main
+replay	Check out verification files	2026-12-24T13:11:29.9023016Z 550846083300c5836ab9d9566daced685c5a46d6
+replay	Check out verification files	2026-12-24T13:11:29.9043731Z ##[endgroup]
+replay	Check out verification files	2026-12-24T13:11:29.9044721Z ##[group]Determining the checkout info
+replay	Check out verification files	2026-12-24T13:11:29.9045735Z ##[endgroup]
+replay	Check out verification files	2026-12-24T13:11:29.9046341Z [command]/usr/bin/git sparse-checkout disable
+replay	Check out verification files	2026-12-24T13:11:29.9085681Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+replay	Check out verification files	2026-12-24T13:11:29.9123461Z ##[group]Checking out the ref
+replay	Check out verification files	2026-12-24T13:11:29.9126758Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+replay	Check out verification files	2026-12-24T13:11:29.9189898Z Switched to a new branch 'main'
+replay	Check out verification files	2026-12-24T13:11:29.9195422Z branch 'main' set up to track 'origin/main'.
+replay	Check out verification files	2026-12-24T13:11:29.9199888Z ##[endgroup]
+replay	Check out verification files	2026-12-24T13:11:29.9242643Z [command]/usr/bin/git log -1 --format=%H
+replay	Check out verification files	2026-12-24T13:11:29.9272719Z 550846083300c5836ab9d9566daced685c5a46d6
+replay	Check out verification files	2026-12-24T13:11:29.9282438Z ##[group]Removing auth
+replay	Check out verification files	2026-12-24T13:11:29.9283287Z Removing SSH command configuration
+replay	Check out verification files	2026-12-24T13:11:29.9286008Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+replay	Check out verification files	2026-12-24T13:11:29.9323287Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+replay	Check out verification files	2026-12-24T13:11:29.9534413Z Removing HTTP extra header
+replay	Check out verification files	2026-12-24T13:11:29.9537739Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+replay	Check out verification files	2026-12-24T13:11:29.9577209Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+replay	Check out verification files	2026-12-24T13:11:29.9787091Z Removing includeIf entries pointing to credentials config files
+replay	Check out verification files	2026-12-24T13:11:29.9789649Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+replay	Check out verification files	2026-12-24T13:11:29.9827397Z includeif.gitdir:/home/runner/work/erdos-173-verification/erdos-173-verification/.git.path
+replay	Check out verification files	2026-12-24T13:11:29.9830979Z includeif.gitdir:/home/runner/work/erdos-173-verification/erdos-173-verification/.git/worktrees/*.path
+replay	Check out verification files	2026-12-24T13:11:29.9833725Z includeif.gitdir:/github/workspace/.git.path
+replay	Check out verification files	2026-12-24T13:11:29.9835531Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+replay	Check out verification files	2026-12-24T13:11:29.9839646Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/erdos-173-verification/erdos-173-verification/.git.path
+replay	Check out verification files	2026-12-24T13:11:29.9871162Z /home/runner/work/_temp/git-credentials-d7abb6b1-faaa-4e90-a793-2309e5aa9f1a.config
+replay	Check out verification files	2026-12-24T13:11:29.9881885Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/erdos-173-verification/erdos-173-verification/.git.path /home/runner/work/_temp/git-credentials-d7abb6b1-faaa-4e90-a793-2309e5aa9f1a.config
+replay	Check out verification files	2026-12-24T13:11:29.9921527Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/erdos-173-verification/erdos-173-verification/.git/worktrees/*.path
+replay	Check out verification files	2026-12-24T13:11:29.9950644Z /home/runner/work/_temp/git-credentials-d7abb6b1-faaa-4e90-a793-2309e5aa9f1a.config
+replay	Check out verification files	2026-12-24T13:11:29.9960255Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/erdos-173-verification/erdos-173-verification/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-d7abb6b1-faaa-4e90-a793-2309e5aa9f1a.config
+replay	Check out verification files	2026-12-24T13:11:30.0000331Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+replay	Check out verification files	2026-12-24T13:11:30.0194914Z /github/runner_temp/git-credentials-d7abb6b1-faaa-4e90-a793-2309e5aa9f1a.config
+replay	Check out verification files	2026-12-24T13:11:30.0202411Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-d7abb6b1-faaa-4e90-a793-2309e5aa9f1a.config
+replay	Check out verification files	2026-12-24T13:11:30.0240412Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+replay	Check out verification files	2026-12-24T13:11:30.0269354Z /github/runner_temp/git-credentials-d7abb6b1-faaa-4e90-a793-2309e5aa9f1a.config
+replay	Check out verification files	2026-12-24T13:11:30.0277144Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-d7abb6b1-faaa-4e90-a793-2309e5aa9f1a.config
+replay	Check out verification files	2026-12-24T13:11:30.0314645Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+replay	Check out verification files	2026-12-24T13:11:30.0522506Z Removing credentials config '/home/runner/work/_temp/git-credentials-d7abb6b1-faaa-4e90-a793-2309e5aa9f1a.config'
+replay	Check out verification files	2026-12-24T13:11:30.0530387Z ##[endgroup]
+replay	Install pinned Lean release	﻿2026-12-24T13:11:30.0742888Z ##[group]Run set -euo pipefail
+replay	Install pinned Lean release	2026-12-24T13:11:30.0743909Z [36;1mset -euo pipefail[0m
+replay	Install pinned Lean release	2026-12-24T13:11:30.0744685Z [36;1mcd "$RUNNER_TEMP"[0m
+replay	Install pinned Lean release	2026-12-24T13:11:30.0746401Z [36;1mcurl --retry 4 -fsSL -o lean.tar.zst https://github.com/leanprover/lean4/releases/download/v4.35.0/lean-4.35.0-linux.tar.zst[0m
+replay	Install pinned Lean release	2026-12-24T13:11:30.0749062Z [36;1mecho "7289597a44543246c9227b8cae501767e095ce17f6d448b95fc4a8dc97268f6d  lean.tar.zst" | sha256sum -c -[0m
+replay	Install pinned Lean release	2026-12-24T13:11:30.0751026Z [36;1mtar --zstd -xf lean.tar.zst[0m
+replay	Install pinned Lean release	2026-12-24T13:11:30.0752109Z [36;1mecho "$RUNNER_TEMP/lean-4.35.0-linux/bin" >> "$GITHUB_PATH"[0m
+replay	Install pinned Lean release	2026-12-24T13:11:30.0796519Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+replay	Install pinned Lean release	2026-12-24T13:11:30.0797602Z ##[endgroup]
+replay	Install pinned Lean release	2026-12-24T13:11:32.3189521Z lean.tar.zst: OK
+replay	Verify sources, statements, axioms, controls and kernel replay	﻿2026-12-24T13:11:42.0636535Z ##[group]Run python3 -u verify.py
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:11:42.0636878Z [36;1mpython3 -u verify.py[0m
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:11:42.0681105Z shell: /usr/bin/bash -e {0}
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:11:42.0681388Z ##[endgroup]
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:11:42.1595605Z Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:11:43.0145541Z Verified erdos-173 aecd9f4346a62acacbef0f430cadd86055866207
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:11:43.5944979Z Verified registry-revision 4a368a652753fab53272f7a747755876f04bc2cc
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:11:43.7874170Z Matched the Palomar record credited to Jacob Parish and all 72 Lean files.
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:11:43.7874746Z 69 proof files identical. Two Mathlib import paths changed. Challenge comments changed.
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:11:43.7898510Z 83 SHA-256 checks passed. Corrupt Solution.lean rejected in memory.
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:11:43.8276814Z Matched 71 solution files and 115 direct Mathlib imports. Challenge excluded.
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:11:44.1917503Z Matched the definition and all three theorem headers in Formal Conjectures 7db2ea3b91bfbd0ab620215163e6c488bbb916d5
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:11:44.6164927Z Matched the definition and all three theorem headers in Formal Conjectures 5f2098d5aa4410777edbbc2d49b5b8671eec7835
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:11:44.6165706Z Matched all five Challenge headers to Solution.
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:11:45.0028182Z Verified Cli c24fe6078c630e89b489bffe59b3e20ac30d12c8
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:11:45.9085691Z Verified batteries 66e469188fe07963e5cf666c7d4433f45b8131c5
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:11:46.1728884Z Verified Qq dce0ad79c486cb1fb504af04f953c3466b0c6db8
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:11:46.7137593Z Verified aesop 4a174c490d8707121c4a9290800489f105d85e07
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:11:47.5212285Z Verified proofwidgets df72b022e558978a1c50264cfc4d7fec86fa8e04
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:11:48.0156177Z Verified importGraph a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:11:48.3553382Z Verified LeanSearchClient d6b4c7be5be75ec4917c873ac50c756dc1436372
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:11:48.7613692Z Verified plausible dfa4f38190d07c37e315953e08b90fe2d95b3c24
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:11:59.0289313Z Verified mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:01.0630248Z ✔ [1/5] Built Cache.Cli (244ms)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:01.5649310Z ✔ [3/8] Built Cache.Lean (296ms)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:02.2650728Z ✔ [5/8] Built Batteries.Tactic.OpenPrivate (634ms)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:03.1659796Z ✔ [6/12] Built Cache.IO (932ms)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:03.6665212Z ✔ [7/12] Built Cache.Hashing (467ms)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:03.8667226Z ✔ [8/12] Built Cache.Env (249ms)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:04.1671555Z ✔ [9/12] Built Cache.Infra (277ms)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:04.4675293Z ✔ [10/12] Built Cache.Location (320ms)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:05.6687087Z ✔ [11/15] Built Cache.Requests (1.2s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:06.0692272Z ✔ [12/19] Built Cache.Marker (312ms)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:06.3695466Z ✔ [13/20] Built Cache.Upload.Curl (328ms)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:06.6698129Z ✔ [14/20] Built Cache.Upload.Rclone (351ms)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:06.9701278Z ✔ [16/42] Built Cache.Upload.Azure (298ms)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:07.3706001Z ✔ [17/42] Built Cache.Query (381ms)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:07.7711709Z ✔ [18/42] Built Cache.Upload.S3 (365ms)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:07.8712607Z ✔ [19/42] Built Cache.Cli:c.o (99ms)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:07.9715285Z ✔ [20/42] Built Cache.Lean:c.o (120ms)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:08.7718318Z ✔ [21/42] Built Batteries.Tactic.OpenPrivate:c.o (789ms)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:09.9732558Z ✔ [22/42] Built Cache.IO:c.o (1.2s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:10.3728392Z ✔ [23/42] Built Cache.Hashing:c.o (412ms)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:10.4730261Z ✔ [24/42] Built Cache.Env:c.o (125ms)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:10.5731729Z ✔ [25/42] Built Cache.Infra:c.o (133ms)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:10.7733993Z ✔ [26/42] Built Cache.Location:c.o (176ms)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:12.5756653Z ✔ [27/42] Built Cache.Requests:c.o (1.8s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:12.6758075Z ✔ [28/42] Built Cache.Marker:c.o (106ms)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:12.8761411Z ✔ [29/42] Built Cache.Upload.Curl:c.o (145ms)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:12.9763276Z ✔ [30/42] Built Cache.Upload.Azure:c.o (110ms)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:13.1766377Z ✔ [31/42] Built Cache.Upload.Rclone:c.o (181ms)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:13.3769772Z ✔ [32/42] Built Cache.Query:c.o (199ms)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:13.5772309Z ✔ [33/42] Built Cache.Upload.S3:c.o (212ms)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:13.8765659Z ✔ [34/42] Built Cache.Warning (370ms)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:14.1769148Z ✔ [35/42] Built Cache.Upload.Defs (303ms)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:14.4773715Z ✔ [36/42] Built Cache.Warning:c.o (224ms)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:14.5774366Z ✔ [37/42] Built Cache.Upload.Defs:c.o (120ms)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:14.8778659Z ✔ [38/42] Built Cache.Upload (289ms)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:14.9780246Z ✔ [39/42] Built Cache.Upload:c.o (88ms)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:15.5786580Z ✔ [40/42] Built Cache.Main (681ms)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:16.3796961Z ✔ [41/42] Built Cache.Main:c.o (714ms)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:16.8801932Z ✔ [42/42] Built cache:exe (554ms)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:19.0351616Z Current branch: HEAD
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:19.0352113Z Using cache from origin: (some leanprover-community/mathlib4)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:19.0352918Z Attempting to download 3869 file(s) from leanprover-community/mathlib4 cache at https://cache.mathlib.org/mathlib4-master
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:19.1412941Z 
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:19.2466304Z Downloaded: 1 file(s) [attempted 1/3869 = 0%, 876 KB/s]
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:19.3463514Z Downloaded: 108 file(s) [attempted 108/3869 = 2%, 370 KB/s]
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:19.4466682Z Downloaded: 184 file(s) [attempted 184/3869 = 4%, 82 KB/s]
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:19.5740707Z Downloaded: 271 file(s) [attempted 271/3869 = 7%, 241 KB/s]
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:19.6747111Z Downloaded: 338 file(s) [attempted 338/3869 = 8%, 144 KB/s]
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:19.7842086Z Downloaded: 443 file(s) [attempted 443/3869 = 11%, 123 KB/s]
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:19.8912886Z Downloaded: 548 file(s) [attempted 548/3869 = 14%, 1502 KB/s]
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:20.0082042Z Downloaded: 644 file(s) [attempted 644/3869 = 16%, 341 KB/s]
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:20.1076797Z Downloaded: 730 file(s) [attempted 730/3869 = 18%, 900 KB/s]
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:20.2185832Z Downloaded: 809 file(s) [attempted 809/3869 = 20%, 80 KB/s]
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:20.3272242Z Downloaded: 891 file(s) [attempted 891/3869 = 23%, 155 KB/s]
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:20.4273430Z Downloaded: 998 file(s) [attempted 998/3869 = 25%, 395 KB/s]
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:20.5308976Z Downloaded: 1099 file(s) [attempted 1099/3869 = 28%, 51 KB/s]
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:20.6395704Z Downloaded: 1192 file(s) [attempted 1192/3869 = 30%, 3887 KB/s]
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:20.7416137Z Downloaded: 1297 file(s) [attempted 1297/3869 = 33%, 289 KB/s]
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:20.8418829Z Downloaded: 1390 file(s) [attempted 1390/3869 = 35%, 159 KB/s]
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:20.9413060Z Downloaded: 1495 file(s) [attempted 1495/3869 = 38%, 1613 KB/s]
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:21.0438986Z Downloaded: 1603 file(s) [attempted 1603/3869 = 41%, 4549 KB/s]
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:21.1435809Z Downloaded: 1684 file(s) [attempted 1684/3869 = 43%, 185 KB/s]
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:21.2461153Z Downloaded: 1754 file(s) [attempted 1754/3869 = 45%, 4909 KB/s]
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:21.3463011Z Downloaded: 1833 file(s) [attempted 1833/3869 = 47%, 617 KB/s]
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:21.4523316Z Downloaded: 1950 file(s) [attempted 1950/3869 = 50%, 4358 KB/s]
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:21.5707405Z Downloaded: 2084 file(s) [attempted 2084/3869 = 53%, 783 KB/s]
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:21.6709033Z Downloaded: 2167 file(s) [attempted 2167/3869 = 56%, 1739 KB/s]
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:21.7711205Z Downloaded: 2303 file(s) [attempted 2303/3869 = 59%, 4871 KB/s]
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:21.8710210Z Downloaded: 2473 file(s) [attempted 2473/3869 = 63%, 393 KB/s]
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:21.9715603Z Downloaded: 2633 file(s) [attempted 2633/3869 = 68%, 351 KB/s]
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:22.0717523Z Downloaded: 2770 file(s) [attempted 2770/3869 = 71%, 1704 KB/s]
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:22.1759576Z Downloaded: 2930 file(s) [attempted 2930/3869 = 75%, 679 KB/s]
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:22.2759092Z Downloaded: 3078 file(s) [attempted 3078/3869 = 79%, 593 KB/s]
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:22.3754670Z Downloaded: 3205 file(s) [attempted 3205/3869 = 82%, 377 KB/s]
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:22.4786601Z Downloaded: 3342 file(s) [attempted 3342/3869 = 86%, 392 KB/s]
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:22.5802709Z Downloaded: 3458 file(s) [attempted 3458/3869 = 89%, 315 KB/s]
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:22.6810649Z Downloaded: 3549 file(s) [attempted 3549/3869 = 91%, 524 KB/s]
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:22.7804386Z Downloaded: 3680 file(s) [attempted 3680/3869 = 95%, 2784 KB/s]
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:22.8185379Z Downloaded: 3810 file(s) [attempted 3810/3869 = 98%, 163 KB/s]
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:22.8186186Z Downloaded: 3869 file(s) [attempted 3869/3869 = 100%, 163 KB/s]
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:22.8194282Z Still decompressing downloaded files...
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:41.0905578Z Decompressed 3869 file(s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:41.0906883Z Already decompressed 3869 file(s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:45.0563428Z ✔ [3069/3076] Built OAI.Geometry.PlaneColoring.Coloring (1.6s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:46.4578948Z ✔ [3071/3076] Built Erdos173.Basic (1.4s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:48.6599448Z ✔ [3073/3083] Built Erdos173.Reduction.EightPoint (2.3s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:50.0613660Z ✔ [3080/3083] Built Erdos173.Statement (1.3s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:51.9634720Z ✔ [3081/3083] Built Erdos173.Reduction.Plane (1.9s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:55.9666108Z ✔ [3082/3130] Built Erdos173.Reduction.Strips (4.1s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:12:59.1708320Z ✔ [3141/3144] Built Erdos173.Measurable.Density (3.1s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:13:02.5755487Z ✔ [3142/3144] Built Erdos173.Measurable.Boundary (3.5s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:13:05.0773250Z ✔ [3143/3159] Built Erdos173.Measurable.Apex (2.5s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:13:06.7781400Z ✔ [3158/3371] Built Erdos173.Measurable.CircleAlternation (1.7s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:13:09.2814354Z ✔ [3516/3519] Built Erdos173.Measurable.SelfSupport (2.4s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:13:19.7929205Z ✔ [3517/3519] Built Erdos173.Measurable.Cyclotomic (10s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:13:21.7950198Z ✔ [3518/3523] Built Erdos173.Measurable.Circle (1.0s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:13:22.9974500Z ✔ [3522/3530] Built Erdos173.Template.Density (1.3s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:13:25.3010927Z ✔ [3548/3559] Built Erdos173.Template.CayleyEscape (2.2s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:13:26.5023892Z ✔ [3549/3559] Built Erdos173.Template.GeneralPosition (1.2s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:13:27.9037960Z ✔ [3552/3560] Built OAI.Analysis.PlaneSpectrum.Carrier (1.4s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:13:30.5085515Z ✔ [3553/3560] Built Erdos173.Template.Algebraic (2.6s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:13:35.2131219Z ✔ [3555/3560] Built Erdos173.Template.Branches (4.7s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:13:44.0215586Z ✔ [3556/3560] Built Erdos173.Template.Annihilator (8.8s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:13:49.4270389Z ✔ [3557/3560] Built Erdos173.Template.FunctionField (5.5s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:14:18.9668511Z ✔ [3558/3560] Built Erdos173.Template.Cover (29s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:14:22.5704318Z ✔ [3559/3638] Built Erdos173.Template.Scale (3.5s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:14:26.0749360Z ✔ [3635/3640] Built OAI.Analysis.PlaneSpectrum.NumberFields (3.5s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:14:29.1786309Z ✔ [3636/3640] Built OAI.Analysis.PlaneSpectrum.Selections (3.2s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:14:30.9816886Z ✔ [3637/3640] Built Erdos173.Bessel.Basic (1.7s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:14:33.4832658Z ✔ [3638/3640] Built Erdos173.Template.Transcendental (2.5s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:14:35.1846509Z ✔ [3639/3645] Built Erdos173.Bessel.Shape (1.7s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:14:36.8875080Z ✔ [3640/3645] Built Erdos173.Bessel.Taylor (1.8s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:14:38.9898328Z ✔ [3642/3645] Built Erdos173.Bessel.Series (2.0s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:14:41.1931298Z ✔ [3643/3645] Built Erdos173.Bessel.Values (2.3s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:14:44.3992228Z ✔ [3644/3646] Built Erdos173.Bessel.PairBound (3.2s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:14:47.9075419Z ✔ [3645/3683] Built OAI.MeasureTheory.CompactFactors.Amenability (3.5s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:14:51.9116837Z ✔ [3680/3683] Built OAI.Analysis.PlaneSpectrum.Basic (3.0s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:14:55.0176758Z ✔ [3682/3775] Built OAI.Analysis.PlaneSpectrum.Characters (3.1s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:15:00.1221272Z ✔ [3773/3775] Built OAI.Analysis.PlaneSpectrum.InvariantMean (5.1s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:15:03.1262044Z ✔ [3774/3792] Built OAI.Analysis.PlaneSpectrum.Multipliers (2.0s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:15:05.2288040Z ✔ [3791/3860] Built OAI.Analysis.PlaneSpectrum.FourierTests (2.1s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:15:07.0317111Z ✔ [3859/3869] Built OAI.Analysis.PlaneSpectrum.PhaseEncoding (1.8s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:15:09.9353149Z ✔ [3865/3869] Built OAI.Analysis.PlaneSpectrum.PhaseCollision (2.9s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:15:13.2372203Z ✔ [3866/3869] Built OAI.MeasureTheory.CompactFactors.ConditionalSelection (3.4s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:15:15.6405260Z ✔ [3867/3869] Built OAI.Analysis.PlaneSpectrum.SmallArcs (2.4s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:15:22.3497052Z ✔ [3868/3896] Built OAI.Analysis.PlaneSpectrum.ConditionalSpectrum (6.7s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:15:25.3560733Z ✔ [3886/3896] Built OAI.MeasureTheory.CompactFactors.Centers (2.0s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:15:29.2616530Z ✔ [3887/3896] Built OAI.MeasureTheory.CompactFactors.RelativeCenters (3.0s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:15:33.1680642Z ✔ [3888/3901] Built OAI.MeasureTheory.CompactFactors.Approximation (3.9s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:15:41.1773126Z ✔ [3889/3903] Built OAI.MeasureTheory.CompactFactors.ConditionalLimits (8.0s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:15:45.7822386Z ✔ [3891/3903] Built OAI.MeasureTheory.CompactFactors.Kernels (4.6s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:15:51.3868064Z ✔ [3894/3903] Built OAI.MeasureTheory.CompactFactors.Functions (5.7s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:15:56.4956292Z ✔ [3895/3903] Built OAI.MeasureTheory.CompactFactors.BoundedFunctions (5.1s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:16:03.4013835Z ✔ [3897/3907] Built OAI.MeasureTheory.CompactFactors.RelativeProducts (6.9s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:16:11.5113266Z ✔ [3899/3910] Built OAI.MeasureTheory.CompactFactors.Separability (8.0s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:16:20.2262703Z ✔ [3902/3910] Built OAI.MeasureTheory.CompactFactors.AlgebraModels (8.7s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:16:25.9334613Z ✔ [3905/3910] Built OAI.MeasureTheory.CompactFactors.Factors (5.8s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:16:29.2425467Z ✔ [3909/3939] Built OAI.MeasureTheory.CompactFactors.Stationary (3.2s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:16:37.4549162Z ✔ [3933/3941] Built OAI.Analysis.PlaneSpectrum.Representations (8.2s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:16:49.8698410Z ✔ [3934/3941] Built OAI.Analysis.PlaneSpectrum.SpectralMeasure (12s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:16:55.8774005Z ✔ [3935/3941] Built OAI.Analysis.PlaneSpectrum.Energy (5.0s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:16:59.1810876Z ✔ [3936/3941] Built Erdos173.Transfer.LabelModel (3.3s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:17:08.2976770Z ✔ [3937/3941] Built OAI.Analysis.PlaneSpectrum.RadialEnergy (9.1s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:17:15.2088106Z ✔ [3938/3941] Built OAI.Analysis.PlaneSpectrum.Ergodicity (6.9s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:17:18.9121264Z ✔ [3939/3941] Built OAI.Geometry.PlaneColoring.BorelTransfer (3.7s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:17:21.8162802Z ✔ [3941/3955] Built Erdos173.Transfer.Sample (2.9s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:17:24.3197972Z ✔ [3947/3955] Built OAI.Analysis.PlaneSpectrum.Carriers (2.6s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:17:29.1312294Z ✔ [3949/3955] Built OAI.Analysis.PlaneSpectrum.Fourier (4.8s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:17:32.1340679Z ✔ [3950/3955] Built OAI.Analysis.PlaneSpectrum.CircleDecay (3.1s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:17:34.3362459Z ✔ [3951/3955] Built Erdos173.Transfer.Spectral (2.1s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:17:36.2397942Z ✔ [3952/3955] Built Erdos173.Transfer.Exclusion (1.0s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:17:37.7413756Z ✔ [3953/3955] Built Erdos173.TwoScale (1.5s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:17:39.9437280Z ✔ [3954/3955] Built Erdos173.FinalAssembly (2.2s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:17:41.9458250Z ✔ [3955/3955] Built Solution (1.9s)
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:17:41.9498531Z Build completed successfully (3955 jobs).
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:17:47.9540282Z 'Erdos173.erdos_173' depends on axioms: [propext, Classical.choice, Quot.sound]
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:17:47.9541106Z 'Erdos173.erdos_173.variants.right_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:17:47.9541903Z 'Erdos173.erdos_173.variants.equilateral_exception' depends on axioms: [propext, Classical.choice, Quot.sound]
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:17:47.9542702Z 'Erdos173.erdos_173.variants.non_equilateral' depends on axioms: [propext, Classical.choice, Quot.sound]
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:17:47.9543413Z 'Erdos173.erdos_173.variants.three_distinct_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:17:47.9544083Z 'Source173.copy_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:17:47.9544587Z 'Source173.erdos_173' depends on axioms: [propext, Classical.choice, Quot.sound]
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:17:47.9545359Z 'Source173.erdos_173.variants.right_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:17:47.9546075Z 'Source173.erdos_173.variants.equilateral_exception' depends on axioms: [propext, Classical.choice, Quot.sound]
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:17:47.9546902Z 'Source173.erdos_173.variants.non_equilateral' depends on axioms: [propext, Classical.choice, Quot.sound]
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:17:47.9547807Z 'Source173.erdos_173.variants.three_distinct_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:17:47.9548296Z 'EPAD173.SameShape.symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:17:47.9548712Z 'EPAD173.SameShape.trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:17:47.9549110Z 'EPAD173.shape_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:17:47.9549482Z 'EPAD173.copy_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:17:47.9549869Z 'EPAD173.board_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:17:47.9550238Z 'EPAD173.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:17:47.9550888Z 'EPAD173.missed_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:17:47.9551340Z 'EPAD173.shape_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:17:47.9551749Z 'EPAD173.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:17:47.9552138Z 'EPAD173.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:17:47.9552368Z 
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:17:47.9552455Z Passed all 21 transitive axiom reports.
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:17:49.7858335Z Rejected removal of the exception, a global exception and a single fixed colour.
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:17:50.0339811Z Rejected a real sorryAx dependency in an isolated negative control.
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:17:50.0340322Z Replaying SourceCheck and all its imports from an empty Lean environment.
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:27:16.3412612Z replaying SourceCheck with --fresh
+replay	Verify sources, statements, axioms, controls and kernel replay	2026-12-24T13:27:16.3491480Z PASS: Erdős #173, board equivalence, classification, sharpness and kernel replay.
+replay	Post Check out verification files	﻿2026-12-24T13:27:26.3967255Z Post job cleanup.
+replay	Post Check out verification files	2026-12-24T13:27:26.4693342Z [command]/usr/bin/git version
+replay	Post Check out verification files	2026-12-24T13:27:26.4730872Z git version 2.56.1
+replay	Post Check out verification files	2026-12-24T13:27:26.4767398Z Temporarily overriding HOME='/home/runner/work/_temp/895759c8-52ea-4ff0-b700-2f4b935614da' before making global git config changes
+replay	Post Check out verification files	2026-12-24T13:27:26.4768535Z Adding repository directory to the temporary git global config as a safe directory
+replay	Post Check out verification files	2026-12-24T13:27:26.4772631Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/erdos-173-verification/erdos-173-verification
+replay	Post Check out verification files	2026-12-24T13:27:26.4804644Z Removing SSH command configuration
+replay	Post Check out verification files	2026-12-24T13:27:26.4811125Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+replay	Post Check out verification files	2026-12-24T13:27:26.4844823Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+replay	Post Check out verification files	2026-12-24T13:27:26.5096412Z Removing HTTP extra header
+replay	Post Check out verification files	2026-12-24T13:27:26.5101116Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+replay	Post Check out verification files	2026-12-24T13:27:26.5148099Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+replay	Post Check out verification files	2026-12-24T13:27:26.5436495Z Removing includeIf entries pointing to credentials config files
+replay	Post Check out verification files	2026-12-24T13:27:26.5437224Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+replay	Post Check out verification files	2026-12-24T13:27:26.5478891Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+replay	Complete job	﻿2026-12-24T13:27:26.5859791Z Cleaning up orphan processes

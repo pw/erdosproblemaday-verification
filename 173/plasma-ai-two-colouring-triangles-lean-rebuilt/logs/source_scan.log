@@ -1,0 +1,28 @@
+# Source scan of plasma-ai/erdos-173 at aecd9f4346a62acacbef0f430cadd86055866207, run 25 December 2026
+# Files: 70 under Erdos173/ and OAI/, plus Solution.lean and Challenge.lean
+# Lines: 24634 (Erdos173/, OAI/, Solution.lean)
+== pattern: \bsorry\b
+  Challenge.lean:74:  sorry
+  Challenge.lean:83:  sorry
+  Challenge.lean:93:  sorry
+  Challenge.lean:104:  sorry
+  Challenge.lean:119:  sorry
+== pattern: \badmit\b
+== pattern: ^\s*(private |protected )?axiom\b
+== pattern: native_decide
+== pattern: \bunsafe\b
+== pattern: implemented_by
+== pattern: @\[extern
+== pattern: \bopaque\b
+== pattern: csimp
+== pattern: Lean\.ofReduceBool
+== pattern: set_option
+  OAI/Analysis/PlaneSpectrum/SpectralMeasure.lean:115:set_option synthInstance.maxHeartbeats 80000 in
+  Erdos173/Template/Cover.lean:471:set_option synthInstance.maxHeartbeats 200000 in
+== pattern: ^\s*(macro|elab|syntax)\b
+== lakefile.toml leanOptions
+  [leanOptions]
+  autoImplicit = false
+  
+== files importing Challenge (none expected)
+  none

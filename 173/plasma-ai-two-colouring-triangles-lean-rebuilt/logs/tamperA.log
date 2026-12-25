@@ -1,0 +1,7 @@
+TamperA.lean:21:2: error: Type mismatch
+  Erdos173.erdos_173
+has type
+  ∀ (c : ℝ² → Fin 2) (T₁ T₂ : Triangle ℝ ℝ²),
+    ¬Erdos173.HasMonochromaticCopy c T₁ → ¬Erdos173.HasMonochromaticCopy c T₂ → ∃ σ, T₁.points ∘ ⇑σ ≅ T₂.points
+but is expected to have type
+  ∀ (c : ℝ² → Fin 2) (T₁ T₂ : Triangle ℝ ℝ²), ¬HasMonochromaticCopy c T₁ → ∃ σ, T₁.points ∘ ⇑σ ≅ T₂.points
