@@ -1,0 +1,11 @@
+/home/exedev/MathDyad/subs-1224/T3/bridge/Tamper2.lean:11:29: error: Application type mismatch: The argument
+  hr
+has type
+  r ≥ 2
+but is expected to have type
+  r ≥ 3
+in the application
+  @Erdos617.erdos_617 r hr
+'Erdos617.erdos_617' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3Bridge617.erdos_617' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+rc=1

@@ -1,0 +1,76 @@
+LEANBIG 2 acquired 16:08:56 pid=3047168 avail=52G
+=== Bridge 16:08:56
+'Erdos617.erdos_617' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3Bridge617.erdos_617' depends on axioms: [propext, Classical.choice, Quot.sound]
+rc=0
+=== Tamper1 16:09:01
+/home/exedev/MathDyad/subs-1224/T3/bridge/Tamper1.lean:11:32: error: Application type mismatch: The argument
+  hV
+has type
+  Fintype.card V = r ^ 2
+but is expected to have type
+  Fintype.card V = r ^ 2 + 1
+in the application
+  Erdos617.erdos_617 r hr hV
+'Erdos617.erdos_617' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3Bridge617.erdos_617' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+rc=1
+=== Tamper2 16:09:07
+/home/exedev/MathDyad/subs-1224/T3/bridge/Tamper2.lean:11:29: error: Application type mismatch: The argument
+  hr
+has type
+  r ≥ 2
+but is expected to have type
+  r ≥ 3
+in the application
+  @Erdos617.erdos_617 r hr
+'Erdos617.erdos_617' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3Bridge617.erdos_617' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+rc=1
+=== Tamper3 16:09:12
+/home/exedev/MathDyad/subs-1224/T3/bridge/Tamper3.lean:11:2: error: Type mismatch
+  Erdos617.erdos_617 r hr hV coloring
+has type
+  ∃ S k, S.card = r + 1 ∧ ∀ u ∈ S, ∀ v ∈ S, u ≠ v → coloring s(u, v) ≠ k
+but is expected to have type
+  ∃ S k, S.card = r + 2 ∧ ∀ u ∈ S, ∀ v ∈ S, u ≠ v → coloring s(u, v) ≠ k
+'Erdos617.erdos_617' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3Bridge617.erdos_617' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+rc=1
+=== Check.lean 16:09:17
+'Erdos617.erdos_617' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos617.erdos_617.variants.r_eq_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos617.erdos_617.variants.r_eq_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos617.erdos_617.variants.r2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos617Boundary.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos617Boundary.two_colors' depends on axioms: [propext, Classical.choice, Quot.sound]
+DIRECT617 {"axioms":["propext","Classical.choice","Quot.sound"],"dependencies_including_target":78186,"target":"Erdos617.erdos_617","type_canonical":"∀ (r : Nat) (hr : @GE.ge.{0} Nat instLENat r (@OfNat.ofNat.{0} Nat (nat_lit 3) (instOfNatNat (nat_lit 3)))) {V : Type}\n  [inst : Fintype.{0} V] [DecidableEq.{1} V]\n  (hV :\n    @Eq.{1} Nat (@Fintype.card.{0} V inst)\n      (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)\n        (@HPow.hPow.{0, 0, 0} Nat Nat Nat\n          (@instHPow.{0, 0} Nat Nat (@NPow.toPow.{0} Nat (@Monoid.toNPow.{0} Nat Nat.instMonoid))) r\n          (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))\n        (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))\n  (coloring : Sym2.{0} V → Fin r),\n  @Exists.{1} (Finset.{0} V) fun (S : Finset.{0} V) =>\n    @Exists.{1} (Fin r) fun (k : Fin r) =>\n      And\n        (@Eq.{1} Nat (@Finset.card.{0} V S)\n          (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) r\n            (@OfNat.ofNat.{0} Nat (nat_lit 1) (instOfNatNat (nat_lit 1)))))\n        (∀ (u : V),\n          @Membership.mem.{0, 0} V (Finset.{0} V)\n              (@SetLike.instMembership.{0, 0} (Finset.{0} V) V (@Finset.instSetLike.{0} V)) S u →\n            ∀ (v : V),\n              @Membership.mem.{0, 0} V (Finset.{0} V)\n                  (@SetLike.instMembership.{0, 0} (Finset.{0} V) V (@Finset.instSetLike.{0} V)) S v →\n                @Ne.{1} V u v → @Ne.{1} (Fin r) (coloring (@Sym2.mk.{0} V u v)) k)"}
+rc=0
+=== leanchecker --fresh 16:09:27
+	Command being timed: "lake env leanchecker --fresh Erdos617"
+	User time (seconds): 3403.04
+	System time (seconds): 31.59
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 57:17.39
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 16610600
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 5767
+	Minor (reclaiming a frame) page faults: 7438261
+	Voluntary context switches: 6512
+	Involuntary context switches: 14142
+	Swaps: 0
+	File system inputs: 1377896
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+rc=0
+=== done 17:06:45
+MEMGUARD done rc=0 min_avail_kb=47798564 wall=3469s
+LEANBIG 2 released 17:06:45 rc=0

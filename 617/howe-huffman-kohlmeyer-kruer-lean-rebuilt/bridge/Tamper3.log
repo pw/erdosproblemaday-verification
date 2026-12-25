@@ -1,0 +1,9 @@
+/home/exedev/MathDyad/subs-1224/T3/bridge/Tamper3.lean:11:2: error: Type mismatch
+  Erdos617.erdos_617 r hr hV coloring
+has type
+  ∃ S k, S.card = r + 1 ∧ ∀ u ∈ S, ∀ v ∈ S, u ≠ v → coloring s(u, v) ≠ k
+but is expected to have type
+  ∃ S k, S.card = r + 2 ∧ ∀ u ∈ S, ∀ v ∈ S, u ≠ v → coloring s(u, v) ≠ k
+'Erdos617.erdos_617' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3Bridge617.erdos_617' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+rc=1

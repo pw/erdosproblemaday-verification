@@ -1,0 +1,645 @@
+LEANBIG 2 acquired 13:17:11 pid=2731736 avail=56G
+⚠ [8931/8952] Built Erdos617.Graph (4809s)
+warning: Erdos617/Graph.lean:362:37: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [8932/8952] Built Erdos617.Weights (319s)
+✔ [8933/8952] Built Erdos617.FixedPoint (116s)
+✔ [8934/8952] Built Erdos617.Replacement (216s)
+✔ [8935/8952] Built Erdos617.Large (161s)
+✔ [8936/8952] Built Erdos617.Coefficients (19s)
+✔ [8937/8952] Built Erdos617.From160 (210s)
+⚠ [8938/8952] Built Erdos617.From70 (518s)
+warning: Erdos617/From70.lean:1409:24: Variable name `r` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _r
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos617/From70.lean:1429:14: Variable name `m` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _m
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos617/From70.lean:2647:34: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Erdos617/From70.lean:5126:30: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [8939/8952] Built Erdos617.From56 (819s)
+warning: Erdos617/From56.lean:7797:78: This simp argument is unused:
+  mul_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [case2, angle, sub_self, add_zero, zero_mul, mul_zero, sub_zero, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos617/From56.lean:8181:25: This simp argument is unused:
+  zero_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [case3, angle, mul_zero, sub_zero, one_mul, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos617/From56.lean:8181:34: This simp argument is unused:
+  mul_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [case3, angle, zero_mul, sub_zero, one_mul, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos617/From56.lean:8181:60: This simp argument is unused:
+  mul_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [case3, angle, zero_mul, mul_zero, sub_zero, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos617/From56.lean:8610:25: This simp argument is unused:
+  zero_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [case5, angle, mul_zero, sub_zero, one_mul, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos617/From56.lean:8610:34: This simp argument is unused:
+  mul_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [case5, angle, zero_mul, sub_zero, one_mul, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos617/From56.lean:8995:23: This simp argument is unused:
+  zero_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [finalTerm, mul_zero, sub_zero, sub_self, zero_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos617/From56.lean:8995:50: This simp argument is unused:
+  sub_self
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [finalTerm, zero_mul, mul_zero, sub_zero, zero_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos617/From56.lean:8995:59: This simp argument is unused:
+  zero_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [finalTerm, zero_mul, mul_zero, sub_zero, sub_self]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos617/From56.lean:9337:32: This simp argument is unused:
+  mul_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [finalTerm, zero_mul, sub_zero, sub_self, zero_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos617/From56.lean:9337:41: This simp argument is unused:
+  sub_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [finalTerm, zero_mul, mul_zero, sub_self, zero_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos617/From56.lean:10134:52: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [case0, angle, zero_mul, mul_zero, sub_zero, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos617/From56.lean:10134:60: This simp argument is unused:
+  mul_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [case0, angle, zero_mul, mul_zero, sub_zero, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos617/From56.lean:10766:25: This simp argument is unused:
+  zero_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [case1, angle, mul_zero, sub_zero, one_mul, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos617/From56.lean:10766:34: This simp argument is unused:
+  mul_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [case1, angle, zero_mul, sub_zero, one_mul, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos617/From56.lean:10766:43: This simp argument is unused:
+  sub_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [case1, angle, zero_mul, mul_zero, one_mul, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos617/From56.lean:10766:52: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [case1, angle, zero_mul, mul_zero, sub_zero, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos617/From56.lean:10766:60: This simp argument is unused:
+  mul_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [case1, angle, zero_mul, mul_zero, sub_zero, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [8940/8952] Built Erdos617.From46 (79s)
+warning: Erdos617/From46.lean:448:0: automatically included section variable(s) unused in theorem `Bounty.Packet617.Quartz.Balanced.incident`:
+  m
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit m in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos617/From46.lean:472:14: Variable name `hi` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hi
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos617/From46.lean:494:0: automatically included section variable(s) unused in theorem `Bounty.Packet617.Quartz.Balanced.pay_mid`:
+  m
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit m in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8941/8952] Built Erdos617.From35 (454s)
+warning: Erdos617/From35.lean:18044:78: This simp argument is unused:
+  mul_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [case2, angle, sub_self, add_zero, zero_mul, mul_zero, sub_zero, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos617/From35.lean:18425:25: This simp argument is unused:
+  zero_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [case3, angle, mul_zero, sub_zero, one_mul, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos617/From35.lean:18425:34: This simp argument is unused:
+  mul_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [case3, angle, zero_mul, sub_zero, one_mul, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos617/From35.lean:18425:60: This simp argument is unused:
+  mul_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [case3, angle, zero_mul, mul_zero, sub_zero, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos617/From35.lean:19257:52: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [case0, angle, zero_mul, mul_zero, sub_zero, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos617/From35.lean:19257:60: This simp argument is unused:
+  mul_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [case0, angle, zero_mul, mul_zero, sub_zero, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos617/From35.lean:19956:25: This simp argument is unused:
+  zero_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [case1, angle, mul_zero, sub_zero, one_mul, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos617/From35.lean:19956:34: This simp argument is unused:
+  mul_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [case1, angle, zero_mul, sub_zero, one_mul, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos617/From35.lean:19956:43: This simp argument is unused:
+  sub_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [case1, angle, zero_mul, mul_zero, one_mul, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos617/From35.lean:19956:52: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [case1, angle, zero_mul, mul_zero, sub_zero, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos617/From35.lean:19956:60: This simp argument is unused:
+  mul_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [case1, angle, zero_mul, mul_zero, sub_zero, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos617/From35.lean:20496:23: This simp argument is unused:
+  zero_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [finalTerm, mul_zero, sub_zero, sub_self, zero_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos617/From35.lean:20496:50: This simp argument is unused:
+  sub_self
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [finalTerm, zero_mul, mul_zero, sub_zero, zero_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos617/From35.lean:20496:59: This simp argument is unused:
+  zero_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [finalTerm, zero_mul, mul_zero, sub_zero, sub_self]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos617/From35.lean:20871:32: This simp argument is unused:
+  mul_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [finalTerm, zero_mul, sub_zero, sub_self, zero_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos617/From35.lean:20871:41: This simp argument is unused:
+  sub_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [finalTerm, zero_mul, mul_zero, sub_self, zero_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos617/From35.lean:21327:37: This simp argument is unused:
+  mul_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mount, mul_zero, sub_zero, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos617/From35.lean:21327:45: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mount, mul_zero, sub_zero, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos617/From35.lean:22253:0: automatically included section variable(s) unused in theorem `Bounty.Packet617.Crest.SpanPrice.lt`:
+  s
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit s in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Erdos617/From35.lean:22254:0: automatically included section variable(s) unused in theorem `Bounty.Packet617.Crest.SpanPrice.ut`:
+  s
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit s in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8942/8952] Built Erdos617.From24 (745s)
+warning: Erdos617/From24.lean:8370:80: This simp argument is unused:
+  zero_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [primary, secondary, third, fourth, den, quote, test, mark, slope, al, total, amount, share, base,
+    off, hit, overall, extraPay, charge, pow_two, mul_zero, add_zero, half]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos617/From24.lean:13911:89: This simp argument is unused:
+  zero_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [primary, secondary, third, fourth, den, quote, test, mark, slope, al, total, amount, share, base,
+    off, hit, overall, extraPay, charge, pow_two, zero_mul, mul_zero, add_zero, sub_zero, half, factor]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos617/From24.lean:17492:89: This simp argument is unused:
+  zero_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [primary, secondary, third, fourth, den, quote, test, mark, slope, al, total, amount, share, base,
+    off, hit, overall, extraPay, charge, pow_two, zero_mul, mul_zero, add_zero, sub_zero, half, factor]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos617/From24.lean:21912:62: This simp argument is unused:
+  zero_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [primary, secondary, third, fourth, den, quote, test, mark, slope, al, total, amount, share, base,
+    off, hit, overall, extraPay, charge, pow_two, mul_zero, add_zero, zero_add, sub_zero, half]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos617/From24.lean:21912:89: This simp argument is unused:
+  zero_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [primary, secondary, third, fourth, den, quote, test, mark, slope, al, total, amount, share, base,
+    off, hit, overall, extraPay, charge, pow_two, zero_mul, mul_zero, add_zero, sub_zero, half]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [8943/8952] Built Erdos617.Comparison (157s)
+warning: Erdos617/Comparison.lean:3774:78: This simp argument is unused:
+  mul_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [case2, angle, sub_self, add_zero, zero_mul, mul_zero, sub_zero, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos617/Comparison.lean:4161:25: This simp argument is unused:
+  zero_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [case3, angle, mul_zero, sub_zero, one_mul, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos617/Comparison.lean:4161:34: This simp argument is unused:
+  mul_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [case3, angle, zero_mul, sub_zero, one_mul, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos617/Comparison.lean:4161:60: This simp argument is unused:
+  mul_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [case3, angle, zero_mul, mul_zero, sub_zero, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos617/Comparison.lean:5041:52: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [case0, angle, zero_mul, mul_zero, sub_zero, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos617/Comparison.lean:5041:60: This simp argument is unused:
+  mul_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [case0, angle, zero_mul, mul_zero, sub_zero, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos617/Comparison.lean:5830:25: This simp argument is unused:
+  zero_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [case1, angle, mul_zero, sub_zero, one_mul, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos617/Comparison.lean:5830:34: This simp argument is unused:
+  mul_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [case1, angle, zero_mul, sub_zero, one_mul, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos617/Comparison.lean:5830:43: This simp argument is unused:
+  sub_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [case1, angle, zero_mul, mul_zero, one_mul, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos617/Comparison.lean:5830:52: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [case1, angle, zero_mul, mul_zero, sub_zero, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos617/Comparison.lean:5830:60: This simp argument is unused:
+  mul_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [case1, angle, zero_mul, mul_zero, sub_zero, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos617/Comparison.lean:6454:23: This simp argument is unused:
+  zero_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [finalTerm, mul_zero, sub_zero, sub_self, zero_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos617/Comparison.lean:6454:50: This simp argument is unused:
+  sub_self
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [finalTerm, zero_mul, mul_zero, sub_zero, zero_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos617/Comparison.lean:6454:59: This simp argument is unused:
+  zero_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [finalTerm, zero_mul, mul_zero, sub_zero, sub_self]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos617/Comparison.lean:6911:32: This simp argument is unused:
+  mul_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [finalTerm, zero_mul, sub_zero, sub_self, zero_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos617/Comparison.lean:6911:41: This simp argument is unused:
+  sub_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [finalTerm, zero_mul, mul_zero, sub_self, zero_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos617/Comparison.lean:7413:37: This simp argument is unused:
+  mul_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mount, mul_zero, sub_zero, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos617/Comparison.lean:7413:45: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [mount, mul_zero, sub_zero, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos617/Comparison.lean:7668:22: Variable name `T` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _T
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos617/Comparison.lean:11364:66: This simp argument is unused:
+  zero_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [primary, secondary, third, fourth, den, quote, test, mark, slope, al, total, amount, share,
+    Bay.base, off, hit, overall, extraPay, charge, pow_two, mul_zero, add_zero, zero_add, sub_zero, half]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos617/Comparison.lean:11364:93: This simp argument is unused:
+  zero_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [primary, secondary, third, fourth, den, quote, test, mark, slope, al, total, amount, share,
+    Bay.base, off, hit, overall, extraPay, charge, pow_two, zero_mul, mul_zero, add_zero, sub_zero, half]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [8944/8952] Built Erdos617.FirstTables (334s)
+✔ [8945/8952] Built Erdos617.SecondTables (260s)
+⚠ [8946/8952] Built Erdos617.From17 (110s)
+warning: Erdos617/From17.lean:598:40: Variable name `i` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _i
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos617/From17.lean:9715:51: Variable name `ut` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ut
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos617/From17.lean:9722:46: This simp argument is unused:
+  show i ≠ 4 by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [unit, fare, quad, tilt, show ¬i ≤ 2 by omega, show ¬i ≤ 1 by omega, show i ≠ 2 by omega,
+    show i ≠ 3 by omega, show ¬i + 1 ≤ 2 by omega, show ¬i + 1 ≤ 1 by omega, show i + 1 ≠ 2 by omega,
+    show i + 1 ≠ 3 by omega, show i + 1 ≠ 4 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos617/From17.lean:9724:50: This simp argument is unused:
+  show i + 1 ≠ 4 by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [unit, fare, quad, tilt, show ¬i ≤ 2 by omega, show ¬i ≤ 1 by omega, show i ≠ 2 by omega,
+    show i ≠ 3 by omega, show i ≠ 4 by omega, show ¬i + 1 ≤ 2 by omega, show ¬i + 1 ≤ 1 by omega,
+    show i + 1 ≠ 2 by omega, show i + 1 ≠ 3 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos617/From17.lean:9984:4: This simp argument is unused:
+  show a ≠ 4 by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Forest.phi, Forest.unit, Forest.fare, Forest.tilt, Forest.quad, full, show ¬a ≤ 1 by omega,
+    show ¬a ≤ 2 by omega, show a ≠ 2 by omega, show a ≠ 3 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Erdos617/From17.lean:10000:26: Variable name `p` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _p
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8947/8952] Built Erdos617.SmallWeights (217s)
+warning: Erdos617/SmallWeights.lean:408:19: Variable name `z` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _z
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos617/SmallWeights.lean:9894:12: Variable name `z` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _z
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos617/SmallWeights.lean:11348:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Erdos617/SmallWeights.lean:11348:17: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Erdos617/SmallWeights.lean:11351:6: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Erdos617/SmallWeights.lean:11351:15: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+⚠ [8948/8952] Built Erdos617.LastTables (187s)
+warning: Erdos617/LastTables.lean:1799:44: Variable name `A1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _A1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos617/LastTables.lean:1799:47: Variable name `A2` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _A2
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos617/LastTables.lean:1958:55: Variable name `A1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _A1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [8949/8952] Built Erdos617.LastReduction (18s)
+✔ [8950/8952] Built Erdos617.Certificates (192s)
+⚠ [8951/8952] Built Erdos617 (4.2s)
+warning: Erdos617.lean:54:43: Variable name `hr` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos617.lean:61:43: Variable name `hr` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Build completed successfully (8952 jobs).
+	Command being timed: "lake build Erdos617"
+	User time (seconds): 6305.41
+	System time (seconds): 392.39
+	Percent of CPU this job got: 65%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:51:43
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 11879644
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 124849
+	Minor (reclaiming a frame) page faults: 21080579
+	Voluntary context switches: 820722
+	Involuntary context switches: 363475
+	Swaps: 0
+	File system inputs: 31160336
+	File system outputs: 1625728
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+BUILD_RC=0
+MEMGUARD done rc=0 min_avail_kb=35991108 wall=10304s
+LEANBIG 2 released 16:08:56 rc=0

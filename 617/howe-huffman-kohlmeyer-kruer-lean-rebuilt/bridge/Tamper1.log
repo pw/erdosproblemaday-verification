@@ -1,0 +1,11 @@
+/home/exedev/MathDyad/subs-1224/T3/bridge/Tamper1.lean:11:32: error: Application type mismatch: The argument
+  hV
+has type
+  Fintype.card V = r ^ 2
+but is expected to have type
+  Fintype.card V = r ^ 2 + 1
+in the application
+  Erdos617.erdos_617 r hr hV
+'Erdos617.erdos_617' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T3Bridge617.erdos_617' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+rc=1
