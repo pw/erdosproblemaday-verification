@@ -1,0 +1,5 @@
+# Source scan of problems/Erdos778/CliqueGameLargeCliqueNumber/{Main,Check}.lean at 83d13e9
+# pattern: sorry | admit | axiom (declaration) | native_decide | implemented_by | @[extern | unsafe | skipKernelTC | opaque (declaration)
+Main.lean: 0 hits, 1111 lines
+Check.lean: 0 hits, 5 lines
+Main.lean and Check.lean are byte-identical at the submitted commit 11a8c87 and at 83d13e9 (git diff --quiet).

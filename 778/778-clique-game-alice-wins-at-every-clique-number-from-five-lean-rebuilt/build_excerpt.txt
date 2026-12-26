@@ -1,0 +1,6 @@
+# Excerpt of the build log (lake build of the six Check modules at 83d13e9, Mathlib from the public cache), lines naming Erdos778 plus the last line
+⚠ [18110/18133] Built Erdos778.CliqueGameLargeCliqueNumber.Main (142s)
+⚠ [18112/18133] Ran Erdos778.CliqueGameLargeCliqueNumber.Main:irArts
+✔ [18120/18133] Built Erdos778.CliqueGameLargeCliqueNumber.Check (14s)
+Build completed successfully (18133 jobs).
+# lines containing 'error' in the whole log: 0

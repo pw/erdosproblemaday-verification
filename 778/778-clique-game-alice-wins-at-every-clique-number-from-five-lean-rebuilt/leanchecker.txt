@@ -1,0 +1,1 @@
+leanchecker (Lean v4.36.0-rc1, non-fresh mode: trusts Mathlib's compiled files from the public cache) on module Erdos778.CliqueGameLargeCliqueNumber.Main: exit 0, empty output, 28 s. --fresh was not run.

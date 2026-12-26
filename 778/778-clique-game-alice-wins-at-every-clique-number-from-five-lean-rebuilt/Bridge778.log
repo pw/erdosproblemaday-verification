@@ -1,0 +1,24 @@
+'FC778.aliceWinsClique_top_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FC778.every_clique_number_from_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+Bridge778.lean:86:2: error: Type mismatch
+  firstWins_iff n 1 1 ?m.16 ?m.17 true ∅ ∅
+has type
+  Erdos778.CliqueGameLargeCliqueNumber.FirstWins ⊤ 1 1 ?m.16 ?m.17 true ∅ ∅ ↔ FirstWins n 1 1 ?m.16 ?m.17 true ∅ ∅
+but is expected to have type
+  Erdos778.CliqueGameLargeCliqueNumber.FirstWins ⊤ 1 1
+      (fun red blue =>
+        (Erdos778.CliqueGameLargeCliqueNumber.graphOf blue).cliqueNum <
+          (Erdos778.CliqueGameLargeCliqueNumber.graphOf red).cliqueNum)
+      (boardEdges n).card true ∅ ∅ ↔
+    FirstWins n 1 1 (fun red blue => (graphOf blue).cliqueNum ≤ (graphOf red).cliqueNum) (boardEdges n).card true ∅ ∅
+Bridge778.lean:92:106: error: omega could not prove the goal:
+No usable constraints found. You may need to unfold definitions so `omega` can see linear arithmetic facts about `Nat` and `Int`, which may also involve multiplication, division, and modular remainder by constants.
+Bridge778.lean:93:36: error: No goals to be solved
+Bridge778.lean:101:36: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  b ≥ 2
+  a ≥ 0
+where
+ a := ↑⊤.cliqueNum
+ b := ↑(r - 3)
+rc=1

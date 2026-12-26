@@ -1,0 +1,6 @@
+boardEdges: identical
+FirstWins: identical
+BiasedFirstWins: identical
+graphOf: identical
+AliceWinsClique: identical
+exit 0 (Formal Conjectures commit 685248b, FormalConjectures/ErdosProblems/778.lean)
