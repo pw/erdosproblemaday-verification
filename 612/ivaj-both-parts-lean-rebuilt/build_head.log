@@ -1,0 +1,50 @@
+LEANSLOT 1 acquired 11:50:18 pid=3666788
+⚠ [18458/18490] Replayed Odd.Kitamura
+warning: Odd/Kitamura.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Odd/Kitamura.lean:200:0: automatically included section variable(s) unused in theorem `Erdos612.mem_closedNonneighborFinset`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Odd/Kitamura.lean:207:0: automatically included section variable(s) unused in theorem `Erdos612.exists_maximum_clique_subset`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Odd/Kitamura.lean:215:22: This simp argument is unused:
+  SimpleGraph.isClique_empty
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [candidates]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Odd/Kitamura.lean:225:0: automatically included section variable(s) unused in theorem `Erdos612.exists_maximum_clique_extension`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Odd/Kitamura.lean:261:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Odd/Kitamura.lean:290:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Odd/Kitamura.lean:316:24: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Odd/Kitamura.lean:321:6: `simp` already closes the goal
+

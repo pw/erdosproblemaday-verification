@@ -1,0 +1,13 @@
+LEANSLOT 1 acquired 09:09:33 pid=373152
+'E612.Odd.Ranges.large_asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E612.Odd.Ranges.large_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E612.Odd.Ranges.explicit_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E612.Odd.Ranges.resolve_original' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E612.Odd.Ranges.finite_pending' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ref612ii.lean:27:45: error: unsolved goals
+r t : ℕ
+hr : 553313207425537 ≤ r
+ht : 1 ≤ t
+⊢ t ≤ 9 ↔ t ≤ 10
+MEMGUARD done rc=1 min_avail_kb=61521156 wall=16s
+LEANSLOT 1 released 09:09:49 rc=1

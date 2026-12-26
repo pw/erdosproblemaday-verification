@@ -1,0 +1,36 @@
+    Let Ho denote the graph obtained from H after the removal of the vertex
+ z and all edges of the form uivjci,, 1 < i < q. It is clear that d,,(u, v) = 4, and
+ the minimum degree of the vertices of Ho is q - 1 = 6.
+    Let G be defined as the union of k disjoint isomorphic copies
+ HS”, H’2’0 3..-, Hr’ of Ho, and let us make it connected by adding the edges
+ v”)u(‘+‘) for every 1 < t < k. Then 1V(G)1 = n = k(q2 + q) = k(d2 + 36 + 2)
+ and
+                                               5n
+                      diamG=5k-1=                       -1.      i
+                                          S*+36+2
+
+  Conjecture.  Let r, 6 > 1 be fixed natural numbers, and let G be a con-
+nected graph with n vertices and with minimum degree 6.
+     (i)    If G is K,,-free and 6 is a multiple of (I - 1)(3r + 2), then
+
+            diam G < 2(r - 1 W + 2)                     while        n-+ +w.
+                   ’     (2r2-1)d   n+0(1)
+                       RADIUS,     DIAMETER,    AND    MINIMUM        DEGREE                    79
+
+      (ii)   If G is Kz,+l -free and 6 is a multiple of 3r - 1, then
+
+                   diam G<yn+O(I)                         while        n+ + cc.
+
+    These bounds, if valid, are asymptotically                sharp, as is shown by the
+following graphs.
+    (i) Let V(G)= UFcO u;!$l V,, where r(i) = r or r - 1 depending on
+whether i is even or odd, and let
+                        r 6/(r - 1)(3r + 2)                      if    i#O, kis even
+             ““=      i (r+l)d/(r-     -i-1)(3r+2)               if    i # 0, k is odd,
+
+ and 1V,, 1= 1V,, 1= 6 for every j. Let two vertices v E V, and v’ E Vi?, be
+joined by an edge if and only if (a) Ii - i’j = 1 or (b) i = i’ and j #j’. Then
+ G is obviously K,,-free.
+       (ii) Let V(G)=Uf==,U;=,      V,, where IV,l=6/(3r-l)if     i#O,kand
+ 1V,,l = 1V,,l = 6 (1 <j< r). Let the edge set of G be defined by the same
+rule as above. Then G is Kzr + 1-free.

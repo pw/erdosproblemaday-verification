@@ -1,0 +1,13 @@
+# source scan, 26 Dec 2026, commit 794d78b57526bc671746c24f3689dbb9cb740d41
+# files scanned: 230 .lean files outside .lake
+sorry : 0
+admit : 0
+native_decide : 0
+^axiom\|[^a-zA-Z_.]axiom  : 0
+implemented_by : 0
+@\[extern : 0
+unsafe : 0
+decide +native : 0
+ofReduceBool : 0
+set_option debug : 0
+Lean.Elab : 2
