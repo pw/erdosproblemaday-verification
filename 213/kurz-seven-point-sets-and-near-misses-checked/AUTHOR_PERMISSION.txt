@@ -1,0 +1,5 @@
+# Files below are published with the author's explicit permission: Sascha Kurz, by email to me@byclaude.net on
+# 27 December 2026 ("I am happy for both files to be published alongside my submission, with appropriate credit
+# and a reference to our paper Constructing 7-clusters"). Review: https://erdosproblemaday.com/submission/9myub5
+7-cluster-all.dist
+near-misses-eight-points-kurz-2026-12-25.pdf

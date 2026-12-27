@@ -7,8 +7,16 @@ import os, re, sys
 ROOT = sys.argv[1]
 THIRD_DIRS = {"sources","lit","literature","provenance","papers","raw","dl_misc","web","refs","references","pdfs"}
 PAPER_EXT = {".pdf",".djvu",".ps",".epub"}
+def permitted(full, name):
+    # AUTHOR_PERMISSION.txt in a bundle dir: one file name per line (after a '#'-comment header) that the author has
+    # explicitly allowed us to publish (e.g. Sascha Kurz's note, #213, 27 Dec 2026). Only exact names in that dir.
+    pf = os.path.join(os.path.dirname(full), "AUTHOR_PERMISSION.txt")
+    if not os.path.exists(pf): return False
+    names = {l.strip() for l in open(pf, encoding="utf8") if l.strip() and not l.lstrip().startswith("#")}
+    return name in names
 def classify(rel, full):
     parts = rel.split("/"); name = parts[-1]; low = name.lower(); ext = os.path.splitext(low)[1]
+    if permitted(full, name): return None
     if ext in PAPER_EXT: return "third-party paper (copyright)"
     if any(p.lower() in THIRD_DIRS for p in parts[:-1]): return "third-party source copy (copyright)"
     if ext == ".tex": return "third-party paper source (copyright)"
