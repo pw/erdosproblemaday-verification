@@ -1,0 +1,330 @@
+﻿% Standalone research note. Compile with Tectonic or XeLaTeX twice.
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm,top=25mm,bottom=24mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools,xcolor,fancyhdr}
+\usepackage{booktabs,hyperref}
+\definecolor{ink}{HTML}{153D57}
+\definecolor{sea}{HTML}{006B60}
+\hypersetup{colorlinks=true,linkcolor=ink,citecolor=ink,urlcolor=sea,
+ pdftitle={Five details for the review of h4zaos},
+ pdfauthor={JOrmazabal with OpenAI Codex}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{sea} ERDŐS \#604 \quad / \quad DISCRETE GEOMETRY}
+\fancyhead[R]{\small\sffamily\color{ink} h4zaos \quad / \quad Supplement}
+\fancyfoot[L]{\footnotesize\sffamily\color{ink}JOrmazabal \quad / \quad Supplement to the 27-page paper}
+\fancyfoot[R]{\sffamily\thepage}
+\setlength{\parskip}{4pt plus 1pt minus 1pt}
+\linespread{1.045}
+\setlength{\parindent}{1.05em}
+\setlength{\emergencystretch}{3em}
+\allowdisplaybreaks[1]\raggedbottom
+\widowpenalty=9000\clubpenalty=9000
+\newtheoremstyle{note604}{7pt}{5pt}{\normalfont}{}{\bfseries\color{ink}}{.}{.45em}{}
+\theoremstyle{note604}
+\newtheorem{thm}{Theorem}
+\newtheorem{lem}{Lemma}[section]
+\newtheorem{cor}{Corollary}
+\newcommand{\E}{\mathbb E}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\head}[1]{\par\smallskip\noindent\textbf{#1.}\enspace}
+\numberwithin{equation}{section}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\Nr}{\mathrm N}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\HHt}{\operatorname{ht}}
+\newcommand{\dd}{\,d}
+\newcommand{\HHH}{\mathcal H}
+\newcommand{\EE}{\mathcal E}
+\newcommand{\LL}{\mathcal L}
+\newcommand{\vv}{\mathfrak v}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\HHs}{\mathsf H}
+\newcommand{\pap}[1]{\textup{(#1)}}
+\newcommand{\pos}{\mathord{+}}
+\begin{document}
+\thispagestyle{plain}
+\noindent{\small\sffamily\bfseries\color{sea} ERDŐS \#604 \hfill
+\href{https://erdosproblemaday.com/submission/h4zaos}{h4zaos}\quad / \quad SUPPLEMENT}
+\par\vspace{2pt}\hrule height .55pt\vspace{10pt}
+{\raggedright\LARGE\bfseries\color{ink}Five details for the review of h4zaos\par}
+\vspace{5pt}
+\noindent\textbf{JOrmazabal} \enspace with OpenAI Codex\hfill {\small 27 December 2026}\par
+\medskip
+\noindent This note expands five steps of \emph{Pinned distances in the rational plane under a height bound}. The hypotheses and statement of Theorem 1 are unchanged. The result concerns Gaussian rationals in a disk of squared radius at most $n^B$, with individual positive integer denominators at most $n^\rho$ after a direct similarity. It requires $B\ge1$, $\rho\ge0$ and $B_*:=B+8\rho<3/2$. The unrestricted strong question remains outside its scope.
+
+\section{Guide to the original paper}
+The right column uses the printed numbers of the 27-page attachment. The middle column gives section numbers in this supplement. Parenthesized equation numbers throughout this note refer to the paper.
+\begin{center}\small
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{@{}p{.415\linewidth}cp{.394\linewidth}@{}}
+\toprule
+Step identified in the review & Here & Original PDF \\
+\midrule
+Centered estimate, cited as (6.6) & \S2 & (6.3)--(6.5), p.~9 \\
+Second case of the light-class bound & \S3 & Lemma 7.1, (7.2)--(7.4), pp.~9--10 \\
+Three estimates for ordinary hits & \S4 & \S8, \emph{Ordinary hits}, p.~11 \\
+Cost assignment, cited as (9.13) & \S\S5--6 & (9.2), (10.2)--(10.4), pp.~13--16 \\
+Types and part 2 of Theorem 4 & \S7 & (A.7), (A.12)--(A.14), pp.~21--24 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\head{Conventions}
+Write $u=\log(en)$, $W=\log u$, $\eta=10^{-3}$, $R=B_*u+\log4$. Only split rational primes $p$ enter the residue tests. Each of the two Gaussian primes $\varpi$ over $p$ has weight $\ell=\log p$. A level $i$ class consists of points congruent at $\varpi$ to order at least $i$. At positive levels put $q=p^i$. A class proportion $a_D$ on $U$ always uses divisor $|U|$, even when only points integral at $p$ are counted. The band $[z,z_1]$ is in $\log q$, with $z_1\le\min(1.001z,\eta u)$. Intervals may be made half-open to avoid double counting.
+
+\head{Logical order}
+Section 2 transfers a polynomial moment at each fixed denominator. Sections 3 and 4 use it for the original point set and its large subsets. Sections 5 and 6 give the code for each fixed output. Section 7 supplies the entropy input for the intermediate part of that code. Section 8 describes the accompanying checks and their limitations.
+
+\head{Which file is under review}
+The original attachment \texttt{PINNED-THREE-QUARTERS-604-EN.pdf} is 253,876 bytes. Its SHA-256 digest, split across two lines, is
+\begin{verbatim}
+f16fab786b1736dfc70c97d43729f9c0
+e76581f1681e8384f7aec3e721c591a9
+\end{verbatim}
+The corresponding 95,291-byte LaTeX source has digest
+\begin{verbatim}
+f54baf46a59e6613b1cdac54dc58114c
+70d74b0a78e18f42bf6d1cff8c53bc6e
+\end{verbatim}
+A separate build of that source agreed with all 27 original pages in text extraction and raster comparison. This supplement leaves both attachments intact.
+
+\clearpage
+\section{The centered estimate}
+For any selection of classes in the band, with $a_D\le a_0$ and $|U|\ge n/u$, put
+\[
+ F_\varpi=\sum_{D\text{ at }\varpi}\ell a_D\ind_D,\quad
+ F_*=\sum_\varpi F_\varpi,\quad
+ M=\sum_D\ell a_D^2,\quad M_*=\sum_D\ell a_D/q .
+\]
+On a uniform point of $U$, $\E F_*=M$. We use the auxiliary law of \S6 of the paper for a \emph{fixed} integer $m\le n^\rho$ and denote expectation there by $\E_m$. The indicator tests the point $w/m$. For integral-only tests all indicators at $p\mid m$ are set to zero. A test at $\varpi^i$ is impossible or prescribes a single residue of $w$ modulo $\varpi^{i+v_\varpi(m)}$. Thus $\E_m\ind_D\le1/q$ and $\E_m F_*\le M_*$.
+
+\head{Variance and dependence}
+At a given level the classes are disjoint. The sum of $\ell$ over levels at one prime is at most $z_1$. With $a_i(w)$ equal to the selected proportion at level $i$ or zero, weighted Cauchy--Schwarz gives
+\[
+ 0\le F_\varpi\le z_1a_0=:b,\qquad
+ F_\varpi^2\le z_1\sum_i\ell a_i(w)^2,\qquad
+ \sum_\varpi\E_m F_\varpi^2\le z_1 M e^{-z}=:V_2 .
+\]
+Let $k$ be the greatest even integer with $kz_1\le B\log n$. Any monomial of degree at most $k$ uses at most $k$ primes and at each only the highest power is needed. The shifted modulus has norm at most $e^{kz_1}m^2\le n^{B+2\rho}$. The factor $m^2$ occurs only once, including when both conjugates occur. The Chinese remainder theorem and the auxiliary law therefore give the same centered $k$th moment as independent copies with these marginals.
+
+\head{Moment calculation}
+For the independent centered copies $X_\varpi$ let $S=\sum X_\varpi$. Then $|X_\varpi|\le b$. For $|v|\le1$, $e^v\le1+v+v^2$ by the series. Independence gives $\E e^{\pm t S}\le \exp(t^2V_2)$ for $0<t\le1/b$. Apply $|S|^k\le k!t^{-k}(e^{tS}+e^{-tS})$ at $t=\min(1/b,\sqrt{k/V_2})$. Since $t^2V_2\le k$ and $k!\le k^k$,
+\[
+ \|S\|_k\le 2e\max(kb,\sqrt{kV_2})
+ \ll ua_0+\sqrt{u M e^{-z}} .
+\]
+A zero variance or zero bound is trivial. Only the even moment transfers back. We do not transfer the exponential moment.
+
+\head{Return to the point set}
+At fixed $m$ the event $F_*>M_*+T$ forces $F_*-\E_m F_*>T$. Each actual $w=mx$ at this denominator has mass $\gg n^{-B-2\rho}$. Sum the moment tail over $m$ and divide by $|U|$. This yields (6.5),
+\[
+ \Prob_U(F_*>M_*+T)\ll u n^{B+3\rho-1}
+ \left(\frac{C_1(\sqrt{u M e^{-z}}+u a_0)}{T}\right)^k .
+\]
+
+\head{Companion factorial bound}
+For (6.4), on $F_*>T\ge 2kz_1a_0$, every ordered prefix of fewer than $k$ distinct primes leaves total weight at least $F_*-kz_1a_0>T/2$ for the next prime. Repeated summation makes the ordered distinct-product sum at least $(T/2)^k$. Its auxiliary mean is at most $(\sum_\varpi\E_m F_\varpi)^k\le M_*^k$, by the same joint tests at distinct primes. Transferring the event gives $\Prob_U(F_*>T)\ll u n^{B+3\rho-1}(2M_*/T)^k$. There is no factorial loss for ordered tuples.
+
+\clearpage
+\section{The two class sizes in Lemma 7.1}
+Let $C\ge1000$ be fixed. For $p\le u^C$ take $a_D\le u^{-s}$ and either $(r,s)=(0.8,s)$ with $0<s<0.01$, or $(r,s)=(2.5,0.70)$. The second assertion concerns only $\log q\ge2.5W$. In the first assertion the portion with $\log q<0.8W$ is $O(u^{0.8}W)$ by counting prime powers and using $\sum_D a_D^2\le1$ at each level.
+
+\head{Margins}
+In bands with $z\ge rW$ we have $0.996 Bu\le kz\le Bu$ because
+\[
+ kz>\frac{B(u-1)-2z_1}{1.001}\ge0.996 Bu
+\]
+for large $u$, and $kz\le k z_1\le B(u-1)$. Also $k=O(u/W)$ and $B+3\rho-1\le B/3$. For fixed $A>0$ and $c\ge0.35$,
+\[
+ \log\big(u n^{B+3\rho-1}(A e^{-cz})^k\big)
+ \le (1/3-0.996c)Bu+o(u)\le-0.005u .
+\]
+On each actual point, $F_*\ll u$ by (6.1), averaging over the other point. At each prime the diagonal costs at most $z_1/|U|$, hence $O(u e^{\eta u}/|U|)$ altogether. Using $F_*\le C_0 u$ gives
+\[
+ M=\E_U F_*\le M/2+C_0u\,\Prob_U(F_*>M/2).
+\]
+In particular the probability is $\gg M/u$ for $M>0$.
+
+\head{Larger classes}
+For $a\le a_D\le2a$ with $a\ge e^{-0.65z}$, $M_*\le e^{-0.35z}M$. If $M>16 Bua$, then $M/2\ge2kz_1(2a)$. Apply (6.4) at $T=M/2$. This gives the preceding exponentially small bound with $A=4$, contradicting $M/u>16B e^{-0.65\eta u}$. Summing $O(ua)$ over disjoint dyadic intervals starting at $e^{-0.65z}$ and ending at $u^{-s}$ costs $O(u^{1-s})$.
+
+\head{Smaller classes}
+For $a_D<e^{-0.65z}$, $M_*\ll_C 1+W$ by (6.2) and the convergent sum over powers of exponent at least two. If $M\ge u^{1-s}$ then $M_*<M/6$ eventually. Use (6.5) at $T=M/3$. The quantity raised to $k$ is at most
+\[
+ O(1)\big(u^{s/2} e^{-z/2}+u^s e^{-0.65z}\big)
+ \ll e^{-c z},\qquad c=\min\{1/2-s/(2r),\,0.65-s/r\}.
+\]
+The two entries exceed $0.493$ and $0.637$ in the first range and equal $0.36$ and $0.37$ in the second. This contradicts the lower bound $\gg u^{-s}$ in both ranges.
+
+\head{Higher levels}
+There are $O(W)$ bands. Above $\eta u$ and up to $R$ in log norm, each point meets levels of weight $O(u^{C+1})$. Proportions below $u^{-C-10}$ cost $o(1)$. The remaining classes form a list of polynomial size in $u$. Fix an integer $l>(B_*+1)/\eta$. Any $l$ listed classes at distinct Gaussian primes share at most one point by (6.1). Thus only polynomially many points can meet that many primes, contributing $o(1)$ after division by $|U|$. Elsewhere the total weight is at most $lR$, multiplied by at most $u^{-s}$. This proves both (7.2) and (7.3).
+
+\clearpage
+\section{Ordinary hits, including both prime factors}
+Take $p>u^C$ ordinary and count only points integral at $p$. For either $A=U$ or $A=V$ of size at least $n/u$, the proportion in every positive-level class is at most $nu^{-30}/|A|\le u^{-29}$. Write $a_{A,D}$ for these proportions. They need only sum to at most one at each prime and level.
+
+\head{The estimate used on each selection}
+In a band with $z\ge CW$ and $z_1\le\eta u$, split any selection at $a_D=e^{-z/2}$. Above the threshold, $M_*\le e^{-z/2}M\ll u e^{-z/2}$. In (6.4) take $a_0=u^{-29}$ and $T=u^{-19}$, which exceeds $2kz_1a_0$. Below or at the threshold use (6.5) with $a_0=e^{-z/2}$ and the same $T$. Since $M\ll u$, both tails are bounded by
+\[
+ O(u)n^{B+3\rho-1}(C_2u^{20} e^{-z/2})^k
+ \le e^{-0.005u}
+\]
+by the preceding margin with $c=1/2-20/C\ge0.48$. Taking expectations using $F_*\ll u$ gives (7.4), $M\le M_*+O(u^{-18})$, on the whole selection.
+
+\head{Comparison between sets}
+For a selected collection of prime powers, define
+\[
+ s_{A,\varpi,i}=\sum_D a_{A,D}^2,\qquad
+ t_{\varpi,i}=\sum_D a_{U,D}a_{V,D}
+       \le (s_{U,\varpi,i}+s_{V,\varpi,i})/2 .
+\]
+The middle quantity is the probability of agreement at level $i$ for independent draws, including any diagonal when the sets overlap. For each $A$ select all classes at precisely the prime powers where $s_{A,\varpi,i}>1/q$. Since $\sum_D a_{A,D}/q\le1/q$, (7.4) over $O(W)$ bands implies
+\[
+ \sum_{\varpi,i}\ell\,(t_{\varpi,i}-1/q)_+
+ \le \tfrac12\sum_{A=U,V}\sum_{\varpi,i}\ell\,(s_{A,\varpi,i}-1/q)_+
+ \ll W u^{-18}.
+\]
+Keeping positive parts before removing weights avoids cancellation between different norms.
+
+\head{Three applications}
+Restrict to $\ell\le\eta u/2$. At squares $i=2$ the union bound gives probability at most $O(Wu^{-18})+\sum_{p>u^C}2\log p/p^2=O(u^{-16})$, since $\ell\ge1$ and the integer tail is $O(W u^{-C})$. At first powers with $\ell<M_1=u^{0.30}$ the expected log weight is at most $\sum_{\ell<M_1} 2\ell/p+O(Wu^{-18})\le M_1+O(1)$ by (6.2). Finally the expected number of first hits for $M_1\le\ell\le\eta u/2$ is at most
+\[
+ \sum_{M_1\le\ell\le\eta u/2}\frac2p+O(Wu^{-18}/M_1)
+ =\log\frac{\eta u}{2M_1}+O(1)=0.70 W+O(1)
+\]
+by (6.2). The sums with factor two here are over split rational primes.
+
+\head{Why the selection matters}
+For an algebraic example take both subprobabilities equal to $(4,3,2,1,0)/10$ at $p=5$ and to zero at $p=13$. The discrepancies $t-1/p$ are $1/10$ and $-1/13$. Their sum is positive, yet their log-weighted sum is negative since $5^{13}<13^{10}$. This example concerns only the operation of removing weights. It makes no claim to model an ordinary prime at large $n$.
+
+\head{The cutoff}
+Markov's inequality at $(0.490/\log2)W$ loses a fraction at most $0.70\log2/0.490+o(1)<1$. Each retained first hit costs at most one binary choice when the square exclusions hold, so these hits contribute at most $u^{0.490}$ choices per shell.
+
+\clearpage
+\section{The factors paid for at a fixed output}
+Use the contradiction range $H>u^{0.306}$ of \S9 of the paper. Each nonisolated output $z$ has a set $\LL(z)$ of distinct rotations. Write $\alpha=A/D$ in lowest Gaussian terms. Its numerator ideal $I=(A)$ determines the denominator ideal $\bar I$, since $\alpha\bar\alpha=1$ and the fraction is reduced. Thus $I$ determines $\alpha$ up to four units. Its log norm is $h(\alpha)$. Split $I$ into three relatively prime factors by the following \emph{fixed} partition at $z$.
+\begin{itemize}
+\item $I_1$ is supported on $\mathcal D_z$ of (10.2), over $\mathcal T\setminus R_z$.
+\item $I_2$ is supported on both sides over $S\cup R_z\cup\mathcal L_z$, where $\mathcal L_z$ is the list (9.1).
+\item $I_3$ contains all remaining factors. Put $h_z^-=\log\Nr I_3$.
+\end{itemize}
+In particular $\log\Nr I_1\le h_z^\circ$ and $\log\Nr I_2\le h$. The first inequality can be strict. The lists depend on $z$, with no choice depending on an unknown input.
+
+\head{Mean weight of the first list}
+Recall $\lambda>2/3$, $a_0=u^{-r}$ in \S9, and $\mu$ the common vertex marginal. For $p\le u^{0.88}$ the sum of $p^{-\lambda}$ is $O_\lambda(u^{0.88(1-\lambda)})=o(H)$. For $u^{0.88}<p\le u^{2.5}$ use Lemma 10.1. Here is how the exponents in its dyadic argument arise. If the mean cost is not $o(H)$, discard masses $f_\varpi<u^{-10}$ at cost $O(u^{-7.5})$. One of $O(W^2)$ dyadic blocks contributes $\gg H/W^2$ along a subsequence. Write $H=u^{h+o(1)},\,p=u^{v+o(1)},\,f_\varpi=u^{-a+o(1)}$, with limiting exponents on this subsequence. Its size must be at least $u^{h+a+\lambda v+o(1)}$. There are at most $u^{v+o(1)}$ available primes. Thus $h+a\le(1-\lambda)v<1$ since $v\le2.5$. In particular $LW^2/f=o(u)$ for $L\asymp H$ and lower block endpoint $f$. Part 2 and the lift in (A.9) give size at most $u^{3h+2a+o(1)}$. Combining gives
+\[
+ h+a\le (1-\lambda)v,\qquad \lambda v\le 2h+a .
+\]
+They imply $(3\lambda-2)h+(2\lambda-1)a\le0$, impossible for $h\ge0.306$, $a\ge0$. The use of (A.7) is legitimate even if the default value merges with a next class. Its mass can only increase.
+
+Above $u^{2.5}$, (10.3) bounds the count of sides with $j_\varpi<0$ by $O(u)$. For the other listed classes, $a_D>u^{-0.70}$ in $P^+$ gives $a_D\le u^{0.70}a_D^2$. The pair budget (6.1), with diagonal $O(u^{C+1}/|P^+|)$, gives mean count $O(u^{1.70})$ by comparability of $\mu$ with the uniform law on $P^+$. Their weighted cost is $O(u^{1.70-2.5\lambda})=o(H)$.
+
+\head{What is left over}
+For $p>u^C$ off $\mathcal L_z$, (9.1) and the grouping leave at most $u^{0.303}$ in log norm. On the other unlisted sides use (9.8). Its deficit term costs $O(a_0(H+1))$ in mean by (9.6)--(9.7). Above $u^{2.5}$ the remaining shared levels have proportion at most $u^{-0.70}$ and are covered by (7.3). In the middle range the proportion is $O(1/p)$ at every such level. Thus levels $i\le0$ cost $O(u^{0.12})$ by (10.3), those with $0<i\ell<2.5W$ cost $O(1+W)$ by (6.2), and the rest again cost $O(u^{0.30}(1+W)^2)$ by (7.3). These terms are all $o(H)$. For clarity, the bound for a shared class in the middle range uses $\sum a_D^2\le(\max a_D)\sum a_D$. Here $a_D\ll1/p$ by comparability with $\mu$ and nesting below the first unlisted next class. The edge law of $(x,z)$ is bounded by a constant times independent uniform sampling from $(P^+)^2$.
+
+\clearpage
+\section{Normalizing the cost and enforcing the cap}
+For a finite set $D'$ of Gaussian primes and $0<v<1$ define
+\[
+ Z_v(D')=\prod_{\varpi\in D'}(1-(\Nr\varpi)^{-v})^{-1}.
+\]
+This is the sum of $(\Nr I)^{-v}$ over all nonzero integral ideals supported on $D'$, including the unit ideal. For $x\le 2^{-v}$, $0\le x$, one has $-\log(1-x)\le x/(1-2^{-v})$. With at most two primes per norm, comparison with $\sum_{l\le |D'|+1}l^{-v}$ gives (9.2),
+\[
+ \log Z_v(D')\ll_v\sum_{\varpi\in D'}(\Nr\varpi)^{-v}
+ \ll_v |D'|^{1-v}.
+\]
+Let $D_2(z)$ be the prime set for $I_2$ and let $Z_2=\sum_{I\ne0}(\Nr I)^{-2}$ over integral ideals. The last sum converges since $O(X)$ ideals have norm at most $X$. Set
+\[
+ e'_z=\log\big(4 Z_\lambda(\mathcal D_z) Z_{\epsilon_0}(D_2(z)) Z_2\big).
+\]
+Here $0<\epsilon_0<1$ is fixed as in \S11 of the paper.
+
+\head{Mean of the normalizer}
+By (10.2) the first log product has mean $o(H)$. By (9.3), (9.5) and Jensen's inequality, the contribution to the second from $S\cup R_z$ is
+\[
+ O_{\epsilon_0}\!\left([u^{2r}(1+H)]^{1-\epsilon_0}
+                  +(1+H)^{1-\epsilon_0}\right)=o(H).
+\]
+Indeed $2r<0.1\epsilon_0$ and $H>u^{0.306}$. The factor from $\mathcal L_z$ costs $O_{\epsilon_0}(u^{61-C\epsilon_0})=o(1)$ for $C\epsilon_0>70$. Thus $\E_\mu e'_z=o(H)$.
+
+\head{A subprobability and its mixture}
+Define
+\[
+ d_z(\alpha)=\lambda\log\Nr I_1+\epsilon_0\log\Nr I_2+2\log\Nr I_3,
+ \qquad w_z(\alpha)=\exp(-d_z(\alpha)-e'_z).
+\]
+Summing first over ideals and allowing the four choices of unit yields $\sum_{\alpha\in\LL(z)}w_z(\alpha)\le1$. For a nonempty list of size $N_z$, put
+\[
+ b_z(\alpha)=-\log\left(\tfrac12 w_z(\alpha)+\tfrac1{2N_z}\right).
+\]
+This proves (5.3) with nonnegative costs. The two summands separately imply
+\[
+ b_z(\alpha)\le
+ \min\big\{\lambda h_z^\circ+\epsilon_0h+2h_z^-+e'_z+\log 2,\
+                         \log N_z+\log 2\big\}.
+\]
+For the second bound, \S9 gives $\log N_z\le\nu R+o(u)$ uniformly. Indeed the off-list factors there cost $o(u)$, the small list contributes $O_\nu(u^{(1+2s_0)(1-\nu)})=o(u)$ and the large list $O_\nu(u^{61-C\nu})=o(1)$. Since $\nu B_*<\kappa_0/3$, the second bound is below $\kappa_0u$ eventually. Empty lists require no costs. This gives (10.4) with $e_z=e'_z+\log2$.
+
+\clearpage
+\section{One type per position and Theorem 4, part 2}
+Here use the notation of Appendix A, in particular $W=\log(eu)$, $L=1+\E h(\alpha)$, $d^2(\nu,\nu')=\sum_a(\sqrt{\nu(a)}-\sqrt{\nu'(a)})^2$ and $h_j=\HHs(X_j\mid X_{<j})$. The point type allows a different maximizing atom at each prefix. Let
+\[
+ s_j=\E e_j+\E[\ind_{\{j\text{ good}\}}\Delta_j]+\Prob(j\text{ bad})
+\]
+with $e_j,\Delta_j$ as in (A.12)--(A.13). Their sum over ordinary coordinates is $O(LW)$ by those estimates and the expected bad weight. The last coordinate used in the chain identity does not enter the type argument.
+
+\head{Why the chain budget applies}
+At a good position the affine relation with two nonzero coefficients gives $\mathsf I(U;T)=\HHs(T)-\HHs(V)+\mathsf I(U;V)$ given $F_j$. Summed over all positions including the last, the conditional entropies of $T$ are at most $\HHs(Z)$, because $F_j$ determines $Z_{<j}$ even through bad positions. Those of $V$ total at least $\HHs(Y)-O(LW)$ by (A.12). Removing bad positions loses at most $O(L)$ from this lower bound. Now $\HHs(Y)=\HHs(Z)$ and the sum of input mutual informations is $O(LW)$ by (A.12). Interchanging the input roles proves the other half of (A.13).
+
+\head{From a pair of prefixes to one type}
+Given a good $F_j$, Lemma A.1 places both conditional input laws within squared distance $O(\Delta_j)$ of the same type. Each prefix law differs from its conditional law by squared distance at most its divergence term in $e_j$. Hence the two squared distances to that common type sum to $O(e_j+\Delta_j)$ by the triangle inequality. The separation between uniform and any point mass is $\sqrt{2-2/\sqrt{p_j}}\ge\sqrt{2-\sqrt2}$. If the nearer types differ, some distance to the common type is at least half the separation. On bad positions use $d^2\le2$. Thus the mean squared distance to the nearer type and the probability of type disagreement across a random edge are both $O(s_j)$.
+
+\head{From edges to vertices}
+Choose the majority by vertex count. For a minority of size $a\le bn/2$, the directed cut out of it has size at least $a(bn-a)\ge abn/2$ by (A.1). For $bn/2<a\le n/2$, (A.2) applies eventually and gives $ba(n-a)\ge abn/2$. Since $|G|\le n^2$, $a/n=O_b(s_j)$. Its $\mu$-mass is at most $a/(bn)$. Replacing the nearest type by the majority type $\mathcal T_j$ therefore costs $O_b(s_j)$ in mean squared distance. This proves (A.14), $\sum_j\epsilon_j\ll LW$ for $\epsilon_j=\E d^2(\nu_{X,j},\mathcal T_j)$.
+
+\head{Charging entropy}
+For uniform type, convexity and (A.7), writing $\pi$ for the marginal of $X_j$, give
+\[
+ \epsilon_j\ge d^2(\pi,\mathrm{Unif})
+ \ge\sum_{\pi(a)\ge2/p_j}\pi(a)\left(1-\frac{1}{\sqrt{p_j\pi(a)}}\right)^2
+ \ge (1-1/\sqrt2)^2 f .
+\]
+There are $O(LW/f)$ such coordinates, each costing at most $CW$ in entropy. At point type let $t_j=\E(1-\max_a\nu_{X,j}(a))\le\epsilon_j$, using $1-v\le2(1-\sqrt v)$. Splitting off a largest atom and applying concavity gives $h_j\le t_j\log(ep_j/t_j)$, zero at $t_j=0$. For $t_j\ge u^{-C-4}$ this is $O_C(W)\epsilon_j$. For smaller $t_j$ use monotonicity up to $1$ and at most $2u^C$ coordinates, giving total $O_C(Wu^{-4})$. Thus $K=\sum_j h_j\ll LW^2/f$, as claimed.
+
+\clearpage
+\section{How to reproduce the local checks}
+The accompanying text file \texttt{H4ZAOS-CHECKS-604-EN.txt} is a unified patch that creates only new files. It contains the original checking code, an additional set of finite tests of the five steps, and the 28 individual SMT-LIB inputs for the 14 solver tests. The mathematical arguments in \S\S2--7 are independent of these computations.
+
+\head{Extraction}
+Save the text file in the parent of an empty directory outside any existing Git worktree. From that empty directory, with Git installed, run
+\begin{verbatim}
+git apply --check ../H4ZAOS-CHECKS-604-EN.txt
+git apply ../H4ZAOS-CHECKS-604-EN.txt
+\end{verbatim}
+The text is also readable directly. Each added source line begins with one patch marker. No repository checkout is required.
+
+\head{Reproduction}
+In a fresh Python environment, from the same directory, run the following without optimization. The accompanying \texttt{README.md} gives versions and the expected results.
+\begin{verbatim}
+python -m pip install -r requirements.txt
+python -B fuerte/check_quarters.py
+python -B fuerte/check_sparse.py
+python -B fuerte/check_entropy.py
+python -B fuerte/check_h4zaos.py
+\end{verbatim}
+To regenerate the standalone solver inputs use
+\begin{verbatim}
+python -B fuerte/check_quarters.py --write regenerated
+\end{verbatim}
+The original \texttt{verify\_algebra.py} supplies the solver driver. The entry point \texttt{check\_quarters.py} selects the obligations for this paper. In each pair of input files the hypotheses must be satisfiable. Adding the negation of the claimed implication should give an unsatisfiable conjunction in ten cases and a satisfiable one in four deliberately weakened controls. The expected status appears in each file name.
+
+\head{Scope}
+The rational calculations use exact arithmetic. The Fourier and entropy experiments use floating-point tolerances. The extra examples test local steps such as isolating positive discrepancies and keeping the mass of a mixed code at most one. These checks cover selected consequences and finite instances. They cannot establish an asymptotic estimate, the cited external theorems or the full manuscript.
+
+\medskip
+\noindent\textbf{Authorship and review.} JOrmazabal selected the problem and authorized this supplement. OpenAI Codex (GPT-6) developed and wrote these derivations, produced the files and ran the checks. This is a follow-up from the same source. An independent review of the full proof is still needed.
+\end{document}

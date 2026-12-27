@@ -1,0 +1,1479 @@
+diff --git a/README.md b/README.md
+new file mode 100644
+--- /dev/null
++++ b/README.md
+@@ -0,0 +1,51 @@
++# Reproducing the local checks for Erdős #604, submission h4zaos
++
++JOrmazabal with OpenAI Codex (GPT-6), 27 December 2026.
++See the supplement H4ZAOS-DETAILS-604-EN.pdf and the 27-page paper.
++One can inspect the 28 stand-alone inputs in smt2/ without using Python.
++
++## Commands
++
++Use a fresh virtual environment. The reference run used CPython 3.14.0 on
++64-bit Windows with the exact package versions in requirements.txt.
++The tests need no network access after installing their dependencies.
++Extract in an empty directory outside any existing Git worktree.
++Run from the root of the extracted files with assertions enabled.
++
++    python -m pip install -r requirements.txt
++    python -B fuerte/check_quarters.py
++    python -B fuerte/check_sparse.py
++    python -B fuerte/check_entropy.py
++    python -B fuerte/check_h4zaos.py
++
++Optional export of the same SMT-LIB inputs
++
++    python -B fuerte/check_quarters.py --write regenerated
++
++The entry point for the rational-plane paper is check_quarters.py.
++It imports the shared driver verify_algebra.py and replaces its default
++cases with the obligations of this paper. Running verify_algebra.py
++directly would instead use a different list for the weak question.
++
++## Expected results and limits
++
++* check_quarters.py checks 40,000 shifted rational congruences, among
++  other finite tests. Both solvers give sat for all hypotheses. With
++  the claim negated they give unsat in 10 cases and sat for 4 deliberate
++  negative controls (budget0, walk0, lift0 and pivot0). Times vary.
++* check_sparse.py supplies the Gaussian arithmetic imported by that
++  script. Its own earlier sparse-disk tests include 33,280 shell
++  divisibility checks and 185 omitted-test controls.
++* check_entropy.py includes 3,120 finite Fourier and shift tests,
++  54 conditional chain identities and 9 composite-modulus controls.
++  It uses floating-point tolerances where indicated.
++* check_h4zaos.py adds examples for the supplement. They include 240
++  identities through moment order k, 40 failures at higher order, 800
++  positive-part comparisons, 22,280 mixed-code checks and 600 prefix
++  mixtures. The signed-weight example uses abstract subprobabilities,
++  not a geometric example claimed to satisfy all asymptotic hypotheses.
++* The checks of algebraic implications are over real variables.
++  None of these files verifies the complete theorem or its references.
++* The source files are supplied with normalized line endings and without
++  a UTF-8 byte order mark. The two companion scripts retain their original
++  documentation and parameter tests for those earlier notes.
+diff --git a/fuerte/check_entropy.py b/fuerte/check_entropy.py
+new file mode 100644
+--- /dev/null
++++ b/fuerte/check_entropy.py
+@@ -0,0 +1,197 @@
++"""Finite checks for PINNED-ENTROPY-604-EN.tex. Run without -O.
++Entropy and Fourier identities are checked with tolerances, linear algebra
++and exponents with rational or modular arithmetic. These are not proofs.
++"""
++from collections import Counter, defaultdict
++from fractions import Fraction as F
++from itertools import permutations, product
++from math import log, sqrt
++from random import Random
++import numpy as np
++
++assert __debug__
++stats=Counter()
++rng=np.random.default_rng(202660408)
++random=Random(202660409)
++def entropy(w):
++    w=np.array(w,dtype=float)
++    a=w[w>0]
++    return -float(np.dot(a,np.log(a)))
++
++def close(a,b,eps=1e-8):
++    assert abs(a-b)<eps*(1+abs(a)+abs(b)), (a,b)
++
++def field(P):
++    p=P.shape[0]
++    x=P.sum(axis=1)
++    y=P.sum(axis=0)
++    z=np.bincount(np.add.outer(np.arange(p),np.arange(p)).ravel()%p,weights=P.ravel(),minlength=p)
++    H=entropy(P)
++    X,Y,Z=[entropy(v) for v in (x,y,z)]
++    ixy,ixz,iyz=X+Y-H,X+Z-H,Y+Z-H
++    D=ixy+ixz+iyz
++    assert min(ixy,ixz,iyz)>-1e-8
++    for u,v in [(x,y),(y,x)]:
++        r=abs(np.fft.fft(u))**2
++        t=abs(np.fft.fft(v))**2
++        w=abs(np.fft.fft(np.sqrt(v)))**2/p
++        lhs=2*np.dot(w,1-r)
++        corr=np.array([np.dot(u,np.roll(u,k)) for k in range(p)])
++        d=np.array([np.linalg.norm(np.sqrt(v)-np.roll(np.sqrt(v),k))**2 for k in range(p)])
++        close(lhs,np.dot(corr,d))
++        assert lhs<=8*D+1e-8
++        assert np.max(t*(1-r))<=16*D+1e-8
++        assert (log(p)-entropy(v))<=10*(1+log(p))*(2-2*np.sqrt(v).sum()/sqrt(p))+1e-8
++        if D<1e-4:
++            count=np.count_nonzero(r>.5)
++            if count not in (1,p):
++                return False
++            if count==1:
++                assert 2-2*np.sqrt(v).sum()/sqrt(p)<=12*D+1e-8
++                stats['small deficit, uniform case']+=1
++            else:
++                assert 2-2*sqrt(max(v))<=50*D+1e-8
++                stats['small deficit, point case']+=1
++        stats['finite Fourier and shift identities']+=1
++    return True
++
++for p in (2,3,5,7,11,13,17,29):
++    for case in range(65):
++        P=rng.exponential(1,(p,p))
++        P/=P.sum()
++        assert field(P)
++        P=np.ones((p,p))*(1-1e-7)/(p*p)+1e-7*P
++        assert field(P)
++        P=1e-8*P
++        P[random.randrange(p),random.randrange(p)]+=1-1e-8
++        assert field(P)
++for q in (4,6,8,9,10,12,15,16,24):
++    a=next(j for j in range(2,q) if q%j==0)
++    U=1.*(np.arange(q)%a==0)
++    U/=sum(U)
++    assert not field(np.outer(U,U))
++    stats['composite modulus subgroup negative controls']+=1
++
++def conditional(samples, key, given=lambda row:0):
++    cells=defaultdict(Counter)
++    for row,p in samples:
++        cells[given(row)][key(row)]+=p
++    return sum(-v*log(v/sum(c.values())) for c in cells.values() for v in c.values())
++
++# A symmetric leg graph on a square grid, grouping only neighbors having
++# alternatives at both ends after pruning. The rational residue reductions
++# have a known Gaussian imaginary unit modulo each chosen split prime.
++def chain(P,coords):
++    edges=set(permutations(P,2))
++    while True:
++        groups=defaultdict(list)
++        for x,y in edges:
++            groups[x,int(round(abs(x-y)**2))].append(y)
++        drop=set()
++        for (x,r),U in groups.items():
++            if len(U)<2:
++                for y in U:
++                    drop.add((x,y))
++                    drop.add((y,x))
++        if not drop:
++            break
++        edges-=drop
++    assert edges
++    def labs(x):
++        return tuple((int(x.real)+i*int(x.imag))%p for p,i in coords)+(x,)
++    samples=[]
++    for (x,r),U in groups.items():
++        w=1/(len(edges)*(len(U)-1))
++        for y,z in permutations(U,2):
++            c=(z-x)*(y-x).conjugate()
++            a=(F(int(c.real),r),F(int(c.imag),r))
++            X,Y,Z=map(labs,(x,y,z))
++            bad=[]
++            for j,(p,i) in enumerate(coords):
++                def red(t):
++                    return t.numerator*pow(t.denominator,-1,p)%p
++                if any(t.denominator%p==0 for t in a):
++                    bad.append(j)
++                else:
++                    t=(red(a[0])+i*red(a[1]))%p
++                    if t in (0,1):
++                        bad.append(j)
++                    else:
++                        assert (X[j]+t*(Y[j]-X[j]))%p==Z[j]
++                        stats['valid affine residue relations']+=1
++            J=(a,tuple((j,Z[j]) for j in bad))
++            samples.append(((X,Y,Z,J),w))
++    close(sum(p for _,p in samples),1)
++    H=conditional(samples,lambda r:r[0])
++    close(H,conditional(samples,lambda r:r[1]))
++    close(H,conditional(samples,lambda r:r[2]))
++    total=0
++    zsum=0
++    for j in range(len(coords)+1):
++        history=lambda r:(r[3],r[0][:j],r[1][:j])
++        pref=conditional(samples,lambda r:r[2][:j],history)
++        close(pref,0)
++        ef=0
++        for i in [0,1]:
++            cond=conditional(samples,lambda r:r[i][j],lambda r:r[i][:j])
++            extra=conditional(samples,lambda r:r[i][j],history)
++            assert cond>=extra-1e-8
++            ef+=cond-extra
++        mutual=sum(conditional(samples,lambda r:r[i][j],history) for i in [0,1])
++        mutual-=conditional(samples,lambda r:(r[0][j],r[1][j]),history)
++        assert mutual>=-1e-8
++        total+=ef+mutual
++        zsum+=conditional(samples,lambda r:r[2][j],history)
++        stats['chain conditional identities']+=1
++    assert zsum<=H+1e-8
++    close(total,2*H-conditional(samples,lambda r:r[:2],lambda r:r[3]))
++    assert total<=2*H-conditional(samples,lambda r:r[:2])+conditional(samples,lambda r:r[3])+1e-8
++    stats['exact marginal and auxiliary label tests']+=1
++
++for width in (3,4,5):
++    P=[complex(i,j) for i,j in product(range(width),repeat=2)]
++    p=[(5,2),(5,3),(13,5),(17,4),(29,12)]
++    assert all((1+j*j)%i==0 for i,j in p)
++    for i in range(3):
++        random.shuffle(p)
++        chain(P,p)
++# Affine collision, labels and rank losses modulo primes of a minor.
++def det(mat):
++    if not mat: return 1
++    return sum((-1)**i*a*det([row[:i]+row[i+1:] for row in mat[1:]]) for i,a in enumerate(mat[0]))
++def dot(a,b):
++    return sum(x*y for x,y in zip(a,b))
++for k in range(1,6):
++    for _ in range(70):
++        rows=[[random.randint(-5,5) for j in range(k)] for i in range(k)]
++        D=det(rows)
++        if not D: continue
++        kernel=[(-1)**j*det([r[:j]+r[j+1:] for r in rows[1:]]) for j in range(k)]
++        assert dot(rows[0],kernel)==D
++        assert all(not dot(r,kernel) for r in rows[1:])
++        assert D*D<=np.prod([sum(x*x for x in r) for r in rows],dtype=object)
++        for p in (2,3,5,7,11,13,17,19,23,29,31):
++            assert (D%p==0)==(dot(rows[0],kernel)%p==0)
++            if D%p==0 and any(x%p for x in kernel):
++                stats['rank loss at a prime of the minor']+=1
++            stats['minor and kernel tests']+=1
++        b,c=random.sample([i for i in range(-20,21) if i not in (0,1)],2)
++        x,xp=rows[0],rows[-1]
++        y=[F(b*t-c*s,b-c) for t,s in zip(x,xp)]
++        assert [b*t+(1-b)*v for t,v in zip(x,y)]==[c*s+(1-c)*v for s,v in zip(xp,y)]
++        stats['collision recovery tests']+=1
++for d in range(61):
++    for h in range(1,31):
++        for s in (1,2,4,8,20,40):
++            l=F(2,3)+F(1,3*s+1)
++            assert l*(h+d)>(1-l)*(2*h+d)
++            stats['strict coding gaps']+=1
++        if d==0:
++            l=F(2,3)
++            assert l*(h+d)==(1-l)*(2*h+d)
++            stats['boundary equality negative controls']+=1
++
++assert min(stats.values())>0
++for k in sorted(stats):
++    print(f"{k}: {stats[k]}")
++print("All finite entropy checks passed. No proof verification is implied.")
+diff --git a/fuerte/check_h4zaos.py b/fuerte/check_h4zaos.py
+new file mode 100644
+--- /dev/null
++++ b/fuerte/check_h4zaos.py
+@@ -0,0 +1,164 @@
++"""Finite audit examples for the h4zaos supplement. Run without -O.
++They are local checks only. Fractions below are exact. Entropies and square
++roots use floats with explicit comparison tolerances. No files are read.
++"""
++from collections import Counter
++from fractions import Fraction as F
++from itertools import product
++from math import log, prod, sqrt
++from random import Random
++
++assert __debug__
++counts = Counter()
++rng = Random(604270126)
++
++def moment_tests():
++    # A parity law agrees with the independent law on k coordinates.
++    # After centering and rescaling, test the full polynomial moment.
++    for k in (2, 4, 6, 8):
++        n = k + 2
++        all_signs = list(product((-1, 1), repeat=n))
++        parity = [v for v in all_signs if prod(v) == 1]
++        assert 2*len(parity) == len(all_signs)
++        for t in range(1, 11):
++            a = [rng.randrange(1, 10) for _ in range(n)]
++            def total(law, r):
++                return sum(sum(x*y for x, y in zip(v, a))**r for v in law)
++            for r in range(k+1):
++                assert total(all_signs, r) == 2*total(parity, r)
++                counts["moment identities through k"] += 1
++            assert total(all_signs, k+2) != 2*total(parity, k+2)
++            counts["higher moment negative controls"] += 1
++    # A single prime, nested rather than independent levels.
++    for p in (2, 3, 5):
++        for d in range(1, 5):
++            n = p**d
++            for _ in range(5):
++                weights = [[rng.randrange(10) for a in range(p**i)]
++                           for i in range(1, d+1)]
++                for w in range(n):
++                    levels = [v[w % len(v)] for v in weights]
++                    assert sum(levels)**2 <= d*sum(x*x for x in levels)
++                    counts["nested-level Cauchy inequalities"] += 1
++
++def range_tests():
++    for r, s in [(F(4,5), F(i,10000)) for i in range(1,100)] + [(F(5,2),F(7,10))]:
++        c = min((r-s)/(2*r), F(65,100)-s/r)
++        assert c >= F(36,100)
++        assert F(996,1000)*c - F(1,3) > F(5,1000)
++        counts["band exponent margins"] += 1
++    assert F(996,1000)*F(35,100) - F(1,3) > F(5,1000)
++    assert F(1,2)-F(20,1000) > F(35,100)
++    for u in (10000, 20000, 1000000):
++        for B in (F(1), F(5,4), F(149,100)):
++            for ratio in (F(1), F(1001,1000)):
++                for s in (1, 2, 10, 100, 1000):
++                    hi = F(u, 1000*s)
++                    lo = hi/ratio
++                    k = 2*((B*(u-1))//(2*hi))
++                    assert k*hi <= B*(u-1) < (k+2)*hi
++                    assert F(996,1000)*B*u <= k*lo <= B*u
++                    counts["even moment roundings"] += 1
++
++def hit_tests():
++    for p in (5,13,17,29):
++        for i in (1,2):
++            q = p**i
++            for _ in range(100):
++                # The missing outcome is a failed integrality test.
++                a, b = [Counter(rng.randrange(-1,q) for _ in range(24))
++                        for j in range(2)]
++                a.pop(-1,None)
++                b.pop(-1,None)
++                s, r = (F(sum(x*x for x in v.values()),24**2) for v in (a,b))
++                t = F(sum(x*b[j] for j,x in a.items()),24**2)
++                h = F(1,q)
++                assert t <= (s+r)/2
++                assert 2*max(0,t-h) <= max(0,s-h)+max(0,r-h)
++                for m, v in ((s,a),(r,b)):
++                    if m>h:
++                        assert m-h <= m-F(sum(v.values()),24*q)
++                counts["cross-hit positive-part comparisons"] += 1
++    # Abstract subprobabilities, not a purported ordinary-prime configuration.
++    # At p=5 take both laws (4,3,2,1,0)/10. At p=13 take both zero.
++    a = F(4**2+3**2+2**2+1,100)-F(1,5)
++    b = -F(1,13)
++    assert a==F(1,10) and a+b>0
++    assert 5**13 < 13**10  # a log(5)+b log(13) < 0
++    counts["signed-weight removal negative controls"] += 1
++
++def cost_tests():
++    # Geometric factors model p^{-v} in three disjoint parts of the code.
++    for j in range(40):
++        weights = [F(rng.randrange(1,10),10) for _ in range(3)]
++        Z = 4*prod(1/(1-x) for x in weights)
++        words = []
++        for powers in product(range(5), repeat=3):
++            mass = prod(x**i for x,i in zip(weights,powers))
++            words.extend([mass/Z]*4)
++        assert sum(words)<=1
++        rng.shuffle(words)
++        for n in (1,9,47,len(words)):
++            mixed = [(x+F(1,n))/2 for x in words[:n]]
++            assert sum(mixed)<=1
++            for old,new in zip(words,mixed):
++                assert new>=old/2 and new>=F(1,2*n) and new<=1
++                counts["mixed-code and cap inequalities"] += 1
++    # A single ideal and four unit choices already need the multiplicity.
++    assert sum([F(1)]*4)>1
++    counts["omitted unit factor negative controls"] += 1
++
++def type_tests():
++    def entropy(v):
++        return -sum(x*log(x) for x in v if x)
++    def uniform_d2(v):
++        return sum((sqrt(x)-1/sqrt(len(v)))**2 for x in v)
++    def g(p,t):
++        return t*(1+log(p/t)) if t>0 else 0
++    for p in (2,3,5,7,13,29):
++        for _ in range(100):
++            k = rng.randrange(2, 15)
++            laws = []
++            for j in range(k):
++                w = [rng.randrange(1,10) for i in range(p)]
++                w[rng.randrange(p)] += rng.randrange(1000)
++                tot = sum(w)
++                laws.append([x/tot for x in w])
++            pi = [sum(col)/k for col in zip(*laws)]
++            f = sum(x for x in pi if p*x>=2)
++            assert uniform_d2(pi)+1e-12 >= (1-1/sqrt(2))**2*f
++            assert uniform_d2(pi) <= sum(map(uniform_d2,laws))/k+1e-12
++            t = sum(1-max(w) for w in laws)/k
++            assert t <= sum(2*(1-sqrt(max(w))) for w in laws)/k+1e-12
++            assert sum(map(entropy,laws))/k <= g(p,t)+1e-12
++            counts["prefix mixtures and entropy bounds"] += 1
++            if f>0: counts["mixtures of positive biased mass"] += 1
++    # Verify both cut branches on graphs of known minimum degree and
++    # prescribed cuts. Complete multipartite graphs with parts of size 2.
++    for n in (6,8,10,12):
++        b = F(1,2)
++        degree = n-2
++        for mask in range(1,1<<n):
++            minority = {i for i in range(n) if (mask>>i)&1}
++            a = len(minority)
++            if a>n//2: continue
++            cut = sum(i//2!=j//2 for i in minority
++                      for j in range(n) if j not in minority)
++            if 2*a<=b*n:
++                assert cut>=a*(b*n-a)
++                counts["small minority cuts"] += 1
++            else:
++                assert cut>=b*a*(n-a)
++                counts["large minority cuts"] += 1
++            assert cut>=a*b*n/2
++            assert F(a,n)<=2*F(cut,n*degree)/b
++    # Without the mixing condition a dense two-clique graph can have
++    # different types throughout the two components at zero edge cost.
++    assert 5>=F(12,3) and not any(i//6==j//6 for i in range(6) for j in range(6,12))
++    counts["cut omission negative controls"] += 1
++
++if __name__=="__main__":
++    for f in (moment_tests,range_tests,hit_tests,cost_tests,type_tests):
++        f()
++    for key in sorted(counts): print(f"{key}: {counts[key]}")
++    print("Finite supplement checks passed. No proof verification is implied.")
+diff --git a/fuerte/check_quarters.py b/fuerte/check_quarters.py
+new file mode 100644
+--- /dev/null
++++ b/fuerte/check_quarters.py
+@@ -0,0 +1,113 @@
++"""Checks for the rational three-quarters paper. Run without -O.
++Use Z3 and cvc5 for real polynomial implications. The integer tests
++check finite rational configurations. None of these checks verify the theorem.
++"""
++from pathlib import Path
++from fractions import Fraction as F
++from collections import Counter
++from itertools import product
++from random import Random
++import sys
++sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
++import verify_algebra as smt
++from verify_algebra import query, variables, both, either
++from check_sparse import mul, sub, div, add, den, val, norm, bar, one, zero
++
++assert __debug__
++stats=Counter()
++rng=Random(60110004)
++def obligations():
++    b,p=v=variables("b p")
++    yield query("budget","Cost of the lifted residue measure",v,
++        [b>=1,p>=0,2*(b+8*p)<3],3*(b+3*p-1)<b)
++    yield query("budget0","The margin vanishes at the endpoint",v,
++        [b>=1,p>=0,2*(b+8*p)<=3],3*(b+3*p-1)<b,negative=True)
++    b,z,k,l,u=v=variables("b z k l u")
++    yield query("moment","Rounded admissible moment",v,
++        [b>=1,z>0,k>=2,u>=10000,z<=l,1000*l<=1001*z,
++         1000*l<=u,k*l<=b*(u-1),(k+2)*l>b*(u-1)],
++        1000*k*z>=996*b*u)
++    r,s=v=variables("r s")
++    yield query("gap","Both centered-moment exponents have a margin",v,
++        [either(both(10*r==8,s>0,100*s<1),both(2*r==5,10*s==7))],
++        both(50*(r-s)>=36*r,65*r-100*s>=36*r))
++    b,t,x=v=variables("b t x")
++    yield query("walk","The small-height branch absorbs the last walk",v,
++        [b>=1,2*b<3,x>0,x<1,t>0,5*t<x],(b+t)*(1+t)<b+x)
++    yield query("walk0","An extra factor B would invalidate concatenation",v,
++        [b>=1,2*b<3,x>0,x<1,t>0,5*t<x],(b+t)*(b+t)<b+x,negative=True)
++    h,a,w,z=v=variables("h a w z")
++    yield query("ent","First counting bound puts joint entropy below log n",v,
++        [h>0,a>=0,w>=0,2*w<=5,z>=0,3*z>2,h+a<=(1-z)*w],
++        h+a<1)
++    yield query("lift","Lifting excludes a block of positive cost",v,
++        [h>0,a>=0,w>=0,3*z>2,h+a<=(1-z)*w],
++        z*w>2*h+a)
++    yield query("lift0","The strict exponent two thirds is needed",v,
++        [h>0,a>=0,w>=0,3*z==2,h+a<=(1-z)*w],
++        z*w>2*h+a,negative=True)
++    h,z=v=variables("h z")
++    yield query("euler","Both extreme ranges cost less than the target",v,
++        [1000*h>=306,3*z>2],both(100*h>88*(1-z),10*h>17-25*z))
++    b,r,q,t=v=variables("b r q t")
++    yield query("cap","Preliminary list fits uniform cap",v,
++        [b>=1,r>0,q>0,t>0,10*r<q,3*q*b<t],
++        both((1+2*r)*(1-q)<1,2*q*b<t))
++    w,t,r=v=variables("w t r")
++    yield query("radius","The child fits the same log-radius budget",v,
++        [w>=t-r-1,t-r-1>0,r>0,100*r<=t-r-1],100*r<=w)
++    a,b,p,q,g=v=variables("a b p q g")
++    yield query("pivot","If x is in the large class, the input deficit pays",v,
++        [a>b,p>=0,q>=0,a<=g+p,b>=g-q],a-b<=p+q)
++    yield query("pivot0","Ignoring a deficit can miss the whole gain",v,
++        [a>b,p>=0,q>=0,a<=g+p,b>=g-q],a-b<=p,negative=True)
++
++def rationals(pr):
++    p=norm(pr)
++    ds=(one,pr,bar(pr),mul(pr,pr),mul(pr,bar(pr)),mul(bar(pr),bar(pr)))
++    P=sorted({div((i,j),m) for m in ds for i,j in product(range(-2,3),repeat=2)})
++    rotations=sorted({mul(v,div(m,bar(m))) for m in ds for v in (one,(-1,0),(0,1),(0,-1))}-{one})
++    for _ in range(5000):
++        x,y=rng.sample(P,2)
++        a=rng.choice(rotations)
++        z=add(x,mul(a,sub(y,x)))
++        for pi in [pr,bar(pr)]:
++            j=rng.randrange(-3,4)
++            seed=add(z,mul((rng.randrange(-5,6),rng.randrange(-5,6)),
++                           (p**max(0,j),0)))
++            assert val(sub(z,seed),pi)>=j
++            B=val(sub(y,x),pi)
++            A=val(sub(z,x),pi)
++            diff=val(a,pi)
++            assert A-B==diff
++            t=max(0,j-val(sub(y,seed),pi))
++            assert max(diff,0)<=max(0,A-j)+t*(diff>0)
++            if diff>0 and max(0,A-j)<diff: stats["escape term needed"]+=1
++            if j<0: stats["negative level inequalities"]+=1
++            if B<0 and A>B and den(z)%p:
++                assert den(y)%p==0
++                assert den(x)%p==0 or val(sub(y,x),bar(pi))>=1
++                stats["denominator cap implications"]+=1
++            if diff>0:
++                jp=min(val(sub(z,seed),bar(pi)),j)
++                assert val(sub(x,seed),bar(pi))<jp or val(sub(y,x),bar(pi))>=jp+1
++                stats["conditional target implications"]+=1
++            m=den(y)
++            w=mul((m,0),y)
++            i=rng.randrange(1,6)
++            c=rng.choice(P)
++            mc=mul((m,0),c)
++            test=val(sub(y,c),pi)>=i
++            test2=val(mc,pi)>=0 and val(sub(w,mc),pi)>=i+val((m,0),pi)
++            assert test==test2
++            if val((m,0),pi)>0 and test!= (val(sub(w,mc),pi)>=i):
++                stats["unshifted modulus negative controls"]+=1
++            stats["shifted rational level tests"]+=1
++
++if __name__=="__main__":
++    for pi in [(2,1),(3,2),(4,1),(5,2)]: rationals(pi)
++    assert min(stats.values())>0
++    for name in sorted(stats): print(name,stats[name])
++    smt.cases=obligations
++    smt.main()
++    print("All local checks passed. No proof verification is implied.")
+diff --git a/fuerte/check_sparse.py b/fuerte/check_sparse.py
+new file mode 100644
+--- /dev/null
++++ b/fuerte/check_sparse.py
+@@ -0,0 +1,194 @@
++"""Exact local checks of PINNED-SPARSE-604-EN.tex.
++Python 3.10+ without -O. These checks cover arithmetic and combinatorial
++steps only, not the limiting estimates or the full theorem.
++"""
++from collections import Counter, defaultdict
++from fractions import Fraction as F
++from functools import lru_cache
++from itertools import product, permutations
++from math import lcm, log
++from random import Random
++
++assert __debug__
++stats=Counter()
++rng=Random(604202699)
++zero=(0,0)
++one=(1,0)
++def sub(a,b):
++    return a[0]-b[0],a[1]-b[1]
++def add(a,b):
++    return a[0]+b[0],a[1]+b[1]
++def mul(a,b):
++    return a[0]*b[0]-a[1]*b[1],a[1]*b[0]+a[0]*b[1]
++def bar(a):
++    return a[0],-a[1]
++def norm(a):
++    return a[0]**2+a[1]**2
++def div(a,b):
++    return tuple(F(t,norm(b)) for t in mul(a,bar(b)))
++@lru_cache(None)
++def den(a):
++    return lcm(F(a[0]).denominator,F(a[1]).denominator)
++@lru_cache(None)
++def val(a,pr):
++    if a==zero: return 1000000
++    m=den(a)
++    A=tuple(int(x*m) for x in a)
++    v=0
++    while m%norm(pr)==0:
++        m//=norm(pr)
++        v-=1
++    while True:
++        t=mul(A,bar(pr))
++        q=norm(pr)
++        if t[0]%q or t[1]%q: return v
++        v+=1
++        A=(t[0]//q,t[1]//q)
++@lru_cache(None)
++def status(a,pr):
++    w=val(a,pr),val(a,bar(pr))
++    assert (den(a)%norm(pr)!=0)==(min(w)>=0)
++    return w
++def orders(x,y,pr):
++    # Equivalence tests before the graph is formed.
++    assert x!=y
++    a,b=status(x,pr),status(y,pr)
++    d=status(sub(y,x),pr)
++    if min(a)<0 and min(b)<0: return d,False
++    if min(a)>=0 and min(b)>=0: return d,max(d)<2
++    if min(a)>=0:
++        a,b=b,a
++    if any(v>=0 and w>=1 for v,w in zip(a,d)): return d,False
++    assert d==tuple(min(v,0) for v in a)
++    assert sum(d)<0
++    stats["valid one-denominator legs"]+=1
++    return d,True
++
++def verify_rotations(pr):
++    p=norm(pr)
++    # Negative orders, first hits, zero orders, squares, conjugate flips.
++    powers=[one,pr,bar(pr),mul(pr,pr),mul(pr,bar(pr)),mul(bar(pr),bar(pr))]
++    points=set()
++    for b in powers:
++        for i,j in product(range(-2,3),repeat=2):
++            points.add(div((i,j),b))
++    ratios={mul(e,div(a,bar(a))) for a in powers for e in (one,(-1,0),(0,1),(0,-1))}
++    ratios.remove(one)
++    points,ratios=sorted(points),sorted(ratios)
++    for _ in range(26000):
++        x,y=rng.sample(points,2)
++        a=rng.choice(ratios)
++        z=add(x,mul(a,sub(y,x)))
++        assert x!=z and y!=z and norm(sub(z,x))==norm(sub(y,x))
++        assert div(sub(z,mul(a,y)),sub(one,a))==x
++        t,good=orders(x,y,pr)
++        s,good2=orders(x,z,pr)
++        assert sum(t)==sum(s)
++        assert status(a,pr)==tuple(v-w for v,w in zip(s,t))
++        if not (good and good2):
++            if sum(s)<=0 and den(z)%p and t!=s:
++                stats["omitted denominator test negative controls"]+=1
++            continue
++        if sum(s)<0:
++            if den(x)%p==0:
++                assert s==t
++                stats["negative length order at nonintegral pin"]+=1
++            else:
++                assert den(z)%p==den(y)%p==0
++                assert p**(sum(abs(v) for v in s))<=den(z)**2
++                assert p**(sum(abs(v) for v in t))<=den(y)**2
++                stats["negative order determined by output denominator"]+=1
++        if sum(s)==0:
++            assert s==t==zero
++            stats["zero length order"]+=1
++        if sum(s)>0:
++            assert all(den(v)%p for v in [x,y,z])
++            assert max(s+t)<=1
++            assert sum(max(v-w,0) for v,w in zip(s,t))<=sum(s)
++            stats["positive length order"]+=1
++        if t!=s:
++            assert sum(s)>0 or den(z)%p==0
++            stats["numerators requiring a hit or output denominator"]+=1
++        stats["rational affine relations"]+=1
++
++def checks(P,pr):
++    p=norm(pr)
++    # Use primes coprime to every denominator in this test of restrictions.
++    assert all(den(x)%p for x in P)
++    R=defaultdict(list)
++    i=(-pr[0]*pow(pr[1],-1,p))%p
++    assert (i*i+1)%p==0
++    def mod(a):
++        return a.numerator*pow(a.denominator,-1,p)%p
++    for a in P:
++        k=(mod(F(a[0]))+i*mod(F(a[1])))%p
++        R[k].append(a)
++        new=div(sub(a,(k,0)),pr)
++        assert den(a)%den(new)==0
++        stats["class changes preserving denominators"]+=1
++    n=len(P)
++    for delta in [F(1,2),F(1,5),F(1,10),F(1,50)]:
++        rr=[len(x) for x in R.values() if len(x)>=delta*n/p]
++        assert sum(k*(k-1) for k in rr)>=F(n*n,p)*(1-delta)-n
++        stats["lower class mass with discarded classes"]+=1
++    for x in P:
++        groups=defaultdict(list)
++        for y in P:
++            if x!=y:
++                groups[norm(sub(x,y))].append(y)
++        for length,Y in groups.items():
++            for y in Y:
++                f=length*den(x)**2*den(y)**2
++                assert f.denominator==1
++                for pi in [pr,bar(pr)]:
++                    k=max(val(sub(z,x),pi) for z in Y)
++                    assert k<=val((f,0),pi)
++                    stats["pinned shell reference divisibility"]+=1
++
++def projection():
++    # Integral images under (x,y) -> x+gamma y. All integral preimages
++    # differ by the Gaussian span of (-gamma,1), even for nonproper domains.
++    for a,b in product(range(-3,4),repeat=2):
++        c=(a,b)
++        if c==zero: continue
++        vals=list(product(range(-3,4),repeat=2))
++        lookup={}
++        for x,y in product(vals,repeat=2):
++            z=add(x,mul(c,y))
++            if z in lookup:
++                v,w=lookup[z]
++                assert sub(v,x)==mul(c,sub(y,w))
++                stats["quotient identities on repeated images"]+=1
++            else: lookup[z]=x,y
++        # Round continuous coefficients in the kernel.
++        for _ in range(50):
++            s=(F(rng.randint(-1000,1000),17),F(rng.randint(-1000,1000),17))
++            t=tuple(round(i) for i in s)
++            frac=sub(s,t)
++            assert norm(frac)<=F(1,2)
++            v,w=rng.choice(vals),rng.choice(vals)
++            X=add(v,mul(c,frac))
++            Y=sub(w,frac)
++            assert add(X,mul(c,Y))==add(v,mul(c,w))
++            assert max(map(abs,X))<=3+abs(a)+abs(b)
++            stats["kernel rounding"]+=1
++
++if __name__=="__main__":
++    for pi in [(2,1),(3,2),(4,1),(5,2)]:
++        verify_rotations(pi)
++        P=list({(F(i,m),F(j,m)) for i,j in product(range(-2,3),repeat=2) for m in (1,2,3)})
++        checks(P,pi)
++    projection()
++    assert .70*log(2)<.490<.495-3/10000
++    assert .303<.306<.31 and .31*3<.94<.96*.99
++    assert 500*(1-(1-F(1,2000)))==F(1,4)
++    for i in range(1001):
++        B=1+F(i,3003)
++        t=(2/3+min(2-float(B),.5/log(2)))*.5
++        assert 2/3<t<2-B and t*log(2)<.5
++        assert 3*(1-t)<1
++        stats["outer log-height margins"]+=1
++    assert min(stats.values())>0
++    for k in sorted(stats):
++        print(f"{k}: {stats[k]}")
++    print("All finite sparse-disk checks passed. No proof verification is implied.")
+diff --git a/requirements.txt b/requirements.txt
+new file mode 100644
+--- /dev/null
++++ b/requirements.txt
+@@ -0,0 +1,3 @@
++numpy==2.4.6
++z3-solver==5.5.0.0
++cvc5==1.5.0
+diff --git a/smt2/budget0_hyp_sat.smt2 b/smt2/budget0_hyp_sat.smt2
+new file mode 100644
+--- /dev/null
++++ b/smt2/budget0_hyp_sat.smt2
+@@ -0,0 +1,8 @@
++; budget0 | The margin vanishes at the endpoint
++(set-logic QF_NRA)
++(declare-fun b () Real)
++(declare-fun p () Real)
++(assert (>= b 1))
++(assert (>= p 0))
++(assert (<= (* 2 (+ b (* 8 p))) 3))
++(check-sat)
+diff --git a/smt2/budget0_neg_sat.smt2 b/smt2/budget0_neg_sat.smt2
+new file mode 100644
+--- /dev/null
++++ b/smt2/budget0_neg_sat.smt2
+@@ -0,0 +1,9 @@
++; budget0 | The margin vanishes at the endpoint
++(set-logic QF_NRA)
++(declare-fun b () Real)
++(declare-fun p () Real)
++(assert (>= b 1))
++(assert (>= p 0))
++(assert (<= (* 2 (+ b (* 8 p))) 3))
++(assert (not (< (* 3 (- (+ b (* 3 p)) 1)) b)))
++(check-sat)
+diff --git a/smt2/budget_hyp_sat.smt2 b/smt2/budget_hyp_sat.smt2
+new file mode 100644
+--- /dev/null
++++ b/smt2/budget_hyp_sat.smt2
+@@ -0,0 +1,8 @@
++; budget | Cost of the lifted residue measure
++(set-logic QF_NRA)
++(declare-fun b () Real)
++(declare-fun p () Real)
++(assert (>= b 1))
++(assert (>= p 0))
++(assert (< (* 2 (+ b (* 8 p))) 3))
++(check-sat)
+diff --git a/smt2/budget_neg_unsat.smt2 b/smt2/budget_neg_unsat.smt2
+new file mode 100644
+--- /dev/null
++++ b/smt2/budget_neg_unsat.smt2
+@@ -0,0 +1,9 @@
++; budget | Cost of the lifted residue measure
++(set-logic QF_NRA)
++(declare-fun b () Real)
++(declare-fun p () Real)
++(assert (>= b 1))
++(assert (>= p 0))
++(assert (< (* 2 (+ b (* 8 p))) 3))
++(assert (not (< (* 3 (- (+ b (* 3 p)) 1)) b)))
++(check-sat)
+diff --git a/smt2/cap_hyp_sat.smt2 b/smt2/cap_hyp_sat.smt2
+new file mode 100644
+--- /dev/null
++++ b/smt2/cap_hyp_sat.smt2
+@@ -0,0 +1,13 @@
++; cap | Preliminary list fits uniform cap
++(set-logic QF_NRA)
++(declare-fun b () Real)
++(declare-fun r () Real)
++(declare-fun q () Real)
++(declare-fun t () Real)
++(assert (>= b 1))
++(assert (> r 0))
++(assert (> q 0))
++(assert (> t 0))
++(assert (< (* 10 r) q))
++(assert (< (* (* 3 q) b) t))
++(check-sat)
+diff --git a/smt2/cap_neg_unsat.smt2 b/smt2/cap_neg_unsat.smt2
+new file mode 100644
+--- /dev/null
++++ b/smt2/cap_neg_unsat.smt2
+@@ -0,0 +1,14 @@
++; cap | Preliminary list fits uniform cap
++(set-logic QF_NRA)
++(declare-fun b () Real)
++(declare-fun r () Real)
++(declare-fun q () Real)
++(declare-fun t () Real)
++(assert (>= b 1))
++(assert (> r 0))
++(assert (> q 0))
++(assert (> t 0))
++(assert (< (* 10 r) q))
++(assert (< (* (* 3 q) b) t))
++(assert (not (and (< (* (+ 1 (* 2 r)) (- 1 q)) 1) (< (* (* 2 q) b) t))))
++(check-sat)
+diff --git a/smt2/ent_hyp_sat.smt2 b/smt2/ent_hyp_sat.smt2
+new file mode 100644
+--- /dev/null
++++ b/smt2/ent_hyp_sat.smt2
+@@ -0,0 +1,14 @@
++; ent | First counting bound puts joint entropy below log n
++(set-logic QF_NRA)
++(declare-fun h () Real)
++(declare-fun a () Real)
++(declare-fun w () Real)
++(declare-fun z () Real)
++(assert (> h 0))
++(assert (>= a 0))
++(assert (>= w 0))
++(assert (<= (* 2 w) 5))
++(assert (>= z 0))
++(assert (> (* 3 z) 2))
++(assert (<= (+ h a) (* (- 1 z) w)))
++(check-sat)
+diff --git a/smt2/ent_neg_unsat.smt2 b/smt2/ent_neg_unsat.smt2
+new file mode 100644
+--- /dev/null
++++ b/smt2/ent_neg_unsat.smt2
+@@ -0,0 +1,15 @@
++; ent | First counting bound puts joint entropy below log n
++(set-logic QF_NRA)
++(declare-fun h () Real)
++(declare-fun a () Real)
++(declare-fun w () Real)
++(declare-fun z () Real)
++(assert (> h 0))
++(assert (>= a 0))
++(assert (>= w 0))
++(assert (<= (* 2 w) 5))
++(assert (>= z 0))
++(assert (> (* 3 z) 2))
++(assert (<= (+ h a) (* (- 1 z) w)))
++(assert (not (< (+ h a) 1)))
++(check-sat)
+diff --git a/smt2/euler_hyp_sat.smt2 b/smt2/euler_hyp_sat.smt2
+new file mode 100644
+--- /dev/null
++++ b/smt2/euler_hyp_sat.smt2
+@@ -0,0 +1,7 @@
++; euler | Both extreme ranges cost less than the target
++(set-logic QF_NRA)
++(declare-fun h () Real)
++(declare-fun z () Real)
++(assert (>= (* 1000 h) 306))
++(assert (> (* 3 z) 2))
++(check-sat)
+diff --git a/smt2/euler_neg_unsat.smt2 b/smt2/euler_neg_unsat.smt2
+new file mode 100644
+--- /dev/null
++++ b/smt2/euler_neg_unsat.smt2
+@@ -0,0 +1,8 @@
++; euler | Both extreme ranges cost less than the target
++(set-logic QF_NRA)
++(declare-fun h () Real)
++(declare-fun z () Real)
++(assert (>= (* 1000 h) 306))
++(assert (> (* 3 z) 2))
++(assert (not (and (> (* 100 h) (* 88 (- 1 z))) (> (* 10 h) (- 17 (* 25 z))))))
++(check-sat)
+diff --git a/smt2/gap_hyp_sat.smt2 b/smt2/gap_hyp_sat.smt2
+new file mode 100644
+--- /dev/null
++++ b/smt2/gap_hyp_sat.smt2
+@@ -0,0 +1,6 @@
++; gap | Both centered-moment exponents have a margin
++(set-logic QF_NRA)
++(declare-fun r () Real)
++(declare-fun s () Real)
++(assert (or (and (= (* 10 r) 8) (> s 0) (< (* 100 s) 1)) (and (= (* 2 r) 5) (= (* 10 s) 7))))
++(check-sat)
+diff --git a/smt2/gap_neg_unsat.smt2 b/smt2/gap_neg_unsat.smt2
+new file mode 100644
+--- /dev/null
++++ b/smt2/gap_neg_unsat.smt2
+@@ -0,0 +1,7 @@
++; gap | Both centered-moment exponents have a margin
++(set-logic QF_NRA)
++(declare-fun r () Real)
++(declare-fun s () Real)
++(assert (or (and (= (* 10 r) 8) (> s 0) (< (* 100 s) 1)) (and (= (* 2 r) 5) (= (* 10 s) 7))))
++(assert (not (and (>= (* 50 (- r s)) (* 36 r)) (>= (- (* 65 r) (* 100 s)) (* 36 r)))))
++(check-sat)
+diff --git a/smt2/lift0_hyp_sat.smt2 b/smt2/lift0_hyp_sat.smt2
+new file mode 100644
+--- /dev/null
++++ b/smt2/lift0_hyp_sat.smt2
+@@ -0,0 +1,12 @@
++; lift0 | The strict exponent two thirds is needed
++(set-logic QF_NRA)
++(declare-fun h () Real)
++(declare-fun a () Real)
++(declare-fun w () Real)
++(declare-fun z () Real)
++(assert (> h 0))
++(assert (>= a 0))
++(assert (>= w 0))
++(assert (= (* 3 z) 2))
++(assert (<= (+ h a) (* (- 1 z) w)))
++(check-sat)
+diff --git a/smt2/lift0_neg_sat.smt2 b/smt2/lift0_neg_sat.smt2
+new file mode 100644
+--- /dev/null
++++ b/smt2/lift0_neg_sat.smt2
+@@ -0,0 +1,13 @@
++; lift0 | The strict exponent two thirds is needed
++(set-logic QF_NRA)
++(declare-fun h () Real)
++(declare-fun a () Real)
++(declare-fun w () Real)
++(declare-fun z () Real)
++(assert (> h 0))
++(assert (>= a 0))
++(assert (>= w 0))
++(assert (= (* 3 z) 2))
++(assert (<= (+ h a) (* (- 1 z) w)))
++(assert (not (> (* z w) (+ (* 2 h) a))))
++(check-sat)
+diff --git a/smt2/lift_hyp_sat.smt2 b/smt2/lift_hyp_sat.smt2
+new file mode 100644
+--- /dev/null
++++ b/smt2/lift_hyp_sat.smt2
+@@ -0,0 +1,12 @@
++; lift | Lifting excludes a block of positive cost
++(set-logic QF_NRA)
++(declare-fun h () Real)
++(declare-fun a () Real)
++(declare-fun w () Real)
++(declare-fun z () Real)
++(assert (> h 0))
++(assert (>= a 0))
++(assert (>= w 0))
++(assert (> (* 3 z) 2))
++(assert (<= (+ h a) (* (- 1 z) w)))
++(check-sat)
+diff --git a/smt2/lift_neg_unsat.smt2 b/smt2/lift_neg_unsat.smt2
+new file mode 100644
+--- /dev/null
++++ b/smt2/lift_neg_unsat.smt2
+@@ -0,0 +1,13 @@
++; lift | Lifting excludes a block of positive cost
++(set-logic QF_NRA)
++(declare-fun h () Real)
++(declare-fun a () Real)
++(declare-fun w () Real)
++(declare-fun z () Real)
++(assert (> h 0))
++(assert (>= a 0))
++(assert (>= w 0))
++(assert (> (* 3 z) 2))
++(assert (<= (+ h a) (* (- 1 z) w)))
++(assert (not (> (* z w) (+ (* 2 h) a))))
++(check-sat)
+diff --git a/smt2/moment_hyp_sat.smt2 b/smt2/moment_hyp_sat.smt2
+new file mode 100644
+--- /dev/null
++++ b/smt2/moment_hyp_sat.smt2
+@@ -0,0 +1,17 @@
++; moment | Rounded admissible moment
++(set-logic QF_NRA)
++(declare-fun b () Real)
++(declare-fun z () Real)
++(declare-fun k () Real)
++(declare-fun l () Real)
++(declare-fun u () Real)
++(assert (>= b 1))
++(assert (> z 0))
++(assert (>= k 2))
++(assert (>= u 10000))
++(assert (<= z l))
++(assert (<= (* 1000 l) (* 1001 z)))
++(assert (<= (* 1000 l) u))
++(assert (<= (* k l) (* b (- u 1))))
++(assert (> (* (+ k 2) l) (* b (- u 1))))
++(check-sat)
+diff --git a/smt2/moment_neg_unsat.smt2 b/smt2/moment_neg_unsat.smt2
+new file mode 100644
+--- /dev/null
++++ b/smt2/moment_neg_unsat.smt2
+@@ -0,0 +1,18 @@
++; moment | Rounded admissible moment
++(set-logic QF_NRA)
++(declare-fun b () Real)
++(declare-fun z () Real)
++(declare-fun k () Real)
++(declare-fun l () Real)
++(declare-fun u () Real)
++(assert (>= b 1))
++(assert (> z 0))
++(assert (>= k 2))
++(assert (>= u 10000))
++(assert (<= z l))
++(assert (<= (* 1000 l) (* 1001 z)))
++(assert (<= (* 1000 l) u))
++(assert (<= (* k l) (* b (- u 1))))
++(assert (> (* (+ k 2) l) (* b (- u 1))))
++(assert (not (>= (* (* 1000 k) z) (* (* 996 b) u))))
++(check-sat)
+diff --git a/smt2/pivot0_hyp_sat.smt2 b/smt2/pivot0_hyp_sat.smt2
+new file mode 100644
+--- /dev/null
++++ b/smt2/pivot0_hyp_sat.smt2
+@@ -0,0 +1,13 @@
++; pivot0 | Ignoring a deficit can miss the whole gain
++(set-logic QF_NRA)
++(declare-fun a () Real)
++(declare-fun b () Real)
++(declare-fun p () Real)
++(declare-fun q () Real)
++(declare-fun g () Real)
++(assert (> a b))
++(assert (>= p 0))
++(assert (>= q 0))
++(assert (<= a (+ g p)))
++(assert (>= b (- g q)))
++(check-sat)
+diff --git a/smt2/pivot0_neg_sat.smt2 b/smt2/pivot0_neg_sat.smt2
+new file mode 100644
+--- /dev/null
++++ b/smt2/pivot0_neg_sat.smt2
+@@ -0,0 +1,14 @@
++; pivot0 | Ignoring a deficit can miss the whole gain
++(set-logic QF_NRA)
++(declare-fun a () Real)
++(declare-fun b () Real)
++(declare-fun p () Real)
++(declare-fun q () Real)
++(declare-fun g () Real)
++(assert (> a b))
++(assert (>= p 0))
++(assert (>= q 0))
++(assert (<= a (+ g p)))
++(assert (>= b (- g q)))
++(assert (not (<= (- a b) p)))
++(check-sat)
+diff --git a/smt2/pivot_hyp_sat.smt2 b/smt2/pivot_hyp_sat.smt2
+new file mode 100644
+--- /dev/null
++++ b/smt2/pivot_hyp_sat.smt2
+@@ -0,0 +1,13 @@
++; pivot | If x is in the large class, the input deficit pays
++(set-logic QF_NRA)
++(declare-fun a () Real)
++(declare-fun b () Real)
++(declare-fun p () Real)
++(declare-fun q () Real)
++(declare-fun g () Real)
++(assert (> a b))
++(assert (>= p 0))
++(assert (>= q 0))
++(assert (<= a (+ g p)))
++(assert (>= b (- g q)))
++(check-sat)
+diff --git a/smt2/pivot_neg_unsat.smt2 b/smt2/pivot_neg_unsat.smt2
+new file mode 100644
+--- /dev/null
++++ b/smt2/pivot_neg_unsat.smt2
+@@ -0,0 +1,14 @@
++; pivot | If x is in the large class, the input deficit pays
++(set-logic QF_NRA)
++(declare-fun a () Real)
++(declare-fun b () Real)
++(declare-fun p () Real)
++(declare-fun q () Real)
++(declare-fun g () Real)
++(assert (> a b))
++(assert (>= p 0))
++(assert (>= q 0))
++(assert (<= a (+ g p)))
++(assert (>= b (- g q)))
++(assert (not (<= (- a b) (+ p q))))
++(check-sat)
+diff --git a/smt2/radius_hyp_sat.smt2 b/smt2/radius_hyp_sat.smt2
+new file mode 100644
+--- /dev/null
++++ b/smt2/radius_hyp_sat.smt2
+@@ -0,0 +1,10 @@
++; radius | The child fits the same log-radius budget
++(set-logic QF_NRA)
++(declare-fun w () Real)
++(declare-fun t () Real)
++(declare-fun r () Real)
++(assert (>= w (- (- t r) 1)))
++(assert (> (- (- t r) 1) 0))
++(assert (> r 0))
++(assert (<= (* 100 r) (- (- t r) 1)))
++(check-sat)
+diff --git a/smt2/radius_neg_unsat.smt2 b/smt2/radius_neg_unsat.smt2
+new file mode 100644
+--- /dev/null
++++ b/smt2/radius_neg_unsat.smt2
+@@ -0,0 +1,11 @@
++; radius | The child fits the same log-radius budget
++(set-logic QF_NRA)
++(declare-fun w () Real)
++(declare-fun t () Real)
++(declare-fun r () Real)
++(assert (>= w (- (- t r) 1)))
++(assert (> (- (- t r) 1) 0))
++(assert (> r 0))
++(assert (<= (* 100 r) (- (- t r) 1)))
++(assert (not (<= (* 100 r) w)))
++(check-sat)
+diff --git a/smt2/walk0_hyp_sat.smt2 b/smt2/walk0_hyp_sat.smt2
+new file mode 100644
+--- /dev/null
++++ b/smt2/walk0_hyp_sat.smt2
+@@ -0,0 +1,12 @@
++; walk0 | An extra factor B would invalidate concatenation
++(set-logic QF_NRA)
++(declare-fun b () Real)
++(declare-fun t () Real)
++(declare-fun x () Real)
++(assert (>= b 1))
++(assert (< (* 2 b) 3))
++(assert (> x 0))
++(assert (< x 1))
++(assert (> t 0))
++(assert (< (* 5 t) x))
++(check-sat)
+diff --git a/smt2/walk0_neg_sat.smt2 b/smt2/walk0_neg_sat.smt2
+new file mode 100644
+--- /dev/null
++++ b/smt2/walk0_neg_sat.smt2
+@@ -0,0 +1,13 @@
++; walk0 | An extra factor B would invalidate concatenation
++(set-logic QF_NRA)
++(declare-fun b () Real)
++(declare-fun t () Real)
++(declare-fun x () Real)
++(assert (>= b 1))
++(assert (< (* 2 b) 3))
++(assert (> x 0))
++(assert (< x 1))
++(assert (> t 0))
++(assert (< (* 5 t) x))
++(assert (not (< (* (+ b t) (+ b t)) (+ b x))))
++(check-sat)
+diff --git a/smt2/walk_hyp_sat.smt2 b/smt2/walk_hyp_sat.smt2
+new file mode 100644
+--- /dev/null
++++ b/smt2/walk_hyp_sat.smt2
+@@ -0,0 +1,12 @@
++; walk | The small-height branch absorbs the last walk
++(set-logic QF_NRA)
++(declare-fun b () Real)
++(declare-fun t () Real)
++(declare-fun x () Real)
++(assert (>= b 1))
++(assert (< (* 2 b) 3))
++(assert (> x 0))
++(assert (< x 1))
++(assert (> t 0))
++(assert (< (* 5 t) x))
++(check-sat)
+diff --git a/smt2/walk_neg_unsat.smt2 b/smt2/walk_neg_unsat.smt2
+new file mode 100644
+--- /dev/null
++++ b/smt2/walk_neg_unsat.smt2
+@@ -0,0 +1,13 @@
++; walk | The small-height branch absorbs the last walk
++(set-logic QF_NRA)
++(declare-fun b () Real)
++(declare-fun t () Real)
++(declare-fun x () Real)
++(assert (>= b 1))
++(assert (< (* 2 b) 3))
++(assert (> x 0))
++(assert (< x 1))
++(assert (> t 0))
++(assert (< (* 5 t) x))
++(assert (not (< (* (+ b t) (+ 1 t)) (+ b x))))
++(check-sat)
+diff --git a/verify_algebra.py b/verify_algebra.py
+new file mode 100644
+--- /dev/null
++++ b/verify_algebra.py
+@@ -0,0 +1,254 @@
++"""Implications over the real numbers from the proof of Erdős #604.
++
++Run with Python, z3-solver and cvc5. Optional --write DIRECTORY exports
++stand-alone SMT-LIB 2 scripts, without needing either solver at export time.
++No approximation or enumeration of coordinate values is used.
++The file checks the listed implications, not the whole theorem. The SMT runner is adapted from the local #100 checks.
++"""
++from argparse import ArgumentParser
++from pathlib import Path
++from time import perf_counter
++
++
++class Expr:
++    """Small printer for the common quantifier-free polynomial language."""
++
++    def __init__(self, value):
++        self.text = str(value)
++
++    def __str__(self):
++        return self.text
++
++    def __bool__(self):
++        raise TypeError("An SMT expression cannot be a Python truth value")
++
++    def __add__(self, x):
++        return apply("+", self, x)
++
++    def __radd__(self, x):
++        return apply("+", x, self)
++
++    def __sub__(self, x):
++        return apply("-", self, x)
++
++    def __rsub__(self, x):
++        return apply("-", x, self)
++
++    def __mul__(self, x):
++        return apply("*", self, x)
++
++    def __rmul__(self, x):
++        return apply("*", x, self)
++
++    def __neg__(self):
++        return apply("-", self)
++
++    def __pow__(self, k):
++        if type(k) is not int or k < 2:
++            raise ValueError(k)
++        return apply("*", *([self]*k))
++
++    def __eq__(self, x):
++        return apply("=", self, x)
++
++    def __ne__(self, x):
++        return apply("distinct", self, x)
++
++    def __ge__(self, x):
++        return apply(">=", self, x)
++
++    def __gt__(self, x):
++        return apply(">", self, x)
++
++    def __le__(self, x):
++        return apply("<=", self, x)
++
++    def __lt__(self, x):
++        return apply("<", self, x)
++
++
++def apply(op, *xs):
++    def item(x):
++        if type(x) is int:
++            return str(x) if x >= 0 else f"(- {-x})"
++        if isinstance(x, Expr):
++            return x.text
++        raise TypeError(x)
++    return Expr("(" + op + " " + " ".join(map(item, xs)) + ")")
++
++
++def both(*xs):
++    return apply("and", *xs)
++
++
++def either(*xs):
++    return apply("or", *xs)
++
++
++def variables(names):
++    return tuple(Expr(x) for x in names.split())
++
++
++def norm(x, y):
++    return x*x + y*y
++
++
++def query(code, description, atoms, assumptions, result, *, negative=False):
++    """First check consistency. Then assert the negation of the claimed result."""
++    smt = f"; {code} | {description}\n(set-logic QF_NRA)\n"
++    if not all(isinstance(a, Expr) for a in (*atoms, *assumptions, result)):
++        raise TypeError(code)
++    smt += "".join(f"(declare-fun {x} () Real)\n" for x in atoms)
++    smt += "".join(f"(assert {test})\n" for test in assumptions)
++    sat = smt + "(check-sat)\n"
++    counter = smt + f"(assert (not {result}))\n(check-sat)\n"
++    return code, description, sat, counter, "sat" if negative else "unsat"
++
++
++def cases():
++    r,a,b,n = w = variables("r a b n")
++    yield query("02a","Combined marginal after one deletion",w,
++                [n>=3,r>=0,a>=0,b>=0,n*(a+(1+r)*b)>=2],
++                n*(1+r)*(a+b)>=2)
++    yield query("controlA","Missing incoming correction",w,
++                [n>=3,r>0,a>=0,b>=0,n*(a+(1+r)*b)>=2],
++                n*(a+b)>=2,negative=True)
++    m,n = w = variables("m n")
++    yield query("03a","The two bounds on cell pair probabilities",w,
++                [m>=2,n>=m],both(2*(m-1)*n>=m*(n-1),(m-1)*n<=m*(n-1)))
++    yield query("controlB","Allow a singleton",w,
++                [m==1,n>=2],2*(m-1)*n>=m*(n-1),negative=True)
++    n,v,d = w = variables("n v d")
++    yield query("03b","Row lower bound",w,[n>=3,v>=0,(n-1)*v+(n-2)*d>=0],d>=-2*v)
++    v,q,r = w = variables("v q r")
++    yield query("04a","Nonnegative shifted row against the marginal sum",w,
++                [v>0,q>=0,r>0,(1+r)*(q-v+4*v)>=4*v],q>=(1-4*r)*v)
++    a,b,c,d = w = variables("a b c d")
++    def mn(a,b):
++        return apply("ite", a<=b,a,b)
++    yield query("04b","Minimum of two sums",w,[a>=0,b>=0,c>=0,d>=0],
++                mn(a+b,c+d)<=mn(a,c)+mn(a,d)+mn(b,c)+mn(b,d))
++    p,k = w = variables("p k")
++    yield query("04c","Conditional diagonal allowance",w,
++                [k>=2,p>=0,p<=1,either(p==0,k*p>=1)],(k-1)*k*p*p<=k*p*(k*p-1)+(k-1)*p)
++    yield query("controlF","Admit an impossible fractional hit",w,
++                [k>=2,p>0,k*p<1],(k-1)*k*p*p<=k*p*(k*p-1)+(k-1)*p,negative=True)
++    a,b,c,d,h,e,g,s = w = variables("a b c d h e g s")
++    # a=d_j, b=d_j', c=m_j(x), d=m_j'(x), g=B_e, s=S_j'(y)
++    hyp=[g>=0,g>=h-c-d,e>=0,s>=0,a+b<=h+e,b>=d-s]
++    yield query("05a","Residual interval at a nongiant cell",w,hyp,a-c<=g+s+e)
++    yield query("controlC","Remove the other hierarchy bound",w,hyp[:-1],a-c<=g+s+e,negative=True)
++    m,g,s,r,e = w = variables("m g s r e")
++    yield query("05b","Positive part of the central interval",w,
++                [s>=0,e>=0,m==g-s+r,r<=e,g>=0],mn(-m,0)>=-g-e)
++    a,p,k,n = w = variables("a p k n")
++    # H(C) multiplied by (k-1)(n-1)
++    H=p*(k*p-1)*(n-1)-2*p*(n*a-1)*(k-1)+a*(n*a-1)*(k-1)
++    hyp=[k>=2,n>=k,p>=0,p<=1,a>=0,a<=1]
++    result=(p-a)**2*(k-1)*(n-1)-p*(n-1)-a*(k-1)
++    yield query("06a","Large-cell discrepancy with corrections",w,hyp,H>=result)
++    yield query("06b","Tiny cell with two or more hits",w,hyp+[k*p>=2,n*a>=2],
++                2*H>=(p*p-4*a*p)*(k-1)*(n-1))
++    yield query("controlD","Remove the two-hit condition",w,hyp+[k*p==1,n*a==2],
++                2*H>=(p*p-4*a*p)*(k-1)*(n-1),negative=True)
++    t,a,p=w=variables("t a p")
++    yield query("06c","High conditional probability on a small cell",w,
++                [t>0,2*a<=t,p>=t],4*(p-a)**2>=t*p)
++    n,d,v=w=variables("n d v")
++    yield query("06d","Cross-law integral from the additive kernel",w,
++                [n>=3],(n-1)*(v+2*d)-2*((n-1)*v+(n-2)*d)+(n-1)*v==2*d)
++    x,y,z,t = w=variables("x y z t")
++    yield query("07a","Difference under reciprocal transformation",w,
++                [x!=y,x!=z,y!=z],t*(y-x)-t*(z-x)==t*(y-z))
++    a,b,c,d = w=variables("a b c d")
++    yield query("07b","Absolute error on two legs",w,
++                [a>=b,c>=0,d>=0,a<=c+d,b>=c-d],a-b<=2*d)
++    R,h,d,b = w=variables("R h d b")
++    hyp=[R>1,h>0,8*h<1,d>0,20*R*d<h*h,b>=0]
++    yield query("08a","Bound the second source coordinate",w,
++                hyp+[h*b<=2*R*h+d*(2*R+b)],b<=4*R)
++    yield query("08b","Concentration fits in a forbidden disk",w,
++                hyp+[b<=4*R],d*(2*R+b)<h*h)
++    yield query("controlE","Without a small mesh",w,hyp[:4]+[b==4*R],
++                d*(2*R+b)<h*h,negative=True)
++    q,v,a = w=variables("q v a")
++    yield query("09a","Absorption of the outside-giant cost",w,
++                [q>0,v>0,a>=0,v<=2*q,2000*q>=1,
++                 99*a-200*v-100*q-600<=200*(v+2*(q+3*v))+2*(a+q+v)],
++                a<=10**5*q)
++    m,z,x,y = w=variables("m z x y")
++    # m=1/Lambda, z=omega, x=Q/V, y=V0/V
++    yield query("09b","Small-cell overlap bound",w,
++                [m>0,10**20*m<1,z>0,z<=1,x>=1-32*m*z,y>=0,
++                 16*x<=16-z*y+16*10**10*m*z*x],
++                both(x<=1+10**11*m,y<=10**13*m))
++    g,u,v = w=variables("g u v")
++    yield query("09c","Final positive probability after restoring omissions",w,
++                [g>=1,u>0,v>=g*u,10**6*v<1],
++                both(10*(1-20*g*u-u)>=9,7>200*200*g*u))
++
++
++def z3_check(smt, millis):
++    import z3
++    solver = z3.SolverFor("QF_NRA")
++    solver.set(timeout=millis)
++    solver.from_string(smt)
++    return str(solver.check())
++
++
++def cvc5_check(smt, millis):
++    import cvc5
++    tm = cvc5.TermManager()
++    solver = cvc5.Solver(tm)
++    solver.setOption("tlimit-per", str(millis))
++    parser = cvc5.InputParser(solver)
++    parser.setStringInput(cvc5.InputLanguage.SMT_LIB_2_6, smt, "obligation")
++    status = []
++    while True:
++        command = parser.nextCommand()
++        if command.isNull():
++            break
++        output = command.invoke(solver, parser.getSymbolManager()).strip()
++        if output:
++            status.append(output)
++    if len(status) != 1:
++        raise RuntimeError(status)
++    return status[0]
++
++
++def main():
++    parser = ArgumentParser(description=__doc__)
++    parser.add_argument("--write", type=Path)
++    parser.add_argument("--millis", type=int, default=12000)
++    parser.add_argument("--case", action="append", dest="subset")
++    args = parser.parse_args()
++    selected = [c for c in cases() if not args.subset or c[0] in args.subset]
++    if not selected or (args.subset and len(selected) != len(set(args.subset))):
++        raise ValueError("Check the selected case names")
++    if args.write:
++        args.write.mkdir(parents=True, exist_ok=True)
++        for code, _, sat, counter, expected in selected:
++            for role, status, smt in [("hyp", "sat", sat), ("neg", expected, counter)]:
++                (args.write/f"{code}_{role}_{status}.smt2").write_text(smt, encoding="utf-8")
++        print(2*len(selected), "SMT-LIB files written")
++        return
++    import z3, cvc5
++    print("Z3", z3.get_version_string(), "cvc5", cvc5.__version__, flush=True)
++    failed = []
++    for code, desc, sat, counter, expected in selected:
++        start = perf_counter()
++        values = [solve(s, args.millis) for solve in (z3_check, cvc5_check)
++                  for s in (sat, counter)]
++        ok = values == ["sat", expected]*2
++        if not ok:
++            failed.append(code)
++        print(f"{code:9} {'OK' if ok else 'FAIL':4} {' '.join(values):23}"
++              f" {perf_counter()-start:6.2f}s  {desc}", flush=True)
++    if failed:
++        raise SystemExit("Unverified " + ", ".join(failed))
++    controls = sum(c[-1] == "sat" for c in selected)
++    print(len(selected)-controls, "implications and", controls, "negative controls checked by both solvers")
++
++
++if __name__ == "__main__":
++    main()
