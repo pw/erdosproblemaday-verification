@@ -1,0 +1,18 @@
+KIND A {'rank': 2, 'planar': True, 'col': [(0, 2, 7), (1, 5, 7)], 'cyc': [(0, 1, 4, 7), (0, 3, 5, 7), (1, 2, 3, 7), (2, 4, 5, 7)], 'char1': True, 'nonsq': []}
+  gcd of integral distances: 1
+  characteristics seen: {1}
+  coordinates reproduce all 28 squared distances: True
+  P7 = mirror of P4 in x = 2618120: True  P6 on that line: True
+KIND B {'rank': 2, 'planar': True, 'col': [], 'cyc': [], 'char1': True, 'nonsq': [(6, 7)]}
+  gcd of integral distances: 1
+  characteristics seen: {1}
+  74256 = 2^4*3*7*13*17: True  421 squarefree prime: True
+  lines 5,6 match the 7-point subtables: True True
+  line 3 = Kind A heptagon P0..P6: True
+KIND C {'rank': 2, 'planar': True, 'col': [], 'cyc': [], 'char1': False, 'nonsq': [(1, 7), (3, 5)]}
+  gcd of integral distances: 1
+  characteristics seen: {7}
+  coordinates reproduce all 28 squared distances: True
+  29^2*5761 = 4845001 = 7*29^2*823: True
+NEG tamper one distance of Kind A: planar False rank 4
+NEG Kind A with P6 dropped (7 pts incl. P7): col [(0, 2, 6), (1, 5, 6)] cyc [(0, 1, 4, 6), (0, 3, 5, 6), (1, 2, 3, 6), (2, 4, 5, 6)]

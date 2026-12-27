@@ -1,0 +1,9 @@
+  with |PP'|^2 a rational square: 0
+  8-sets with a collinear triple: 0  with a concyclic quadruple: 0
+  8-sets in general position with exactly one non-square distance: 126
+  distinct line pairs: 126
+  smallest: 1 7 PP'^2 = 8823222779904/49 diamA 2262000
+  smallest: 1 98 PP'^2 = 11421517171348725352704/4579634929 diamA 2262000
+  smallest: 4 11 PP'^2 = 31610583942027098176/1034289 diamA 5348064
+  smallest: 5 14 PP'^2 = 3395219135359311936/34969 diamA 15772770
+  smallest: 5 6 PP'^2 = 2321374438656 diamA 15772770
