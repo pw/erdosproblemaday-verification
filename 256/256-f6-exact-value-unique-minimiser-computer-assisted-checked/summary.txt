@@ -1,0 +1,35 @@
+## run A
+  p0: tori=690263 stuck2=0 maxR=1150.0 lines_cov=1760679752 direct=50067768 bad=378  sha256 c77b18701347a581  published c77b18701347a581  IDENTICAL
+  p1: tori=688820 stuck2=0 maxR=379.4 lines_cov=1756979608 direct=50066555 bad=448  sha256 813e7b095dbd2821  published 813e7b095dbd2821  IDENTICAL
+  p2: tori=690206 stuck2=0 maxR=413.6 lines_cov=1760348195 direct=50144892 bad=385  sha256 185a1660d28c7381  published 185a1660d28c7381  IDENTICAL
+  p3: tori=690446 stuck2=0 maxR=500.2 lines_cov=1761472299 direct=50183792 bad=381  sha256 b3c60d05a13a0741  published b3c60d05a13a0741  IDENTICAL
+  p4: tori=689728 stuck2=0 maxR=446.6 lines_cov=1760736466 direct=50114227 bad=363  sha256 46f1f315307c151f  published 46f1f315307c151f  IDENTICAL
+  p5: tori=688758 stuck2=0 maxR=469.1 lines_cov=1754379140 direct=49983104 bad=372  sha256 7e46b5b6f2445348  published 7e46b5b6f2445348  IDENTICAL
+  p6: tori=690231 stuck2=0 maxR=421.8 lines_cov=1767012512 direct=50250415 bad=368  sha256 9c3c94f3de804d08  published 9c3c94f3de804d08  IDENTICAL
+  p7: tori=688960 stuck2=0 maxR=375.3 lines_cov=1762372294 direct=50141920 bad=344  sha256 474d5255b26de26d  published 474d5255b26de26d  IDENTICAL
+  TOTAL: tori=5517412 stuck2=0 bigR=1 maxR=1150.0 lines_cov=14083980266 direct=400952673 checked=400952673 zero=29981893 bad=3039
+  bad lines by tuple: {'BAD 1 4 5 9 13 14': 3039}
+## run C
+  p0: tori=690263 stuck2=0 maxR=1295.5 lines_cov=1765035891 direct=50205938 bad=384  sha256 22b9524d7175fc4d  published 22b9524d7175fc4d  IDENTICAL
+  p1: tori=688820 stuck2=0 maxR=380.0 lines_cov=1760989441 direct=50200951 bad=448  sha256 813e7b095dbd2821  published 813e7b095dbd2821  IDENTICAL
+  p2: tori=690206 stuck2=0 maxR=414.4 lines_cov=1764359883 direct=50280437 bad=385  sha256 185a1660d28c7381  published 185a1660d28c7381  IDENTICAL
+  p3: tori=690446 stuck2=0 maxR=501.8 lines_cov=1765485800 direct=50318371 bad=381  sha256 b3c60d05a13a0741  published b3c60d05a13a0741  IDENTICAL
+  p4: tori=689728 stuck2=0 maxR=447.6 lines_cov=1764758783 direct=50248826 bad=363  sha256 46f1f315307c151f  published 46f1f315307c151f  IDENTICAL
+  p5: tori=688758 stuck2=0 maxR=470.1 lines_cov=1758382244 direct=50117262 bad=372  sha256 7e46b5b6f2445348  published 7e46b5b6f2445348  IDENTICAL
+  p6: tori=690231 stuck2=0 maxR=422.5 lines_cov=1771046587 direct=50384910 bad=368  sha256 9c3c94f3de804d08  published 9c3c94f3de804d08  IDENTICAL
+  p7: tori=688960 stuck2=0 maxR=376.1 lines_cov=1766392775 direct=50276585 bad=344  sha256 474d5255b26de26d  published 474d5255b26de26d  IDENTICAL
+  TOTAL: tori=5517412 stuck2=0 bigR=1 maxR=1295.5 lines_cov=14116451404 direct=402033280 checked=402033280 zero=29981893 bad=3045
+  bad lines by tuple: {'BAD 1 4 5 9 13 14': 3039, 'BAD 3 7 10 13 16 23': 6}
+## run IA
+  p0: tori=690263 stuck2=0 maxR=1150.0 lines_cov=1760679752 direct=50067768 bad=378  sha256 c77b18701347a581
+  p1: tori=688820 stuck2=0 maxR=379.4 lines_cov=1756979608 direct=50066555 bad=448  sha256 813e7b095dbd2821
+  p2: tori=690206 stuck2=0 maxR=413.6 lines_cov=1760348195 direct=50144892 bad=385  sha256 185a1660d28c7381
+  p3: tori=690446 stuck2=0 maxR=500.2 lines_cov=1761472299 direct=50183792 bad=381  sha256 b3c60d05a13a0741
+  p4: tori=689728 stuck2=0 maxR=446.6 lines_cov=1760736466 direct=50114227 bad=363  sha256 46f1f315307c151f
+  p5: tori=688758 stuck2=0 maxR=469.1 lines_cov=1754379140 direct=49983104 bad=372  sha256 7e46b5b6f2445348
+  p6: tori=690231 stuck2=0 maxR=421.8 lines_cov=1767012512 direct=50250415 bad=368  sha256 9c3c94f3de804d08
+  p7: tori=688960 stuck2=0 maxR=375.3 lines_cov=1762372294 direct=50141920 bad=344  sha256 474d5255b26de26d
+  TOTAL: tori=5517412 stuck2=0 bigR=1 maxR=1150.0 lines_cov=14083980266 direct=400952673 checked=400952673 zero=29981893 bad=3039
+  bad lines by tuple: {'BAD 1 4 5 9 13 14': 3039}
+  INSTR over 8 passes: max|V_i|=82.0000  max sum|V_i|=228.0000  min centre radius=4.3928e-09  min Lemma-4 factor=0.129856  min |sin| at a centre=0.146730  max |u| covered=1150.004  min covering slack=1.3701e-13  min direct F/r=1.000000116447  min checkline-dismissal F/r=1.000917222250  lines reaching coarse grid=3039 (max entry 14)  lines reaching fine grid=3039 (max entry 14)  max entry of any line sent to checkline=14
+## IC: not run (or incomplete)

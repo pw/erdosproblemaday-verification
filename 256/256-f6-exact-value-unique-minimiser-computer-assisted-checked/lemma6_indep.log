@@ -1,0 +1,16 @@
+a* a=(1, 4, 5, 9, 13, 14) deg g=46
+  roots of (up - g) in [-1,1]: 0   up - g(0) > 0: True   => g < up on [-1,1]: True
+  control: roots of (low - 1e-30 - g) in [-1,1]: 2 (must be > 0)
+  exact g(x0) at rational x0 = cos(2 pi t*) (40 digits): g(x0) >= low: True;  g(x0) < up: True
+  control: g(x0) >= up (must be False): False
+  60-digit max M^2 = 57.5143690236240030892394347126777918281678598672818343035822 at t* = 0.174110673805038227955176703586  (double grid max 57.514368820622096)
+  M = 7.583822850226922533481115060360112712984
+  inside enclosure: True
+b a=(3, 7, 10, 13, 16, 23) deg g=72
+  roots of (up - g) in [-1,1]: 0   up - g(0) > 0: True   => g < up on [-1,1]: True
+  control: roots of (low - 1e-30 - g) in [-1,1]: 2 (must be > 0)
+  exact g(x0) at rational x0 = cos(2 pi t*) (40 digits): g(x0) >= low: True;  g(x0) < up: True
+  control: g(x0) >= up (must be False): False
+  60-digit max M^2 = 57.7032945475097497206169781432923392714148075182207450272899 at t* = 0.111115660267580274652989053507  (double grid max 57.703293970382795)
+  M = 7.596268462048306894384128770622121010266
+  inside enclosure: True

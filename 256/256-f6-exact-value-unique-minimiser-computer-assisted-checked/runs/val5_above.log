@@ -1,0 +1,6 @@
+CPULANE x1 acquired 10:07:53 pid=1454810
+level d=5: nodes=1 stuck=0 children_dirs=1441 next=14  k-hist: 0 1 0 0 0 0 0 0 0 0
+level d=4: nodes=14 stuck=0 children_dirs=13148 next=671  k-hist: 0 14 0 0 0 0 0 0 0 0
+level d=3: nodes=671 stuck=0 children_dirs=404355 next=0  k-hist: 2 668 1 0 0 0 0 0 0 0
+pass 0/1: 2-tori processed=57404 stuck2=0 bigR=0 maxR=207.8 lines_cov=71757412 lines_direct=4260412 checked=4260412 zero=250970 bad=668
+CPULANE released 10:08:30 rc=0

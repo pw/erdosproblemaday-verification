@@ -1,0 +1,6 @@
+level d=6: nodes=1 stuck=0 children_dirs=364 next=5  k-hist: 1 0 0 0 0 0 0 0 0 0 0 0 0
+level d=5: nodes=5 stuck=0 children_dirs=4641 next=91  k-hist: 4 1 0 0 0 0 0 0 0 0 0 0 0
+level d=4: nodes=91 stuck=0 children_dirs=169609 next=19028  k-hist: 21 70 0 0 0 0 0 0 0 0 0 0 0
+level d=3: nodes=19028 stuck=0 children_dirs=28627920 next=0  k-hist: 449 18579 0 0 0 0 0 0 0 0 0 0 0
+pass 5/8: 2-tori processed=688758 stuck2=0 bigR=0 maxR=469.1 lines_cov=1754379140 lines_direct=49983104 checked=49983104 zero=3744850 bad=372
+INSTR maxnrm=82.000000 maxsumnrm=226.000000 minrho=5.427235e-09 minfactor=0.129856 minsv=0.146730 maxL_cov=469.064 minslack_cov=1.387628e-12 min_direct_F_over_r=1.000000225273 min_check_F_over_r=1.000917222250 reached_grid=372 maxent_grid=14 reached_fine=372 maxent_fine=14 minmaxent_fine=14 maxent_checkline=14

@@ -1,0 +1,76 @@
+--- ../src/erdos256/codigo/tree2.c	2026-12-27 10:05:38.725533443 +0000
++++ tree2_inst.c	2026-12-27 10:06:49.226226893 +0000
+@@ -129,19 +129,27 @@
+ // ---------- line check ----------
+ static double probes_t[20000]; static int np_; static long long linechecked=0, linebad=0, linezero=0;
+ static FILE*badf;
++/* INSTRUMENTATION (counters only; no decision changed) */
++static double I_maxnrm=0,I_maxsum=0,I_minrho=1e9,I_minfac=1e9,I_minsv=1e9,I_maxL_cov=0,I_minslack=1e9,I_mindirect=1e9,I_minchk=1e9;
++static int I_maxent_grid=0,I_maxent_fine=0,I_maxent_check=0; static long long I_ngrid=0,I_nfine=0;
++static int I_minmaxent_fine=1<<30;
++static inline void I_chk(double v,double r){ if(v/r<I_minchk) I_minchk=v/r; }
+ static double Fline(int*a,ll p,ll q){ double v=1; for(int i=0;i<n;i++){ ll k=((ll)a[i]%q)*p%q; double s=sin(M_PI*(double)k/(double)q); v*=4*s*s; } return v; }
+ static void checkline(int*a0){
+   int a[MAXN]; for(int i=0;i<n;i++){ a[i]=a0[i]<0?-a0[i]:a0[i]; if(a[i]==0){linezero++;return;} }
+   linechecked++;
+   double r=(double)RN/(double)RD, thr=r*(1+1e-9);
+   // small rational probes p/q
+-  for(int q=2;q<=60;q++) for(int p=1;2*p<=q;p++){ if(gcdll(p,q)!=1) continue; if(Fline(a,p,q)>thr) return; }
++  for(int q=2;q<=60;q++) for(int p=1;2*p<=q;p++){ if(gcdll(p,q)!=1) continue; { double v_=Fline(a,p,q); if(v_>thr){ I_chk(v_,r); return; } } }
+   int mx=0; for(int i=0;i<n;i++) if(a[i]>mx) mx=a[i];
+-  ll N=(ll)256*mx+1024; for(ll j=1;2*j<=N;j++){ if(Fline(a,j,N)>thr) return; }
++  if(mx>I_maxent_check) I_maxent_check=mx;
++  I_ngrid++; if(mx>I_maxent_grid) I_maxent_grid=mx;
++  ll N=(ll)256*mx+1024; for(ll j=1;2*j<=N;j++){ double v_=Fline(a,j,N); if(v_>thr){ I_chk(v_,r); return; } }
+   { // refine: golden section around the best grid points
+     double bestv=0; ll bj=1; for(ll j=1;2*j<=N;j++){ double v=Fline(a,j,N); if(v>bestv){bestv=v;bj=j;} }
+     // fine rational grid around bj/N with denominator N*4096
+-    ll N2=N*4096; ll c=bj*4096; for(ll j=c-4096;j<=c+4096;j++){ if(j<=0) continue; if(Fline(a,j,N2)>thr) return; }
++    I_nfine++; if(mx>I_maxent_fine) I_maxent_fine=mx; if(mx<I_minmaxent_fine) I_minmaxent_fine=mx;
++    ll N2=N*4096; ll c=bj*4096; for(ll j=c-4096;j<=c+4096;j++){ if(j<=0) continue; double v_=Fline(a,j,N2); if(v_>thr){ I_chk(v_,r); return; } }
+   }
+   linebad++;
+   // sort for output
+@@ -166,6 +174,7 @@
+       double sv[MAXN]; for(int i=0;i<n;i++){ ll k=((ll)N->V[i][0]*j1+(ll)N->V[i][1]*j2)%(2*G); if(k<0)k+=2*G; sv[i]=fabs(sin(M_PI*(double)k/(double)G)); }
+       double lo=0, hi=1.0; for(int it=0;it<50;it++){ double m=0.5*(lo+hi); double p=1; int ok=1; for(int i=0;i<n;i++){ double x=sv[i]-M_PI*nrm[i]*m; if(x<=0){ok=0;break;} p*=4*x*x; } if(ok && p>thr) lo=m; else hi=m; }
+       double rho=lo*(1-1e-9); if(rho<=0) continue;
++      { if(rho<I_minrho) I_minrho=rho; for(int i=0;i<n;i++){ double x_=sv[i]-M_PI*nrm[i]*lo; if(x_<I_minfac) I_minfac=x_; if(sv[i]<I_minsv) I_minsv=sv[i]; } }
+       double X=(double)j1/G, Y=(double)j2/G;
+       if(nc<MAXC){ cx[nc]=X; cy[nc]=Y; cr[nc]=rho; nc++; }
+       else { int w=0; for(int c=1;c<nc;c++) if(cr[c]<cr[w]) w=c; if(rho>cr[w]){ cx[w]=X; cy[w]=Y; cr[w]=rho; } }
+@@ -177,6 +186,7 @@
+   double r=(double)RN/(double)RD, thr=r*(1+1e-9);
+   double cx[MAXC],cy[MAXC],cr[MAXC]; int nc=0;
+   double nrm[MAXN]; for(int i=0;i<n;i++) nrm[i]=sqrt((double)N->V[i][0]*N->V[i][0]+(double)N->V[i][1]*N->V[i][1]);
++  { double s_=0; for(int i=0;i<n;i++){ s_+=nrm[i]; if(nrm[i]>I_maxnrm) I_maxnrm=nrm[i]; } if(s_>I_maxsum) I_maxsum=s_; }
+   static const int grids[5]={64,61,59,53,127};
+   nc=add_centers(N,64,thr,cx,cy,cr,nc,nrm);
+   nc=add_centers(N,61,thr,cx,cy,cr,nc,nrm);
+@@ -194,7 +204,7 @@
+     if(p==0 && q<=0) continue;
+     double L=sqrt((double)p*p+(double)q*q); if(L>=R) continue; // covered by best center automatically
+     if(gcdll(p,q)!=1) continue;
+-    int cov=0; for(int c=0;c<nc;c++){ double z=q*cx[c]-p*cy[c]; z-=floor(z+0.5); if(fabs(z)<cr[c]*L*(1-1e-9)){cov=1;break;} }
++    int cov=0; for(int c=0;c<nc;c++){ double z=q*cx[c]-p*cy[c]; z-=floor(z+0.5); if(fabs(z)<cr[c]*L*(1-1e-9)){cov=1; { double sl_=cr[c]*(1-1e-9)-fabs(z)/L; if(sl_<I_minslack) I_minslack=sl_; if(L>I_maxL_cov) I_maxL_cov=L; } break;} }
+     if(cov){ t2_lines_cov++; continue; }
+     int a[MAXN]; int z0=0; for(int i=0;i<n;i++){ ll v=(ll)N->V[i][0]*p+(ll)N->V[i][1]*q; a[i]=(int)v; if(!v) z0=1; }
+     if(z0){ linezero++; continue; }
+@@ -202,7 +212,7 @@
+     { int done=0; for(int c=0;c<nc && !done;c++){
+         double z=q*cx[c]-p*cy[c]; double m0=floor(z+0.5); double e=(z-m0)/(L*L); double x1=cx[c]-e*q, x2=cy[c]+e*p;
+         double v=1; for(int i=0;i<n;i++){ double arg=N->V[i][0]*x1+N->V[i][1]*x2; arg-=floor(arg); double sn=sin(M_PI*arg); v*=4*sn*sn; }
+-        if(v>thr*(1+1e-7)) done=1; }
++        if(v>thr*(1+1e-7)){ done=1; if(v/r<I_mindirect) I_mindirect=v/r; } }
+       if(done){ t2_lines_cov++; linechecked++; continue; }
+     }
+     checkline(a);
+@@ -322,6 +332,8 @@
+     free(cur.a); cur=nxt; kfree(&ks);
+     if(d==STOPAT || d==3) break;
+   }
++  fprintf(stderr,"INSTR maxnrm=%.6f maxsumnrm=%.6f minrho=%.6e minfactor=%.6f minsv=%.6f maxL_cov=%.3f minslack_cov=%.6e min_direct_F_over_r=%.12f min_check_F_over_r=%.12f reached_grid=%lld maxent_grid=%d reached_fine=%lld maxent_fine=%d minmaxent_fine=%d maxent_checkline=%d\n",
++    I_maxnrm,I_maxsum,I_minrho,I_minfac,I_minsv,I_maxL_cov,I_minslack,I_mindirect,I_minchk,I_ngrid,I_maxent_grid,I_nfine,I_maxent_fine,I_minmaxent_fine,I_maxent_check);
+   fclose(badf);
+   return 0;
+ }
