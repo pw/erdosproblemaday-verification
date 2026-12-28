@@ -1,0 +1,8 @@
+../check/Bridge.lean:15:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+'E99Hoop.erdos_99_final' depends on axioms: [propext, Classical.choice, Quot.sound]
+'bridge_fc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'bridge_ours' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos99.erdos_99' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+rc=0

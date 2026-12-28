@@ -1,0 +1,29 @@
+LEANSLOT 3 acquired 17:31:46 pid=2216349
+=== full build 17:31:46
+build rc=0
+✔ [10126/10126] Built E99Hoop.Final (17s)
+Build completed successfully (10126 jobs).
+=== Bridge 20:19:40
+../check/Bridge.lean:15:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+'E99Hoop.erdos_99_final' depends on axioms: [propext, Classical.choice, Quot.sound]
+'bridge_fc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'bridge_ours' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos99.erdos_99' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+rc=0
+=== Solucion99 20:20:08
+Problema99.erdos_99 : Problema99.Enunciado
+Problema99.solucion : ∃ N,
+  ∀ n ≥ N,
+    (∃ A, Problema99.Optimo Problema99.Separado n A) ∧
+      ∀ (A : Finset Problema99.Plano), Problema99.Optimo Problema99.Separado n A → Problema99.Triangulo A
+'E99Hoop.Slim.W6.L.levR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E99Hoop.Slim.W6.L.levA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problema99.certificadoR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problema99.certificadoA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E99Hoop.Slim.W6.L.erdos_99_L' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problema99.erdos_99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problema99.solucion' depends on axioms: [propext, Classical.choice, Quot.sound]
+rc=0
+=== done 20:20:29
+MEMGUARD done rc=0 min_avail_kb=43767004 wall=10124s
+LEANSLOT 3 released 20:20:30 rc=0

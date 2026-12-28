@@ -1,0 +1,6 @@
+../check/TamperNeg1.lean:9:202: error: Tactic `decide` proved that the proposition
+  Slim.S02.Lev.panOK Slim.S02.K32A_h9_768.l.P Slim.S02.Kn.lpH9s Slim.S02.K32A_h9_768.glob Slim.S02.K32A_h9_768.circ
+      [{ a := 1048506, n := 768, g := 35, kind := 1, j₀ := 0, j₁ := 0, k₀ := 0, k₁ := 0, m := 30386893619200 }] =
+    true
+is false
+rc=1

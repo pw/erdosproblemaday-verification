@@ -1,0 +1,9 @@
+LEANSLOT 3 acquired 13:21:13 pid=1759373
+=== Geometria 13:21:13
+'Problema99.capacidad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problema99.de_cota' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problema99.equivalencia' depends on axioms: [propext, Classical.choice, Quot.sound]
+rc=0
+=== full build 13:21:31
+MEMGUARD KILLED pid=1782768 avail_kb=9344512 after 4285s
+LEANSLOT 3 released 14:32:38 rc=137

@@ -1,0 +1,7 @@
+../check/Cond.lean:4:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+SortedCert : (EuclideanSpace ℝ (Fin 2) → EuclideanSpace ℝ (Fin 2) → ℝ) → Prop
+'cond_fc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E99Hoop.Slim.S02.End198.erdos_99_of_certs198' depends on axioms: [propext, Classical.choice, Quot.sound]
+rc=0

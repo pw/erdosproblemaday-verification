@@ -1,0 +1,15 @@
+LEANSLOT 2 acquired 15:04:09 pid=1929307
+=== full build 15:04:09
+build rc=127
+check/post4.sh: line 5: lake: command not found
+=== Bridge 15:04:09
+check/post4.sh: line 6: lake: command not found
+rc=127
+=== Solucion99 15:04:09
+check/post4.sh: line 8: lake: command not found
+check/post4.sh: line 8: lake: command not found
+env: ‘../ros/Solucion99.lean’: Permission denied
+rc=126
+=== done 15:04:09
+MEMGUARD done rc=0 min_avail_kb=60448180 wall=1s
+LEANSLOT 2 released 15:04:10 rc=0

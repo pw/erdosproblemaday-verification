@@ -1,0 +1,282 @@
+LEANSLOT 2 acquired 09:22:02 pid=1385293
+✔ [8706/8719] Built FormalConjecturesForMathlib.Data.Sym.Sym2 (6.1s)
+✔ [8707/8760] Built FormalConjecturesForMathlib.Logic.Equiv.Fin.Rotate (6.2s)
+✔ [8708/8814] Built FormalConjecturesForMathlib.Data.Set.Triplewise (7.7s)
+⚠ [8709/8814] Built E99Hoop.Cert.Kernel (5.2s)
+warning: E99Hoop/Cert/Kernel.lean:222:17: Local variable 'zero' resembles constructor 'Nat.zero' - write '.zero' (with a dot) or 'Nat.zero' to use the constructor.
+
+Note: This linter can be disabled with `set_option linter.constructorNameAsVariable false`
+warning: E99Hoop/Cert/Kernel.lean:227:14: Local variable 'zero' resembles constructor 'Nat.zero' - write '.zero' (with a dot) or 'Nat.zero' to use the constructor.
+
+Note: This linter can be disabled with `set_option linter.constructorNameAsVariable false`
+warning: E99Hoop/Cert/Kernel.lean:232:41: Local variable 'zero' resembles constructor 'Nat.zero' - write '.zero' (with a dot) or 'Nat.zero' to use the constructor.
+
+Note: This linter can be disabled with `set_option linter.constructorNameAsVariable false`
+✔ [8710/8814] Built FormalConjecturesForMathlib.Geometry.Metric (7.0s)
+✔ [8711/8814] Built E99Hoop.Cert.KernelS (2.8s)
+✔ [8712/8814] Built E99Hoop.Cert.RealsKernel (3.1s)
+✔ [8713/8818] Built E99Hoop.Slim.S03.KernelW (4.8s)
+✔ [8714/8818] Built E99Hoop.Cert.SmallKernel (5.2s)
+✔ [8715/8819] Built FormalConjecturesForMathlib.Geometry.«2d» (15s)
+✔ [8716/8832] Built E99Hoop.Cert.TreeKernel (3.3s)
+✔ [8717/8902] Built E99Hoop.Cert.CircKernel (4.6s)
+✔ [8718/8914] Built FormalConjecturesForMathlib.Algebra.GCDMonoid.Finset (3.6s)
+✔ [8719/8914] Built FormalConjecturesForMathlib.Algebra.GradedMonoid (3.5s)
+✔ [8720/8917] Built FormalConjecturesForMathlib.Algebra.Group.Action.Pointwise.Set.Basic (2.7s)
+✔ [8721/8918] Built FormalConjecturesForMathlib.Order.Filter.atTopBot.Finset (3.9s)
+✔ [8722/8918] Built FormalConjecturesForMathlib.Algebra.Group.Indicator (2.0s)
+✔ [8723/8919] Built FormalConjecturesForMathlib.Algebra.Group.GrowthFunction (12s)
+✔ [8724/8920] Built FormalConjecturesForMathlib.Algebra.Group.Pointwise.Finset.Basic (3.0s)
+✔ [8725/8921] Built FormalConjecturesForMathlib.Algebra.Homology.DerivedCategory.Ext.GradedAlgebra (14s)
+✔ [8726/8922] Built FormalConjecturesForMathlib.Algebra.MvPolynomial.PoissonBracket (5.8s)
+✔ [8727/8923] Built FormalConjecturesForMathlib.Algebra.MvPolynomial.RegularFunction (6.6s)
+✔ [8728/8924] Built FormalConjecturesForMathlib.Algebra.Order.Group.Pointwise.Interval (11s)
+✔ [8729/8925] Built FormalConjecturesForMathlib.Algebra.Polynomial.Algebra (7.0s)
+✔ [8730/8926] Built FormalConjecturesForMathlib.Algebra.Polynomial.Basic (5.2s)
+⚠ [8731/8927] Built E99Hoop.Basic (94s)
+warning: E99Hoop/Basic.lean:101:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: E99Hoop/Basic.lean:107:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [8732/8927] Built FormalConjecturesForMathlib.Algebra.Polynomial.HasseDeriv (4.9s)
+✔ [8733/8927] Built FormalConjecturesForMathlib.Algebra.Polynomial.Irreducible (5.5s)
+✔ [8734/8927] Built E99Hoop.Cert.ESeries (132s)
+✔ [8735/8928] Built E99Hoop.Interfaces.Wave (21s)
+✔ [8736/8928] Built FormalConjecturesForMathlib.Algebra.Powerfree (4.1s)
+✔ [8737/8929] Built E99Hoop.Wave.Cot (23s)
+✔ [8738/8930] Built FormalConjecturesForMathlib.Algebra.QuadraticAlgebra.Instances (5.5s)
+✔ [8739/8930] Built FormalConjecturesForMathlib.Algebra.Ring.PythagorasNumber (3.2s)
+✔ [8740/8932] Built E99Hoop.Wave.Kernel (22s)
+✔ [8741/8933] Built FormalConjecturesForMathlib.Algebra.WeylAlgebra (5.3s)
+✔ [8742/8934] Built FormalConjecturesForMathlib.AlgebraicGeometry.EllipticCurve.MinimalDiscriminant (8.4s)
+✔ [8743/8934] Built FormalConjecturesForMathlib.AlgebraicGeometry.EllipticCurve.Regulator (7.6s)
+✔ [8744/8934] Built E99Hoop.Wave.Single (24s)
+✔ [8745/8934] Built FormalConjecturesForMathlib.AlgebraicGeometry.EllipticCurve.GlobalPeriod (6.0s)
+✔ [8746/8938] Built FormalConjecturesForMathlib.AlgebraicGeometry.EllipticCurve.Tamagawa (5.8s)
+✔ [8747/8939] Built FormalConjecturesForMathlib.FieldTheory.AbsoluteGaloisGroup (6.2s)
+✔ [8748/8939] Built FormalConjecturesForMathlib.AlgebraicGeometry.ProjectiveSpace (6.3s)
+✔ [8749/8940] Built E99Hoop.Wave.Bound (18s)
+✔ [8750/8941] Built FormalConjecturesForMathlib.RepresentationTheory.Homological.ContCohomology.Sha (6.2s)
+✔ [8751/8941] Built FormalConjecturesForMathlib.AlgebraicGeometry.VectorBundle (5.2s)
+✔ [8752/8942] Built FormalConjecturesForMathlib.Analysis.Asymptotics.Basic (3.8s)
+✔ [8753/8942] Built FormalConjecturesForMathlib.AlgebraicGeometry.EllipticCurve.TateShafarevich (6.0s)
+✔ [8754/8942] Built FormalConjecturesForMathlib.Analysis.Equidistribution.ModOne (5.3s)
+✔ [8755/8943] Built E99Hoop.Wave.Pre (18s)
+✔ [8756/8945] Built FormalConjecturesForMathlib.Analysis.Fourier.SpectralSets (7.6s)
+✔ [8757/8945] Built E99Hoop.Wave.Turn (19s)
+✔ [8758/8946] Built FormalConjecturesForMathlib.Topology.Algebra.InfiniteSum.Group (5.5s)
+✔ [8759/8947] Built E99Hoop.Wave.Tables (21s)
+✔ [8760/8948] Built FormalConjecturesForMathlib.Topology.Algebra.InfiniteSum.Order (5.1s)
+✔ [8761/8948] Built FormalConjecturesForMathlib.Analysis.Matrix.Spectrum (5.7s)
+✔ [8762/8948] Built E99Hoop.Sound.BoundsEval (19s)
+✔ [8763/8948] Built E99Hoop.Wave.Exists (26s)
+✔ [8764/8949] Built FormalConjecturesForMathlib.Analysis.MvPolynomial.MahlerMeasure (9.6s)
+✔ [8765/8949] Built FormalConjecturesForMathlib.Analysis.HasGaps (7.4s)
+✔ [8766/8949] Built E99Hoop.Cert.ECells (159s)
+✔ [8767/8950] Built FormalConjecturesForMathlib.Analysis.Real.Cardinality (4.7s)
+✔ [8768/8950] Built E99Hoop.Wave.Circle (35s)
+✔ [8769/8951] Built FormalConjecturesForMathlib.Analysis.SpecialFunctions.AdditiveCharacter (5.7s)
+✔ [8770/8951] Built FormalConjecturesForMathlib.Analysis.SpecialFunctions.Log.Basic (7.9s)
+✔ [8771/8952] Built E99Hoop.Slim.S05.Pair (23s)
+✔ [8772/8953] Built FormalConjecturesForMathlib.Analysis.SpecialFunctions.LogIntegral (10s)
+✔ [8773/8953] Built FormalConjecturesForMathlib.Analysis.SpecialFunctions.NthRoot (9.2s)
+⚠ [8774/8956] Built E99Hoop.Wave.Mirror (31s)
+warning: E99Hoop/Wave/Mirror.lean:26:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: E99Hoop/Wave/Mirror.lean:28:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: E99Hoop/Wave/Mirror.lean:266:38: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [8775/8956] Built FormalConjecturesForMathlib.Combinatorics.AP.Basic (8.0s)
+✔ [8776/8957] Built FormalConjecturesForMathlib.Order.Filter.Cofinite (4.9s)
+✔ [8777/8957] Built FormalConjecturesForMathlib.Combinatorics.Additive.Convolution (5.5s)
+✔ [8778/8958] Built E99Hoop.Cert.EScalar (61s)
+✔ [8779/8959] Built E99Hoop.Wave.Cert (22s)
+✔ [8780/8960] Built FormalConjecturesForMathlib.Combinatorics.Additive.Basis (10s)
+✔ [8781/8960] Built FormalConjecturesForMathlib.Combinatorics.Additive.DifferenceBasis (4.7s)
+✔ [8782/8960] Built FormalConjecturesForMathlib.Combinatorics.Additive.Coset (16s)
+✔ [8783/8960] Built FormalConjecturesForMathlib.Combinatorics.Additive.GowersNorm (5.0s)
+✔ [8784/8963] Built FormalConjecturesForMathlib.Combinatorics.Additive.RestrictedSumset (2.0s)
+✔ [8785/8964] Built E99Hoop.Cert.Statement (21s)
+✔ [8786/8965] Built E99Hoop.Slim.S05.W15b198 (24s)
+✔ [8787/8965] Built FormalConjecturesForMathlib.Combinatorics.SetFamily.VCDim (4.2s)
+✔ [8788/8965] Built FormalConjecturesForMathlib.Combinatorics.Basic (20s)
+✔ [8789/8965] Built FormalConjecturesForMathlib.Combinatorics.Digraph.Tournament (5.7s)
+✔ [8790/8966] Built E99Hoop.Cert.Spec (27s)
+✔ [8791/8967] Built FormalConjecturesForMathlib.Combinatorics.DistinctSubsetProducts (4.1s)
+✔ [8792/8967] Built E99Hoop.Sound.Paths (30s)
+✔ [8793/8967] Built FormalConjecturesForMathlib.Combinatorics.Enumerative.Partition.Basic (4.0s)
+✔ [8794/8967] Built FormalConjecturesForMathlib.Combinatorics.Additive.VCDim (7.5s)
+✔ [8795/8967] Built E99Hoop.Cert.RealsSpec (23s)
+✔ [8796/8967] Built FormalConjecturesForMathlib.Combinatorics.Hypergraph.Basic (6.3s)
+✔ [8797/8967] Built E99Hoop.Cert.Pack (31s)
+✔ [8798/8967] Built E99Hoop.Cert.RoundBook (43s)
+✔ [8799/8967] Built E99Hoop.Cert.Spec2 (25s)
+✔ [8800/8970] Built E99Hoop.Sound.BoundsFix (38s)
+✔ [8801/8970] Built E99Hoop.Sound.Step (43s)
+⚠ [8802/8970] Built E99Hoop.Cert.CircRing (42s)
+warning: E99Hoop/Cert/CircRing.lean:106:54: Variable name `ht` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8803/8970] Built E99Hoop.Cert.EPack (41s)
+warning: E99Hoop/Cert/EPack.lean:269:55: Local variable 'zero' resembles constructor 'Nat.zero' - write '.zero' (with a dot) or 'Nat.zero' to use the constructor.
+
+Note: This linter can be disabled with `set_option linter.constructorNameAsVariable false`
+warning: E99Hoop/Cert/EPack.lean:277:61: Local variable 'zero' resembles constructor 'Nat.zero' - write '.zero' (with a dot) or 'Nat.zero' to use the constructor.
+
+Note: This linter can be disabled with `set_option linter.constructorNameAsVariable false`
+⚠ [8804/8970] Built E99Hoop.Cert.Trig (53s)
+warning: E99Hoop/Cert/Trig.lean:357:95: Unused tactic linter: `push_cast` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [8805/8971] Built E99Hoop.Cert.XCorner (40s)
+✔ [8806/8971] Built FormalConjecturesForMathlib.Combinatorics.SetFamily.PropertyB (3.4s)
+✔ [8807/8972] Built E99Hoop.Cert.RoundCorner (44s)
+⚠ [8808/8972] Built E99Hoop.Sound.Sides (26s)
+warning: E99Hoop/Sound/Sides.lean:123:2: Unused tactic linter: `change -mirX (O + R • e θ) = -mirX O + R • e (π - θ)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [8809/8972] Built E99Hoop.Sound.BoundsJet (35s)
+✔ [8810/8972] Built E99Hoop.Cert.TestBase (85s)
+✔ [8811/8972] Built E99Hoop.Cert.EChunk (30s)
+⚠ [8812/8973] Built E99Hoop.Cert.CircExp (39s)
+info: E99Hoop/Cert/CircExp.lean:88:4: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+warning: E99Hoop/Cert/CircExp.lean:171:37: This simp argument is unused:
+  zero_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Complex.sub_re, Complex.sub_im, Complex.add_re, Complex.add_im, Complex.mul_re, Complex.mul_im,
+    Complex.ofReal_re, Complex.ofReal_im, Complex.I_re, Complex.I_im, mul_zero, mul_one, sub_zero, add_zero,
+    zero_add] at hre him
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: E99Hoop/Cert/CircExp.lean:346:121: Variable name `hC0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hC0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [8813/8973] Built FormalConjecturesForMathlib.Combinatorics.Hypergraph.Finite (5.4s)
+✔ [8814/8973] Built FormalConjecturesForMathlib.Combinatorics.LatinSquare (4.6s)
+✔ [8815/8973] Built E99Hoop.Cert.XNode (30s)
+✔ [8816/8973] Built E99Hoop.Cert.RealsArc (57s)
+✔ [8817/8973] Built E99Hoop.Cert.CornerForm (29s)
+✔ [8818/8973] Built E99Hoop.Sound.Consts (29s)
+✔ [8819/8973] Built E99Hoop.Cert.RoundErr (40s)
+✔ [8820/8973] Built E99Hoop.Sound.BoundsForm (30s)
+⚠ [8821/8974] Built E99Hoop.Cert.TestRows (32s)
+warning: E99Hoop/Cert/TestRows.lean:63:114: This simp argument is unused:
+  List.getElem?_replicate
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [List.getD_eq_getElem?_getD, hz]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [8822/8974] Built E99Hoop.Cert.SmallRows (47s)
+✔ [8823/8975] Built FormalConjecturesForMathlib.Combinatorics.LimitObjects.Graphon (8.1s)
+✔ [8824/8975] Built FormalConjecturesForMathlib.Combinatorics.Hypergraph.Uniform (5.4s)
+✔ [8825/8975] Built FormalConjecturesForMathlib.Combinatorics.Hypergraph.Extremal (6.9s)
+✔ [8826/8975] Built E99Hoop.Cert.CircNode (38s)
+✔ [8827/8975] Built E99Hoop.Cert.EStage (65s)
+✔ [8828/8975] Built E99Hoop.Cert.XBound (28s)
+✔ [8829/8975] Built E99Hoop.Cert.Groups (33s)
+✔ [8830/8975] Built E99Hoop.Cert.TreeLoss (43s)
+⚠ [8831/8975] Built E99Hoop.Cert.Reals (62s)
+warning: E99Hoop/Cert/Reals.lean:90:54: exponent 480 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+✔ [8832/8975] Built E99Hoop.Sound.Arc (25s)
+✔ [8833/8975] Built E99Hoop.Sound.Position (49s)
+✔ [8834/8975] Built E99Hoop.Sound.Fourth (57s)
+✔ [8835/8975] Built E99Hoop.Sound.CoverBase (49s)
+✔ [8836/8976] Built E99Hoop.Sound.BoundsNode (27s)
+✔ [8837/8976] Built FormalConjecturesForMathlib.Combinatorics.LimitObjects.Tournamenton (6.9s)
+✔ [8838/8976] Built E99Hoop.Cert.RoundStage (41s)
+✔ [8839/8977] Built FormalConjecturesForMathlib.Combinatorics.Ramsey (4.4s)
+✔ [8840/8977] Built E99Hoop.Cert.TestStage (39s)
+✔ [8841/8977] Built E99Hoop.Cert.XProd (30s)
+✔ [8842/8977] Built E99Hoop.Cert.SmallTab (46s)
+⚠ [8843/8977] Built E99Hoop.Slim.S04.Tab15 (29s)
+warning: E99Hoop/Slim/S04/Tab15.lean:104:2: Unused tactic linter: `change -mirX (O + R • e θ) = -mirX O + R • e (π - θ)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [8844/8977] Built E99Hoop.Cert.TreeCheck (37s)
+warning: E99Hoop/Cert/TreeCheck.lean:397:7: Local variable 'l' resembles constructor 'E99Hoop.PairCert.CT.l' - write '.l' (with a dot) or 'E99Hoop.PairCert.CT.l' to use the constructor.
+
+Note: This linter can be disabled with `set_option linter.constructorNameAsVariable false`
+warning: E99Hoop/Cert/TreeCheck.lean:404:7: Local variable 'l' resembles constructor 'E99Hoop.PairCert.CT.l' - write '.l' (with a dot) or 'E99Hoop.PairCert.CT.l' to use the constructor.
+
+Note: This linter can be disabled with `set_option linter.constructorNameAsVariable false`
+warning: E99Hoop/Cert/TreeCheck.lean:411:7: Local variable 'l' resembles constructor 'E99Hoop.PairCert.CT.l' - write '.l' (with a dot) or 'E99Hoop.PairCert.CT.l' to use the constructor.
+
+Note: This linter can be disabled with `set_option linter.constructorNameAsVariable false`
+warning: E99Hoop/Cert/TreeCheck.lean:418:10: Local variable 'l' resembles constructor 'E99Hoop.PairCert.CT.l' - write '.l' (with a dot) or 'E99Hoop.PairCert.CT.l' to use the constructor.
+
+Note: This linter can be disabled with `set_option linter.constructorNameAsVariable false`
+warning: E99Hoop/Cert/TreeCheck.lean:423:10: Local variable 'l' resembles constructor 'E99Hoop.PairCert.CT.l' - write '.l' (with a dot) or 'E99Hoop.PairCert.CT.l' to use the constructor.
+
+Note: This linter can be disabled with `set_option linter.constructorNameAsVariable false`
+warning: E99Hoop/Cert/TreeCheck.lean:428:10: Local variable 'l' resembles constructor 'E99Hoop.PairCert.CT.l' - write '.l' (with a dot) or 'E99Hoop.PairCert.CT.l' to use the constructor.
+
+Note: This linter can be disabled with `set_option linter.constructorNameAsVariable false`
+warning: E99Hoop/Cert/TreeCheck.lean:513:76: Variable name `p` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _p
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [8845/8977] Built E99Hoop.Sound.LineAMotion (46s)
+✔ [8846/8977] Built E99Hoop.Sound.LineABounds (37s)
+✔ [8847/8977] Built E99Hoop.Sound.TipBounds (61s)
+⚠ [8848/8977] Built E99Hoop.Sound.Long (46s)
+warning: E99Hoop/Sound/Long.lean:191:108: Variable name `h0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [8849/8977] Built E99Hoop.Sound.LineB (34s)
+✔ [8850/8978] Built E99Hoop.Sound.Turn (45s)
+✔ [8851/8978] Built FormalConjecturesForMathlib.Combinatorics.Ramsey.Diagonal (4.1s)
+✔ [8852/8979] Built FormalConjecturesForMathlib.Combinatorics.Roommates (3.9s)
+✔ [8853/8979] Built E99Hoop.Sound.BoundsWave (22s)
+✔ [8854/8979] Built E99Hoop.Cert.XStage (18s)
+✔ [8855/8979] Built E99Hoop.Sound.Cover (48s)
+✔ [8856/8979] Built E99Hoop.Sound.LineAWalk (23s)
+✔ [8857/8979] Built E99Hoop.Cert.Interp (27s)
+✔ [8858/8980] Built FormalConjecturesForMathlib.Combinatorics.SetFamily.Sunflower (3.4s)
+✔ [8859/8980] Built E99Hoop.Slim.S01.Spline (31s)
+✔ [8860/8980] Built FormalConjecturesForMathlib.Combinatorics.SetFamily.UnionFree (3.4s)
+✔ [8861/8980] Built E99Hoop.Slim.S03.SpecW (15s)
+✔ [8862/8980] Built E99Hoop.Sound.BoundsGrid (21s)
+✔ [8863/8982] Built FormalConjecturesForMathlib.Combinatorics.SetTheory.PartitionRelation (2.7s)
+✔ [8864/8983] Built E99Hoop.Sound.TipMotion (70s)
+✔ [8865/8983] Built E99Hoop.Sound.LineA (14s)
+✔ [8866/8983] Built E99Hoop.Slim.S03.MulW (20s)
+✔ [8867/8983] Built E99Hoop.Slim.S03.CornerW (30s)
+✔ [8868/8983] Built E99Hoop.Slim.S03.ProdW (40s)
+✔ [8869/8984] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Degrees (5.5s)
+✔ [8870/8984] Built E99Hoop.Slim.S03.PackW (21s)
+✔ [8871/8985] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Balanced (4.7s)
+✔ [8872/8985] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.AnnihilationNumber (4.5s)
+✔ [8873/8986] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Boundary (3.0s)
+✔ [8874/8986] Built E99Hoop.Sound.TipLine (21s)
+✔ [8875/8987] Built E99Hoop.Sound.BoundsBase (36s)
+✔ [8876/8988] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Chordal (3.8s)
+✔ [8877/8988] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Circumference (3.2s)
+✔ [8878/8988] Built E99Hoop.Slim.S03.FrontW (15s)
+✔ [8879/8988] Built E99Hoop.Slim.S02.CircF (16s)
+✔ [8880/8988] Built E99Hoop.Slim.S04.FB (19s)
+MEMGUARD done rc=143 min_avail_kb=48970064 wall=1660s
+LEANSLOT 2 released 09:49:42 rc=143

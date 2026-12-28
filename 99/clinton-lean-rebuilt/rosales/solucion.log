@@ -1,0 +1,13 @@
+Problema99.erdos_99 : Problema99.Enunciado
+Problema99.solucion : ∃ N,
+  ∀ n ≥ N,
+    (∃ A, Problema99.Optimo Problema99.Separado n A) ∧
+      ∀ (A : Finset Problema99.Plano), Problema99.Optimo Problema99.Separado n A → Problema99.Triangulo A
+'E99Hoop.Slim.W6.L.levR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E99Hoop.Slim.W6.L.levA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problema99.certificadoR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problema99.certificadoA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E99Hoop.Slim.W6.L.erdos_99_L' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problema99.erdos_99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problema99.solucion' depends on axioms: [propext, Classical.choice, Quot.sound]
+rc=0

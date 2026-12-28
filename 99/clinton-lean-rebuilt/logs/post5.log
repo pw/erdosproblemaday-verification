@@ -1,0 +1,4 @@
+LEANSLOT 1 acquired 15:04:46 pid=1966446
+=== full build 15:04:46
+MEMGUARD KILLED pid=1966451 avail_kb=47860536 after 7202s
+LEANSLOT 1 released 17:04:48 rc=137

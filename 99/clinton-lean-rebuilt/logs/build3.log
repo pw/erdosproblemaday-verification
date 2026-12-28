@@ -1,0 +1,2124 @@
+LEANSLOT 2 acquired 11:32:54 pid=1578188
+⚠ [8710/8814] Replayed E99Hoop.Cert.Kernel
+warning: E99Hoop/Cert/Kernel.lean:222:17: Local variable 'zero' resembles constructor 'Nat.zero' - write '.zero' (with a dot) or 'Nat.zero' to use the constructor.
+
+Note: This linter can be disabled with `set_option linter.constructorNameAsVariable false`
+warning: E99Hoop/Cert/Kernel.lean:227:14: Local variable 'zero' resembles constructor 'Nat.zero' - write '.zero' (with a dot) or 'Nat.zero' to use the constructor.
+
+Note: This linter can be disabled with `set_option linter.constructorNameAsVariable false`
+warning: E99Hoop/Cert/Kernel.lean:232:41: Local variable 'zero' resembles constructor 'Nat.zero' - write '.zero' (with a dot) or 'Nat.zero' to use the constructor.
+
+Note: This linter can be disabled with `set_option linter.constructorNameAsVariable false`
+⚠ [8803/8987] Replayed E99Hoop.Basic
+warning: E99Hoop/Basic.lean:101:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: E99Hoop/Basic.lean:107:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [8812/8987] Replayed E99Hoop.Wave.Mirror
+warning: E99Hoop/Wave/Mirror.lean:26:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: E99Hoop/Wave/Mirror.lean:28:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: E99Hoop/Wave/Mirror.lean:266:38: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [8819/8987] Replayed E99Hoop.Sound.Sides
+warning: E99Hoop/Sound/Sides.lean:123:2: Unused tactic linter: `change -mirX (O + R • e θ) = -mirX O + R • e (π - θ)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [8832/8987] Replayed E99Hoop.Cert.Trig
+warning: E99Hoop/Cert/Trig.lean:357:95: Unused tactic linter: `push_cast` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [8835/8987] Replayed E99Hoop.Cert.Reals
+warning: E99Hoop/Cert/Reals.lean:90:54: exponent 480 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+⚠ [8839/8987] Replayed E99Hoop.Slim.S04.Tab15
+warning: E99Hoop/Slim/S04/Tab15.lean:104:2: Unused tactic linter: `change -mirX (O + R • e θ) = -mirX O + R • e (π - θ)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [8846/8987] Replayed E99Hoop.Cert.TestRows
+warning: E99Hoop/Cert/TestRows.lean:63:114: This simp argument is unused:
+  List.getElem?_replicate
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [List.getD_eq_getElem?_getD, hz]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [8855/8987] Replayed E99Hoop.Cert.EPack
+warning: E99Hoop/Cert/EPack.lean:269:55: Local variable 'zero' resembles constructor 'Nat.zero' - write '.zero' (with a dot) or 'Nat.zero' to use the constructor.
+
+Note: This linter can be disabled with `set_option linter.constructorNameAsVariable false`
+warning: E99Hoop/Cert/EPack.lean:277:61: Local variable 'zero' resembles constructor 'Nat.zero' - write '.zero' (with a dot) or 'Nat.zero' to use the constructor.
+
+Note: This linter can be disabled with `set_option linter.constructorNameAsVariable false`
+⚠ [8859/8987] Replayed E99Hoop.Cert.CircRing
+warning: E99Hoop/Cert/CircRing.lean:106:54: Variable name `ht` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ht
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8860/8987] Replayed E99Hoop.Cert.CircExp
+info: E99Hoop/Cert/CircExp.lean:88:4: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+warning: E99Hoop/Cert/CircExp.lean:171:37: This simp argument is unused:
+  zero_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Complex.sub_re, Complex.sub_im, Complex.add_re, Complex.add_im, Complex.mul_re, Complex.mul_im,
+    Complex.ofReal_re, Complex.ofReal_im, Complex.I_re, Complex.I_im, mul_zero, mul_one, sub_zero, add_zero,
+    zero_add] at hre him
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: E99Hoop/Cert/CircExp.lean:346:121: Variable name `hC0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hC0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8899/9006] Replayed E99Hoop.Sound.Long
+warning: E99Hoop/Sound/Long.lean:191:108: Variable name `h0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8918/9006] Replayed E99Hoop.Cert.TreeCheck
+warning: E99Hoop/Cert/TreeCheck.lean:397:7: Local variable 'l' resembles constructor 'E99Hoop.PairCert.CT.l' - write '.l' (with a dot) or 'E99Hoop.PairCert.CT.l' to use the constructor.
+
+Note: This linter can be disabled with `set_option linter.constructorNameAsVariable false`
+warning: E99Hoop/Cert/TreeCheck.lean:404:7: Local variable 'l' resembles constructor 'E99Hoop.PairCert.CT.l' - write '.l' (with a dot) or 'E99Hoop.PairCert.CT.l' to use the constructor.
+
+Note: This linter can be disabled with `set_option linter.constructorNameAsVariable false`
+warning: E99Hoop/Cert/TreeCheck.lean:411:7: Local variable 'l' resembles constructor 'E99Hoop.PairCert.CT.l' - write '.l' (with a dot) or 'E99Hoop.PairCert.CT.l' to use the constructor.
+
+Note: This linter can be disabled with `set_option linter.constructorNameAsVariable false`
+warning: E99Hoop/Cert/TreeCheck.lean:418:10: Local variable 'l' resembles constructor 'E99Hoop.PairCert.CT.l' - write '.l' (with a dot) or 'E99Hoop.PairCert.CT.l' to use the constructor.
+
+Note: This linter can be disabled with `set_option linter.constructorNameAsVariable false`
+warning: E99Hoop/Cert/TreeCheck.lean:423:10: Local variable 'l' resembles constructor 'E99Hoop.PairCert.CT.l' - write '.l' (with a dot) or 'E99Hoop.PairCert.CT.l' to use the constructor.
+
+Note: This linter can be disabled with `set_option linter.constructorNameAsVariable false`
+warning: E99Hoop/Cert/TreeCheck.lean:428:10: Local variable 'l' resembles constructor 'E99Hoop.PairCert.CT.l' - write '.l' (with a dot) or 'E99Hoop.PairCert.CT.l' to use the constructor.
+
+Note: This linter can be disabled with `set_option linter.constructorNameAsVariable false`
+warning: E99Hoop/Cert/TreeCheck.lean:513:76: Variable name `p` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _p
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8926/9006] Replayed E99Hoop.Slim.S18.Rules
+warning: E99Hoop/Slim/S18/Rules.lean:345:67: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: E99Hoop/Slim/S18/Rules.lean:345:91: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: E99Hoop/Slim/S18/Rules.lean:345:115: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: E99Hoop/Slim/S18/Rules.lean:346:61: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: E99Hoop/Slim/S18/Rules.lean:346:85: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: E99Hoop/Slim/S18/Rules.lean:346:109: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: E99Hoop/Slim/S18/Rules.lean:347:67: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: E99Hoop/Slim/S18/Rules.lean:347:91: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: E99Hoop/Slim/S18/Rules.lean:347:115: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: E99Hoop/Slim/S18/Rules.lean:348:67: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: E99Hoop/Slim/S18/Rules.lean:348:91: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: E99Hoop/Slim/S18/Rules.lean:348:115: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [8941/9006] Replayed E99Hoop.Slim.S02.PRow
+warning: E99Hoop/Slim/S02/PRow.lean:199:92: Variable name `hw` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hw
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8944/9006] Replayed E99Hoop.Slim.S02.PPole
+warning: E99Hoop/Slim/S02/PPole.lean:124:50: Variable name `hF` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hF
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: E99Hoop/Slim/S02/PPole.lean:124:97: Variable name `hw` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hw
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8945/9006] Replayed E99Hoop.Slim.S02.POff
+warning: E99Hoop/Slim/S02/POff.lean:85:3: exponent 320 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+⚠ [8954/9006] Replayed E99Hoop.Slim.S02.KBnd
+warning: E99Hoop/Slim/S02/KBnd.lean:171:86: Variable name `hr` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8997/9082] Replayed E99Hoop.Slim.S02.KPole
+warning: E99Hoop/Slim/S02/KPole.lean:127:50: Variable name `hF` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hF
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [9152/9169] Replayed SkeletonChain.StrictStress
+warning: SkeletonChain/StrictStress.lean:46:0: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+⚠ [9154/9282] Replayed SkeletonChain.SkeletonRelease
+warning: SkeletonChain/SkeletonRelease.lean:59:0: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+warning: SkeletonChain/SkeletonRelease.lean:130:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonRelease.lean:170:4: `IsEmbedding.isDiscrete_range` has been deprecated: Use `Topology.IsInducing.isDiscrete_range` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.isDiscrete_range` to `Topology.IsInducing.isDiscrete_range x`).
+warning: SkeletonChain/SkeletonRelease.lean:381:20: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonRelease.lean:784:10: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonRelease.lean:788:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonRelease.lean:1042:25: `Set.diff_subset` has been deprecated: Use `Set.sdiff_subset` instead
+warning: SkeletonChain/SkeletonRelease.lean:1045:21: `Set.Finite.diff` has been deprecated: Use `Set.Finite.sdiff` instead
+warning: SkeletonChain/SkeletonRelease.lean:1055:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonRelease.lean:1064:22: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: SkeletonChain/SkeletonRelease.lean:1119:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonRelease.lean:1140:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonRelease.lean:1151:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonRelease.lean:1158:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonRelease.lean:1179:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonRelease.lean:1200:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonRelease.lean:1608:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonRelease.lean:1610:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonRelease.lean:1664:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonRelease.lean:1670:19: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonRelease.lean:1675:19: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonRelease.lean:1729:19: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonRelease.lean:1734:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [9155/9282] Replayed SkeletonChain.SkeletonEHyp
+warning: SkeletonChain/SkeletonEHyp.lean:109:0: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+⚠ [9160/9282] Replayed Reduction.Core01
+warning: Reduction/Core01.lean:22:0: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+warning: Reduction/Core01.lean:71:16: `ENat.coe_lt_top` has been deprecated: Use `ENat.natCast_lt_top` instead
+warning: Reduction/Core01.lean:71:36: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Reduction/Core01.lean:71:71: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Reduction/Core01.lean:71:36: Unused tactic linter: `exact WithTop.coe_lt_top (0 : ℕ)` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Reduction/Core01.lean:71:71: Unused tactic linter: `simp` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Reduction/Core01.lean:145:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Reduction/Core01.lean:324:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Reduction/Core01.lean:480:16: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Reduction/Core01.lean:1304:25: `Set.diff_subset` has been deprecated: Use `Set.sdiff_subset` instead
+warning: Reduction/Core01.lean:1308:21: `Set.Finite.diff` has been deprecated: Use `Set.Finite.sdiff` instead
+warning: Reduction/Core01.lean:1503:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Reduction/Core01.lean:1504:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Reduction/Core01.lean:1563:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Reduction/Core01.lean:1651:8: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+warning: Reduction/Core01.lean:1678:25: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+warning: Reduction/Core01.lean:1701:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Reduction/Core01.lean:1716:11: `continuous_finset_sum` has been deprecated: Use `continuous_finsetSum` instead
+warning: Reduction/Core01.lean:1719:12: `intervalIntegral.integral_finset_sum` has been deprecated: Use `intervalIntegral.integral_finsetSum` instead
+warning: Reduction/Core01.lean:1840:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Reduction/Core01.lean:1886:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Reduction/Core01.lean:1963:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Reduction/Core01.lean:2029:36: `Set.diff_subset` has been deprecated: Use `Set.sdiff_subset` instead
+warning: Reduction/Core01.lean:2032:39: `Set.diff_subset_diff_left` has been deprecated: Use `Set.sdiff_subset_sdiff_left` instead
+warning: Reduction/Core01.lean:2043:38: `Set.diff_subset` has been deprecated: Use `Set.sdiff_subset` instead
+warning: Reduction/Core01.lean:2087:36: `Set.encard_diff_singleton_add_one` has been deprecated: Use `Set.encard_sdiff_singleton_add_one` instead
+warning: Reduction/Core01.lean:2183:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Reduction/Core01.lean:2223:4: `IsEmbedding.isDiscrete_range` has been deprecated: Use `Topology.IsInducing.isDiscrete_range` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.isDiscrete_range` to `Topology.IsInducing.isDiscrete_range x`).
+warning: Reduction/Core01.lean:2514:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Reduction/Core01.lean:2646:17: `Set.mem_diff` has been deprecated: Use `Set.mem_sdiff` instead
+warning: Reduction/Core01.lean:2783:17: `Set.mem_diff` has been deprecated: Use `Set.mem_sdiff` instead
+warning: Reduction/Core01.lean:2988:41: `Set.mem_diff` has been deprecated: Use `Set.mem_sdiff` instead
+warning: Reduction/Core01.lean:2999:21: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Reduction/Core01.lean:3007:41: `Set.mem_diff` has been deprecated: Use `Set.mem_sdiff` instead
+warning: Reduction/Core01.lean:3182:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Reduction/Core01.lean:3185:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Reduction/Core01.lean:3326:52: `ENat.coe_ne_top` has been deprecated: Use `ENat.natCast_ne_top` instead
+warning: Reduction/Core01.lean:3330:13: `ENat.coe_ne_top` has been deprecated: Use `ENat.natCast_ne_top` instead
+warning: Reduction/Core01.lean:3348:11: `ENat.coe_ne_top` has been deprecated: Use `ENat.natCast_ne_top` instead
+warning: Reduction/Core01.lean:3388:15: `Set.mem_diff` has been deprecated: Use `Set.mem_sdiff` instead
+warning: Reduction/Core01.lean:3423:41: `Set.mem_diff` has been deprecated: Use `Set.mem_sdiff` instead
+warning: Reduction/Core01.lean:3455:9: `Set.diff_singleton_eq_self` has been deprecated: Use `Set.sdiff_singleton_eq_self` instead
+warning: Reduction/Core01.lean:3462:52: `Set.diff_diff` has been deprecated: Use `Set.sdiff_sdiff` instead
+warning: Reduction/Core01.lean:3642:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Reduction/Core01.lean:3748:41: `Set.mem_diff` has been deprecated: Use `Set.mem_sdiff` instead
+warning: Reduction/Core01.lean:3820:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Reduction/Core01.lean:3922:50: `Set.mem_diff` has been deprecated: Use `Set.mem_sdiff` instead
+warning: Reduction/Core01.lean:3939:40: `Set.diff_subset` has been deprecated: Use `Set.sdiff_subset` instead
+warning: Reduction/Core01.lean:3945:12: `Set.diff_subset_diff_left` has been deprecated: Use `Set.sdiff_subset_sdiff_left` instead
+warning: Reduction/Core01.lean:4106:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Reduction/Core01.lean:4157:12: `SimpleGraph.Walk.nil_iff_eq_nil` has been deprecated: Use `SimpleGraph.Walk.eq_nil_iff_nil` instead
+
+Note: The updated constant has a different type:
+  ∀ {V : Type u} {G : SimpleGraph V} {v : V} {p : G.Walk v v}, p = SimpleGraph.Walk.nil ↔ p.Nil
+instead of
+  ∀ {V : Type u} {G : SimpleGraph V} {v : V} {p : G.Walk v v}, p.Nil ↔ p = SimpleGraph.Walk.nil
+warning: Reduction/Core01.lean:4718:13: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Reduction/Core01.lean:4734:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Reduction/Core01.lean:4802:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Reduction/Core01.lean:4804:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Reduction/Core01.lean:4824:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Reduction/Core01.lean:4957:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Reduction/Core01.lean:5344:54: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+⚠ [9164/9282] Replayed Reduction.Core02
+warning: Reduction/Core02.lean:22:0: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+warning: Reduction/Core02.lean:24:0: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+warning: Reduction/Core02.lean:31:0: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+warning: Reduction/Core02.lean:151:80: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Reduction/Core02.lean:297:29: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Reduction/Core02.lean:440:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Reduction/Core02.lean:480:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Reduction/Core02.lean:551:22: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Reduction/Core02.lean:588:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Reduction/Core02.lean:606:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Reduction/Core02.lean:639:80: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Reduction/Core02.lean:677:6: `intervalIntegral.integral_finset_sum` has been deprecated: Use `intervalIntegral.integral_finsetSum` instead
+warning: Reduction/Core02.lean:680:10: `intervalIntegral.integral_finset_sum` has been deprecated: Use `intervalIntegral.integral_finsetSum` instead
+warning: Reduction/Core02.lean:723:35: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Reduction/Core02.lean:1003:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Reduction/Core02.lean:1051:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Reduction/Core02.lean:1148:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Reduction/Core02.lean:1160:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Reduction/Core02.lean:1293:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Reduction/Core02.lean:1522:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Reduction/Core02.lean:1912:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Reduction/Core02.lean:2180:6: `MeasureTheory.measure_diff` has been deprecated: Use `MeasureTheory.measure_sdiff` instead
+warning: Reduction/Core02.lean:2366:80: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Reduction/Core02.lean:2454:10: `Set.diff_eq` has been deprecated: Use `Set.sdiff_eq` instead
+warning: Reduction/Core02.lean:2454:23: `MeasureTheory.measure_diff` has been deprecated: Use `MeasureTheory.measure_sdiff` instead
+warning: Reduction/Core02.lean:2625:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Reduction/Core02.lean:2744:23: `EuclideanSpace.norm_single` has been deprecated: Use `PiLp.norm_single` instead
+
+Note: The updated constant has a different type:
+  ∀ (p : ENNReal) {ι : Type u_2} (β : ι → Type u_4) [hp : Fact (1 ≤ p)] [inst : Fintype ι]
+    [inst_1 : (i : ι) → SeminormedAddCommGroup (β i)] [inst_2 : DecidableEq ι] (i : ι) (b : β i),
+    ‖PiLp.single p i b‖ = ‖b‖
+instead of
+  ∀ {ι : Type u_1} {𝕜 : Type u_3} [inst : RCLike 𝕜] [inst_1 : DecidableEq ι] [inst_2 : Fintype ι] (i : ι) (a : 𝕜),
+    ‖EuclideanSpace.single i a‖ = ‖a‖
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.norm_single` to `PiLp.norm_single x`).
+⚠ [9165/9282] Replayed Reduction.Core03
+warning: Reduction/Core03.lean:22:0: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+warning: Reduction/Core03.lean:25:0: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+warning: Reduction/Core03.lean:27:0: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+warning: Reduction/Core03.lean:29:0: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+warning: Reduction/Core03.lean:99:51: Variable name `hn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Reduction/Core03.lean:99:64: Variable name `hfm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hfm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Reduction/Core03.lean:149:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Reduction/Core03.lean:305:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Reduction/Core03.lean:325:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Reduction/Core03.lean:853:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Reduction/Core03.lean:928:48: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Reduction/Core03.lean:945:24: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Reduction/Core03.lean:962:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Reduction/Core03.lean:988:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Reduction/Core03.lean:1015:22: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Reduction/Core03.lean:1050:13: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Reduction/Core03.lean:1102:33: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Reduction/Core03.lean:1109:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Reduction/Core03.lean:1135:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Reduction/Core03.lean:1382:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Reduction/Core03.lean:1431:8: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+warning: Reduction/Core03.lean:1458:25: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+warning: Reduction/Core03.lean:1510:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Reduction/Core03.lean:1541:17: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Reduction/Core03.lean:1588:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Reduction/Core03.lean:1590:17: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Reduction/Core03.lean:1889:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Reduction/Core03.lean:1970:17: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Reduction/Core03.lean:2368:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Reduction/Core03.lean:2672:57: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Reduction/Core03.lean:2693:38: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Reduction/Core03.lean:3647:13: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Reduction/Core03.lean:3888:15: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Reduction/Core03.lean:4010:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Reduction/Core03.lean:4015:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Reduction/Core03.lean:4034:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Reduction/Core03.lean:4120:41: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Reduction/Core03.lean:4222:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Reduction/Core03.lean:4218:32: Variable name `hn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Reduction/Core03.lean:4218:45: Variable name `hfm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hfm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Reduction/Core03.lean:4307:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Reduction/Core03.lean:4488:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Reduction/Core03.lean:4595:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Reduction/Core03.lean:4633:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Reduction/Core03.lean:4673:20: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Reduction/Core03.lean:4702:20: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Reduction/Core03.lean:4712:19: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Reduction/Core03.lean:4887:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Reduction/Core03.lean:4938:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [9168/9282] Replayed Erdos99Lean.Walk
+warning: Erdos99Lean/Walk.lean:844:13: Variable name `hv` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hv
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [9177/9282] Replayed Reduction.DensityBound
+warning: Reduction/DensityBound.lean:184:80: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Reduction/DensityBound.lean:315:29: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Reduction/DensityBound.lean:458:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Reduction/DensityBound.lean:498:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Reduction/DensityBound.lean:569:22: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Reduction/DensityBound.lean:606:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Reduction/DensityBound.lean:624:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Reduction/DensityBound.lean:657:80: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: Reduction/DensityBound.lean:695:6: `intervalIntegral.integral_finset_sum` has been deprecated: Use `intervalIntegral.integral_finsetSum` instead
+warning: Reduction/DensityBound.lean:698:10: `intervalIntegral.integral_finset_sum` has been deprecated: Use `intervalIntegral.integral_finsetSum` instead
+warning: Reduction/DensityBound.lean:741:35: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+ℹ [9183/9282] Replayed E99Hoop.Frame
+info: E99Hoop/Frame.lean:56:0: 'Erdos99Lean.erdos_99_of_theorem01' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: E99Hoop/Frame.lean:57:0: 'Erdos99Lean.erdos_99_of_halves' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9199/9282] Replayed Erdos99Lean.PolyPerimeter
+warning: Erdos99Lean/PolyPerimeter.lean:194:8: `MeasureTheory.integral_finset_sum` has been deprecated: Use `MeasureTheory.integral_finsetSum` instead
+warning: Erdos99Lean/PolyPerimeter.lean:223:5: `MeasureTheory.integrable_finset_sum` has been deprecated: Use `MeasureTheory.integrable_finsetSum` instead
+⚠ [9200/9282] Replayed Erdos99Lean.Tube
+warning: Erdos99Lean/Tube.lean:135:93: Variable name `hx` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hx
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos99Lean/Tube.lean:184:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos99Lean/Tube.lean:233:17: `Set.mem_diff` has been deprecated: Use `Set.mem_sdiff` instead
+warning: Erdos99Lean/Tube.lean:233:31: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+⚠ [9201/9282] Replayed Erdos99Lean.Collars
+warning: Erdos99Lean/Collars.lean:280:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos99Lean/Collars.lean:296:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos99Lean/Collars.lean:381:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos99Lean/Collars.lean:388:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos99Lean/Collars.lean:420:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos99Lean/Collars.lean:534:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos99Lean/Collars.lean:559:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos99Lean/Collars.lean:591:39: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+⚠ [9202/9282] Replayed Erdos99Lean.HullFrontier
+warning: Erdos99Lean/HullFrontier.lean:103:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos99Lean/HullFrontier.lean:119:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos99Lean/HullFrontier.lean:206:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos99Lean/HullFrontier.lean:262:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [9228/9282] Replayed SkeletonChain.SkeletonSecondOrderA
+warning: SkeletonChain/SkeletonSecondOrderA.lean:58:0: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+warning: SkeletonChain/SkeletonSecondOrderA.lean:138:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonSecondOrderA.lean:222:18: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonSecondOrderA.lean:322:18: `Set.setOf_forall` has been deprecated: Use `Set.ofPred_forall` instead
+warning: SkeletonChain/SkeletonSecondOrderA.lean:472:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonSecondOrderA.lean:487:24: `ContinuousLinearMap.sub_apply` has been deprecated: Use `sub_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.sub_apply` to `sub_apply x`).
+warning: SkeletonChain/SkeletonSecondOrderA.lean:669:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonSecondOrderA.lean:691:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonSecondOrderA.lean:747:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonSecondOrderA.lean:934:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonSecondOrderA.lean:991:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonSecondOrderA.lean:1127:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonSecondOrderA.lean:1166:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonSecondOrderA.lean:1171:18: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: SkeletonChain/SkeletonSecondOrderA.lean:1177:18: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: SkeletonChain/SkeletonSecondOrderA.lean:1244:17: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: SkeletonChain/SkeletonSecondOrderA.lean:1283:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: SkeletonChain/SkeletonSecondOrderA.lean:1291:20: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: SkeletonChain/SkeletonSecondOrderA.lean:1331:17: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: SkeletonChain/SkeletonSecondOrderA.lean:1387:20: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonSecondOrderA.lean:1427:18: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonSecondOrderA.lean:1440:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonSecondOrderA.lean:1451:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonSecondOrderA.lean:1496:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonSecondOrderA.lean:1734:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonSecondOrderA.lean:1818:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonSecondOrderA.lean:1892:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonSecondOrderA.lean:1911:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonSecondOrderA.lean:1916:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonSecondOrderA.lean:2484:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonSecondOrderA.lean:2614:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonSecondOrderA.lean:2709:17: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonSecondOrderA.lean:2848:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonSecondOrderA.lean:3066:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonSecondOrderA.lean:3219:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonSecondOrderA.lean:3282:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonSecondOrderA.lean:3351:74: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonSecondOrderA.lean:3379:13: `tendsto_finset_sum` has been deprecated: Use `tendsto_finsetSum` instead
+warning: SkeletonChain/SkeletonSecondOrderA.lean:3500:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonSecondOrderA.lean:3587:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonSecondOrderA.lean:3707:49: `Polynomial.finite_setOf_isRoot` has been deprecated: Use `Polynomial.finite_setOfPred_isRoot` instead
+warning: SkeletonChain/SkeletonSecondOrderA.lean:3708:54: `Set.Infinite.diff` has been deprecated: Use `Set.Infinite.sdiff` instead
+warning: SkeletonChain/SkeletonSecondOrderA.lean:3710:29: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: SkeletonChain/SkeletonSecondOrderA.lean:3841:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonSecondOrderA.lean:4286:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonSecondOrderA.lean:4300:31: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+⚠ [9229/9282] Replayed SkeletonChain.SkeletonSecondOrderB
+warning: SkeletonChain/SkeletonSecondOrderB.lean:65:0: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+warning: SkeletonChain/SkeletonSecondOrderB.lean:426:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonSecondOrderB.lean:811:21: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonSecondOrderB.lean:827:21: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonSecondOrderB.lean:993:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonSecondOrderB.lean:1120:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonSecondOrderB.lean:1136:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonSecondOrderB.lean:1150:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonSecondOrderB.lean:1325:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonSecondOrderB.lean:1728:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonSecondOrderB.lean:1852:6: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: SkeletonChain/SkeletonSecondOrderB.lean:1864:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonSecondOrderB.lean:2054:12: `Polynomial.finset_sum_coeff` has been deprecated: Use `Polynomial.finsetSum_coeff` instead
+warning: SkeletonChain/SkeletonSecondOrderB.lean:2072:12: `Polynomial.eval_finset_sum` has been deprecated: Use `Polynomial.eval_finsetSum` instead
+warning: SkeletonChain/SkeletonSecondOrderB.lean:2115:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonSecondOrderB.lean:2517:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonSecondOrderB.lean:2563:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonSecondOrderB.lean:2580:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonSecondOrderB.lean:2598:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonSecondOrderB.lean:2742:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonSecondOrderB.lean:2939:11: `tendsto_finset_sum` has been deprecated: Use `tendsto_finsetSum` instead
+warning: SkeletonChain/SkeletonSecondOrderB.lean:2939:44: `tendsto_finset_sum` has been deprecated: Use `tendsto_finsetSum` instead
+warning: SkeletonChain/SkeletonSecondOrderB.lean:3380:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonSecondOrderB.lean:3594:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonSecondOrderB.lean:3645:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonSecondOrderB.lean:3664:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: SkeletonChain/SkeletonSecondOrderB.lean:3886:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [9230/9282] Replayed SkeletonChain.SkeletonGlue
+warning: SkeletonChain/SkeletonGlue.lean:42:0: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+⚠ [9231/9282] Replayed SkeletonChain.PointwiseStress
+warning: SkeletonChain/PointwiseStress.lean:42:0: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+warning: SkeletonChain/PointwiseStress.lean:44:0: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+⚠ [9232/9282] Replayed SkeletonChain.SkeletonMain
+warning: SkeletonChain/SkeletonMain.lean:47:0: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+⚠ [9239/9282] Replayed Erdos99Lean.Z4Geom
+warning: Erdos99Lean/Z4Geom.lean:194:21: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+⚠ [9260/9407] Replayed Erdos99Lean.LBon3Wirt
+warning: Erdos99Lean/LBon3Wirt.lean:133:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [9261/9407] Replayed Erdos99Lean.LBon3Chain
+warning: Erdos99Lean/LBon3Chain.lean:39:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos99Lean/LBon3Chain.lean:49:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [9262/9407] Replayed Erdos99Lean.LBon3Contact
+warning: Erdos99Lean/LBon3Contact.lean:43:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos99Lean/LBon3Contact.lean:77:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [9263/9407] Replayed Erdos99Lean.LBon3Angle
+warning: Erdos99Lean/LBon3Angle.lean:73:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos99Lean/LBon3Angle.lean:79:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos99Lean/LBon3Angle.lean:130:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [9265/9407] Replayed Erdos99Lean.LBon3Main
+warning: Erdos99Lean/LBon3Main.lean:67:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [9286/9407] Replayed E99Hoop.Lattice.Reset
+warning: E99Hoop/Lattice/Reset.lean:31:36: Variable name `ha` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [9303/9407] Replayed Erdos99Lean.BandSplit
+warning: Erdos99Lean/BandSplit.lean:252:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos99Lean/BandSplit.lean:304:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos99Lean/BandSplit.lean:427:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos99Lean/BandSplit.lean:541:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos99Lean/BandSplit.lean:576:10: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos99Lean/BandSplit.lean:726:52: Variable name `hP` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hP
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Erdos99Lean/BandSplit.lean:871:10: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos99Lean/BandSplit.lean:1014:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Erdos99Lean/BandSplit.lean:1034:8: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [9327/9528] Replayed E99Hoop.SecOne.Hop
+warning: E99Hoop/SecOne/Hop.lean:212:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [9333/9528] Replayed E99Hoop.SecOne.OppositeRoom
+warning: E99Hoop/SecOne/OppositeRoom.lean:275:59: Variable name `hHper` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hHper
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [9353/9671] Built Erdos99Lean.LBon3Shift (54s)
+✔ [9354/9671] Built Erdos99Lean.LBon3Arc (13s)
+✔ [9355/9671] Built Erdos99Lean.LBon4Tri (15s)
+⚠ [9356/9671] Built Erdos99Lean.LBon4Fan (15s)
+warning: Erdos99Lean/LBon4Fan.lean:211:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+✔ [9357/9671] Built E99Hoop.Delaunay.Area (18s)
+✔ [9358/9671] Built Erdos99Lean.LBon4Cover (29s)
+✔ [9359/9671] Built E99Hoop.Interfaces.WallCosts (31s)
+✔ [9360/9671] Built E99Hoop.Wave.Boundary (23s)
+✔ [9361/9671] Built E99Hoop.Delaunay.Adm (56s)
+✔ [9362/9671] Built Erdos99Lean.LBon4Main (26s)
+ℹ [9363/9671] Built E99Hoop.Interfaces.WEven (32s)
+info: E99Hoop/Interfaces/WEven.lean:175:0: 'E99Hoop.w_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: E99Hoop/Interfaces/WEven.lean:176:0: 'E99Hoop.eRim_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [9364/9671] Built E99Hoop.Box.VertShift (43s)
+✔ [9365/9671] Built E99Hoop.Wall.HalfCell (50s)
+✔ [9366/9671] Built E99Hoop.Wall.Near30Ramp (30s)
+✔ [9367/9671] Built E99Hoop.Wall.LatSumCell (31s)
+✔ [9368/9671] Built E99Hoop.Wall.Statements (21s)
+✔ [9369/9671] Built E99Hoop.Exchange.Setup (20s)
+✔ [9370/9671] Built E99Hoop.Poly.Triangulated (17s)
+✔ [9371/9671] Built E99Hoop.Delaunay.Region (22s)
+✔ [9372/9671] Built E99Hoop.Poly.RoundOpt (17s)
+✔ [9373/9671] Built E99Hoop.Box.VertLevel (30s)
+⚠ [9374/9671] Built E99Hoop.Wall.Near30Lat (28s)
+warning: E99Hoop/Wall/Near30Lat.lean:132:70: This simp argument is unused:
+  Function.Embedding.coeFn_mk
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [low, Finset.mem_map, Finset.mem_sigma, Finset.mem_range, Sigma.exists]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [9375/9671] Built E99Hoop.SecOne.HullRound (71s)
+✔ [9376/9671] Built E99Hoop.Wall.PackCell (69s)
+✔ [9377/9671] Built E99Hoop.Wall.ListWall (23s)
+✔ [9378/9671] Built E99Hoop.Wall.Family (31s)
+✔ [9379/9671] Built E99Hoop.Wall.CheckerSound (35s)
+✔ [9380/9671] Built E99Hoop.Wall.Slides (47s)
+✔ [9381/9671] Built E99Hoop.Wall.RepeatTools (36s)
+✔ [9382/9671] Built E99Hoop.Wall.Mirror (25s)
+✔ [9383/9671] Built E99Hoop.Wall.CertForms (23s)
+✔ [9384/9671] Built E99Hoop.Wall.LatSum (45s)
+✔ [9385/9671] Built E99Hoop.Exchange.RimCount (30s)
+✔ [9386/9671] Built E99Hoop.Exchange.Tile (30s)
+✔ [9387/9671] Built E99Hoop.Exchange.Assembly (33s)
+✔ [9388/9671] Built E99Hoop.Exchange.RimCover (42s)
+✔ [9389/9671] Built E99Hoop.Exchange.RimInside (57s)
+⚠ [9390/9671] Built E99Hoop.Poly.Seq (27s)
+warning: E99Hoop/Poly/Seq.lean:33:17: Declaration contains the pattern the expression ∃ o,
+  400 ≤ Metric.diam ↑(A n) → RoundAt (A n) o. Did you mean ∃ o, 400 ≤ Metric.diam ↑(A n) ∧ RoundAt (A n) o?
+
+Note: This linter can be disabled with `set_option linter.style.existsImplication false`
+✔ [9391/9671] Built E99Hoop.Box.VertMain (55s)
+✔ [9392/9671] Built E99Hoop.SecOne.SatDefs (26s)
+✔ [9393/9671] Built E99Hoop.Wall.Near30Rim (74s)
+✔ [9394/9671] Built E99Hoop.Delaunay.Lattice (114s)
+✔ [9395/9671] Built E99Hoop.Close.Near (37s)
+✔ [9396/9671] Built E99Hoop.Wall.Packing (39s)
+✔ [9397/9671] Built E99Hoop.Wall.ListBound (36s)
+✔ [9398/9671] Built E99Hoop.Zigzag.Moves (28s)
+✔ [9399/9671] Built E99Hoop.Wall.FamilyBound (57s)
+✔ [9400/9671] Built E99Hoop.Slim.S08.Freq (58s)
+✔ [9401/9671] Built E99Hoop.Wall.Equi (30s)
+✔ [9402/9671] Built E99Hoop.Wall.RepeatCore (29s)
+✔ [9403/9671] Built E99Hoop.Wall.ListData (18s)
+✔ [9404/9671] Built E99Hoop.Wall.Measurable (25s)
+✔ [9405/9671] Built E99Hoop.Exchange.RimApart (23s)
+✔ [9406/9671] Built E99Hoop.Wall.Ramp (28s)
+✔ [9407/9671] Built E99Hoop.Wall.CertNumbers (36s)
+✔ [9408/9671] Built E99Hoop.Limit.Local (23s)
+✔ [9409/9671] Built E99Hoop.SecOne.StripCut (27s)
+✔ [9410/9671] Built E99Hoop.SecOne.RimSides (28s)
+✔ [9411/9671] Built E99Hoop.SecOne.CellCut (32s)
+✔ [9412/9671] Built E99Hoop.SecOne.SatAlgebra (27s)
+✔ [9413/9671] Built E99Hoop.SecOne.Tents (42s)
+✔ [9414/9671] Built E99Hoop.Delaunay.Main (25s)
+✔ [9415/9671] Built E99Hoop.Close.Polygon (34s)
+✔ [9416/9671] Built E99Hoop.Wall.Near30Block (53s)
+✔ [9417/9671] Built E99Hoop.Wall.FamilyCost (24s)
+✔ [9418/9671] Built E99Hoop.Exchange.Geometry (18s)
+✔ [9419/9671] Built E99Hoop.Slim.S08.Low (24s)
+✔ [9420/9671] Built E99Hoop.Wall.Bare (42s)
+✔ [9421/9671] Built E99Hoop.Wall.Repeat (69s)
+✔ [9422/9671] Built E99Hoop.Exchange.FiniteWallLat (60s)
+✔ [9423/9671] Built E99Hoop.Wall.CertData (26s)
+✔ [9424/9671] Built E99Hoop.Limit.Exists (47s)
+✔ [9425/9671] Built E99Hoop.Limit.Classes (44s)
+✔ [9426/9671] Built E99Hoop.Price.CollarStatement (32s)
+✔ [9427/9671] Built E99Hoop.Wall.FloorSet (56s)
+⚠ [9428/9671] Built E99Hoop.Lattice.Unique (55s)
+warning: E99Hoop/Lattice/Unique.lean:31:22: Declaration contains the pattern the expression ∃ q,
+  (∃ p ∈ L, dist p y ≤ σ) → q ∈ L ∧ dist q y ≤ σ. Did you mean ∃ q, (∃ p ∈ L, dist p y ≤ σ) ∧ q ∈ L ∧ dist q y ≤ σ?
+
+Note: This linter can be disabled with `set_option linter.style.existsImplication false`
+⚠ [9429/9671] Built E99Hoop.SecOne.Saturation (77s)
+warning: E99Hoop/SecOne/Saturation.lean:118:31: Variable name `hB0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hB0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [9430/9671] Built E99Hoop.Lattice.Net (37s)
+✔ [9431/9671] Built E99Hoop.Lattice.Near (51s)
+✔ [9432/9671] Built E99Hoop.Lattice.Rigid0 (35s)
+✔ [9433/9671] Built E99Hoop.Cut.Statement (26s)
+✔ [9434/9671] Built E99Hoop.Close.Main (22s)
+✔ [9435/9671] Built E99Hoop.Wall.Near30Sum (32s)
+✔ [9436/9671] Built E99Hoop.Wall.FamilyNumbers (26s)
+✔ [9437/9671] Built E99Hoop.Slim.S08.New.SubList (41s)
+✔ [9438/9671] Built E99Hoop.Exchange.BlockMove (27s)
+✔ [9439/9671] Built E99Hoop.Wall.BareRim (33s)
+✔ [9440/9671] Built E99Hoop.Zigzag.CountTile (30s)
+✔ [9441/9671] Built E99Hoop.Wall.RepeatRow (41s)
+✔ [9442/9671] Built E99Hoop.Exchange.FiniteWall (40s)
+✔ [9443/9671] Built E99Hoop.Wall.CertAssembly (29s)
+✔ [9444/9671] Built E99Hoop.Limit.Main (26s)
+⚠ [9445/9671] Built E99Hoop.Wall.FloorTri (44s)
+warning: E99Hoop/Wall/FloorTri.lean:227:40: Variable name `hD` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hD
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [9446/9671] Built E99Hoop.SecOne.SatUses (33s)
+✔ [9447/9671] Built E99Hoop.Lattice.Glue (40s)
+✔ [9448/9671] Built E99Hoop.Lattice.Centre (39s)
+✔ [9449/9671] Built E99Hoop.Lattice.Rigid1 (44s)
+✔ [9450/9671] Built E99Hoop.Lattice.Bridge (48s)
+✔ [9451/9671] Built E99Hoop.Exchange.WindowSetup (29s)
+✔ [9452/9671] Built E99Hoop.Price.Coords (31s)
+✔ [9453/9671] Built E99Hoop.Cut.Good (37s)
+✔ [9454/9671] Built E99Hoop.Rim.Parts (29s)
+✔ [9455/9671] Built E99Hoop.Close.Ring (28s)
+✔ [9456/9671] Built E99Hoop.Slim.S08.New.Sound (38s)
+✔ [9457/9671] Built E99Hoop.Wall.Near30 (43s)
+✔ [9458/9671] Built E99Hoop.Wall.CertFinal (25s)
+✔ [9459/9671] Built E99Hoop.LargeCell.Seq (30s)
+✔ [9460/9671] Built E99Hoop.Wall.FloorWave (65s)
+⚠ [9461/9671] Built E99Hoop.Lattice.Rigid (40s)
+warning: E99Hoop/Lattice/Rigid.lean:139:128: Variable name `h0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: E99Hoop/Lattice/Rigid.lean:147:127: Variable name `h0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: E99Hoop/Lattice/Rigid.lean:157:125: Variable name `h0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: E99Hoop/Lattice/Rigid.lean:165:127: Variable name `h0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [9462/9671] Built E99Hoop.Exchange.WindowJoin (25s)
+✔ [9463/9671] Built E99Hoop.Exchange.RimWindow (52s)
+✔ [9464/9671] Built E99Hoop.Price.CollarGrid (49s)
+✔ [9465/9671] Built E99Hoop.Box.Move (39s)
+✔ [9466/9671] Built E99Hoop.Box.Local (28s)
+⚠ [9467/9671] Built E99Hoop.Rim.Hull (28s)
+warning: E99Hoop/Rim/Hull.lean:96:46: Variable name `hy` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hy
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [9468/9671] Built E99Hoop.Price.ToLimit (23s)
+✔ [9469/9671] Built E99Hoop.Price.RimSides (31s)
+✔ [9470/9671] Built E99Hoop.Price.PathSum (26s)
+✔ [9471/9671] Built E99Hoop.ShortRun.Statement (22s)
+✔ [9472/9671] Built E99Hoop.Cut.Separate (26s)
+✔ [9473/9671] Built E99Hoop.Cut.LowD (44s)
+✔ [9474/9671] Built E99Hoop.Lattice.Chain (281s)
+⚠ [9475/9671] Built E99Hoop.Cut.Edges (42s)
+warning: E99Hoop/Cut/Edges.lean:277:22: Declaration contains the pattern the expression ∃ w,
+  j ∈ I →
+    w.1 ∈ Y ∧
+      w.2 ∈ Y ∧
+        dist w.1 (z j) ≤ Q.σ ∧
+          dist w.2 (z (j + 1)) ≤
+            Q.σ. Did you mean ∃ w, j ∈ I ∧ w.1 ∈ Y ∧ w.2 ∈ Y ∧ dist w.1 (z j) ≤ Q.σ ∧ dist w.2 (z (j + 1)) ≤ Q.σ?
+
+Note: This linter can be disabled with `set_option linter.style.existsImplication false`
+✔ [9476/9671] Built E99Hoop.Cut.Level (30s)
+✔ [9477/9671] Built E99Hoop.Cut.Path (51s)
+✔ [9478/9671] Built E99Hoop.Rim.Pieces (52s)
+✔ [9479/9671] Built E99Hoop.Block.Defs (28s)
+✔ [9480/9671] Built E99Hoop.Close.RingFree (64s)
+✔ [9481/9671] Built E99Hoop.Close.RingStrips (53s)
+✔ [9482/9671] Built E99Hoop.LargeCell.PhaseOn (41s)
+✔ [9483/9671] Built E99Hoop.Slim.S08.New.WallsB (101s)
+✔ [9484/9671] Built E99Hoop.LargeCell.Level (66s)
+✔ [9485/9671] Built E99Hoop.LargeCell.CaseWalk (32s)
+✔ [9486/9671] Built E99Hoop.LargeCell.BaseU (35s)
+✔ [9487/9671] Built E99Hoop.Exchange.Cells (45s)
+✔ [9488/9671] Built E99Hoop.Lattice.ConcStep (73s)
+✔ [9489/9671] Built E99Hoop.Wall.FloorCount (91s)
+✔ [9490/9671] Built E99Hoop.Exchange.Recenter (39s)
+✔ [9491/9671] Built E99Hoop.Zigzag.Cheap (51s)
+✔ [9492/9671] Built E99Hoop.Price.Collar (63s)
+✔ [9493/9671] Built E99Hoop.Rim.StripGeom (59s)
+✔ [9494/9671] Built E99Hoop.Exchange.Choice (36s)
+✔ [9495/9671] Built E99Hoop.Price.RimTilt (41s)
+⚠ [9496/9671] Built E99Hoop.Price.RimChain (42s)
+warning: E99Hoop/Price/RimChain.lean:48:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: E99Hoop/Price/RimChain.lean:62:26: `Int.le_induction` has been deprecated: Use `Int.leInduction` instead
+✔ [9497/9671] Built E99Hoop.Rim.FlatGeom (98s)
+✔ [9498/9671] Built E99Hoop.Price.Ends (49s)
+✔ [9499/9671] Built E99Hoop.ShortRun.Parts (31s)
+✔ [9500/9671] Built E99Hoop.ShortRun.FlatWindow (67s)
+✔ [9501/9671] Built E99Hoop.Exchange.MoveTile (35s)
+✔ [9502/9671] Built E99Hoop.Cut.CountAbove (51s)
+✔ [9503/9671] Built E99Hoop.Lattice.Explicit (57s)
+✔ [9504/9671] Built E99Hoop.Slim.S12.Statements (24s)
+✔ [9505/9671] Built E99Hoop.Block.CalibFn (29s)
+✔ [9506/9671] Built E99Hoop.Block.GeoDefs (23s)
+✔ [9507/9671] Built E99Hoop.ShortRun.Assembly (153s)
+✔ [9508/9671] Built E99Hoop.Close.RingCount (46s)
+✔ [9509/9671] Built E99Hoop.LargeCell.PhaseDir (55s)
+✔ [9510/9671] Built E99Hoop.LargeCell.PhaseDefs (38s)
+⚠ [9511/9671] Built E99Hoop.LargeCell.CrossLoc (92s)
+warning: E99Hoop/LargeCell/CrossLoc.lean:22:5: Variable name `hN` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hN
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: E99Hoop/LargeCell/CrossLoc.lean:271:0: automatically included section variable(s) unused in theorem `E99Hoop.LargeC.ph_share_on`:
+  hX
+  htri
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit hX htri in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [9512/9671] Built E99Hoop.LargeCell.BaseSat (80s)
+✔ [9513/9671] Built E99Hoop.Lattice.Start (65s)
+✔ [9514/9671] Built E99Hoop.Exchange.Block (77s)
+✔ [9515/9671] Built E99Hoop.Price.Pair (60s)
+⚠ [9516/9671] Built E99Hoop.Wall.Floor (83s)
+warning: E99Hoop/Wall/Floor.lean:65:132: Variable name `θ0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _θ0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [9517/9671] Built E99Hoop.Rim.Example (69s)
+✔ [9518/9671] Built E99Hoop.Price.Window (54s)
+⚠ [9519/9671] Built E99Hoop.Price.RimLimit (75s)
+warning: E99Hoop/Price/RimLimit.lean:33:69: Variable name `hl` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hl
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [9520/9671] Built E99Hoop.ShortRun.Column (39s)
+✔ [9521/9671] Built E99Hoop.ShortRun.StripFrame (42s)
+✔ [9522/9671] Built E99Hoop.Exchange.MoveGeom (82s)
+✔ [9523/9671] Built E99Hoop.ShortRun.RimPayWindow (97s)
+✔ [9524/9671] Built E99Hoop.Cut.CountTwo (112s)
+✔ [9525/9671] Built E99Hoop.Cut.Perturb (60s)
+✔ [9526/9671] Built E99Hoop.Slim.S12.RimSlab (35s)
+✔ [9527/9671] Built E99Hoop.Block.CalibRim (41s)
+✔ [9528/9671] Built E99Hoop.Slim.S12.Window (154s)
+✔ [9529/9671] Built E99Hoop.ShortRun.LongBands (55s)
+✔ [9530/9671] Built E99Hoop.Block.GeoHull (80s)
+✔ [9531/9671] Built E99Hoop.Corner.Defs (30s)
+✔ [9532/9671] Built E99Hoop.LargeCell.Base (47s)
+✔ [9533/9671] Built E99Hoop.Close.RingBounds (86s)
+✔ [9534/9671] Built E99Hoop.Lattice.Scales (67s)
+✔ [9535/9671] Built E99Hoop.Wall.FloorRow (40s)
+✔ [9536/9671] Built E99Hoop.Rim.ExampleRuns (33s)
+✔ [9537/9671] Built E99Hoop.Exchange.Sum (74s)
+✔ [9538/9671] Built E99Hoop.ShortRun.StripCols (26s)
+✔ [9539/9671] Built E99Hoop.Price.RimWindow (43s)
+✔ [9540/9671] Built E99Hoop.ShortRun.FirstGeom (48s)
+✔ [9541/9671] Built E99Hoop.Cut.Cover (31s)
+✔ [9542/9671] Built E99Hoop.ShortRun.RimPay (55s)
+✔ [9543/9671] Built E99Hoop.Block.RimOtherNear (32s)
+✔ [9544/9671] Built E99Hoop.Block.CalibCut (56s)
+✔ [9545/9671] Built E99Hoop.Exchange.Move (150s)
+✔ [9546/9671] Built E99Hoop.ShortRun.LongLevels (44s)
+✔ [9547/9671] Built E99Hoop.ShortRun.LongHalf (90s)
+✔ [9548/9671] Built E99Hoop.Corner.Statements (21s)
+✔ [9549/9671] Built E99Hoop.Block.GeoColumn (49s)
+✔ [9550/9671] Built E99Hoop.LargeCell.Family (36s)
+✔ [9551/9671] Built E99Hoop.LargeCell.RimArc (36s)
+✔ [9552/9671] Built E99Hoop.LargeCell.Cone (54s)
+✔ [9553/9671] Built E99Hoop.LargeCell.Heavy (43s)
+✔ [9554/9671] Built E99Hoop.Lattice.Main (21s)
+✔ [9555/9671] Built E99Hoop.LargeCell.Fill (56s)
+✔ [9556/9671] Built E99Hoop.Wall.Main (22s)
+✔ [9557/9671] Built E99Hoop.LargeCell.CaseShort (61s)
+✔ [9558/9671] Built E99Hoop.ShortRun.LongChain (27s)
+✔ [9559/9671] Built E99Hoop.Cut.Entries (38s)
+✔ [9560/9671] Built E99Hoop.Block.Calib (37s)
+✔ [9561/9671] Built E99Hoop.Corner.Final (35s)
+✔ [9562/9671] Built E99Hoop.Corner.Limit (61s)
+✔ [9563/9671] Built E99Hoop.Corner.Rows (72s)
+✔ [9564/9671] Built E99Hoop.Corner.Cells (47s)
+✔ [9565/9671] Built E99Hoop.Corner.StripsThick (41s)
+✔ [9566/9671] Built E99Hoop.Corner.Glue (69s)
+✔ [9567/9671] Built E99Hoop.Corner.Walk (55s)
+✔ [9568/9671] Built E99Hoop.Block.GeoSide (33s)
+✔ [9569/9671] Built E99Hoop.LargeCell.EqOne (48s)
+✔ [9570/9671] Built E99Hoop.LargeCell.Span (78s)
+✔ [9571/9671] Built E99Hoop.LargeCell.NoThree (91s)
+✔ [9572/9671] Built E99Hoop.ShortRun.StripArea (45s)
+✔ [9573/9671] Built E99Hoop.Exchange.CollarSmall (54s)
+✔ [9574/9671] Built E99Hoop.Box.Collar (48s)
+✔ [9575/9671] Built E99Hoop.ShortRun.FirstRun (143s)
+✔ [9576/9671] Built E99Hoop.Rim.StripLattice (83s)
+✔ [9577/9671] Built E99Hoop.Box.Classes (30s)
+✔ [9578/9671] Built E99Hoop.LargeCell.PhaseDisk (32s)
+✔ [9579/9671] Built E99Hoop.ShortRun.FewCells (32s)
+✔ [9580/9671] Built E99Hoop.Exchange.Rates (40s)
+✔ [9581/9671] Built E99Hoop.Box.LemmaA (51s)
+✔ [9582/9671] Built E99Hoop.LargeCell.CaseA (45s)
+✔ [9583/9671] Built E99Hoop.Cut.Main (42s)
+✔ [9584/9671] Built E99Hoop.Corner.Count (64s)
+✔ [9585/9671] Built E99Hoop.Corner.StripsRev (54s)
+✔ [9586/9671] Built E99Hoop.Corner.GlueSep (47s)
+✔ [9587/9671] Built E99Hoop.ShortRun.LongStrip (193s)
+✔ [9588/9671] Built E99Hoop.Block.GeoFlat (73s)
+✔ [9589/9671] Built E99Hoop.LargeCell.EqTwo (67s)
+✔ [9590/9671] Built E99Hoop.ShortRun.StripMain (43s)
+✔ [9591/9671] Built E99Hoop.LargeCell.Profile (61s)
+✔ [9592/9671] Built E99Hoop.Box.SideFits (38s)
+✔ [9593/9671] Built E99Hoop.Rim.RunLattice (37s)
+✔ [9594/9671] Built E99Hoop.Box.BoxLimit (30s)
+✔ [9595/9671] Built E99Hoop.Box.BoxLimitArea (33s)
+✔ [9596/9671] Built E99Hoop.LargeCell.Phase (27s)
+✔ [9597/9671] Built E99Hoop.ShortRun.FewSides (33s)
+⚠ [9598/9671] Built E99Hoop.Exchange.RimBound (34s)
+warning: E99Hoop/Exchange/RimBound.lean:90:17: Declaration contains the pattern the expression ∃ V,
+  j ∈ G →
+    InBox N B V ∧
+      volume.real (jBad v α N B η θ o₀ P V j) ≤
+        √3 / 2 * ↑V.card +
+          ↑N *
+            (c (cellOf α N Q j) -
+              √3 /
+                4). Did you mean ∃ V,
+  j ∈ G ∧ InBox N B V ∧ volume.real (jBad v α N B η θ o₀ P V j) ≤ √3 / 2 * ↑V.card + ↑N * (c (cellOf α N Q j) - √3 / 4)?
+
+Note: This linter can be disabled with `set_option linter.style.existsImplication false`
+✔ [9599/9671] Built E99Hoop.Price.Main (22s)
+✔ [9600/9671] Built E99Hoop.Zigzag.Setup (21s)
+✔ [9601/9671] Built E99Hoop.Zigzag.Lower (33s)
+✔ [9602/9671] Built E99Hoop.Cut.Example (27s)
+✔ [9603/9671] Built E99Hoop.Exchange.KeptCount (69s)
+✔ [9604/9671] Built E99Hoop.Corner.StripsBetween (41s)
+✔ [9605/9671] Built E99Hoop.Block.Geo (20s)
+✔ [9606/9671] Built E99Hoop.Block.Supply (32s)
+✔ [9607/9671] Built E99Hoop.Corner.GlueDiam (70s)
+✔ [9608/9671] Built E99Hoop.LargeCell.Main (21s)
+✔ [9609/9671] Built E99Hoop.Box.BoxLimitMass (22s)
+✔ [9610/9671] Built E99Hoop.Box.PairFloor (29s)
+✔ [9611/9671] Built E99Hoop.Exchange.Free (33s)
+✔ [9612/9671] Built E99Hoop.Price.Closed (23s)
+✔ [9613/9671] Built E99Hoop.Zigzag.WallCount (45s)
+✔ [9614/9671] Built E99Hoop.Zigzag.Supply (41s)
+✔ [9615/9671] Built E99Hoop.Exchange.DTile (30s)
+✔ [9616/9671] Built E99Hoop.Exchange.WindowAt (25s)
+✔ [9617/9671] Built E99Hoop.Block.RimOtherScale (31s)
+✔ [9618/9671] Built E99Hoop.Corner.Thick (53s)
+✔ [9619/9671] Built E99Hoop.ShortRun.LongScale (250s)
+✔ [9620/9671] Built E99Hoop.Box.BoxLimitMain (27s)
+✔ [9621/9671] Built E99Hoop.Block.ExistsPre (28s)
+✔ [9622/9671] Built E99Hoop.ShortRun.Block (28s)
+✔ [9623/9671] Built E99Hoop.Zigzag.Reduce (50s)
+✔ [9624/9671] Built E99Hoop.Zigzag.SupplyTurn (26s)
+✔ [9625/9671] Built E99Hoop.Zigzag.GeomBase (25s)
+✔ [9626/9671] Built E99Hoop.Zigzag.CopySite (32s)
+⚠ [9627/9671] Built E99Hoop.Corner.Rebuild (174s)
+warning: E99Hoop/Corner/Rebuild.lean:67:77: Variable name `hz` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hz
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [9628/9671] Built E99Hoop.Exchange.FiniteStep (30s)
+✔ [9629/9671] Built E99Hoop.Rim.PieceBad (33s)
+✔ [9630/9671] Built E99Hoop.Block.RimOther (22s)
+✔ [9631/9671] Built E99Hoop.ShortRun.LongStep (37s)
+✔ [9632/9671] Built E99Hoop.Corner.Layer (39s)
+✔ [9633/9671] Built E99Hoop.Box.SmallBox (47s)
+✔ [9634/9671] Built E99Hoop.Slim.S12.Star (39s)
+✔ [9635/9671] Built E99Hoop.Slim.S12.Lower (37s)
+✔ [9636/9671] Built E99Hoop.Block.Vector (31s)
+✔ [9637/9671] Built E99Hoop.Block.Exists (35s)
+✔ [9638/9671] Built E99Hoop.Zigzag.GeomCount (33s)
+✔ [9639/9671] Built E99Hoop.Zigzag.Copy (30s)
+✔ [9640/9671] Built E99Hoop.Slim.S12.SkinCount (68s)
+✔ [9641/9671] Built E99Hoop.Box.Halve (121s)
+✔ [9642/9671] Built E99Hoop.Corner.Main (20s)
+✔ [9643/9671] Built E99Hoop.Exchange.Main (40s)
+✔ [9644/9671] Built E99Hoop.Rim.FlatSlab (52s)
+✔ [9645/9671] Built E99Hoop.Slim.S02.Waves198 (22s)
+⚠ [9646/9671] Built E99Hoop.Block.Price (55s)
+warning: E99Hoop/Block/Price.lean:228:87: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: E99Hoop/Block/Price.lean:233:78: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [9647/9671] Built E99Hoop.Slim.S06.Vector (52s)
+⚠ [9648/9671] Built E99Hoop.Zigzag.GeomSides (44s)
+warning: E99Hoop/Zigzag/GeomSides.lean:105:0: automatically included section variable(s) unused in theorem `E99Hoop.Zigzag.Ge.placed_pos`:
+  [Fintype κ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype κ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: E99Hoop/Zigzag/GeomSides.lean:119:72: Variable name `hm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: E99Hoop/Zigzag/GeomSides.lean:152:0: automatically included section variable(s) unused in theorem `E99Hoop.Zigzag.Ge.copy_mem`:
+  [Fintype κ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype κ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: E99Hoop/Zigzag/GeomSides.lean:327:0: automatically included section variable(s) unused in theorem `E99Hoop.Zigzag.Ge.volume_slotSet_le`:
+  [Fintype κ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype κ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: E99Hoop/Zigzag/GeomSides.lean:350:0: automatically included section variable(s) unused in theorem `E99Hoop.Zigzag.Ge.J_mul_le`:
+  [Fintype κ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype κ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [9649/9671] Built E99Hoop.Box.Main (41s)
+✔ [9650/9671] Built E99Hoop.Zigzag.CopyMain (88s)
+✔ [9651/9671] Built E99Hoop.Rim.Slab (19s)
+✔ [9652/9671] Built E99Hoop.Slim.S12.RimOwn (157s)
+✔ [9653/9671] Built E99Hoop.Zigzag.GeomZig (29s)
+✔ [9654/9671] Built E99Hoop.Zigzag.Geom (31s)
+✔ [9655/9671] Built E99Hoop.Rim.FlatRun (72s)
+✔ [9656/9671] Built E99Hoop.Zigzag.Main (43s)
+✔ [9657/9671] Built E99Hoop.Block.RimOwnLat (35s)
+✔ [9658/9671] Built E99Hoop.Rim.ShortRun (47s)
+✔ [9659/9671] Built E99Hoop.Box.Closed (25s)
+✔ [9660/9671] Built E99Hoop.ShortRun.Main (26s)
+✔ [9661/9671] Built E99Hoop.Block.RimOwnScale (50s)
+✔ [9662/9671] Built E99Hoop.Slim.S06.BoxB (60s)
+✔ [9663/9671] Built E99Hoop.Block.RimOwn (27s)
+✔ [9664/9671] Built E99Hoop.Slim.S12.RimFlat (151s)
+✔ [9665/9671] Built E99Hoop.Block.Main (26s)
+✔ [9666/9671] Built E99Hoop.Block.Closed (21s)
+✔ [9667/9671] Built E99Hoop.Slim.S06.LongC (251s)
+⚠ [9668/9671] Built E99Hoop.Slim.S06.AllC (133s)
+warning: E99Hoop/Slim/S06/AllC.lean:202:87: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: E99Hoop/Slim/S06/AllC.lean:207:78: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: E99Hoop/Slim/S06/AllC.lean:441:95: Variable name `hm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [9669/9671] Built E99Hoop.Slim.S06.RootD (37s)
+✔ [9670/9671] Built E99Hoop.Slim.S08.New.RootB (21s)
+✔ [9671/9671] Built E99Hoop.Slim.S02.End198B (20s)
+Build completed successfully (9671 jobs).
+MEMGUARD done rc=0 min_avail_kb=49143372 wall=5463s
+LEANSLOT 2 released 13:03:57 rc=0
