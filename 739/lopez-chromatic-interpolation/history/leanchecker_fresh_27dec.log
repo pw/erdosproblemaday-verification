@@ -1,0 +1,7 @@
+LEANSLOT 1 acquired 01:28:28 pid=3401943
+=== Bridge
+replaying Bridge with --fresh
+rc=0
+=== Foreman
+MEMGUARD done rc=143 min_avail_kb=59297428 wall=379s
+LEANSLOT 1 released 01:34:47 rc=143

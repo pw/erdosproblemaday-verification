@@ -1,0 +1,26 @@
+=== fresh start 10:02:31
+	Command being timed: "lake env leanchecker --fresh Bridge"
+	User time (seconds): 519.01
+	System time (seconds): 25.82
+	Percent of CPU this job got: 90%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 10:04.60
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1900932
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 104
+	Minor (reclaiming a frame) page faults: 340996
+	Voluntary context switches: 1603
+	Involuntary context switches: 48387
+	Swaps: 0
+	File system inputs: 13472
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+leanchecker rc=0
+=== fresh end 10:12:35

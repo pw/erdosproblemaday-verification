@@ -1,0 +1,17 @@
+jl13/JL13Neg.lean:4:83: error: Application type mismatch: The argument
+  h
+has type
+  GlobalFinalModel.{0}
+but is expected to have type
+  GlobalFinalModel.{1}
+in the application
+  fc_of_globalFinalModel h
+jl13/JL13Neg.lean:11:42: error: Application type mismatch: The argument
+  hlt
+has type
+  n ≤ fcChromaticCardinal G
+but is expected to have type
+  n < G.chromaticCardinal
+in the application
+  fc_of_globalFinalModel h V G n hn hlt
+neg rc=1 (must be nonzero)

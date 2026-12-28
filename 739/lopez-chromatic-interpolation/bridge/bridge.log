@@ -1,0 +1,8 @@
+'jl13_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Galvin.of_ideals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Galvin.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Galvin.gi_of_globalFinalModel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Galvin.fc_of_globalFinalModel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Galvin.not_globalFinalModel_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Galvin.copy_is_fc' depends on axioms: [propext, Classical.choice, Quot.sound]
+bridge rc=0
