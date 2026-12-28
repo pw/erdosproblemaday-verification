@@ -1,0 +1,2 @@
+'JL21.fc_erdos_1152' depends on axioms: [propext, Classical.choice, Quot.sound]
+bridge exit 0

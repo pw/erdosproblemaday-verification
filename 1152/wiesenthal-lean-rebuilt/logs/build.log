@@ -1,0 +1,61 @@
+LEANSLOT 1 acquired 09:26:57 pid=4152973
+ℹ [2631/2632] Built Solution (104s)
+info: Solution.lean:154:0: 'Erdos1152.grouped_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:220:0: 'Erdos1152.energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:284:0: 'Erdos1152.pairs_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:430:0: 'Erdos1152.separated_grouped_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:566:0: 'Erdos1152.fresh_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:567:0: 'Erdos1152.grouped_with_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:902:0: 'Erdos1152.erdos_1152_of_rowEstimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:951:0: 'Erdos1152.oneRow_of_samples' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:963:0: 'Erdos1152.rowEstimate_of_sampling' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:1140:0: 'Erdos1152.select_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:1141:0: 'Erdos1152.oneRow_of_cells' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:1248:0: 'Erdos1152.dense_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:1400:0: 'Erdos1152.peak_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:1401:0: 'Erdos1152.peak_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:1430:0: 'Erdos1152.sparse_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:1582:0: 'Erdos1152.few_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:1784:0: 'Erdos1152.boole_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:1865:0: 'Erdos1152.good_region' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:1878:0: 'Erdos1152.exceptional' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:1986:0: 'Erdos1152.reach_face' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:2154:0: 'Erdos1152.dense_face_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:2253:0: 'Erdos1152.face_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:2366:0: 'Erdos1152.erdos_1152_of_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:2607:0: 'Erdos1152.cover_from_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:2757:0: 'Erdos1152.sparse_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:2828:0: 'Erdos1152.dense_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:3001:0: 'Erdos1152.design_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:3068:0: 'Erdos1152.uniform_mesh' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:3203:0: 'Erdos1152.erdos_1152_of_construction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:3313:0: 'Erdos1152.few_directed_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:3448:0: 'Erdos1152.neighbor_strength' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:3449:0: 'Erdos1152.dense_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:3588:0: 'Erdos1152.interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:3693:0: 'Erdos1152.many_patches' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:3694:0: 'Erdos1152.capture' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:3923:0: 'Erdos1152.Settings.select_centers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:4037:0: 'Erdos1152.Settings.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:4205:0: 'Erdos1152.Settings.Sites.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:4206:0: 'Erdos1152.Settings.Sites.cheap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:4488:0: 'Erdos1152.construction_proof' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:4489:0: 'Erdos1152.erdos_1152' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:4512:0: 'published_statement' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Solution.lean:4513:0: Erdos1152.erdos_1152 (nodes : ℕ → Finset ℝ) :
+  (∀ (n : ℕ), (nodes n).card = n) →
+    (∀ (n : ℕ), ∀ x ∈ nodes n, x ∈ Set.Icc (-1) 1) →
+      ∀ (ε : ℕ → ℝ),
+        (∀ (n : ℕ), 0 < ε n) →
+          Tendsto ε atTop (𝓝 0) →
+            ∃ f,
+              ContinuousOn f (Set.Icc (-1) 1) ∧
+                ∀ (p : ℕ → ℝ[X]),
+                  (∀ (n : ℕ), 1 ≤ n → ↑(p n).natDegree < (1 + ε n) * ↑n) →
+                    (∀ (n : ℕ), ∀ x ∈ nodes n, Polynomial.eval x (p n) = f x) →
+                      ∀ᵐ (t : ℝ) ∂volume.restrict (Set.Icc (-1) 1),
+                        ¬Tendsto (fun n => Polynomial.eval t (p n)) atTop (𝓝 (f t))
+Build completed successfully (2632 jobs).
+BUILD_OK
+MEMGUARD done rc=0 min_avail_kb=45930384 wall=1590s
+LEANSLOT 1 released 09:53:28 rc=0

@@ -1,0 +1,61 @@
+JL21Neg.lean:17:2: error: Type mismatch
+  Erdos1152.erdos_1152
+has type
+  ∀ (nodes : ℕ → Finset ℝ),
+    (∀ (n : ℕ), (nodes n).card = n) →
+      (∀ (n : ℕ), ∀ x ∈ nodes n, x ∈ Set.Icc (-1) 1) →
+        ∀ (ε : ℕ → ℝ),
+          (∀ (n : ℕ), 0 < ε n) →
+            Tendsto ε atTop (𝓝 0) →
+              ∃ f,
+                ContinuousOn f (Set.Icc (-1) 1) ∧
+                  ∀ (p : ℕ → ℝ[X]),
+                    (∀ (n : ℕ), 1 ≤ n → ↑(p n).natDegree < (1 + ε n) * ↑n) →
+                      (∀ (n : ℕ), ∀ x ∈ nodes n, Polynomial.eval x (p n) = f x) →
+                        ∀ᵐ (t : ℝ) ∂volume.restrict (Set.Icc (-1) 1),
+                          ¬Tendsto (fun n => Polynomial.eval t (p n)) atTop (𝓝 (f t))
+but is expected to have type
+  ∀ (nodes : ℕ → Finset ℝ),
+    (∀ (n : ℕ), (nodes n).card = n) →
+      (∀ (n : ℕ), ∀ x ∈ nodes n, x ∈ Set.Icc (-1) 1) →
+        ∀ (ε : ℕ → ℝ),
+          (∀ (n : ℕ), 0 < ε n) →
+            Tendsto ε atTop (𝓝 0) →
+              ∃ f,
+                ContinuousOn f (Set.Icc (-1) 1) ∧
+                  ∀ (p : ℕ → ℝ[X]),
+                    (∀ (n : ℕ), 1 ≤ n → ↑(p n).natDegree < (1 + ε n) * ↑n) →
+                      (∀ (n : ℕ), ∀ x ∈ nodes n, Polynomial.eval x (p n) = f x) →
+                        ∀ᵐ (t : ℝ) ∂volume.restrict (Set.Icc (-1) 1),
+                          Tendsto (fun n => Polynomial.eval t (p n)) atTop (𝓝 (f t))
+JL21Neg.lean:30:2: error: Type mismatch
+  Erdos1152.erdos_1152
+has type
+  ∀ (nodes : ℕ → Finset ℝ),
+    (∀ (n : ℕ), (nodes n).card = n) →
+      (∀ (n : ℕ), ∀ x ∈ nodes n, x ∈ Set.Icc (-1) 1) →
+        ∀ (ε : ℕ → ℝ),
+          (∀ (n : ℕ), 0 < ε n) →
+            Tendsto ε atTop (𝓝 0) →
+              ∃ f,
+                ContinuousOn f (Set.Icc (-1) 1) ∧
+                  ∀ (p : ℕ → ℝ[X]),
+                    (∀ (n : ℕ), 1 ≤ n → ↑(p n).natDegree < (1 + ε n) * ↑n) →
+                      (∀ (n : ℕ), ∀ x ∈ nodes n, Polynomial.eval x (p n) = f x) →
+                        ∀ᵐ (t : ℝ) ∂volume.restrict (Set.Icc (-1) 1),
+                          ¬Tendsto (fun n => Polynomial.eval t (p n)) atTop (𝓝 (f t))
+but is expected to have type
+  ∀ (nodes : ℕ → Finset ℝ),
+    (∀ (n : ℕ), (nodes n).card = n) →
+      (∀ (n : ℕ), ∀ x ∈ nodes n, x ∈ Set.Icc (-1) 1) →
+        ∀ (ε : ℕ → ℝ),
+          (∀ (n : ℕ), 0 < ε n) →
+            Tendsto ε atTop (𝓝 0) →
+              ∃ f,
+                ContinuousOn f (Set.Icc (-1) 1) ∧
+                  ∀ (p : ℕ → ℝ[X]),
+                    (∀ (n : ℕ), 1 ≤ n → ↑(p n).natDegree < (2 + ε n) * ↑n) →
+                      (∀ (n : ℕ), ∀ x ∈ nodes n, Polynomial.eval x (p n) = f x) →
+                        ∀ᵐ (t : ℝ) ∂volume.restrict (Set.Icc (-1) 1),
+                          ¬Tendsto (fun n => Polynomial.eval t (p n)) atTop (𝓝 (f t))
+neg exit 1
