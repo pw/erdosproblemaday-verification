@@ -1,0 +1,33 @@
+# Example: run all K chunks of one point count P as a matrix on GitHub Actions (public repositories get free minutes).
+# Copy this folder into a repository, put this file at .github/workflows/finalsearch.yml, then run it from the Actions tab.
+name: finalsearch-719
+on:
+  workflow_dispatch:
+    inputs:
+      P: { description: 'points (14..21)', required: true, default: '20' }
+      K: { description: 'number of chunks', required: true, default: '1' }
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    outputs: { rs: '${{ steps.r.outputs.rs }}' }
+    steps:
+      - id: r
+        run: echo "rs=$(python3 -c "import json; print(json.dumps(list(range(int('${{ inputs.K }}')))))")" >> "$GITHUB_OUTPUT"
+  chunk:
+    needs: plan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix: { R: '${{ fromJSON(needs.plan.outputs.rs) }}' }
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y nauty
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python -m pip install python-sat==1.9.dev7
+      - run: ./chunk.sh ${{ inputs.P }} ${{ matrix.R }} ${{ inputs.K }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: chunk_${{ inputs.P }}_${{ matrix.R }}_${{ inputs.K }}
+          path: chunk_*
